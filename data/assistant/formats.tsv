@@ -1,0 +1,31 @@
+category	written	spoken
+time	Saat 17:30.	Saat on yedi otuz.
+time	Toplantı 09:00'da.	Toplantı dokuzda.
+time	Saat 17.30'da kapanır.	Saat on yedi otuzda kapanır.
+time	Alarm 07:15 için kuruldu.	Alarm yedi on beş için kuruldu.
+temperature	Hava 23 °C.	Hava yirmi üç santigrat derece.|Hava yirmi üç derece.
+temperature	Sıcaklık 23,5 °C.	Sıcaklık yirmi üç buçuk santigrat derece.|Sıcaklık yirmi üç virgül beş santigrat derece.|Sıcaklık yirmi üç buçuk derece.
+temperature	Dışarısı -3 °C.	Dışarısı eksi üç santigrat derece.|Dışarısı eksi üç derece.
+temperature	Salon 21,5 derece.	Salon yirmi bir buçuk derece.|Salon yirmi bir virgül beş derece.
+percent	Nem %45.	Nem yüzde kırk beş.
+percent	Pil %12'ye düştü.	Pil yüzde on ikiye düştü.
+percent	Yağış ihtimali %80.	Yağış ihtimali yüzde seksen.
+date	Bugün 14.03.2026.	Bugün on dört mart iki bin yirmi altı.
+date	Randevunuz 05.12.2026 tarihinde.	Randevunuz beş aralık iki bin yirmi altı tarihinde.
+date	Bugün 14 Mart 2026.	Bugün on dört mart iki bin yirmi altı.
+date	Son tarih 31/12/2026.	Son tarih otuz bir aralık iki bin yirmi altı.
+money	Fatura 1.250,50 TL.	Fatura bin iki yüz elli lira elli kuruş.
+money	Bakiye 100 TL.	Bakiye yüz lira.
+money	Fiyatı 49,90 TL.	Fiyatı kırk dokuz lira doksan kuruş.
+decimal	Tüketim 3,2 kWh.	Tüketim üç virgül iki kilovatsaat.
+decimal	Ortalama 2,5.	Ortalama iki buçuk.|Ortalama iki virgül beş.
+duration	Kalan süre 15 dk.	Kalan süre on beş dakika.
+duration	Pişirme 25 dakika sürer.	Pişirme yirmi beş dakika sürer.
+speed	Rüzgar 15 km/sa.	Rüzgar saatte on beş kilometre.
+range	Sıcaklık 18-24 °C arasında.	Sıcaklık on sekiz ile yirmi dört santigrat derece arasında.|Sıcaklık on sekiz ile yirmi dört derece arasında.
+range	Teslimat 3-5 iş günü.	Teslimat üç ile beş iş günü.
+cardinal	Kapıda 2 paket var.	Kapıda iki paket var.
+cardinal	3 ışık açık.	Üç ışık açık.
+cardinal	1990'larda yapıldı.	Bin dokuz yüz doksanlarda yapıldı.
+phone	Numara 0532 123 45 67.	Numara sıfır beş yüz otuz iki, yüz yirmi üç, kırk beş, altmış yedi.|Numara sıfır beş üç iki, yüz yirmi üç, kırk beş, altmış yedi.
+ordinal	3. kat ışığı açık.	Üçüncü kat ışığı açık.

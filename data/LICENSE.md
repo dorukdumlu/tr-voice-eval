@@ -1,0 +1,15 @@
+# Data licences
+
+| path | source | licence |
+|---|---|---|
+| `numbers/sentences.tsv`, rows with `source = wikipedia` | Turkish Wikipedia | CC BY-SA 3.0 (as listed for `wikimedia/wikipedia`), attribution to Wikipedia contributors; the article title is in `title` |
+| `numbers/sentences.tsv`, rows with `source = wikinews` | Turkish Wikinews | CC BY 2.5, attribution to Wikinews contributors; article title and revision in `title` |
+| `numbers/sentences.tsv`, column `spoken` | output of the NeMo Turkish grammar, checked by hand | CC BY-SA 3.0 |
+| `ordinals/occurrences.tsv` | Turkish Wikipedia and Wikinews, as above | CC BY-SA 3.0 |
+| `assistant/formats.tsv` | written for this repository | CC BY 4.0 |
+| `intents/ha_tr.tsv` | written for this repository; forms marked `corpus` were checked against OPUS-100 en-tr | CC BY 4.0 |
+
+OPUS-100 text is not included. `build/opus_*_questions.py` count question forms in it; download the corpus from
+Hugging Face (`Helsinki-NLP/opus-100`, config `en-tr`) to rerun them.
+
+The code is under the Apache License 2.0 (`LICENSE`).

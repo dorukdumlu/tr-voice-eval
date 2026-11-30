@@ -1,0 +1,22 @@
+{
+ "total": 30,
+ "passed": 30,
+ "by_origin": {
+  "corpus": {
+   "total": 15,
+   "passed": 15
+  },
+  "native": {
+   "total": 7,
+   "passed": 7
+  },
+  "stt": {
+   "total": 3,
+   "passed": 3
+  },
+  "negative": {
+   "total": 5,
+   "passed": 5
+  }
+ }
+}

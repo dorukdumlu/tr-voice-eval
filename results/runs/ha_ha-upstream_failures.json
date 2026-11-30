@@ -1,0 +1,152 @@
+[
+ {
+  "expected_intent": "HassGetCurrentTime",
+  "sentence": "Saat kaç?",
+  "origin": "corpus",
+  "got": "none"
+ },
+ {
+  "expected_intent": "HassGetCurrentTime",
+  "sentence": "Saat kaç biliyor musun?",
+  "origin": "corpus",
+  "got": "none"
+ },
+ {
+  "expected_intent": "HassGetCurrentTime",
+  "sentence": "Saatin kaç olduğunu biliyor musun?",
+  "origin": "corpus",
+  "got": "none"
+ },
+ {
+  "expected_intent": "HassGetCurrentTime",
+  "sentence": "Saat kaç oldu?",
+  "origin": "corpus",
+  "got": "none"
+ },
+ {
+  "expected_intent": "HassGetCurrentTime",
+  "sentence": "Saat kaç olmuş?",
+  "origin": "corpus",
+  "got": "none"
+ },
+ {
+  "expected_intent": "HassGetCurrentTime",
+  "sentence": "Saat kaç acaba?",
+  "origin": "corpus",
+  "got": "none"
+ },
+ {
+  "expected_intent": "HassGetCurrentTime",
+  "sentence": "Şu anda saat kaç?",
+  "origin": "corpus",
+  "got": "none"
+ },
+ {
+  "expected_intent": "HassGetCurrentTime",
+  "sentence": "Şimdi saat kaç?",
+  "origin": "native",
+  "got": "none"
+ },
+ {
+  "expected_intent": "HassGetCurrentTime",
+  "sentence": "Şu an saat kaç?",
+  "origin": "native",
+  "got": "none"
+ },
+ {
+  "expected_intent": "HassGetCurrentTime",
+  "sentence": "Saat tam kaç?",
+  "origin": "native",
+  "got": "none"
+ },
+ {
+  "expected_intent": "HassGetCurrentTime",
+  "sentence": "Kaç oldu saat?",
+  "origin": "native",
+  "got": "none"
+ },
+ {
+  "expected_intent": "HassGetCurrentTime",
+  "sentence": "Saati söyler misin?",
+  "origin": "native",
+  "got": "none"
+ },
+ {
+  "expected_intent": "HassGetCurrentTime",
+  "sentence": "Lütfen saati söyler misin?",
+  "origin": "stt",
+  "got": "none"
+ },
+ {
+  "expected_intent": "HassGetCurrentTime",
+  "sentence": "SAAT KAÇ",
+  "origin": "stt",
+  "got": "none"
+ },
+ {
+  "expected_intent": "HassGetCurrentDate",
+  "sentence": "Bugün ayın kaçı?",
+  "origin": "corpus",
+  "got": "none"
+ },
+ {
+  "expected_intent": "HassGetCurrentDate",
+  "sentence": "Ayın kaçı?",
+  "origin": "corpus",
+  "got": "none"
+ },
+ {
+  "expected_intent": "HassGetCurrentDate",
+  "sentence": "Bugünün tarihi ne?",
+  "origin": "corpus",
+  "got": "none"
+ },
+ {
+  "expected_intent": "HassGetCurrentDate",
+  "sentence": "Tarih ne?",
+  "origin": "corpus",
+  "got": "none"
+ },
+ {
+  "expected_intent": "HassGetCurrentDate",
+  "sentence": "Bugün günlerden ne?",
+  "origin": "corpus",
+  "got": "none"
+ },
+ {
+  "expected_intent": "HassGetCurrentDate",
+  "sentence": "Bugün günlerden ne biliyor musun?",
+  "origin": "corpus",
+  "got": "none"
+ },
+ {
+  "expected_intent": "HassGetCurrentDate",
+  "sentence": "Günlerden ne bugün?",
+  "origin": "corpus",
+  "got": "none"
+ },
+ {
+  "expected_intent": "HassGetCurrentDate",
+  "sentence": "Bugün hangi gün?",
+  "origin": "corpus",
+  "got": "none"
+ },
+ {
+  "expected_intent": "HassGetCurrentDate",
+  "sentence": "Bugün tarih ne?",
+  "origin": "native",
+  "got": "none"
+ },
+ {
+  "expected_intent": "HassGetCurrentDate",
+  "sentence": "Tarihi söyler misin?",
+  "origin": "native",
+  "got": "none"
+ },
+ {
+  "expected_intent": "HassGetCurrentDate",
+  "sentence": "BUGÜN HANGİ GÜN",
+  "origin": "stt",
+  "got": "none"
+ }
+]

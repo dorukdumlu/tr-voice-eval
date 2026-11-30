@@ -1,0 +1,31 @@
+expected_intent	sentence	origin
+HassGetCurrentTime	Saat kaç?	corpus
+HassGetCurrentTime	Saat kaç biliyor musun?	corpus
+HassGetCurrentTime	Saatin kaç olduğunu biliyor musun?	corpus
+HassGetCurrentTime	Saat kaç oldu?	corpus
+HassGetCurrentTime	Saat kaç olmuş?	corpus
+HassGetCurrentTime	Saat kaç acaba?	corpus
+HassGetCurrentTime	Şu anda saat kaç?	corpus
+HassGetCurrentTime	Şimdi saat kaç?	native
+HassGetCurrentTime	Şu an saat kaç?	native
+HassGetCurrentTime	Saat tam kaç?	native
+HassGetCurrentTime	Kaç oldu saat?	native
+HassGetCurrentTime	Saati söyler misin?	native
+HassGetCurrentTime	Lütfen saati söyler misin?	stt
+HassGetCurrentTime	SAAT KAÇ	stt
+HassGetCurrentDate	Bugün ayın kaçı?	corpus
+HassGetCurrentDate	Ayın kaçı?	corpus
+HassGetCurrentDate	Bugünün tarihi ne?	corpus
+HassGetCurrentDate	Tarih ne?	corpus
+HassGetCurrentDate	Bugün günlerden ne?	corpus
+HassGetCurrentDate	Bugün günlerden ne biliyor musun?	corpus
+HassGetCurrentDate	Günlerden ne bugün?	corpus
+HassGetCurrentDate	Bugün hangi gün?	corpus
+HassGetCurrentDate	Bugün tarih ne?	native
+HassGetCurrentDate	Tarihi söyler misin?	native
+HassGetCurrentDate	BUGÜN HANGİ GÜN	stt
+none	Bugün ne?	negative
+none	Bugün hava nasıl	negative
+none	Tarih	negative
+none	hangi gün	negative
+none	Saat 2 oldu mu?	negative
