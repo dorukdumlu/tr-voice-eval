@@ -1,0 +1,31 @@
+{
+ "kind": "ha_responses",
+ "label": "ha-climate-tr",
+ "system": {
+  "name": "OHF-Voice/intents",
+  "commit": "3017c6f2d71487a86963a58530219d3aaee2d9d9",
+  "homeassistant": "2026.10.4"
+ },
+ "date": "2026-11-30",
+ "suites": {
+  "responses": {
+   "data": "90352e46a9b6",
+   "total": 10,
+   "passed": 8,
+   "failures": [
+    {
+     "id": "r09",
+     "question": "perdeleri kapat",
+     "got": "Salon bir curtain içermiyor.",
+     "accepted": "Salon alanında perde yok"
+    },
+    {
+     "id": "r10",
+     "question": "ışıkları kapat",
+     "got": "Salon bir light içermiyor.",
+     "accepted": "Salon alanında ışık yok"
+    }
+   ]
+  }
+ }
+}

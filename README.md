@@ -15,7 +15,7 @@ Shares with a 95% interval; *fixed* and *broken* count the same items in the two
 | espeak-ng: sentences with numbers, read like the checked reference | 144 of 185 (77.8%, 71.3–83.2) | 154 of 185 (83.2%, 77.2–87.9) | 10 / 0 |
 | espeak-ng: ordinals before a capitalised word, labelled sample | 0 of 266 | 0 of 266 | open |
 | Home Assistant: Turkish time and date questions understood | 0 of 25 | 25 of 25 with OHF-Voice/intents#4378 and a date branch | 25 / 0 |
-| Home Assistant: answers right, with realistic devices | 5 of 10 | | open |
+| Home Assistant: answers right, with realistic devices | 5 of 10 | 8 of 10 with OHF-Voice/intents#4383 | 3 / 0 |
 
 ## What the suites found
 
@@ -24,7 +24,7 @@ voice satellite in a room with a heating thermostat at 21.5, Home Assistant 2026
 Turkish template reads the entity state, which for a thermostat is its mode (`heat`, `cool`, `off`); the English
 and German templates read `current_temperature`. The repository's Turkish test hides it by giving the thermostat
 the state "21". A fix has to write the decimal with a comma, as the German template does: espeak-ng reads "21.5"
-as "yirmi bir nokta beş".
+as "yirmi bir nokta beş". OHF-Voice/intents#4383 fixes it.
 
 **Some error answers say the English name of a device type**: "Salon bir curtain içermiyor.", "Salon bir light
 içermiyor." The success answers do not have this problem, although the repository's tests suggest they do
@@ -104,3 +104,4 @@ docker run --rm -v ~/src/intents:/intents:ro -v "$PWD/eval/ha":/e2e:ro python:3.
 - NVIDIA/NeMo-text-processing#547: Turkish text normalization
 - espeak-ng/espeak-ng#2724: Turkish ordinal numbers
 - OHF-Voice/intents#4378: Turkish "saat kaç"
+- OHF-Voice/intents#4383: Turkish thermostat answer

@@ -36,6 +36,13 @@ if [ -n "${INTENTS_UPSTREAM:-}" ]; then
             python:3.14 bash /e2e/run.sh test_tr_responses.py
         $PY eval/ha_responses.py --answers "$WORK/ha-out/ha_responses.json" --intents "$INTENTS_UPSTREAM" \
             --label ha-upstream
+        if [ -n "${INTENTS_CLIMATE:-}" ]; then  # OHF-Voice/intents#4383
+            mkdir -p "$WORK/ha-out-climate"
+            docker run --rm -v "$INTENTS_CLIMATE":/intents:ro -v "$PWD/eval/ha":/e2e:ro -v "$WORK/ha-out-climate":/out \
+                python:3.14 bash /e2e/run.sh test_tr_responses.py
+            $PY eval/ha_responses.py --answers "$WORK/ha-out-climate/ha_responses.json" --intents "$INTENTS_CLIMATE" \
+                --label ha-climate-tr
+        fi
     fi
 fi
 
