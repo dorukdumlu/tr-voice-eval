@@ -1,0 +1,11 @@
+id	question	situation	accepted	note
+r01	Sıcaklık kaç derece?	thermostat heating, room at 21.5	21,5 derece|yirmi bir buçuk derece	the room temperature, with a decimal comma
+r02	Sıcaklık kaç derece?	thermostat cooling, room at 24	24 derece	
+r03	Sıcaklık kaç derece?	thermostat off, room at 19.0	19 derece	a thermostat that is off still measures the room
+r04	sıcaklığı 22 dereceye ayarla	thermostat heating, target 20	Sıcaklık 22 derece olarak ayarlandı	
+r05	perdeleri kapat	curtain open	Perdeler kapatıldı	
+r06	perdeleri aç	curtain closed	Perdeler açıldı	
+r07	garaj kapısını kapat	garage door open	Garaj kapısı kapatıldı	
+r08	garaj kapısını aç	garage door closed	Garaj kapısı açıldı	
+r09	perdeleri kapat	no curtain in the room	Salon alanında perde yok	the device class in Turkish
+r10	ışıkları kapat	no light in the room	Salon alanında ışık yok	the domain in Turkish

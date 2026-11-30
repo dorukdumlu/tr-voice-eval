@@ -1,22 +1,186 @@
 {
- "total": 30,
- "passed": 5,
- "by_origin": {
-  "corpus": {
-   "total": 15,
-   "passed": 0
-  },
-  "native": {
-   "total": 7,
-   "passed": 0
-  },
-  "stt": {
-   "total": 3,
-   "passed": 0
-  },
-  "negative": {
-   "total": 5,
-   "passed": 5
+ "kind": "ha",
+ "label": "ha-upstream",
+ "system": {
+  "name": "OHF-Voice/intents",
+  "commit": "9f6cbcea1d9ec1afe7f9fae40cb132620cea0817"
+ },
+ "date": "2026-11-30",
+ "suites": {
+  "intents": {
+   "data": "8fd19bae2706",
+   "total": 30,
+   "passed": 5,
+   "by_origin": {
+    "corpus": {
+     "total": 15,
+     "passed": 0
+    },
+    "native": {
+     "total": 7,
+     "passed": 0
+    },
+    "stt": {
+     "total": 3,
+     "passed": 0
+    },
+    "negative": {
+     "total": 5,
+     "passed": 5
+    }
+   },
+   "failures": [
+    {
+     "id": "i01",
+     "sentence": "Saat kaç?",
+     "expected": "HassGetCurrentTime",
+     "got": "none"
+    },
+    {
+     "id": "i02",
+     "sentence": "Saat kaç biliyor musun?",
+     "expected": "HassGetCurrentTime",
+     "got": "none"
+    },
+    {
+     "id": "i03",
+     "sentence": "Saatin kaç olduğunu biliyor musun?",
+     "expected": "HassGetCurrentTime",
+     "got": "none"
+    },
+    {
+     "id": "i04",
+     "sentence": "Saat kaç oldu?",
+     "expected": "HassGetCurrentTime",
+     "got": "none"
+    },
+    {
+     "id": "i05",
+     "sentence": "Saat kaç olmuş?",
+     "expected": "HassGetCurrentTime",
+     "got": "none"
+    },
+    {
+     "id": "i06",
+     "sentence": "Saat kaç acaba?",
+     "expected": "HassGetCurrentTime",
+     "got": "none"
+    },
+    {
+     "id": "i07",
+     "sentence": "Şu anda saat kaç?",
+     "expected": "HassGetCurrentTime",
+     "got": "none"
+    },
+    {
+     "id": "i08",
+     "sentence": "Şimdi saat kaç?",
+     "expected": "HassGetCurrentTime",
+     "got": "none"
+    },
+    {
+     "id": "i09",
+     "sentence": "Şu an saat kaç?",
+     "expected": "HassGetCurrentTime",
+     "got": "none"
+    },
+    {
+     "id": "i10",
+     "sentence": "Saat tam kaç?",
+     "expected": "HassGetCurrentTime",
+     "got": "none"
+    },
+    {
+     "id": "i11",
+     "sentence": "Kaç oldu saat?",
+     "expected": "HassGetCurrentTime",
+     "got": "none"
+    },
+    {
+     "id": "i12",
+     "sentence": "Saati söyler misin?",
+     "expected": "HassGetCurrentTime",
+     "got": "none"
+    },
+    {
+     "id": "i13",
+     "sentence": "Lütfen saati söyler misin?",
+     "expected": "HassGetCurrentTime",
+     "got": "none"
+    },
+    {
+     "id": "i14",
+     "sentence": "SAAT KAÇ",
+     "expected": "HassGetCurrentTime",
+     "got": "none"
+    },
+    {
+     "id": "i15",
+     "sentence": "Bugün ayın kaçı?",
+     "expected": "HassGetCurrentDate",
+     "got": "none"
+    },
+    {
+     "id": "i16",
+     "sentence": "Ayın kaçı?",
+     "expected": "HassGetCurrentDate",
+     "got": "none"
+    },
+    {
+     "id": "i17",
+     "sentence": "Bugünün tarihi ne?",
+     "expected": "HassGetCurrentDate",
+     "got": "none"
+    },
+    {
+     "id": "i18",
+     "sentence": "Tarih ne?",
+     "expected": "HassGetCurrentDate",
+     "got": "none"
+    },
+    {
+     "id": "i19",
+     "sentence": "Bugün günlerden ne?",
+     "expected": "HassGetCurrentDate",
+     "got": "none"
+    },
+    {
+     "id": "i20",
+     "sentence": "Bugün günlerden ne biliyor musun?",
+     "expected": "HassGetCurrentDate",
+     "got": "none"
+    },
+    {
+     "id": "i21",
+     "sentence": "Günlerden ne bugün?",
+     "expected": "HassGetCurrentDate",
+     "got": "none"
+    },
+    {
+     "id": "i22",
+     "sentence": "Bugün hangi gün?",
+     "expected": "HassGetCurrentDate",
+     "got": "none"
+    },
+    {
+     "id": "i23",
+     "sentence": "Bugün tarih ne?",
+     "expected": "HassGetCurrentDate",
+     "got": "none"
+    },
+    {
+     "id": "i24",
+     "sentence": "Tarihi söyler misin?",
+     "expected": "HassGetCurrentDate",
+     "got": "none"
+    },
+    {
+     "id": "i25",
+     "sentence": "BUGÜN HANGİ GÜN",
+     "expected": "HassGetCurrentDate",
+     "got": "none"
+    }
+   ]
   }
  }
 }

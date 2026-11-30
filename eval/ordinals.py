@@ -1,21 +1,49 @@
-"""Share of "<number>. <word>" read as an ordinal by espeak-ng, on the corpus in data/ordinals.
+"""Does espeak-ng read "<number>. <word>" as an ordinal when it is one, and only then? Corpus in data/ordinals.
 
-Before a lower-case word a number with a dot is an ordinal in edited text (in this corpus every case is), so
-"read as an ordinal" is the target there. Before a capitalised word it is usually an ordinal too ("3. Lig",
-"9. Ordu"), but some are a year that ends a sentence, so that share is reported, not scored.
+Two scores:
 
-  python eval/ordinals.py --espeak /path/to/espeak-ng/build --label upstream
+- lower case: every "<number>. <word>" before a lower-case word in the corpus. In edited Turkish text that is an
+  ordinal ("19. yüzyıl", "3. oldu"), so the target is the ordinal reading. Weighted by occurrences.
+- capitalised: a labelled random sample of the cases before a capitalised word. Most are ordinals ("3. Lig"), the
+  rest are mostly a year or page number that ends a reference ("Wiley, 2003. ISBN"), which must stay a cardinal. A
+  reader that turns every capitalised case into an ordinal gets the second group wrong, so both groups are scored.
+  List markers, track and chess move numbers can be read either way and are not scored.
+
+Each case is read without its context ("3. Lig"), as a rule inside espeak-ng would see it.
+
+  python eval/ordinals.py --espeak /path/to/espeak-ng/build --label espeak-upstream
 """
 
 import argparse
 import csv
-import json
-import os
 import re
-import subprocess
 from pathlib import Path
 
-ROOT = Path(__file__).resolve().parent.parent
+from common import ROOT, data_hash, write_run
+from espeak import Espeak
+
+CORPUS = "data/ordinals/occurrences.tsv"
+SAMPLE = "data/ordinals/capitalised_sample.tsv"
+TRAILING = re.compile(r"[^\wçğıöşüâîûÇĞİÖŞÜÂÎÛ]+$")
+
+
+def read_tsv(path: str) -> list[dict]:
+    with open(ROOT / path, encoding="utf-8") as fh:
+        return list(csv.DictReader(fh, delimiter="\t", quoting=csv.QUOTE_NONE))  # contexts contain quotes
+
+
+def bare(word: str) -> str:
+    return TRAILING.sub("", word)
+
+
+def is_ordinal_reading(full: str, alone: str) -> bool:
+    """`full` is "<number>. <word>" in -x mnemonics, `alone` the word by itself.
+
+    Every Turkish ordinal suffix (-ıncı/-inci/-uncu/-üncü) is [ndZ] + vowel, stressed: "ndZ'". Only the part before
+    the word is checked, so a word that itself contains "ndZ'" does not count.
+    """
+    prefix = full[: -len(alone)] if alone and full.endswith(alone) else full
+    return "ndZ'" in prefix
 
 
 def main() -> None:
@@ -23,43 +51,49 @@ def main() -> None:
     p.add_argument("--espeak", type=Path, required=True, help="espeak-ng build directory")
     p.add_argument("--label", required=True, help="name of this system in the results")
     args = p.parse_args()
-    exe, env = str(args.espeak / "src/espeak-ng"), dict(os.environ, ESPEAK_DATA_PATH=str(args.espeak))
+    engine = Espeak(args.espeak)
 
-    def x(text):
-        out = subprocess.run([exe, "-xq", "-v", "tr", text], env=env, capture_output=True, text=True).stdout
-        return " ".join(out.split())
+    def ordinal(number: str, word: str) -> bool:
+        return is_ordinal_reading(engine.mnemonics(f"{number}. {word}"), engine.mnemonics(word))
 
-    with open(ROOT / "data/ordinals/occurrences.tsv", encoding="utf-8") as fh:
-        rows = list(csv.DictReader(fh, delimiter="\t", quoting=csv.QUOTE_NONE))  # contexts contain quotes
-    lower = {}
-    upper = 0
-    for r in rows:
-        word = re.sub(r"[^\wçğıöşüâîû]+$", "", r["next_word"])
+    lower: dict[tuple[str, str], int] = {}
+    for r in read_tsv(CORPUS):
+        word = bare(r["next_word"])
         if word[:1].islower():
             lower[(r["number"], word)] = lower.get((r["number"], word), 0) + 1
-        elif word[:1].isupper():
-            upper += 1
+    lower_failures = [{"id": f"{n}. {w}", "count": c} for (n, w), c in sorted(lower.items()) if not ordinal(n, w)]
+    total = sum(lower.values())
 
-    hit = total = 0
-    for (number, word), count in lower.items():
-        full, alone = x(f"{number}. {word}"), x(word)
-        prefix = full[: -len(alone)] if alone and full.endswith(alone) else full
-        total += count
-        hit += count * ("ndZ'" in prefix)  # every Turkish ordinal suffix (-ncı/-nci/-ncu/-ncü) ends in [ndZ]
-    result = {
-        "lower_case_total": total,
-        "lower_case_ordinal": hit,
-        "upper_case_total": upper,
-        "all_occurrences": len(rows),
+    sample = [r for r in read_tsv(SAMPLE) if r["label"] in ("ordinal", "cardinal")]  # "either" is not scored
+    cap_failures = []
+    by_label = {}
+    for r in sample:
+        want = r["label"] == "ordinal"
+        got = ordinal(r["number"], bare(r["next_word"]))
+        stats = by_label.setdefault(r["label"], {"total": 0, "passed": 0})
+        stats["total"] += 1
+        stats["passed"] += got == want
+        if got != want:
+            cap_failures.append({"id": r["id"], "case": f"{r['number']}. {r['next_word']}", "label": r["label"]})
+
+    suites = {
+        "lower_case": {
+            "data": data_hash(CORPUS),
+            "total": total,
+            "passed": total - sum(f["count"] for f in lower_failures),
+            "failures": lower_failures,
+        },
+        "capitalised": {
+            "data": data_hash(SAMPLE),
+            "total": len(sample),
+            "passed": len(sample) - len(cap_failures),
+            "by_label": by_label,
+            "failures": cap_failures,
+        },
     }
-    out_dir = ROOT / "results/runs"
-    out_dir.mkdir(parents=True, exist_ok=True)
-    with open(out_dir / f"ordinals_{args.label}.json", "w", encoding="utf-8") as fh:
-        json.dump(result, fh, indent=1)
-    print(
-        f"{args.label}: {hit}/{total} read as ordinal before a lower-case word; "
-        f"{upper} of {len(rows)} occurrences are before a capitalised word"
-    )
+    for name, s in suites.items():
+        print(f"{args.label} {name}: {s['passed']}/{s['total']}", s.get("by_label", ""))
+    write_run("ordinals", args.label, engine.describe(), suites)
 
 
 if __name__ == "__main__":

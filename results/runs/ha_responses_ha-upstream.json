@@ -1,0 +1,49 @@
+{
+ "kind": "ha_responses",
+ "label": "ha-upstream",
+ "system": {
+  "name": "OHF-Voice/intents",
+  "commit": "9f6cbcea1d9ec1afe7f9fae40cb132620cea0817",
+  "homeassistant": "2026.10.4"
+ },
+ "date": "2026-11-30",
+ "suites": {
+  "responses": {
+   "data": "90352e46a9b6",
+   "total": 10,
+   "passed": 5,
+   "failures": [
+    {
+     "id": "r01",
+     "question": "Sıcaklık kaç derece?",
+     "got": "heat derece",
+     "accepted": "21,5 derece|yirmi bir buçuk derece"
+    },
+    {
+     "id": "r02",
+     "question": "Sıcaklık kaç derece?",
+     "got": "cool derece",
+     "accepted": "24 derece"
+    },
+    {
+     "id": "r03",
+     "question": "Sıcaklık kaç derece?",
+     "got": "off derece",
+     "accepted": "19 derece"
+    },
+    {
+     "id": "r09",
+     "question": "perdeleri kapat",
+     "got": "Salon bir curtain içermiyor.",
+     "accepted": "Salon alanında perde yok"
+    },
+    {
+     "id": "r10",
+     "question": "ışıkları kapat",
+     "got": "Salon bir light içermiyor.",
+     "accepted": "Salon alanında ışık yok"
+    }
+   ]
+  }
+ }
+}

@@ -1,6 +1,17 @@
 {
- "assistant": {
-  "total": 30,
-  "passed": 30
+ "kind": "nemo",
+ "label": "nemo-pr547",
+ "system": {
+  "name": "NeMo-text-processing",
+  "commit": "1b972390344c84882fcdb5a7caa83fbd573f289b"
+ },
+ "date": "2026-11-30",
+ "suites": {
+  "assistant": {
+   "data": "38cf078fcecf",
+   "total": 30,
+   "passed": 30,
+   "failures": []
+  }
  }
 }

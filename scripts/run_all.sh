@@ -1,0 +1,43 @@
+#!/bin/bash
+# Rerun the evals and rebuild results/RESULTS.md.
+#
+# espeak-ng is built from the commits pinned below (in $WORK, default /tmp/tr-voice-eval). NeMo and Home Assistant
+# need checkouts and a Python that can run them; each part runs only when its variables are set:
+#
+#   NEMO=~/src/NeMo-text-processing NEMO_PYTHON=~/venvs/ntp/bin/python \
+#   INTENTS_UPSTREAM=~/src/intents-main INTENTS_CHANGED=~/src/intents-tr INTENTS_PYTHON=~/venvs/intents/bin/python \
+#   scripts/run_all.sh
+set -euo pipefail
+cd "$(dirname "$0")/.."
+WORK=${WORK:-/tmp/tr-voice-eval}
+PY=${PYTHON:-python3}
+
+ESPEAK_UPSTREAM=ee9fa7cc4704d683020526f47a9655f14c8d5f4c  # espeak-ng master, 2026-11-19
+ESPEAK_PR2724=f31ad3fa7d40297c9fff1ded213ffdc153b03e76    # espeak-ng/espeak-ng#2724, Turkish ordinals
+
+for pair in "espeak-upstream $ESPEAK_UPSTREAM" "espeak-pr2724 $ESPEAK_PR2724"; do
+    set -- $pair
+    scripts/build_espeak.sh "$2" "$WORK/$1"
+    $PY eval/frontend.py --espeak "$WORK/$1/build" --label "$1"
+    $PY eval/ordinals.py --espeak "$WORK/$1/build" --label "$1"
+done
+
+if [ -n "${NEMO:-}" ]; then
+    "${NEMO_PYTHON:?set NEMO_PYTHON too}" eval/nemo_tn.py --nemo "$NEMO" --label nemo-pr547
+fi
+
+if [ -n "${INTENTS_UPSTREAM:-}" ]; then
+    $PY eval/ha_intents.py --intents "$INTENTS_UPSTREAM" --python "${INTENTS_PYTHON:?}" --label ha-upstream
+    $PY eval/ha_intents.py --intents "${INTENTS_CHANGED:?}" --python "$INTENTS_PYTHON" --label ha-pr4378-date
+    # Home Assistant itself, in Docker (a few minutes): set E2E=1
+    if [ -n "${E2E:-}" ]; then
+        mkdir -p "$WORK/ha-out"
+        docker run --rm -v "$INTENTS_UPSTREAM":/intents:ro -v "$PWD/eval/ha":/e2e:ro -v "$WORK/ha-out":/out \
+            python:3.14 bash /e2e/run.sh test_tr_responses.py
+        $PY eval/ha_responses.py --answers "$WORK/ha-out/ha_responses.json" --intents "$INTENTS_UPSTREAM" \
+            --label ha-upstream
+    fi
+fi
+
+$PY eval/report.py > /dev/null
+echo "results/RESULTS.md updated"

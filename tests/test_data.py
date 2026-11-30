@@ -1,0 +1,97 @@
+"""The suites are data: these checks keep them well formed as they grow."""
+
+import csv
+import re
+import unicodedata
+from pathlib import Path
+
+import pytest
+
+DATA = Path(__file__).resolve().parent.parent / "data"
+SUITES = {
+    "numbers/sentences.tsv": ["id", "source", "title", "written", "spoken", "status", "note"],
+    "ordinals/occurrences.tsv": ["source", "title", "number", "next_word", "context"],
+    "ordinals/capitalised_sample.tsv": ["id", "line", "number", "next_word", "label", "note", "context"],
+    "assistant/formats.tsv": ["id", "category", "written", "spoken"],
+    "intents/ha_tr.tsv": ["id", "expected_intent", "sentence", "origin"],
+    "responses/ha_tr.tsv": ["id", "question", "situation", "accepted", "note"],
+}
+
+
+def rows(name: str) -> list[dict]:
+    with open(DATA / name, encoding="utf-8", newline="") as fh:
+        return list(csv.DictReader(fh, delimiter="\t", quoting=csv.QUOTE_NONE))
+
+
+@pytest.mark.parametrize("name,columns", SUITES.items())
+def test_columns_and_cells(name, columns):
+    text = (DATA / name).read_text(encoding="utf-8")
+    assert "\r" not in text, "LF line endings"
+    assert unicodedata.is_normalized("NFC", text)
+    lines = text.splitlines()
+    assert lines[0].split("\t") == columns
+    for n, line in enumerate(lines[1:], 2):
+        cells = line.split("\t")
+        assert len(cells) == len(columns), f"{name}:{n} has {len(cells)} cells"
+        # "context" is a window of characters around the match and may start or end with a space
+        trimmed = [c for c, col in zip(cells, columns) if col != "context"]
+        assert all(c == c.strip() for c in trimmed), f"{name}:{n} has a cell with surrounding spaces"
+
+
+@pytest.mark.parametrize("name", [n for n, c in SUITES.items() if c[0] == "id"])
+def test_ids_unique(name):
+    ids = [r["id"] for r in rows(name)]
+    assert len(ids) == len(set(ids))
+
+
+def test_numbers():
+    rs = rows("numbers/sentences.tsv")
+    assert len(rs) == 200
+    assert {r["status"] for r in rs} == {"scored", "excluded"}
+    assert sum(r["status"] == "scored" for r in rs) == 185
+    for r in rs:
+        assert re.search(r"\d", r["written"]), r["id"]
+        assert r["status"] == "scored" or r["note"], f"{r['id']}: an excluded row says why"
+        assert r["status"] == "excluded" or r["spoken"], r["id"]
+
+
+def test_assistant():
+    for r in rows("assistant/formats.tsv"):
+        assert all(s.strip() for s in r["spoken"].split("|")), r["id"]
+        assert re.search(r"\d", r["written"]), r["id"]
+
+
+def test_intents():
+    rs = rows("intents/ha_tr.tsv")
+    assert {r["origin"] for r in rs} <= {"corpus", "native", "stt", "negative"}
+    assert all((r["origin"] == "negative") == (r["expected_intent"] == "none") for r in rs)
+    sentences = [r["sentence"] for r in rs]
+    assert len(sentences) == len(set(sentences))
+
+
+def test_responses_match_the_cases_home_assistant_is_asked():
+    source = (DATA.parent / "eval/ha/test_tr_responses.py").read_text(encoding="utf-8")
+    asked = re.findall(r'\("(r\d\d)", "([^"]+)"', source)
+    assert asked == [(r["id"], r["question"]) for r in rows("responses/ha_tr.tsv")]
+
+
+def test_ordinal_corpus():
+    rs = rows("ordinals/occurrences.tsv")
+    assert len(rs) == 10120
+    assert all(re.fullmatch(r"\d{1,4}", r["number"]) for r in rs)
+
+
+def test_capitalised_sample_points_into_the_corpus():
+    corpus = rows("ordinals/occurrences.tsv")
+    sample = rows("ordinals/capitalised_sample.tsv")
+    assert len(sample) == 300
+    for r in sample:
+        assert r["label"] in {"ordinal", "cardinal", "either"}, r["id"]
+        assert r["label"] == "ordinal" or r["note"], f"{r['id']}: a non-ordinal label says why"
+        source = corpus[int(r["line"]) - 2]
+        assert (source["number"], source["next_word"], source["context"]) == (
+            r["number"],
+            r["next_word"],
+            r["context"],
+        ), r["id"]
+        assert r["next_word"][:1].isupper(), r["id"]

@@ -1,0 +1,66 @@
+import pytest
+from common import paired, wilson
+from frontend import key
+from nemo_tn import plain
+from ordinals import bare, is_ordinal_reading
+from report import percent
+
+
+def test_key_ignores_stress_boundaries_and_number_mode_allophones():
+    assert key("saˈat ˌonjedˈi") == key("saat on jedi")
+    assert key("ˈici") == key("ikɪ")  # "iki" as a number and as a word
+    assert key("bˈɛʃ") == key("beʃ")
+    assert key("saːt") == key("sat")
+
+
+def test_key_keeps_real_differences():
+    assert key("nɔktˈa otˈuz") != key("otˈuz")
+    assert key("deɾedʒˈɛ dʒˈɛ") != key("deɾedʒˈɛ")
+
+
+def test_ordinal_found_before_the_word():
+    assert is_ordinal_reading("'Y:tSY2ndZ'Y k'at", "k'at")
+
+
+def test_cardinal_is_not_an_ordinal():
+    assert not is_ordinal_reading("'Y:tS k'at", "k'at")
+
+
+def test_ordinal_suffix_inside_the_word_does_not_count():
+    # the word itself contains "ndZ'"; only the number before it is checked
+    assert not is_ordinal_reading("'Y:tS gendZ'lik", "gendZ'lik")
+
+
+def test_bare_strips_trailing_punctuation_only():
+    assert bare("Ligi'ne,") == "Ligi'ne"
+    assert bare("Başbakanıdır.") == "Başbakanıdır"
+    assert bare("Ordu") == "Ordu"
+
+
+def test_plain_handles_turkish_case():
+    assert plain("Saat ON YEDİ otuz.") == "saat on yedi otuz"
+    assert plain("IŞIK açık") == "ışık açık"
+
+
+@pytest.mark.parametrize(
+    "passed,total,lo,hi",
+    [(0, 10, 0.0, 0.2775), (5, 10, 0.2366, 0.7634), (10, 10, 0.7225, 1.0)],
+)
+def test_wilson(passed, total, lo, hi):
+    got = wilson(passed, total)
+    assert got == pytest.approx((lo, hi), abs=1e-4)
+
+
+def test_paired_counts_weighted_items():
+    before = {"failures": [{"id": "a", "count": 3}, {"id": "b"}]}
+    after = {"failures": [{"id": "b"}, {"id": "c", "count": 2}]}
+    d = paired(before, after)
+    assert (d["fixed"], d["broken"], d["fixed_count"], d["broken_count"]) == (["a"], ["c"], 3, 2)
+
+
+@pytest.mark.parametrize(
+    "passed,total,shown",
+    [(6154, 6156, "99.9"), (1, 10000, "0.1"), (14, 30, "46.7"), (30, 30, "100.0"), (0, 30, "0.0")],
+)
+def test_percent_is_never_rounded_to_a_false_extreme(passed, total, shown):
+    assert percent(passed, total) == shown

@@ -1,10 +1,308 @@
 {
- "numbers": {
-  "total": 185,
-  "passed": 154
+ "kind": "frontend",
+ "label": "espeak-pr2724",
+ "system": {
+  "name": "espeak-ng",
+  "version": "eSpeak NG text-to-speech: 1.53.0",
+  "commit": "f31ad3fa7d40297c9fff1ded213ffdc153b03e76"
  },
- "assistant": {
-  "total": 30,
-  "passed": 14
+ "date": "2026-11-30",
+ "suites": {
+  "numbers": {
+   "data": "d00e0cc744fc",
+   "total": 185,
+   "passed": 154,
+   "failures": [
+    {
+     "id": "003",
+     "written": "2008 - 2009 döneminde Murat Hacıoğlu Kocaelispor'da top koşturmuştur.",
+     "spoken": "iki bin sekiz ile iki bin dokuz döneminde Murat Hacıoğlu Kocaelispor'da top koşturmuştur.",
+     "got": "icˈi bˈin secˈɪz icˈi bˈin dˈokuz dœnemɪndˈɛ muɾˈat hadʒɯoːɫˈʊ kodʒaelɪspɔrdˈa tˈɔp kɔʃtʊrmˈʊʃtʊr"
+    },
+    {
+     "id": "017",
+     "written": "2017 EuroBasket Kadınlar'da turnuvanın en iyi beşine seçildi ve 19 sayı ortalaması ile en skorer ikinci oyuncu, 9.6 ribaunt ortalamasıyla da bu kategoride üçüncü oldu.",
+     "spoken": "iki bin on yedi EuroBasket Kadınlar'da turnuvanın en iyi beşine seçildi ve on dokuz sayı ortalaması ile en skorer ikinci oyuncu, dokuz virgül altı ribaunt ortalamasıyla da bu kategoride üçüncü oldu.",
+     "got": "icˈi bˈin ˌonjedˈi euɾˈɔ baskˈɛt kadɯnɫardˈa tʊrnuvanˈɯn ˈæn ijˈi beʃinˈɛ setʃɪldˈɪ vɛ ˌondˈokuz sajˈɯ ɔrtaɫamasˈɯ ˌilɛ ˈæn skoɾˈɛr ikɪndʒˈɪ ojʊndʒˈʊ dˈokuz nɔktˈa aɫtˈɯ ribaˈʊnt ɔrtaɫamasˈɯjɫa da bʊ kateɡoɾidˈɛ ytʃøndʒˈø ɔɫdˈʊ"
+    },
+    {
+     "id": "029",
+     "written": "Tunceli iline 25 km, Mazgirt ilçesine 21 km uzaklıktadır.",
+     "spoken": "Tunceli iline yirmi beş kilometre, Mazgirt ilçesine yirmi bir kilometre uzaklıktadır.",
+     "got": "tˈʊndʒɛlɪ ilinˈɛ jirmˌibˈɛʃ kˌɛmˈɛ mazɟˈɪrt ɪltʃesinˈɛ jirmˌibˈir kˌɛmˈɛ uzakɫɯktˈadɯr"
+    },
+    {
+     "id": "030",
+     "written": "1840 yılında 87 Müslüman ve 6 Ermeni olmak üzere 93 hane bulunan köyde, 303 Müslüman ve 25 Ermeni (4'ü İstanbul'a gitmiş) olmak üzere 328 erkek yaşamaktaydı.",
+     "spoken": "bin sekiz yüz kırk yılında seksen yedi Müslüman ve altı Ermeni olmak üzere doksan üç hane bulunan köyde, üç yüz üç Müslüman ve yirmi beş Ermeni (dördü İstanbul'a gitmiş) olmak üzere üç yüz yirmi sekiz erkek yaşamaktaydı.",
+     "got": "bˈin secˈɪzjˈyz kˈɯrk jɯɫɯndˈa seksˌɛnjedˈi møslymˈan vɛ aɫtˈɯ ɛrmenˈɪ ɔɫmˈak yzeɾˈɛ doksˌanˈytʃ hanˈɛ buɫunˈan kœjdˈɛ ˈytʃjˈyz ˈytʃ møslymˈan vɛ jirmˌibˈɛʃ ɛrmenˈɪ dˈœrt ˈø ɪstanbuɫˈa ɟɪtmˈɪʃ ɔɫmˈak yzeɾˈɛ ˈytʃjˈyz jirmˌisecˈɪz ɛrkˈɛk jaʃamaktajdˈɯ"
+    },
+    {
+     "id": "032",
+     "written": "Tunceli iline 143 km, Elazığ iline 90 km, Çemişgezek ilçesine 20 km uzaklıktadır.",
+     "spoken": "Tunceli iline yüz kırk üç kilometre, Elazığ iline doksan kilometre, Çemişgezek ilçesine yirmi kilometre uzaklıktadır.",
+     "got": "tˈʊndʒɛlɪ ilinˈɛ jˈyz kˌɯrkˈytʃ kˌɛmˈɛ eɫazˈɯː ilinˈɛ doksˈan kˌɛmˈɛ tʃemɪʃɟezˈɛk ɪltʃesinˈɛ jirmˈi kˌɛmˈɛ uzakɫɯktˈadɯr"
+    },
+    {
+     "id": "037",
+     "written": "Larenjit belirtileri sarkoidozu olan kişilerin sadece %0,5-5'inde bulunur.",
+     "spoken": "Larenjit belirtileri sarkoidozu olan kişilerin sadece yüzde sıfır virgül beş ile beşinde bulunur.",
+     "got": "ɫaɾænʒˈɪt belɪrtileɾˈɪ sarkoidozˈʊ oɫˈan kiʃileɾˈɪn sadˈedʒɛ jøzdˈɛ sɯfˈɯr virɡˌøl bˈɛʃ bˈɛʃ ɪndˈɛ buɫunˈʊr"
+    },
+    {
+     "id": "047",
+     "written": "Adana Altın Koza Film Festivali, 17-24 Eylül 2011 tarihleri arasında Adana Büyükşehir Belediyesi tarafından düzenlenen film festivali.",
+     "spoken": "Adana Altın Koza Film Festivali, on yedi ile yirmi dört eylül iki bin on bir tarihleri arasında Adana Büyükşehir Belediyesi tarafından düzenlenen film festivali.",
+     "got": "adˈana aɫtˈɯn kozˈa fˈɪlm fɛstivalˈɪ ˌonjedˈi jirmˌidˈœrt ɛjlˈøl icˈi bˈin ˈonbir taɾɪhleɾˈɪ aɾasɯndˈa adˈana byjøkʃehˈɪr beledijesˈɪ taɾafɯndˈan dyzænlenˈæn fˈɪlm fɛstivalˈɪ"
+    },
+    {
+     "id": "051",
+     "written": "Türkiye Kupasında ise Final'de Galatasaray'a ile 1 - 0 yenilerek turnuvayı finalist olarak bitirmiştir.Kupa Finalisti olduğundan bir sonraki sene 2014-15 UEFA Avrupa Ligi'ne ikinci öneleme turundan katılacaktır.",
+     "spoken": "Türkiye Kupasında ise Final'de Galatasaray'a ile bir sıfır yenilerek turnuvayı finalist olarak bitirmiştir.Kupa Finalisti olduğundan bir sonraki sene iki bin on dört ile on beş UEFA Avrupa Ligi'ne ikinci öneleme turundan katılacaktır.",
+     "got": "tˈørkijɛ kupasɯndˈa ˈise finaɫdˈɛ ɡaɫatasaɾajˈa ˌilɛ bˈir sɯfˈɯr jenileɾˈɛk tʊrnuvajˈɯ finalˈɪst oɫaɾˈak bitɪrmˈɪʃtɪr kupˈa finalɪstˈɪ ɔɫdʊːndˈan bɪr sɔnrakˈɪ senˈɛ icˈi bˈin ˌondˈœrt ˌonbˈɛʃ uefˈa ˈavrupa liɟinˈɛ ikɪndʒˈɪ œnˈelemɛ tuɾʊndˈan katɯɫadʒˈaktɯr"
+    },
+    {
+     "id": "055",
+     "written": "60–90 cm uzunluğunda bir sapa takılı, genellikle bronz veya çelikten bir kancadan oluşmaktadır.",
+     "spoken": "altmış ile doksan santimetre uzunluğunda bir sapa takılı, genellikle bronz veya çelikten bir kancadan oluşmaktadır.",
+     "got": "aɫtmˈɯʃ doksˈan dʒˌɛmˈɛ uzʊnɫʊːndˈa bɪr sapˈa takɯɫˈɯ ɟenællˈɪklɛ brˈɔnz vejˌa tʃelɪktˈæn bɪr kandʒadˈan oɫʊʃmaktˈadɯr"
+    },
+    {
+     "id": "059",
+     "written": "Akdeniz sahil şeridinde, Lübnan sınırına yaklaşık 3 km uzaklıkta bulunmaktadır.",
+     "spoken": "Akdeniz sahil şeridinde, Lübnan sınırına yaklaşık üç kilometre uzaklıkta bulunmaktadır.",
+     "got": "akdˈenɪz sahˈɪl ʃeɾidɪndˈɛ løbnˈan sɯnɯɾɯnˈa jakɫaʃˈɯk ˈytʃ kˌɛmˈɛ uzakɫɯktˈa buɫʊnmaktˈadɯr"
+    },
+    {
+     "id": "079",
+     "written": "Fransız astronom Edouard Stephan tarafından 1881 yılında 80,01 cm (31,5 inç) çaplı aynalı tip bir teleskopla keşfedilmiştir.",
+     "spoken": "Fransız astronom Edouard Stephan tarafından bin sekiz yüz seksen bir yılında seksen virgül sıfır bir santimetre (otuz bir buçuk inç) çaplı aynalı tip bir teleskopla keşfedilmiştir.",
+     "got": "frˈansɯz astronˈɔm edouˈard stɛphˈan taɾafɯndˈan bˈin secˈɪzjˈyz seksˌɛnbˈir jɯɫɯndˈa seksˈɛn virɡˌølsɯfˈɯr bˈir dʒˌɛmˈɛ otˌuzbˈir virɡˌøl bˈɛʃ ˈɪntʃ tʃapɫˈɯ ajnaɫˈɯ tˈɪp bɪr telɛskˈɔpɫa kɛʃfedɪlmˈɪʃtɪr"
+    },
+    {
+     "id": "080",
+     "written": "İngiliz astronom William Herschel tarafından 1785 yılında 47,5 cm (18,7 inç) çaplı aynalı tip bir teleskopla keşfedilmiştir.",
+     "spoken": "İngiliz astronom William Herschel tarafından bin yedi yüz seksen beş yılında kırk yedi buçuk santimetre (on sekiz virgül yedi inç) çaplı aynalı tip bir teleskopla keşfedilmiştir.",
+     "got": "ɪnɟˈilɪz astronˈɔm wɪlliˈam hɛrsdʒhˈæl taɾafɯndˈan bˈin jedˈijˈyz seksˌɛnbˈɛʃ jɯɫɯndˈa kˌɯrkjedˈi virɡˌøl bˈɛʃ dʒˌɛmˈɛ ˌonsecˈɪz virɡˌøl jedˈi ˈɪntʃ tʃapɫˈɯ ajnaɫˈɯ tˈɪp bɪr telɛskˈɔpɫa kɛʃfedɪlmˈɪʃtɪr"
+    },
+    {
+     "id": "081",
+     "written": "Amerikan astronom Ormond Stone tarafından 1886 yılında 66,04 cm (26 inç) çaplı mercekli tip bir teleskopla keşfedilmiştir.",
+     "spoken": "Amerikan astronom Ormond Stone tarafından bin sekiz yüz seksen altı yılında altmış altı virgül sıfır dört santimetre (yirmi altı inç) çaplı mercekli tip bir teleskopla keşfedilmiştir.",
+     "got": "ameɾikˈan astronˈɔm ɔrmˈɔnd stonˈɛ taɾafɯndˈan bˈin secˈɪzjˈyz seksˌɛnaɫtˈɯ jɯɫɯndˈa aɫtmˌɯʃaɫtˈɯ virɡˌølsɯfˈɯr dˈœrt dʒˌɛmˈɛ jirmˌiaɫtˈɯ ˈɪntʃ tʃapɫˈɯ mɛrdʒɛklˈɪ tˈɪp bɪr telɛskˈɔpɫa kɛʃfedɪlmˈɪʃtɪr"
+    },
+    {
+     "id": "085",
+     "written": "İngiliz astronom John Herschel tarafından 1834 yılında 47,5 cm (18,7 inç) çaplı aynalı tip bir teleskopla keşfedilmiştir.",
+     "spoken": "İngiliz astronom John Herschel tarafından bin sekiz yüz otuz dört yılında kırk yedi buçuk santimetre (on sekiz virgül yedi inç) çaplı aynalı tip bir teleskopla keşfedilmiştir.",
+     "got": "ɪnɟˈilɪz astronˈɔm ʒˈɔhn hɛrsdʒhˈæl taɾafɯndˈan bˈin secˈɪzjˈyz otˌuzdˈœrt jɯɫɯndˈa kˌɯrkjedˈi virɡˌøl bˈɛʃ dʒˌɛmˈɛ ˌonsecˈɪz virɡˌøl jedˈi ˈɪntʃ tʃapɫˈɯ ajnaɫˈɯ tˈɪp bɪr telɛskˈɔpɫa kɛʃfedɪlmˈɪʃtɪr"
+    },
+    {
+     "id": "086",
+     "written": "Diyarbakır iline 97 km, Dicle ilçesine 7 km uzaklıktadır.",
+     "spoken": "Diyarbakır iline doksan yedi kilometre, Dicle ilçesine yedi kilometre uzaklıktadır.",
+     "got": "dijarbakˈɯr ilinˈɛ doksˌanjedˈi kˌɛmˈɛ dˈɪdʒlɛ ɪltʃesinˈɛ jedˈi kˌɛmˈɛ uzakɫɯktˈadɯr"
+    },
+    {
+     "id": "087",
+     "written": "Mahalleye yaklaşık 800 mt uzaklıkta bulunan 42.250 m² alanda kireç taşından oluşan tepenin etrafında genç roma dönemine ait MÖ 500 - MS 500 yılarında yapılan kaya mezar bulunmaktadır.",
+     "spoken": "Mahalleye yaklaşık sekiz yüz mt uzaklıkta bulunan kırk iki bin iki yüz elli metrekare alanda kireç taşından oluşan tepenin etrafında genç roma dönemine ait MÖ beş yüz - MS beş yüz yılarında yapılan kaya mezar bulunmaktadır.",
+     "got": "mahˈaɫlejɛ jakɫaʃˈɯk secˈɪzjˈyz mˌɛtˈɛ uzakɫɯktˈa buɫunˈan kˌɯrkicˈi bˈin ˈicijyz ellˈi mˈɛ icˈɪ aɫandˈa kiɾˈɛtʃ taʃɯndˈan oɫuʃˈan tepenˈɪn ɛtrafɯndˈa ɟˈæntʃ rˈoma dœneminˈɛ aˈɪt mˌɛˈœ bˈɛʃjˈyz mˌɛsˈɛ bˈɛʃjˈyz jɯɫaɾɯndˈa japɯɫˈan kajˈa mezˈar buɫʊnmaktˈadɯr"
+    },
+    {
+     "id": "089",
+     "written": "Diyarbakır il merkezine 40 km, Eğil ilçesine 11 km uzaklıktadır.",
+     "spoken": "Diyarbakır il merkezine kırk kilometre, Eğil ilçesine on bir kilometre uzaklıktadır.",
+     "got": "dijarbakˈɯr ˈɪl mɛrkezinˈɛ kˈɯrk kˌɛmˈɛ ejˈɪl ɪltʃesinˈɛ ˈonbir kˌɛmˈɛ uzakɫɯktˈadɯr"
+    },
+    {
+     "id": "090",
+     "written": "Diyarbakır il merkezine 72 km, Ergani ilçesine 12 km uzaklıktadır.",
+     "spoken": "Diyarbakır il merkezine yetmiş iki kilometre, Ergani ilçesine on iki kilometre uzaklıktadır.",
+     "got": "dijarbakˈɯr ˈɪl mɛrkezinˈɛ jetmˌiʃicˈi kˌɛmˈɛ ɛrɡanˈɪ ɪltʃesinˈɛ ˈonici kˌɛmˈɛ uzakɫɯktˈadɯr"
+    },
+    {
+     "id": "091",
+     "written": "Diyarbakır iline 104 km, Dicle ilçesine 20 km uzaklıktadır.",
+     "spoken": "Diyarbakır iline yüz dört kilometre, Dicle ilçesine yirmi kilometre uzaklıktadır.",
+     "got": "dijarbakˈɯr ilinˈɛ jˈyz dˈœrt kˌɛmˈɛ dˈɪdʒlɛ ɪltʃesinˈɛ jirmˈi kˌɛmˈɛ uzakɫɯktˈadɯr"
+    },
+    {
+     "id": "092",
+     "written": "Diyarbakır il merkezine 40 km, Ergani ilçesine 19 km uzaklıktadır.",
+     "spoken": "Diyarbakır il merkezine kırk kilometre, Ergani ilçesine on dokuz kilometre uzaklıktadır.",
+     "got": "dijarbakˈɯr ˈɪl mɛrkezinˈɛ kˈɯrk kˌɛmˈɛ ɛrɡanˈɪ ɪltʃesinˈɛ ˌondˈokuz kˌɛmˈɛ uzakɫɯktˈadɯr"
+    },
+    {
+     "id": "094",
+     "written": "Şehirdeki nüfus dağılımı ise %97,7 Beyaz, %0,3 Yerli Amerikan, ve %1,4'ünün ise diğer halklardan oluştuğu tespit edilmiştir.",
+     "spoken": "Şehirdeki nüfus dağılımı ise yüzde doksan yedi virgül yedi Beyaz, yüzde sıfır virgül üç Yerli Amerikan, ve yüzde bir virgül dördünün ise diğer halklardan oluştuğu tespit edilmiştir.",
+     "got": "ʃehɪrdekˈɪ nyfˈʊs daːˈɯɫɯmɯ ˈise jøzdˈɛ doksˌanjedˈi virɡˌøl jedˈi bejˈaz jøzdˈɛ sɯfˈɯr virɡˌøl ˈytʃ jɛrlˈɪ ameɾikˈan vɛ jøzdˈɛ bˈir virɡˌøl dˈœrt ynˈøn ˈise dijˈɛr haɫkɫardˈan oɫʊʃtˈʊː tɛspˈɪt edɪlmˈɪʃtɪr"
+    },
+    {
+     "id": "109",
+     "written": "İlk gelen bilgilere göre saldırı yerel saatle 08.35'te NATO karargahı önünde meydana geldi.",
+     "spoken": "İlk gelen bilgilere göre saldırı yerel saatle sekiz otuz beşte NATO karargahı önünde meydana geldi.",
+     "got": "ˈɪlk ɟelˈæn bɪlɟileɾˈɛ ɟœɾˈɛ sˈaɫdɯɾɯ jeɾˈæl saˈatlɛ sɯfˈɯr secˈɪz nɔktˈa otˌuzbˈɛʃ tˈɛ natˈɔ kaɾarɡahˈɯ œnøndˈɛ mɛjdanˈa ɟældˈɪ"
+    },
+    {
+     "id": "120",
+     "written": "Gösteri sebebiyle, Fransa’nın başkenti Paris’teki ana istasyonlardan birinde tren seferleri 90 dakika (1.5 saat) kadar aksadı, binlerce yolcu birikti.",
+     "spoken": "Gösteri sebebiyle, Fransa’nın başkenti Paris’teki ana istasyonlardan birinde tren seferleri doksan dakika (bir buçuk saat) kadar aksadı, binlerce yolcu birikti.",
+     "got": "ɟœsteɾˈɪ sebebˈɪjlɛ fransanˈɯn baʃkæntˈɪ paɾɪstekˈɪ anˈa ɪstasjɔnɫardˈan biɾɪndˈɛ trˈæn sefɛrleɾˈɪ doksˈan dakikˈa bˈir nɔktˈa bˈɛʃ saˈat kadˈar ˈaksadɯ bɪnlˈɛrdʒɛ jɔɫdʒˈʊ biɾɪktˈɪ"
+    },
+    {
+     "id": "130",
+     "written": "Ağustos ayı başında benzin yine 5 TL'nin üzerine çıkmış ve Türkiye Cumhuriyeti Enerji Piyasası Düzenleme Kurumu benzin maliyetlerinin Akdeniz'de düşük olmasını gerekçe göstererek, akaryakıt şirketlerini fiyatları düşürmeleri yönünde uyarmıştı.",
+     "spoken": "Ağustos ayı başında benzin yine beş liranın üzerine çıkmış ve Türkiye Cumhuriyeti Enerji Piyasası Düzenleme Kurumu benzin maliyetlerinin Akdeniz'de düşük olmasını gerekçe göstererek, akaryakıt şirketlerini fiyatları düşürmeleri yönünde uyarmıştı.",
+     "got": "aːʊstˈɔs ajˈɯ baʃɯndˈa bænzˈɪn jinˈɛ bˈɛʃ tˌɛlˈɛnˈɪn yzeɾinˈɛ tʃɯkmˈɯʃ vɛ tˈørkijɛ dʒʊmhuɾijetˈɪ enɛrʒˈɪ pijasasˈɯ dyzˈænlemɛ kˈuɾumʊ bænzˈɪn malijɛtleɾinˈɪn akdenɪzdˈɛ dyʃˈøk ɔɫmasɯnˈɯ ɟeɾˈɛktʃɛ ɟœsteɾeɾˈɛk akarjakˈɯt ʃɪrkɛtleɾinˈɪ fijatɫaɾˈɯ dyʃørmeleɾˈɪ jœnøndˈɛ ujarmɯʃtˈɯ"
+    },
+    {
+     "id": "131",
+     "written": "Aziz Yıldırım'ın toplamda 6 yıl 3 ay hapis ve 1 milyon TL para cezasına çarptırılması kararlaştırıldı.",
+     "spoken": "Aziz Yıldırım'ın toplamda altı yıl üç ay hapis ve bir milyon lira para cezasına çarptırılması kararlaştırıldı.",
+     "got": "ˈazɪz jɯɫdɯɾɯmˈɯn tɔpɫamdˈa aɫtˈɯ jˈɯɫ ˈytʃ ˈaj hapˈɪs vɛ bˈir mɪljˈɔn tˌɛlˈɛ paɾˈa dʒezasɯnˈa tʃarptɯɾɯɫmasˈɯ kaɾarɫaʃtɯɾɯɫdˈɯ"
+    },
+    {
+     "id": "139",
+     "written": "Göstericiler gösteriye yerel saat ile 17.00'da (UTC: 15.00) ile bağlı Güneş, Yeni Pazar ve Şevket Sümer mahallelerinde başladı.",
+     "spoken": "Göstericiler gösteriye yerel saat ile on yedide (UTC: on beş) ile bağlı Güneş, Yeni Pazar ve Şevket Sümer mahallelerinde başladı.",
+     "got": "ɟœsteɾidʒilˈɛr ɟœsteɾijˈɛ jeɾˈæl saˈat ˌilɛ ˌonjedˈi nɔktˈa sɯfˈɯr sɯfˈɯr dˈa ˌutˌɛdʒˈɛ ˌonbˈɛʃ nɔktˈa sɯfˈɯr sɯfˈɯr ˌilɛ baːɫˈɯ ɟynˈɛʃ jenˈɪ pazˈar vɛ ʃɛvkˈɛt symˈɛr mahaɫleleɾɪndˈɛ bˈaʃɫadɯ"
+    },
+    {
+     "id": "147",
+     "written": "Carvalhal teknik direktörlük kariyerinde 2001-2002 senelerinde 3.",
+     "spoken": "Carvalhal teknik direktörlük kariyerinde iki bin bir ile iki bin iki senelerinde üç.",
+     "got": "dʒarvaɫhˈaɫ tɛknˈɪk diɾɛktœrlˈøk kaɾijeɾɪndˈɛ icˈi bˈin bˈir icˈi bˈin icˈi seneleɾɪndˈɛ ˈytʃ"
+    },
+    {
+     "id": "151",
+     "written": "Uydunun planlanan yörüngesinin dünya yüzeyinden yaklaşık 700 km yükseklikte olacağı bildirildi.",
+     "spoken": "Uydunun planlanan yörüngesinin dünya yüzeyinden yaklaşık yedi yüz kilometre yükseklikte olacağı bildirildi.",
+     "got": "ʊjdunˈʊn pɫanɫanˈan jœɾønɟesinˈɪn dønjˈa jyzejɪndˈæn jakɫaʃˈɯk jedˈijˈyz kˌɛmˈɛ jøksɛklɪktˈɛ oɫadʒaːˈɯ bɪldiɾɪldˈɪ"
+    },
+    {
+     "id": "163",
+     "written": "Şehri kısmen koruyan bariyerler ise sadece 2.8 metre yüksekliğinde.",
+     "spoken": "Şehri kısmen koruyan bariyerler ise sadece iki virgül sekiz metre yüksekliğinde.",
+     "got": "ʃɛhrˈɪ kɯsmˈæn koɾujˈan baɾijɛrlˈɛr ˈise sadˈedʒɛ icˈi nɔktˈa secˈɪz mɛtrˈɛ jøksɛklijɪndˈɛ"
+    },
+    {
+     "id": "185",
+     "written": "Türkiye, 25 Şubat 2011, Cuma günü saat 19.30'da TRT Müzik kanalında 2011 Eurovision Şarkı Yarışması'nda Yüksek Sadakat'ın seslendireceği şarkıyı TRT Genel Müdürü İbrahim Şahin'in konuşmasının ardından ilk kez açıklayacak.",
+     "spoken": "Türkiye, yirmi beş şubat iki bin on bir, Cuma günü saat on dokuz otuzda TRT Müzik kanalında iki bin on bir Eurovision Şarkı Yarışması'nda Yüksek Sadakat'ın seslendireceği şarkıyı TRT Genel Müdürü İbrahim Şahin'in konuşmasının ardından ilk kez açıklayacak.",
+     "got": "tˈørkijɛ jirmˌibˈɛʃ ʃubˈat icˈi bˈin ˈonbir dʒˈuma ɟynˈø saˈat ˌondˈokuz nɔktˈa otˈuz dˈa tˌɛɾˌɛtˈɛ myzˈɪk kanaɫɯndˈa icˈi bˈin ˈonbir euɾovisiˈɔn ʃarkˈɯ jaɾɯʃmasɯndˈa jˈøksɛk sadakatˈɯn sɛslændiɾedʒejˈɪ ʃarkɯjˈɯ tˌɛɾˌɛtˈɛ ɟenˈæl mˈydyɾø ɪbrˈahɪm ʃahinˈɪn konʊʃmasɯnˈɯn ardɯndˈan ˈɪlk kˈɛz atʃˈɯkɫajadʒak"
+    },
+    {
+     "id": "191",
+     "written": "Ayrıca, 2008-2009 İsrail-Gazze çatışması sırasında yaklaşık 1300 Filstinli ve 13 İsrailli hayatını kaybetmişti.",
+     "spoken": "Ayrıca, iki bin sekiz ile iki bin dokuz İsrail-Gazze çatışması sırasında yaklaşık bin üç yüz Filstinli ve on üç İsrailli hayatını kaybetmişti.",
+     "got": "ajrɯdʒˈa icˈi bˈin secˈɪz icˈi bˈin dˈokuz ɪsraˈɪlɡazzˈɛ tʃatɯʃmasˈɯ sɯɾasɯndˈa jakɫaʃˈɯk bˈin ˈytʃjˈyz fɪlstɪnlˈɪ vɛ ˌonˈytʃ ɪsraɪllˈɪ hajatɯnˈɯ kajbɛtmɪʃtˈɪ"
+    }
+   ]
+  },
+  "assistant": {
+   "data": "38cf078fcecf",
+   "total": 30,
+   "passed": 14,
+   "failures": [
+    {
+     "id": "a02",
+     "written": "Toplantı 09:00'da.",
+     "spoken": "Toplantı dokuzda.",
+     "got": "tɔpɫantˈɯ dˈokuz sɯfˈɯr sɯfˈɯr dˈa"
+    },
+    {
+     "id": "a03",
+     "written": "Saat 17.30'da kapanır.",
+     "spoken": "Saat on yedi otuzda kapanır.",
+     "got": "saˈat ˌonjedˈi nɔktˈa otˈuz dˈa kapanˈɯr"
+    },
+    {
+     "id": "a05",
+     "written": "Hava 23 °C.",
+     "spoken": "Hava yirmi üç santigrat derece.",
+     "got": "havˈa jirmˌiˈytʃ deɾedʒˈɛ dʒˈɛ"
+    },
+    {
+     "id": "a06",
+     "written": "Sıcaklık 23,5 °C.",
+     "spoken": "Sıcaklık yirmi üç buçuk santigrat derece.",
+     "got": "sɯdʒakɫˈɯk jirmˌiˈytʃ virɡˌøl bˈɛʃ deɾedʒˈɛ dʒˈɛ"
+    },
+    {
+     "id": "a07",
+     "written": "Dışarısı -3 °C.",
+     "spoken": "Dışarısı eksi üç santigrat derece.",
+     "got": "dɯʃaɾɯsˈɯ ˈytʃ deɾedʒˈɛ dʒˈɛ"
+    },
+    {
+     "id": "a12",
+     "written": "Bugün 14.03.2026.",
+     "spoken": "Bugün on dört mart iki bin yirmi altı.",
+     "got": "buɡˈøn ˌondˈœrt nɔktˈa sɯfˈɯr ˈytʃ nɔktˈa icˈi bˈin jirmˌiaɫtˈɯ"
+    },
+    {
+     "id": "a13",
+     "written": "Randevunuz 05.12.2026 tarihinde.",
+     "spoken": "Randevunuz beş aralık iki bin yirmi altı tarihinde.",
+     "got": "randˈevunʊz sɯfˈɯr bˈɛʃ nɔktˈa ˈonici nɔktˈa icˈi bˈin jirmˌiaɫtˈɯ taɾihɪndˈɛ"
+    },
+    {
+     "id": "a15",
+     "written": "Son tarih 31/12/2026.",
+     "spoken": "Son tarih otuz bir aralık iki bin yirmi altı.",
+     "got": "sˈɔn taɾˈɪh otˌuzbˈir ˈonici icˈi bˈin jirmˌiaɫtˈɯ"
+    },
+    {
+     "id": "a16",
+     "written": "Fatura 1.250,50 TL.",
+     "spoken": "Fatura bin iki yüz elli lira elli kuruş.",
+     "got": "fatuɾˈa bˈin ˈicijyz ellˈi virɡˌøl ellˈi tˌɛlˈɛ"
+    },
+    {
+     "id": "a17",
+     "written": "Bakiye 100 TL.",
+     "spoken": "Bakiye yüz lira.",
+     "got": "bakijˈɛ jˈyz tˌɛlˈɛ"
+    },
+    {
+     "id": "a18",
+     "written": "Fiyatı 49,90 TL.",
+     "spoken": "Fiyatı kırk dokuz lira doksan kuruş.",
+     "got": "fijatˈɯ kˌɯrkdˈokuz virɡˌøl doksˈan tˌɛlˈɛ"
+    },
+    {
+     "id": "a19",
+     "written": "Tüketim 3,2 kWh.",
+     "spoken": "Tüketim üç virgül iki kilovatsaat.",
+     "got": "tykˈetɪm ˈytʃ virɡˌøl icˈi kˈɛ dˌabɯɫjʊhˈɛ"
+    },
+    {
+     "id": "a21",
+     "written": "Kalan süre 15 dk.",
+     "spoken": "Kalan süre on beş dakika.",
+     "got": "kaɫˈan syɾˈɛ ˌonbˈɛʃ dˌɛkˈɛ"
+    },
+    {
+     "id": "a23",
+     "written": "Rüzgar 15 km/sa.",
+     "spoken": "Rüzgar saatte on beş kilometre.",
+     "got": "røzɡˈar ˌonbˈɛʃ kˌɛmˈɛ sˈa"
+    },
+    {
+     "id": "a24",
+     "written": "Sıcaklık 18-24 °C arasında.",
+     "spoken": "Sıcaklık on sekiz ile yirmi dört santigrat derece arasında.",
+     "got": "sɯdʒakɫˈɯk ˌonsecˈɪz jirmˌidˈœrt deɾedʒˈɛ dʒˈɛ aɾasɯndˈa"
+    },
+    {
+     "id": "a25",
+     "written": "Teslimat 3-5 iş günü.",
+     "spoken": "Teslimat üç ile beş iş günü.",
+     "got": "tɛslimˈat ˈytʃ bˈɛʃ ˈɪʃ ɟynˈø"
+    }
+   ]
+  }
  }
 }

@@ -1,31 +1,31 @@
-expected_intent	sentence	origin
-HassGetCurrentTime	Saat kaç?	corpus
-HassGetCurrentTime	Saat kaç biliyor musun?	corpus
-HassGetCurrentTime	Saatin kaç olduğunu biliyor musun?	corpus
-HassGetCurrentTime	Saat kaç oldu?	corpus
-HassGetCurrentTime	Saat kaç olmuş?	corpus
-HassGetCurrentTime	Saat kaç acaba?	corpus
-HassGetCurrentTime	Şu anda saat kaç?	corpus
-HassGetCurrentTime	Şimdi saat kaç?	native
-HassGetCurrentTime	Şu an saat kaç?	native
-HassGetCurrentTime	Saat tam kaç?	native
-HassGetCurrentTime	Kaç oldu saat?	native
-HassGetCurrentTime	Saati söyler misin?	native
-HassGetCurrentTime	Lütfen saati söyler misin?	stt
-HassGetCurrentTime	SAAT KAÇ	stt
-HassGetCurrentDate	Bugün ayın kaçı?	corpus
-HassGetCurrentDate	Ayın kaçı?	corpus
-HassGetCurrentDate	Bugünün tarihi ne?	corpus
-HassGetCurrentDate	Tarih ne?	corpus
-HassGetCurrentDate	Bugün günlerden ne?	corpus
-HassGetCurrentDate	Bugün günlerden ne biliyor musun?	corpus
-HassGetCurrentDate	Günlerden ne bugün?	corpus
-HassGetCurrentDate	Bugün hangi gün?	corpus
-HassGetCurrentDate	Bugün tarih ne?	native
-HassGetCurrentDate	Tarihi söyler misin?	native
-HassGetCurrentDate	BUGÜN HANGİ GÜN	stt
-none	Bugün ne?	negative
-none	Bugün hava nasıl	negative
-none	Tarih	negative
-none	hangi gün	negative
-none	Saat 2 oldu mu?	negative
+id	expected_intent	sentence	origin
+i01	HassGetCurrentTime	Saat kaç?	corpus
+i02	HassGetCurrentTime	Saat kaç biliyor musun?	corpus
+i03	HassGetCurrentTime	Saatin kaç olduğunu biliyor musun?	corpus
+i04	HassGetCurrentTime	Saat kaç oldu?	corpus
+i05	HassGetCurrentTime	Saat kaç olmuş?	corpus
+i06	HassGetCurrentTime	Saat kaç acaba?	corpus
+i07	HassGetCurrentTime	Şu anda saat kaç?	corpus
+i08	HassGetCurrentTime	Şimdi saat kaç?	native
+i09	HassGetCurrentTime	Şu an saat kaç?	native
+i10	HassGetCurrentTime	Saat tam kaç?	native
+i11	HassGetCurrentTime	Kaç oldu saat?	native
+i12	HassGetCurrentTime	Saati söyler misin?	native
+i13	HassGetCurrentTime	Lütfen saati söyler misin?	stt
+i14	HassGetCurrentTime	SAAT KAÇ	stt
+i15	HassGetCurrentDate	Bugün ayın kaçı?	corpus
+i16	HassGetCurrentDate	Ayın kaçı?	corpus
+i17	HassGetCurrentDate	Bugünün tarihi ne?	corpus
+i18	HassGetCurrentDate	Tarih ne?	corpus
+i19	HassGetCurrentDate	Bugün günlerden ne?	corpus
+i20	HassGetCurrentDate	Bugün günlerden ne biliyor musun?	corpus
+i21	HassGetCurrentDate	Günlerden ne bugün?	corpus
+i22	HassGetCurrentDate	Bugün hangi gün?	corpus
+i23	HassGetCurrentDate	Bugün tarih ne?	native
+i24	HassGetCurrentDate	Tarihi söyler misin?	native
+i25	HassGetCurrentDate	BUGÜN HANGİ GÜN	stt
+i26	none	Bugün ne?	negative
+i27	none	Bugün hava nasıl	negative
+i28	none	Tarih	negative
+i29	none	hangi gün	negative
+i30	none	Saat 2 oldu mu?	negative

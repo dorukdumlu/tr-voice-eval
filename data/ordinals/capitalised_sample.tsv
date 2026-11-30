@@ -1,0 +1,301 @@
+id	line	number	next_word	label	note	context
+c001	41	2	Ligi'ne	ordinal		 Süper Ligi mücadele etmiş ancak 2009-2010 sezonunda Türkiye Kadınlar Basketbol 2. Ligi'ne düşmüştür. Daha sonra 2011-2012 sezonunda Türkiye Kadınlar Basketbol Ligi'ne çı
+c002	52	11	Ordusu	ordinal		15 Ocak - Alman 11. Ordusu Feodosya civarındaki Sovyet köprübaşına karşı bir taarruz başlattı.
+c003	121	2	Giro	ordinal		2. Giro di Toscana
+c004	216	1	Ulusal	ordinal		1. Ulusal Gençler Şampiyonası
+c005	231	3	Cyclo-cross	ordinal		3. Cyclo-cross Koppenberg
+c006	239	2	UCI	ordinal		2. UCI Dünya Şampiyonası
+c007	251	1	UCI	ordinal		1. UCI Dünya Şampiyonası
+c008	252	1	Ulusal	ordinal		1. Ulusal Şampiyona
+c009	277	3	Grand	ordinal		3. Grand Prix Rouwmoer
+c010	282	2	Genel	ordinal		2. Genel Gazet van Antwerpen
+c011	313	1	Bollekescross	ordinal		1. Bollekescross
+c012	319	3	Grand	ordinal		3. Grand Prix Erik De Vlaeminck
+c013	328	1	Etap	ordinal		1. Etap 6 Volta a Lleida
+c014	364	2	Binche-Chimay-Binche	ordinal		2. Binche-Chimay-Binche
+c015	366	7	Genel	ordinal		7. Genel Tirreno-Adriatico
+c016	380	8	Gent-Wevelgem	ordinal		8. Gent-Wevelgem
+c017	434	23	Eurovision	ordinal		Baccara, 1978 yılında Paris şehrinde düzenlenen 23. Eurovision Şarkı Yarışması'nda Lüksemburg'u "Parlez-vous français?" adlı şarkıyla temsil e
+c018	443	27	Eurovision	ordinal		Svetlana, Fransız şarkıcı. Svetlana, 1982 yılında Harrogate şehrinde düzenlenen 27. Eurovision Şarkı Yarışması'nda Lüksemburg'u "Cours après le temps" adlı şarkıyla temsil et
+c019	465	1	Ligi'ne	ordinal		lamayı belirlemektedir. Ligi son sırada tamamlayan takım ise Türkiye Buz Hokeyi 1. Ligi'ne düşmektedir. TBHSL sezonu genel olarak Aralık sonu başlayıp Mayıs'ın ilk haftas
+c020	475	23	Üniversite	ordinal		lı spor salonu. Basketbol başta olmak üzere salon sporlarında kullanılan salon, 23. Üniversite Yaz Oyunları için inşa edildi. Kapasitesi 10.000 olan salon, 2010 FIBA Dünya Ba
+c021	477	18	Uluslararası	ordinal		2011: 18. Uluslararası Adana Altın Koza Film Festivali - Yaşam Boyu Onur Ödülü
+c022	488	08	Gel	either	track number in a track list	08. Gel Öğret ve Git
+c023	526	2	Basketbol	ordinal		Kadınlararası 2. Basketbol Şampiyonluğu 1955-56'da yapılmıştır. Galatasaray, Beşiktaş ve Kadıköyspor'u peş
+c024	593	4	Sezon	ordinal		Wild 'N Out (2007) 4. Sezon
+c025	753	2	Panzer	ordinal		ye ve orta Ukrayna ve Leningrad'a doğru ilerleyen birlikleri takviye etmek için 2. Panzer Ordusu'nu başka yöne yönlendirmeye karar verdi. Kiev'e doğru yapılan harekât ço
+c026	759	32	Ordu	ordinal		nderecekti. Mayıs ortasında Japonya, Çin hava üslerini yok ederek ve Çin 23. ve 32. Ordu Gruplarına karşı savaşarak Doolittle Baskınında hayatta kalan Amerikalı havacıl
+c027	771	4	Ordu	ordinal		Merkez Ordular Grubu’ndan arta kalan 4. Ordu 3 Temmuz'da Berezina Nehri'nde kalan tek köprüden batıya geçerek imha olmaktan 
+c028	812	5084	Bibcode:1986PhRvA..34.5080F.	cardinal	page range in a reference, before Bibcode	 classical partition functions". Physical Review A (December 1986) 34 (6): 5080-5084. Bibcode:1986PhRvA..34.5080F. doi:10.1103/PhysRevA.34.5080. PMID 9897894.
+c029	820	0	OCLC	cardinal	last ISBN digit, before OCLC	Edwards, Steven Alan (2006). The Nanotech Pioneers. Wiley. ISBN 978-3-527-31290-0. OCLC 64304124.
+c030	824	78	Bibcode:1989PhT....42b..78H.	cardinal	page number in a reference, before Bibcode	ynman and The Connection Machine". Physics Today (Institute of Physics) 42 (2): 78. Bibcode:1989PhT....42b..78H. doi:10.1063/1.881196.
+c031	831	2003	ISBN	cardinal	year in a reference, before ISBN	uisi, Ben F. and Travers, Andrew A. Understanding DNA, Elsevier Academic Press, 2003. ISBN 978-0-12-155089-9
+c032	878	1	Bölge'den	ordinal		2023 genel seçiminde AK Parti'den İstanbul 1. Bölge'den milletvekili seçilmiştir.
+c033	920	2	Futbol	ordinal		, Güneşspor kulüplerinin birleşmesi ile Sakarya ilini, aynı yıl kurulan Türkiye 2. Futbol Ligi'nde temsil etmek amacıyla kurulmuştur. İlk amblemi "futbol topu üzerinde i
+c034	945	1	Lig'e	ordinal		e Fenerbahçe ve Trabzonspor'u yenmesine rağmen 22 puanla sonuncu olarak yeniden 1. Lig'e düşmüştür. 2007-08 sezonunda Hüsnü Özkara yönetimindeki kulüp, 1. Lig'i 58 puan
+c035	1162	11	Dönem	ordinal		Hüsrev Yürür, TBMM 11. Dönem (1958-1960) CHP Ordu milletvekili.
+c036	1257	8	Gün	ordinal		8. Gün (7 Eylül)
+c037	1299	1	Etap	ordinal		1. Etap 6
+c038	1308	2	Grand	ordinal		2. Grand Prix Cycliste de Montréal
+c039	1315	7	Classic	ordinal		7. Classic Sud-Ardèche
+c040	1335	1	Etap	ordinal		1. Etap 1 (TTT)
+c041	1450	4	Levent	ordinal		İstasyon ilk hizmete girdiğinde Taksim - 4. Levent arasında hizmet veren M2 hattının kuzeydeki son istasyonu olarak hizmet vermekt
+c042	1473	2	Dünya	ordinal		Belyaev 27 Ekim 1923'te Moskova, Rusya'da doğdu. 2. Dünya Savaşı'nda Rus ordusunda görev alarak yüksek öğrenimini bitirdiği Ağustos 1941'
+c043	1560	2	Başkanı	ordinal		akanlık Müsteşarı Feridun Sinirlioğlu, MİT Müsteşarı Hakan Fidan ve Genelkurmay 2. Başkanı Orgeneral Yaşar Güler'e ait olduğu öne sürülen ses kayıtlarının internette yayı
+c044	1819	82	Akademi	ordinal		 yılında yayımladığı De helaasheid der dingen isimli kitabından uyarlanan film, 82. Akademi Ödülleri'nde Belçika’nın oscar aday adayı oldu. Filmin başrollerinde Koen De Gr
+c045	1827	20	Uluslararası	ordinal		2013 20. Uluslararası Adana Altın Koza Akdeniz Ülkeleri Uluslararası Kısa Film Yarışması, En İyi Kısa
+c046	1913	1977	The	cardinal	year in a reference, before an English title	Gould, R. E. and Delevoryas, T., 1977. The biology of Glossopteris: evidence from petrified seed-bearing and pollen-bearin
+c047	1932	1	Liga	ordinal		2009 yılında Grasshopper'in B takımının bulunduğu 1. Liga grup 2'de 23 maça çıkarken sol kanat oyuncusu olmasına rapmen duran top kullanm
+c048	1958	2	Lige	ordinal		oynadıktan sonra Pazarspor'a transfer olmuştur. Burada attığı gollerle takımını 2. Lige taşımıştır.
+c049	1962	2	Bölüm)	ordinal		(2. Bölüm) 'Bir Yaz Gecesi Rüyası' Koregrafi: Nugzar Magalashvili - Sahneye koyan: Medeia 
+c050	1971	38	Sıraya	ordinal		Mahone Billboard Social 50 listesinde #38. Sıraya yerleşti, -. 2 Aralık’ta listede #31. Sıraya yükseldi. Mahone'un hayran kitlesi
+c051	2027	2	Lig	ordinal		2. Lig futbolcuları
+c052	2075	1	Lig	ordinal		1. Lig futbolcuları
+c053	2080	2	Futbol	ordinal		 Ahmet Suat Özyazıcı teknik direktörlüğünün ilk sezonunda Trabzonspor'u Türkiye 2. Futbol Ligi'nde şampiyon yapmayı başarmıştır.
+c054	2082	2	Futbol	ordinal		1973-74 Türkiye 2. Futbol Ligi
+c055	2105	1	Lig	ordinal		Türkiye 1. Lig Maçları
+c056	2119	1	Lig	ordinal		Türkiye 1. Lig Maçları
+c057	2123	1	Futbol	ordinal		0 sezonunu 39 puanla şampiyon olarak tamamlamıştır. Böylece Trabzonspor Türkiye 1. Futbol Ligi'ndeki dördüncü şampiyonluğuna ulaşmıştır. Türkiye 1. Futbol Ligi'nde sezon
+c058	2126	1	Lig	ordinal		Türkiye 1. Lig Maçları
+c059	2127	1	Futbol	ordinal		1979-80 Türkiye 1. Futbol Ligi
+c060	2130	2	Hafta	ordinal		2. Hafta
+c061	2132	4	Hafta	ordinal		4. Hafta
+c062	2134	6	Hafta	ordinal		6. Hafta
+c063	2138	10	Hafta	ordinal		10. Hafta
+c064	2141	13	Hafta	ordinal		13. Hafta
+c065	2164	3	Lig'in	ordinal		 14. sırada bitirerek 3. Lig kaldırılmış olduğundan tekrar amatör kümeye düştü. 3. Lig'in yeniden kurulduğu 1984-1985 sezonunda tekrar 3. Lig'de mücadele etmeye başlayan
+c066	2174	1	Lig	ordinal		Nestoras Mitidis (d. 1 Temmuz 1991), Rum futbolcudur. Kıbrıs 1. Lig takımlarından AEK Larnaca'da forma giymektedir.
+c067	2256	2	Ligi,	ordinal		1992-93 Türkiye Bayanlar Voleybol 2. Ligi, Normal Sezon ?.'si
+c068	2320	102	Bölüm	ordinal		Cennet Mahallesi - 102. Bölüm - Yılbaşı Özel (konuk oyuncu)
+c069	2323	44	Yarışı	ordinal		huriyeti Cumhurbaşkanlığı'nın adını taşıyan yol bisikleti yarışı organizasyonu. 44. Yarışı İspanyol David García Dapena 25h 40'41" lik derecesiyle kazandı. Genel klasmanı
+c070	2494	1	Lig	ordinal		1. Lig
+c071	2633	1	Dünya	ordinal		(1857-1929) ve Norman Angell (1872-1967). Bunlar gibi marksist olmayan yazarlar 1. Dünya savaşı ve iki savaş arası dönemde oldukça üretkendirler. Özellikle emperyalizmi
+c072	2639	4	Cumhurbaşkanı	ordinal		10 Nisan 1973 tarihinde İsrail Knesset'i tarafından 66 oyla 4. Cumhurbaşkanı olarak seçildi. Cumhurbaşkanlığı devrindeki en önemli olay ilk kez bir arap ülk
+c073	2648	1	Ukrayna	ordinal		1. Ukrayna Tümeni
+c074	2656	3	Ligde	ordinal		1970 yılında kurulan kulüp 1984 yılında 3. Lig'e yükseldi. 9 sezon 3. Ligde mücadele eden takım 1992-1993 sezonunda Amatöre düştü. Aynı sezon Amatörde Şamp
+c075	2693	3	Belarus	ordinal		Mareşal Aleksandr Vasilevski 1945 yılının Şubat ayında 3. Belarus Cephesi'nin komutasını devraldı. General Hovhannes Bagramyan'ın 1. Baltık Cephe
+c076	2703	3	Belarus	ordinal		ektir. Ayrıca Sambia yarımadasının güneyinde bir çıkarma harekâtı yapılacaktır. 3. Belarus Cephesi istihbarat şefi, karşılarında 100 binden fazla Alman askeri bulunduğunu
+c077	2705	551	Volksgrenadier	ordinal		 unsurlar Pillau üzerine çekildiler. Sovyet 115. Piyade Tümeni, cepheyi yararak 551. Volksgrenadier Tümeni'ni Rauschen'den yarımadanın kuzeybatı kesimine geri attı. Yarımadanın ku
+c078	2742	9	Ordu,	ordinal		Alman Vistül Ordular Grubu'na bağlı 9. Ordu, Berlin'in güneydoğusunda, Spree Nehri kıyısında ormanlık geniş bir bölgede tuza
+c079	2767	10	SS	ordinal		destek birlikleri (10. SS Panzer Tümeni "Frunsberg", 21. Panzer Tümeni)
+c080	2787	4	Panzer	ordinal		taarruza girişilecekti. Aslında bu hareket tarzı, güneyden geri çekilmekte olan 4. Panzer Ordusu'nun 1. Ukrayna Cephesi kuvvetleri tarafından kuşatılıp imha edilmeden ön
+c081	2794	9	Ordu	ordinal		 etmek üzere kuzeydoğu yönünde harekete geçmesi emredildi. Sonra fark edildi ki 9. Ordu batıya hareket edecek olursa 12. Ordu ile temas sağlayacaktır. Aynı akşam Gener
+c082	2817	6	Hava	ordinal		luk ve 1.500 uçaklık bir kuvvettir. Nisan ayının 25'inde toplanan bu kuvvetlere 6. Hava Kolordusu ve 1. Muhafız Taarruz Topçu Tümeni de dahildir.
+c083	2827	5	Muhafız	ordinal		 başlatıldı. Thedor Körner RAD Tümeni, General P. Yermakov komutasındaki Sovyet 5. Muhafız Mekanize Kolordusu'nun Teurow - Briesen mevzilerine gece boyu taarruzlarını sür
+c084	2830	12	Ordu'nun	ordinal		lin'e uzanan bir koridor oluşturmak için Postdam yönünde ilerlemeye çalışırken, 12. Ordu'nun diğer birlikleri de General Wenck ve General Busse arasındaki mutabakata uyarak
+c085	2832	9	Ordu'nun	ordinal		General Busse, 9. Ordu'nun batı yönündeki taarruzunu planlayan General Wenck'e, "bir tırtıl gibi" benzetme
+c086	2835	4	Muhafız	ordinal		12. Ordu'nun doğu yönünde taarruzla Beelitz hattına ulaşıp Sovyet 4. Muhafız Tank Ordusu'nu geri atarak 9. Ordu ile temas kurmaya çalışması,
+c087	2847	502	SS	ordinal		 Ordu Karargâhı, yarma harekâtının ileri unsurlarının hemen gerisinde olacaktı. 502. SS Ağır Tank Taburu, onun birlikler düzeyinde komutan etkinliğini ciddi biçimde az
+c088	2875	18	Hava	ordinal		kak çatışmaları olmuştur. Kentin bombardımanı, Sovyet 6. Ordu'su topçusu, 2. ve 18. Hava Orduları tarafından sürdürüldü ve tüm kuşatmalarda olduğu gibi kenti bir harabe
+c089	2891	3	Lig'de	ordinal		bu ligde kalan kulüp, 1986-1987 sezonu sonunda 3. Lig'e düştü. Aralıksız 10 yıl 3. Lig'de mücadele veren Osmaniyespor, 1996-1997 sezonu sonunda 3. Lig 3. Grup'ta sonuncu
+c090	2906	3	Lig	ordinal		3. Lig
+c091	2918	4	Aktarma	either	item number of a numbered list	4. Aktarma aracısı, bootp sunucusunun tek noktaya yayın adresini bilir ve 67 numaralı bağl
+c092	3042	42	Tümen	ordinal		İkinci gün olan 7 Ağustos taarruzu, General W.R. Marshall komutasındaki 42. Tümen tarafından saat 09:40'ta başladı. İngiliz taarruzu gün sonunda Kirte Köyü'nün g
+c093	3051	18	Osmanlı	ordinal		Sultan İbrahim (1615-1648), 18. Osmanlı Devleti padişahı
+c094	3226	3	Grup	ordinal		3. Grup
+c095	3240	14	Bölüm	ordinal		Cennet Mahallesi (14. Bölüm ve 63. Bölüm konuk oyuncu)(2004-Show TV)
+c096	3242	66	Bölüm	ordinal		Yedi Numara (66. Bölüm konuk oyuncu)(2002-TRT)
+c097	3250	35	İstanbul	ordinal		tesi Tiyatro Bölümü mezunudur. 2016 yılında Toz Bezi filmindeki Nesrin rolü ile 35. İstanbul Film Festivali, 21. Nürnberg Ger-TR Film Festivali ve 27. Ankara Film Festivali
+c098	3251	21	Nürnberg	ordinal		. 2016 yılında Toz Bezi filmindeki Nesrin rolü ile 35. İstanbul Film Festivali, 21. Nürnberg Ger-TR Film Festivali ve 27. Ankara Film Festivali'nden "En İyi Kadın Oyuncu" ö
+c099	3252	27	Ankara	ordinal		rin rolü ile 35. İstanbul Film Festivali, 21. Nürnberg Ger-TR Film Festivali ve 27. Ankara Film Festivali'nden "En İyi Kadın Oyuncu" ödülünü aldı. 2012 yılında 44. Sinema
+c100	3283	01	Erişim	cardinal	day of an ISO date in a reference	"Brandon". Guggenheim. 1998-01-01. Erişim tarihi: 2017-03-12.
+c101	3325	100	Geburtstages	either	German text	Das Burgtheater war eine Heimat Interview anlässlich des 100. Geburtstages
+c102	3362	4	Gazi	ordinal		Hep Beraber isimli atıyla jokey Ahmet Çelik kazandı. Bu Ahmet Çelik'in üst üste 4. Gazi Koşusu zaferi oldu.
+c103	3418	15	Yüzyıllar	ordinal		14. Ve 15. Yüzyıllar arasında Alçak ülkeler evlilik ve miras yoluyla Burgonya Düklüğü’nün kontrolüne
+c104	3428	87	Akademi	ordinal		Sinema Sanatları ve Bilimleri Akademisi - 87. Akademi Ödülleri
+c105	3477	2001	Porchez	cardinal	year in a reference	Jean François Porchez. " Détails L'Ambroise ". Tipografik 59 . 2001. Porchez Typofonderie web sitesinde çevrimiçi sürüm. Didot'un tarihini ve modern canlanm
+c106	3502	1	Lig	ordinal		1. Lig futbolcuları
+c107	3578	1	Alain	ordinal		1. Alain Juppé Hükûmeti, Beşinci Cumhuriyet'in 26. hükûmetidir. 7 Kasım 1995'te başbakan
+c108	3580	1	François	ordinal		1. François Fillon Hükûmeti, 5. Cumhuriyet'in 32. hükûmetidir. Nicolas Sarkozy'nin cumhurba
+c109	3598	18	Kamuflaj	cardinal	page number of a citation (":18.") that ends the sentence	'ların başından itibaren akademik araştırmaların odak noktası haline gelmiştir :18. Kamuflaj için ilk öz değerlendirme ölçütü olan Kamufle Edici Otistik Özellikler Anketi (
+c110	3603	11	Uluslararası	ordinal		1991 Cannes Film Festivali'nde yarışan film, 11. Uluslararası İstanbul Film Festivali Uluslararası Yarışma bölümünde Altın Lale, 1992 Uluslar
+c111	3629	59	Piyade	ordinal		59. Piyade Tümeni (Almanca:59. Infanterie-Division), 2. Dünya Savaşı'nda bir Wehrmacht tüm
+c112	3660	9	TRT	ordinal		2017 - 9. TRT Belgesel Ödülleri Ulusal Belgesel Dalı En İyi Film Ödülü, Yüzleşme filmi ile
+c113	3682	655	Kırkpınar	ordinal		an, başpehlivanlığa kadar tüm boylarda dereceleri olan Emre Erkal, 2016 yılında 655. Kırkpınar Yağlı Güreşlerinde başaltı boyunda üçüncü olarak başpehlivanlığa yükseldi. 2023
+c114	3685	654	Kırkpınar	ordinal		da Kırkpınarda Büyük Ortada üçüncü olarak başaltı boyuna yükseldi. 2015 yılında 654. Kırkpınar Yağlı Güreşlerinde başaltı boyunda birinci olarak başpehlivanlığa yükseldi. 202
+c115	3743	2	Grubu'nda	ordinal		2009 UEFA Avrupa 21 Yaş Altı Futbol Şampiyonası elemeleri 'nin 2. Grubu'nda mücadele eden takımlar Çekya, Ermenistan, Lihtenştayn, Türkiye ve Ukrayna'ydı.
+c116	3764	2008	Evliya	cardinal	year in a reference	Basri Öcalan, H., 2008. Evliya Çelebi Seyahatname'ye göre Ruhaniyetli Şehir Bursa, Yeşil Şehir Kitaplığı, Burs
+c117	3814	1	Hafta	ordinal		1. Hafta
+c118	3820	7	Hafta	ordinal		7. Hafta
+c119	3830	7	Hafta	ordinal		7. Hafta
+c120	3843	10	Hafta	ordinal		10. Hafta
+c121	3846	3	Hafta	ordinal		3. Hafta
+c122	3848	5	Hafta	ordinal		5. Hafta
+c123	4027	1	İdare	ordinal		2006- İstanbul 1. İdare Mahkemesi Şehristanbul Derneği'nin başvurusunu kabul etti ve Maliye Bakanlığı t
+c124	4107	6	Sulh	ordinal		4 Mart 2016 tarihinde İstanbul 6. Sulh Ceza Hakimliği talebiyle Feza Gazetecilik'e kayyım atanması sonucunda Zaman gaz
+c125	4204	1	Balkan	ordinal		İşkodra, merkezi Manastır ve güneyi Yanya vilayetinin sınırları içierisindeydi. 1. Balkan Savaşı'nda ülke Karadağ, Sırbistan ve Yunanistan'ın işgaline uğradı ve yağmalan
+c126	4216	1952	Mémoires	cardinal	year in a reference, before a French title	f the British military mission to enemy-occupied Albania, 1943-44, Bodley Head, 1952. Mémoires du chef de la Mission du SOE en Albanie en 1943-44.
+c127	4296	17	Kongresi,	ordinal		Tüm Birlik Komünist Partisi (Bolşevik) 17. Kongresi, 26 Ocak - 10 Şubat 1934 tarihleri ​​arasında düzenlendi. Kongreye, 1.872.488 pa
+c128	4324	10	Grup	ordinal		10. Grup
+c129	4372	1	Olağanüstü	ordinal		Gerçekleşen 1. Olağanüstü Kongre'nin hemen ardından partinin kurucularından birçok isminde yer aldığı gru
+c130	4375	2	François	ordinal		ır. Nicolas Sarkozy'nin cumhurbaşkanı olması ve milletvekili seçimleri ardından 2. François Fillon Hükümeti'nde çeşitli görevler üstlenmiştir. 2012 milletvekili seçimleri 
+c131	4458	3	Tur	ordinal		3. Tur
+c132	4475	1	Bölge	ordinal		Bu listeye sadece 1. Bölge Kongresi'nde (Eylül 1963'te yapılan) ve sonrasında Bölge Komutanlığına seçilen 
+c133	4659	2	Süvari	ordinal		rdu 1. Süvari Tümeni 2. Alayı, Babaeski 2. Süvari Tümeni 2. Alayı Subaylıkları, 2. Süvari Tümeni 4. Alay Komutan Yardımcılığı, Trakya 2. Süvari Tümeni 15. Alay Komutanlı
+c134	4664	41	Tümen	ordinal		an Yardımcılığı, Trakya 2. Süvari Tümeni 15. Alay Komutanlığı, Gebze 6. Kolordu 41. Tümen Piyade Tugay Komutanlığı, İstanbul Maltepe 1. Ağır Zırhlı Tugay Komutanlığı, Ka
+c135	4673	6	Earl'den	ordinal		ıma uğradı, ancak kalıntıları 1952' de özel mülkiyetin sahibi olan İlchester'li 6. Earl'den Londra County Konseyi tarafından satın alındı. Park meşhur bir sera, dev bir sa
+c136	4743	2013	Singer-Songwriters	cardinal	year in a reference, before an English title	Aldredge, Marcus. 2013. Singer-Songwriters and Musical Open Mics. Farnham, UK: Ashgate.
+c137	4756	2	Lig'e	ordinal		r. Toplam 54 takım on sekizerli 3 grupta yer almıştır. Bu ligden altı takım TFF 2. Lig'e çıkmış ve dokuz takım bölgesel lige düşmüştür.
+c138	4781	3	Lig	ordinal		3. Lig sezonları
+c139	4806	33	İsmet	ordinal		kgüllü’nün yönettiği Oyun Nasıl Oynanmalı oyunundaki Sevil rolüyle 2008 yılında 33. İsmet Küntay Tiyatro Ödülleri’nde İsmet Küntay Jüri Özel Ödülü’nü kazandı.
+c140	4828	1	Havacılık	ordinal		Ocak 1916'da Kraliyet Hava Kolordusu'na kabul edildi ve 1. Havacılık Okulu'na katılması istendi. 21 Mart 1916 tarihinde Yüzbaşı rütbesine terfi etti
+c141	4835	274	Filo'nun	ordinal		mbardıman uçağı olan Handley Page V/1500'le donatılmış olan Bircham Newton'daki 274. Filo'nun komutası verildi. 1 Ağustos 1919'da yeni Kraliyet Hava Kuvvetleri (RAF)'da kalı
+c142	4852	3	Lig:	ordinal		3. Lig: 1984-1993
+c143	4858	10	Grup'ta	ordinal		7 sezon boyunca 3. Lig'de mücadele etti. Kulüp, 1992-1993 sezonu sonunda 3. Lig 10. Grup'ta son sırada yer alarak amatör kümeye düştü.
+c144	4860	3	Lig:	ordinal		3. Lig: 1984-1988, 1990-1993
+c145	4865	3	Lig'e	ordinal		irköprüspor, Kırıkhanspor, Kadıköyspor, Silifkespor ve Ardeşenspor ile birlikte 3. Lig'e alındı ve tarihinde ilk kez profesyonel liglerde mücadele etmeye başladı. 3 sez
+c146	4932	3	Lig'e	ordinal		, 1990-1991'de başlayan Deplasmanlı Amatör Lig play-off'larında başarılı olarak 3. Lig'e yükseldi ve 1991-1992 sezonunda tarihinde ilk kez profesyonel liglerde mücadele
+c147	5013	2	Lig	ordinal		2. Lig teknik direktörleri
+c148	5057	7	Hereford	ordinal		u ve Lancaster Dükü (sonradan İngiltere Kralı) olan Henry Bolingbroke ve annesi 7. Hereford Kontu ile Joan Fitzalan'nın kızı olan 16 yaşında bulunan Maria de Bohun'un biri
+c149	5083	4	Dünya	ordinal		25. Yılı vesilesiyle İsveç’in Trosa şehrinde 15-16 Haziran 2013'te düzenlenecek 4. Dünya Açık Tantrix Şampiyonasına daha geniş bir katılım sağlamak amacıyla, 2012 yılın
+c150	5105	1	Ligi'de	ordinal		ımı 2007-08 sezonunda Kadınlar 1. Ligi'ne yükseldi. 2008 yılından beri Kadınlar 1. Ligi'de mücadele eden Konak Belediyespor 2009-10'nda 3. ve 2010-11'nda da 2.'lik elde e
+c151	5175	16	Uluslararası	ordinal		a Yatılı Jimnastik Eğitim Merkezi'nde sürdürdü. 12 yaşında millî takıma girerek 16. Uluslararası Boğaziçi Artistik Jimnastik Turnuvası'na katıldı ve denge aletinde altın madaly
+c152	5189	2	Lig	ordinal		r.Recep Berk Elitez 2012-13 sezonu yaz transfer döneminde Fenerbahçe tarafından 2. Lig ekibi olan Bandırmaspor'a 1 yıllığına kiralandı.
+c153	5190	2	Lig	ordinal		2. Lig futbolcuları
+c154	5247	11	Basım.	ordinal		Laudon, K. ve J. Laudon. (2011). Management Information Systems. 11. Basım. Pearson.
+c155	5343	21	Kuzey	ordinal		21. Kuzey Kıbrıs Türk Cumhuriyeti Hükûmeti veya Özgürgün Hükûmeti, Kuzey Kıbrıs Türk Cumh
+c156	5359	1965	Analysis	cardinal	year in a reference, before an English title	Cavalli-Sforza, L.L. and A.W.F. Edwards. 1965. Analysis of human evolution. pp. 923–933 in Genetics Today. Proceedings of the XI Intern
+c157	5439	7	Sayfalardaki	either	"186-7." may be a page range read as ordinal pages or the end of a reference	. 186-7. Sayfalardaki Bezoar taş hikayesi. Paré not a huguenot, sayfa 84
+c158	5457	2	Futbolcusu	ordinal		İsviçre'de sezonun en çok gol atan 2. Futbolcusu - 2006 (18 gol) - (João Paulo Daniel ile birlikte)
+c159	5465	2	Lig'e	ordinal		r Bandırmaspor adıyla bir takım kurulmuş ve 1965-66 sezonunda, o zamanki adıyla 2. Lig'e katılmıştır.
+c160	5489	7	Grup	ordinal		 sezon boyunca 3. Lig'de mücadele ettikten sonra, 1991-92 sezonu sonunda 3. Lig 7. Grup şampiyonu olmuş ve 2. Lig'e yükselmiştir. 1995-96 sezonunda Yükselme Grubu'na k
+c161	5494	2	Lig'e	ordinal		zon oynadıktan sonra 2005-06 sezonunda tekrar 3. Lig'e döndü. 2009-10 sezonunda 2. Lig'e çıkan takım; 2011-12 sezonunda play-off oynamış, 2012-13 sezonunda da 2. Lig Be
+c162	5504	3	Lig'e	ordinal		da 2. Lig Kırmızı Grupta yer alan Balıkesirspor, sezonu 17. sırada tamamladı ve 3. Lig'e düştü.
+c163	5513	3	Lig'e	ordinal		rler konusunda dönemin yönetimiyle bir anlaşmazlık yaşamıştır. Balıkesirspor'un 3. Lig'e düşmesinin ardından, 1986 yılında Özbalkesler faaliyetini sonlandırmıştır.
+c164	5539	3	Ordu	ordinal		3. Ordu Osmanlı Ordusu komutasındaki ordulardan biridir. Başlangıçta Balkanlar'da kurul
+c165	5554	29	Priştine	ordinal		29. Priştine Yedek Piyade Tümeni (Yirmi Dokuzuncu Pirştine Redif Fırkası)
+c166	5555	30	Prizren	ordinal		30. Prizren Yedek Piyade Tümeni (Otuzuncu Pirzerin Redif Fırkası)
+c167	5580	24	Süvari	ordinal		24. Süvari Alayı, Kara Kilise
+c168	5582	8	Aşiret	ordinal		8. Aşiret Süvari Alayı, Kara Kilise
+c169	5592	16	Aşiret	ordinal		16. Aşiret Süvari Alayı, Erdiş
+c170	5620	28	Piyade	ordinal		28. Piyade Tümeni
+c171	5634	10	Kafkas	ordinal		10. Kafkas Tümeni
+c172	5663	53	Tümen	ordinal		 tarafından saldırıya uğradı. Meldrum, Jisr ed Damiye Köprüsü'nü ele geçirirken 53. Tümen komutanını, karargahını ve 600 esiri ele geçirdi.
+c173	5669	4	Türk	ordinal		hne oldu. 7. ve 8. Orduların bozguna uğratılması sonucunda Ürdün'ün doğusundaki 4. Türk Ordusu geri çekildi ve Maan tahliye edildi.
+c174	5707	1	Piyade	ordinal		1. Piyade Tümeni, Harbiye, İstanbul (Albay Hasan İzzet Bey)
+c175	5724	2	Tümen,	ordinal		1. Tümen, 2. Tümen, 3. Tümen
+c176	5735	1	Kolordu	ordinal		1. Kolordu
+c177	5753	1	Süvari	ordinal		1. Süvari Tugayı
+c178	5774	1	Süvari	ordinal		1. Süvari Tugayı
+c179	5782	25	Tümen	ordinal		25. Tümen
+c180	5800	1	Tümen	ordinal		1. Tümen
+c181	5805	3	Lise	either	item number of a numbered list	3. Lise öğrenimlerinin en az son üç yılını yurt dışında okumuş olması gerekmektedir.
+c182	5866	22	Başbakanıdır.	ordinal		Kanadalı siyasetçidir. Kanada Muhafazakâr Partisinin eski başkanı ve Kanada'nın 22. Başbakanıdır. Azınlık olarak muhafazakârları yönettikten sonra Başbakan seçilmesi, 12 yıldan 
+c183	5874	5	Bölüm	ordinal		5. Bölüm - Elektrik Şoku! Kabuterimon
+c184	5884	15	Bölüm	ordinal		15. Bölüm - Etemon! Kötülüğün Görkemli Girişi
+c185	5895	26	Bölüm	ordinal		26. Bölüm - Sora'nın Sevgi Madalyonu
+c186	5896	27	Bölüm	ordinal		27. Bölüm - Eve Dönüş
+c187	5906	33	Bölüm	ordinal		33. Bölüm - Kasabanın Dışında
+c188	5916	41	Bölüm	ordinal		41. Bölüm - Deniz Tutmuş Ve Yorgun
+c189	5942	3	Ligi'nde	ordinal		1968-1975 yılları arasında 8 sezon Türkiye 3. Ligi'nde mücadele eden Diyarbakırspor, 1975-76 sezonunda Ali Kahraman'ın başkanlığı ve Ş
+c190	5951	1	Lig'e	ordinal		 Ancak bu durum çok uzun sürmedi ve ertesi sezon 2. Lig'e düşen Diyarbakırspor, 1. Lig'e dört sezon çıkamadı.
+c191	5954	1	Lig'i	ordinal		1985-86 sezonunda 2. Lig'den üçüncü kez 1. Lig'e çıktı. 1986-87 sezonunda 1. Lig'i 11 puanla son sırada tamamlayan Diyarbakırspor, küme düştükten sonra da zor gün
+c192	5986	3	Lig	ordinal		3. Lig
+c193	6029	22	Fecr	ordinal		22. Fecr Film Festivali seyircileri açısından en iyi film Kristal Simurg ödülü - (Menuçe
+c194	6155	14	Altın	ordinal		1977: 14. Altın Portakal Film Festivali - En İyi Erkek Oyuncu - Kemal Sunal
+c195	6156	14	Altın	ordinal		1977: 14. Altın Portakal Film Festivali - En İyi İkinci Film - Arif Keskiner ve Abdurrahman Kes
+c196	6174	3	Lig'de	ordinal		ir yıl sonra yeniden 2. Lig'e düşmüştür. 1988'de 2. Lig'den düşen, 1999'a kadar 3. Lig'de kalan, sonraki 2 yıl 2. Lig'de oynadıktan sonra 2001'de Türkiye liglerinin üçün
+c197	6268	181	Filo	ordinal		181. Filo (Pars) - F-16C/D Block 50/50+ Fighting Falcon (LANTIRN Filo)
+c198	6342	11	Uçuş	ordinal		nde ilk defa bir uçağa bindi. 15 Kasım 1939'da uçuş eğitimi için Schönwald'deki 11. Uçuş Talim Alayı'na yollandı. Ağustos 1940'da Jagdfliegerschule 1'a katıldı ve hem P
+c199	6353	363	Avcı	ordinal		ralanması üzerine Knoke 10 Şubat'da II./JG 11'in komutasını devraldı. 4 Mart'da 363. Avcı Uçağı Grubu'yla girilen çatışmada II./JG 11'e komuta etti. Hamburg semalarında 
+c200	6354	354	Avcı	ordinal		lan Knoke, o dönem, Luftwaffe'nin en genç Gruppenkommandeur'u oldu. 29 Nisan'da 354. Avcı Uçağı Grubu'na bağlı bir P-47 tarafından düşürüldü ve şiddetli beyin sarsıntısı
+c201	6392	3	İstiklal	either	item number of a programme list	3. İstiklal Marşı
+c202	6576	2	Bölüm	ordinal		2. Bölüm
+c203	6578	4	Bölüm	ordinal		4. Bölüm
+c204	6591	2	Bölüm	ordinal		2. Bölüm
+c205	6682	4	Brodmann	ordinal		Kortikobulbar yol, frontal lobun motor korteks bölgesinden (4. Brodmann Alanı) kaynaklanır. Yol, korona radiata boyunca alçalır ve iç kapsülde ilerleye
+c206	6777	1998	Scroll	cardinal	year in a reference	ic Thought: The LSE Lectures, edited by Warren J. Samuels and Steven G. Medema, 1998. Scroll to chapter-preview links.
+c207	6809	4	Albümüdür.	ordinal		bey albümü. 14 parçadan oluşan albüm Bey Plak tarafından yayınlandı. Sanatçının 4. Albümüdür. Albümünde yer alan Mahkum, Ölmeden Öldürdün Beni ve Mahkemeye Versem Asarlar şa
+c208	6823	3	Improvisations	either	track number ("B3.")	B3. Improvisations
+c209	6838	5	La	either	track number ("D5.")	D5. La Casa Del Sol
+c210	6847	5	Baskı"	ordinal		 "Seri 60" (2001), "Seri 60 İkinci Baskı" (2002), "S60 3. Baskı" (2005) ve "S60 5. Baskı" (2008). Her sürümü, bazen geçiş olarak bilinen Feature Pack adlı güncellenmiş b
+c211	6875	1	Başkan	ordinal		üştür. Vasiyeti üzerine, cenazesi Ankara'ya getirilerek 6 Eylül 1953 günü, yeni 1. Başkan atanmış olan Mehmet Bedrettin Köker'in ilk adli yılı açış söylevinden sonra Yar
+c212	6883	3	Atlantik	either	item number of a numbered list	3. Atlantik Bölgesi: Bu kuşak ise Atlas Okyanusu sırtı boyunca uzanır.
+c213	7018	3	Liga	ordinal		3. Liga futbolcuları
+c214	7020	2	Bundesliga	ordinal		2. Bundesliga futbolcuları
+c215	7036	1998	La	cardinal	year in a reference, before an Italian title	Traiana, G., 1998. La prefazione alla "Descriptio [Expositio] totius mundi". Pp. 53–51 in C. Santini 
+c216	7132	2	Nöroinformatik	either	item number of a numbered list	bir MSF komitesi kurulmuştur: 1. Biyoçeşitlilik (Başkan, James Edwards, NSF) ve 2. Nöroinformatik (Oturum Başkanı, Stephen Koslow, NIH). İki yılın sonunda Biyolojik Çalışma Grub
+c217	7162	22	Akademi	ordinal		22. Akademi Ödülleri, 23 Mart 1950'de RKO Pantages Tiyatrosu'nda yapıldı ve 1949'da sinemad
+c218	7198	29	Kf3	either	chess move number	7+ Şxh7 22. Vh5+ Şg8 23. Af6+ V 25xf6 Ff6 26. Vg4+ Şh7 27. Vf5+ Şg7 28. e4 Kad8 29. Kf3 Kd1+ 30. Şh2 Kfd8 31. Kg3+ Şf8 32. Vc5+ Şe8 33. Kg8+ Şd7 34. Kxd8+ Şxd8 35. h4 
+c219	7206	37	Ve.	either	chess move number	fd8 31. Kg3+ Şf8 32. Vc5+ Şe8 33. Kg8+ Şd7 34. Kxd8+ Şxd8 35. h4 Kc7 36. h5 Kd8 37. Ve. Vxf6 Şc8 39. Vf5 1-0 Botez'in en çok oynadığı açılış Şah Hint Savunması'dır.
+c220	7220	810	Deniz	ordinal		Ukrayna, Rusya'nın Karadeniz Filosuna bağlı 810. Deniz Piyade Tugayının Nisan ayı ortasına kadar 158 ölü, 500 yaralı ve 70'inin kayıp 
+c221	7243	1	Ligi'ne	ordinal		014-15 sezonunda Hentbol 2. Ligi'ni şampiyon olarak tamamladıktan sonra Hentbol 1. Ligi'ne yükseldi.
+c222	7276	2	Katman:	ordinal		Veri bağlantısı katmanı veya 2. Katman: (İngilizce: Data Link Layer)
+c223	7405	1	Ordu	ordinal		 Askerî Lisesi, 31 Temmuz 1961 yılında tekrar lağvedildi; bina ve tesisler önce 1. Ordu istihbarat birliğine, bir yıl sonra da Personel Okuluna teslim edildi. Eylül 19
+c224	7411	15	Osmanlı	ordinal		kçesi: مصطفى اول) (d. 1591 Manisa – ö. 20 Ocak 1639, Topkapı Sarayı, İstanbul), 15. Osmanlı padişahı ve 94. İslam halifesidir. Akli dengesi yerinde olmayan I. Mustafa'nın 
+c225	7412	94	İslam	ordinal		91 Manisa – ö. 20 Ocak 1639, Topkapı Sarayı, İstanbul), 15. Osmanlı padişahı ve 94. İslam halifesidir. Akli dengesi yerinde olmayan I. Mustafa'nın ilk saltanatı 96 gün, 
+c226	7493	18	Sure	ordinal		n ebced değeri de 1844'tür. Bu ayetten sonra da Surenin bitimine 19 ayet kalır. 18. Sure ile 19. Suresi yan yana yazarsak 1819'u elde ederiz ki Bab'ın Miladi doğum tari
+c227	7658	22	Kuzey	ordinal		ıs Türk Cumhuriyeti genel seçimleri'nde Gazimağusa Milletvekili olarak seçildi. 22. Kuzey Kıbrıs Türk Cumhuriyeti Hükûmeti'nde İçişleri bakanı olarak görev yaptı. 23 Oca
+c228	7756	5	Grader?	either	English text ("5. Grader")	, Family Feud, Deal or No Deal, RTL kanalı prodüksiyonu; Are You Smarter Than a 5. Grader? ve Who Wants to Be a Millionaire?) ülkesine getirerek buradaki versiyonlarının 
+c229	7762	1	Menschen-Tiere	either	item number of a German list	ch Überarbeitung des Katalogs von Geo T. Mary; bearbeitet von Egon Schallmayer. 1. Menschen-Tiere 2. Pflanzen 3. Ornamente-Kreise-Kränze-Randfriese-Eierstäbe. Stuttgart 1985.
+c230	7765	1986	In:	cardinal	year in a reference	oden. Eine Stellungnahme zu dem Aufsatz von B. Pferdehirt im Jahrbuch RGZM. 33, 1986. In: Fundberichte aus Baden-Württemberg 13, 1988, 223–247.
+c231	7774	42	Antalya	ordinal		2005 yılında 42. Antalya Altın Portakal Film Festivalinde jüri üyeliği yapmıştır.
+c232	7826	21	Altın	ordinal		21. Altın Koza Film Festivali - En İyi Yardımcı Kadın Oyuncu - Silsile - 2014
+c233	8002	6	Grup	ordinal		6. Grup
+c234	8100	1	Avrupa	ordinal		1997 Avrupa Takım Şampiyonası'nda ve Eylül 2001'de Batum'da (Gürcistan) yapılan 1. Avrupa - Asya Kıtalararası hızlı oyun maçında oynadı. Asya kadınlar bölümünü 21½ - 10½
+c235	8175	2	Yarı	ordinal		a karar verilmiştir. Bu karara göre Avusturya 20 Mayıs 2021 tarihinde yapılacak 2. Yarı finalin birinci yarısında yarışmıştır.
+c236	8185	4	Turnuvası	ordinal		ChickFight 4. Turnuvası
+c237	8197	1945	Penguin.	cardinal	end of a year range in a reference	V. E. Tarrant (1989). The U-Boat Offensive 1914-1945. Penguin. ISBN 0-14-139087-5.
+c238	8246	1	Lig:	ordinal		1. Lig: 6 Sezon
+c239	8252	1	Lig	ordinal		es City'de 2011'e kadar oynadıktan sonra 2011-2012 sezonunun başında Türkiye'de 1. Lig ekiplerinden Denizlispor'a transfer olmuştur. Eric, Denizlispor ile 3 yıllık an
+c240	8260	16	Ağır	ordinal		Toplam 93 sanıklı dava, ilk olarak Özel Yetkili İstanbul 16. Ağır Ceza Mahkemesi'nde görülmüştür. 14 Şubat 2012 tarihindeki ilk duruşmayla başlay
+c241	8341	2	Lig	ordinal		2. Lig futbolcuları
+c242	8478	1	Jacques	ordinal		1. Jacques Chirac Hükûmeti, Beşinci Cumhuriyet'in 11. hükûmetidir. Valéry Giscard d'Estain
+c243	8562	1	Etap	ordinal		1. Etap 2
+c244	8580	1	Genç	ordinal		1. Genç bisikletçi klasmanı
+c245	8582	3	Genel	ordinal		3. Genel Settimana Internazionale Coppi e Bartali
+c246	8614	4	ZLM	ordinal		4. ZLM Tour
+c247	8615	1	Vattenfall	ordinal		1. Vattenfall Cyclassics
+c248	8618	1	Etap	ordinal		1. Etap 6 Tour of Qatar
+c249	8632	1	Grand	ordinal		1. Grand Prix de Denain
+c250	8633	1	RideLondon-Surrey	ordinal		1. RideLondon-Surrey Classic
+c251	8640	9	Genel	ordinal		9. Genel Tour de l'Eurométropole
+c252	8670	1	Etap	ordinal		1. Etap 1 Paris-Nice
+c253	8676	6	Grand	ordinal		6. Grand Prix de Fourmies
+c254	8683	1	Puan	ordinal		1. Puan klasmanı
+c255	8688	2	EuroEyes	ordinal		2. EuroEyes Cyclassics
+c256	8701	2	Grand	ordinal		2. Grand Prix de Fourmies
+c257	8706	1	Puan	ordinal		1. Puan klasmanı
+c258	8770	1	Hafta	ordinal		1. Hafta
+c259	8775	6	Hafta	ordinal		6. Hafta
+c260	8788	6	Hafta	ordinal		6. Hafta
+c261	8818	2	Grupta	ordinal		lübüdür. 1906 yılında kurulan kulüp, 2012-13 sezonu itibarıyla İsviçre 1. Lig'i 2. Grupta mücadele etmektedir.
+c262	8820	9	Sube	ordinal		 Kaymakam Vekilliği, İstanbul Emniyet 5. Şube Müdürlüğü, Emniyet Umûm Müdürlüğü 9. Sube Müdürlüğü, Dâhiliye Vekâleti ve Başvekâlet Husûsi Kalem Müdürlüğü, Mülkiye Siya
+c263	8842	5	Bölüm	ordinal		nde Türkiye ile Estonya arasında oynanan futbol maçının yayınlanması sebebiyle, 5. Bölüm 18 Ekim 2013 tarihinde yayınlandı.
+c264	8865	27	Aralık	cardinal	German-style date ("27. Aralık 1912"); Turkish reads the day as a cardinal	Hermann Höhn (* 27. Aralık 1912 Haspe de; † 22. Ekim 1997), protestan papaz
+c265	8887	133	Topçu	ordinal		z olan ancak Albay Abbud el-Zümar komutasında İslamcı sempatizanların bulunduğu 133. Topçu Taburu'ndan bir müfreze yerine Askeri İstihbarat tarafından geçit törenine seçi
+c266	8945	30	Ağır	ordinal		şsavcılığı tarafından hazırlanan 657 sayfalık iddianame 4 Mart 2019'da İstanbul 30. Ağır Ceza Mahkemesi tarafından kabul edildi ve ilk duruşmanın 24 Haziran 2019'da ger
+c267	8954	13	Ağır	ordinal		İstanbul 13. Ağır Ceza Mahkemesi verdiği mahkûmiyet kararlarının gerekçesinde, 3 üye hakimden bir
+c268	8984	38	Helios,	cardinal	end of a page range in a reference	Kuffner, Alexander: Zeitreiseführer Eifel 1933–1945. Taschenbuch. Seite 32–38. Helios, Aachen 2007, .
+c269	9074	36	Waffen	ordinal		Dirlewanger Tugayı (aka SS-Sturmbrigade Dirlewanger, daha sonra SS'nin 36. Waffen Grenadier Bölümü).
+c270	9080	2	Grup).	ordinal		oluştu. 7 takım 2 grup halinde oynadı (3 takımlı olan 1. Grup ve 4 takımlı olan 2. Grup). Grup şampiyonları ve ikincileri yarı finale yükseldi.
+c271	9086	2	Grup'ta	ordinal		ietnam, Japonya ve Hong Kong 1. Grup'ta yer alırken, Tayland, İsrail ve Malezya 2. Grup'ta Güney Kore ile birlikte yer aldılar.
+c272	9101	67	Altın	ordinal		i Senaryo ödüllerini almasıyla birlikte birçok ödül ve adaylık elde etti. Film, 67. Altın Küre Ödülleri’nde En İyi Müzikal veya Komedi Filmi, Joseph Gordon-Levitt’in ise
+c273	9231	11	TMTF	ordinal		1965 - 11. TMTF Uluslararası Kültür Festivali, gravür dalında 35 yaş altı En İyi Türk Sanatçısı
+c274	9232	1	Hisar	ordinal		1967 - 1. Hisar Kısa Film Yarışması, 16. mm. dalında İstanbul Hatırası adlı filmiyle Birincilik
+c275	9235	15	Füze	ordinal		15. Füze Üssü hava sahasını korumak, düşman hava saldırısını ve füze taarruzunu önlemek 
+c276	9259	2	The	cardinal	film title "... Massacre 2" ends a sentence	han a decade of silence, he has come out of hiding. The Texas Chainsaw Massacre 2. The buzz is back. Directed by Tobe Hooper.
+c277	9272	13	Cuma	either	film title "13. Cuma" (Friday the 13th)	13. Cuma ve Elm Sokağında Kâbus gibi film serileri benzer temaları işleyerek popülerlik 
+c278	9289	1	Sınıf	ordinal		1. Sınıf Demir Haç (12 Ağustos 1941)
+c279	9377	39	Hükûmet	ordinal		k Parlamento Grubu Başkanı ve 30. Hükûmet Köyişleri, 31. ve 32. Hükûmet Sanayi, 39. Hükûmet Enerji ve Tabii Kaynaklar, 41. ve 43. Hükûmet Bayındırlık Bakanıdır. Evli ve dö
+c280	9455	3	Lig	ordinal		3. Lig futbolcuları
+c281	9465	3	Lig	ordinal		3. Lig futbolcuları
+c282	9492	1	Lig	ordinal		Yusuf Abdioğlu (d. 14 Ekim 1989), Türk futbolcudur. Günümüzde 1. Lig ekiplerinden Samsunspor'da forma giymektedir.
+c283	9497	3	Lig	ordinal		3. Lig futbolcuları
+c284	9531	1	Lig	ordinal		1. Lig futbolcuları
+c285	9536	1	Lig	ordinal		Bilal Akgüvercin (12 Temmuz 1992 Brilon, Almanya) Türk futbolcudur. 1. Lig takımlarından Bucaspor'da forma giymektedir.
+c286	9636	110	FA	ordinal		m Hotspur ile Nottingham Forest takımları arasında Wembley Stadyumu'nda oynanan 110. FA Cup finali. Tottenham Hotspur rakibini 2-1 mağlup ederek sekizinci defa kupayı 
+c287	9667	1	Lig	ordinal		Aydınspor 1923 karşısında çıkmıştır. İlk lig maçını ise 6 Ekim 2013 tarihindeki 1. Lig mücadelesinde 1461 Trabzon'a karşı oynamıştır.
+c288	9731	1	Ordu	ordinal		tos günü YAŞ kararları Cumhurbaşkanı Abdullah Gül tarafından imzalandı. Şûrada, 1. Ordu (Türkiye) Komutanı Hasan Iğsız'ın Kara Kuvvetleri Komutanı olmaması ve Balyoz d
+c289	9755	1	Futbol	ordinal		Kategori:Türkiye 1. Futbol Ligi
+c290	9772	1	Futbol	ordinal		Kategori:Türkiye 1. Futbol Ligi
+c291	9779	1	Tip	ordinal		Faustman, 1. Tip diyabetin tedavisinde bu aşının hangi dozda kullanılması gerektiği sorusuna hal
+c292	9794	61	Türkiye	ordinal		61. Türkiye Cumhuriyeti Hükûmeti programı da hafta içinde Başbakan Erdoğan tarafından TBMM’
+c293	9811	14	Ağır	ordinal		14. Ağır Ceza Mahkemesi kararını saat 19:15'te açıkladı. Kararı basına Yıldırım'ın avuka
+c294	9819	5	Olağanüstü	ordinal		Demokrat Parti, 5. Olağanüstü Büyük Kongresi 16 Mayıs Cumartesi günü yapıldı. Genel başkanlığa Süleyman Soylu
+c295	9849	14	Ağır	ordinal		oruldu. Suçlamalar reddeden Albay Çiçek tutuklanması talebiyle İstanbul Nöbetçi 14. Ağır Ceza Mahkemesi'ne sevk edildi. Savcılığın sunduğu delilleri dikkate alan 14. Ağ
+c296	9898	1	Futbol	ordinal		Kategori:Türkiye 1. Futbol Ligi
+c297	9962	11	Maddesinin	ordinal		mış olduğu toplantıda; Antalya Milletvekili Yusuf Ziya İrbeç’in Parti Tüzüğünün 11. Maddesinin a, b, c ve e fıkralarında belirtilen görev ve sorumluluklarını yerine getirmeye
+c298	9996	1	Ordu'dan	ordinal		Hayri Kıvrıkoğlu 1. Ordu'dan ise Ege Ordusu Komutanlığına geçerken, Nusret Taşdeler Harp Akademileri Komutan
+c299	10004	1	Futbol	ordinal		Kategori:Türkiye 1. Futbol Ligi
+c300	10104	1	Futbol	ordinal		Kategori:İspanya 1. Futbol Ligi

@@ -1,0 +1,169 @@
+{
+ "homeassistant": "2026.10.4",
+ "answers": [
+  {
+   "id": "r01",
+   "question": "Sıcaklık kaç derece?",
+   "states": {
+    "climate.salon_termostati": {
+     "state": "heat",
+     "hvac_modes": [
+      "off",
+      "heat",
+      "cool",
+      "auto"
+     ],
+     "current_temperature": 21.5,
+     "temperature": 22,
+     "min_temp": 7,
+     "max_temp": 35,
+     "supported_features": 1
+    }
+   },
+   "intent": "HassClimateGetTemperature",
+   "response_type": "query_answer",
+   "speech": "heat derece"
+  },
+  {
+   "id": "r02",
+   "question": "Sıcaklık kaç derece?",
+   "states": {
+    "climate.salon_termostati": {
+     "state": "cool",
+     "hvac_modes": [
+      "off",
+      "heat",
+      "cool",
+      "auto"
+     ],
+     "current_temperature": 24,
+     "temperature": 22,
+     "min_temp": 7,
+     "max_temp": 35,
+     "supported_features": 1
+    }
+   },
+   "intent": "HassClimateGetTemperature",
+   "response_type": "query_answer",
+   "speech": "cool derece"
+  },
+  {
+   "id": "r03",
+   "question": "Sıcaklık kaç derece?",
+   "states": {
+    "climate.salon_termostati": {
+     "state": "off",
+     "hvac_modes": [
+      "off",
+      "heat",
+      "cool",
+      "auto"
+     ],
+     "current_temperature": 19.0,
+     "temperature": 22,
+     "min_temp": 7,
+     "max_temp": 35,
+     "supported_features": 1
+    }
+   },
+   "intent": "HassClimateGetTemperature",
+   "response_type": "query_answer",
+   "speech": "off derece"
+  },
+  {
+   "id": "r04",
+   "question": "sıcaklığı 22 dereceye ayarla",
+   "states": {
+    "climate.salon_termostati": {
+     "state": "heat",
+     "hvac_modes": [
+      "off",
+      "heat",
+      "cool",
+      "auto"
+     ],
+     "current_temperature": 20.5,
+     "temperature": 20,
+     "min_temp": 7,
+     "max_temp": 35,
+     "supported_features": 1
+    }
+   },
+   "intent": "HassClimateSetTemperature",
+   "response_type": "action_done",
+   "speech": "Sıcaklık 22 derece olarak ayarlandı."
+  },
+  {
+   "id": "r05",
+   "question": "perdeleri kapat",
+   "states": {
+    "cover.salon_perdesi": {
+     "state": "open",
+     "device_class": "curtain",
+     "supported_features": 3
+    }
+   },
+   "intent": "HassTurnOff",
+   "response_type": "action_done",
+   "speech": "perdeler kapatıldı"
+  },
+  {
+   "id": "r06",
+   "question": "perdeleri aç",
+   "states": {
+    "cover.salon_perdesi": {
+     "state": "closed",
+     "device_class": "curtain",
+     "supported_features": 3
+    }
+   },
+   "intent": "HassTurnOn",
+   "response_type": "action_done",
+   "speech": "perdeler açıldı"
+  },
+  {
+   "id": "r07",
+   "question": "garaj kapısını kapat",
+   "states": {
+    "cover.garaj_kapisi": {
+     "state": "open",
+     "device_class": "garage",
+     "supported_features": 3
+    }
+   },
+   "intent": "HassTurnOff",
+   "response_type": "action_done",
+   "speech": "garaj kapısı kapatıldı"
+  },
+  {
+   "id": "r08",
+   "question": "garaj kapısını aç",
+   "states": {
+    "cover.garaj_kapisi": {
+     "state": "closed",
+     "device_class": "garage",
+     "supported_features": 3
+    }
+   },
+   "intent": "HassTurnOn",
+   "response_type": "action_done",
+   "speech": "garaj kapısı açıldı"
+  },
+  {
+   "id": "r09",
+   "question": "perdeleri kapat",
+   "states": {},
+   "intent": null,
+   "response_type": "error",
+   "speech": "Salon bir curtain içermiyor."
+  },
+  {
+   "id": "r10",
+   "question": "ışıkları kapat",
+   "states": {},
+   "intent": null,
+   "response_type": "error",
+   "speech": "Salon bir light içermiyor."
+  }
+ ]
+}

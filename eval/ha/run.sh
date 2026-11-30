@@ -4,14 +4,24 @@
 # Turkish questions in test_tr_*.py. Runs in python:3.14, nothing on the host is changed:
 #
 #   docker run --rm -v /path/to/intents:/intents:ro -v "$PWD/eval/ha":/e2e:ro python:3.14 bash /e2e/run.sh
+#
+# Arguments pick test files (default: all). With a directory mounted at /out, test_tr_responses.py writes the
+# answers it recorded to /out/ha_responses.json.
 set -e
+TESTS=${*:-test_tr_*.py}
+# pinned so a rerun measures the same Home Assistant: 0.13.375 ships homeassistant 2026.10.4
+HA_TEST_PACKAGE=pytest-homeassistant-custom-component==0.13.375
+INTENTS_PACKAGE=ce0742af2ce3bd6ee0f09b3232051d41995106ed
 apt-get -qq update > /dev/null && apt-get -qq install -y git > /dev/null
-cd /tmp
-git clone -q --depth 1 https://github.com/OHF-Voice/intents-package.git
-cd intents-package
+git init -q /tmp/intents-package
+cd /tmp/intents-package
+git fetch -q --depth 1 https://github.com/OHF-Voice/intents-package.git "$INTENTS_PACKAGE"
+git -c advice.detachedHead=false checkout -q FETCH_HEAD
 rm -rf intents && cp -r /intents intents
-pip install -q --root-user-action=ignore pytest-homeassistant-custom-component build black 2>&1 | grep -v notice || true
-pip install -q --root-user-action=ignore -r requirements.txt 2>&1 | grep -v notice || true
+pip install -q --root-user-action=ignore "$HA_TEST_PACKAGE" build black 2>&1 | grep -v notice || true
+if [ -f requirements.txt ]; then
+    pip install -q --root-user-action=ignore -r requirements.txt 2>&1 | grep -v notice || true
+fi
 REQS=$(python3 -c "
 import json, pathlib, homeassistant
 base = pathlib.Path(homeassistant.__file__).parent / 'components'
@@ -28,4 +38,5 @@ pip install -q --root-user-action=ignore --no-deps --force-reinstall . 2>&1 | gr
 cd /tmp
 python3 -c "import homeassistant.const as c; print('homeassistant', c.__version__)"
 cp /e2e/test_tr_*.py /tmp/
-python3 -m pytest -q -s -p no:cacheprovider --asyncio-mode=auto /tmp/test_tr_*.py 2>&1 | grep -v notice | tail -30
+if [ -d /out ]; then export TVE_OUT=/out/ha_responses.json; fi
+python3 -m pytest -q -s -p no:cacheprovider --asyncio-mode=auto $TESTS 2>&1 | grep -v notice | tail -40

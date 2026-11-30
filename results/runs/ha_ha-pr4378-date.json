@@ -1,22 +1,35 @@
 {
- "total": 30,
- "passed": 30,
- "by_origin": {
-  "corpus": {
-   "total": 15,
-   "passed": 15
-  },
-  "native": {
-   "total": 7,
-   "passed": 7
-  },
-  "stt": {
-   "total": 3,
-   "passed": 3
-  },
-  "negative": {
-   "total": 5,
-   "passed": 5
+ "kind": "ha",
+ "label": "ha-pr4378-date",
+ "system": {
+  "name": "OHF-Voice/intents",
+  "commit": "4ba733b6809e7f8d82abe8066f0f50d7e511b7ce"
+ },
+ "date": "2026-11-30",
+ "suites": {
+  "intents": {
+   "data": "8fd19bae2706",
+   "total": 30,
+   "passed": 30,
+   "by_origin": {
+    "corpus": {
+     "total": 15,
+     "passed": 15
+    },
+    "native": {
+     "total": 7,
+     "passed": 7
+    },
+    "stt": {
+     "total": 3,
+     "passed": 3
+    },
+    "negative": {
+     "total": 5,
+     "passed": 5
+    }
+   },
+   "failures": []
   }
  }
 }
