@@ -3,7 +3,7 @@
  "label": "ha-climate-tr",
  "system": {
   "name": "OHF-Voice/intents",
-  "commit": "3017c6f2d71487a86963a58530219d3aaee2d9d9",
+  "commit": "9ec20bbf343b0e09258b20a2abad679634673c98",
   "homeassistant": "2026.10.4"
  },
  "date": "2026-11-30",
