@@ -40,1332 +40,2709 @@
    "failures": [
     {
      "id": "c001",
-     "case": "2. Ligi'ne",
+     "case": "sezonunda Türkiye Kadınlar Basketbol [2. Ligi'ne]",
      "label": "ordinal"
     },
     {
      "id": "c002",
-     "case": "11. Ordusu",
+     "case": "15 Ocak - Alman [11. Ordusu]",
      "label": "ordinal"
     },
     {
      "id": "c003",
-     "case": "2. Giro",
+     "case": "[2. Giro]",
      "label": "ordinal"
     },
     {
      "id": "c004",
-     "case": "1. Ulusal",
+     "case": "[1. Ulusal]",
      "label": "ordinal"
     },
     {
      "id": "c005",
-     "case": "3. Cyclo-cross",
+     "case": "[3. Cyclo-cross]",
      "label": "ordinal"
     },
     {
      "id": "c006",
-     "case": "2. UCI",
+     "case": "[2. UCI]",
      "label": "ordinal"
     },
     {
      "id": "c007",
-     "case": "1. UCI",
+     "case": "[1. UCI]",
      "label": "ordinal"
     },
     {
      "id": "c008",
-     "case": "1. Ulusal",
+     "case": "[1. Ulusal]",
      "label": "ordinal"
     },
     {
      "id": "c009",
-     "case": "3. Grand",
+     "case": "[3. Grand]",
      "label": "ordinal"
     },
     {
      "id": "c010",
-     "case": "2. Genel",
+     "case": "[2. Genel]",
      "label": "ordinal"
     },
     {
      "id": "c011",
-     "case": "1. Bollekescross",
+     "case": "[1. Bollekescross]",
      "label": "ordinal"
     },
     {
      "id": "c012",
-     "case": "3. Grand",
+     "case": "[3. Grand]",
      "label": "ordinal"
     },
     {
      "id": "c013",
-     "case": "1. Etap",
+     "case": "[1. Etap]",
      "label": "ordinal"
     },
     {
      "id": "c014",
-     "case": "2. Binche-Chimay-Binche",
+     "case": "[2. Binche-Chimay-Binche]",
      "label": "ordinal"
     },
     {
      "id": "c015",
-     "case": "7. Genel",
+     "case": "[7. Genel]",
      "label": "ordinal"
     },
     {
      "id": "c016",
-     "case": "8. Gent-Wevelgem",
+     "case": "[8. Gent-Wevelgem]",
      "label": "ordinal"
     },
     {
      "id": "c017",
-     "case": "23. Eurovision",
+     "case": "1978 yılında Paris şehrinde düzenlenen [23. Eurovision]",
      "label": "ordinal"
     },
     {
      "id": "c018",
-     "case": "27. Eurovision",
+     "case": "yılında Harrogate şehrinde düzenlenen [27. Eurovision]",
      "label": "ordinal"
     },
     {
      "id": "c019",
-     "case": "1. Ligi'ne",
+     "case": "takım ise Türkiye Buz Hokeyi [1. Ligi'ne]",
      "label": "ordinal"
     },
     {
      "id": "c020",
-     "case": "23. Üniversite",
+     "case": "salon sporlarında kullanılan salon, [23. Üniversite]",
      "label": "ordinal"
     },
     {
      "id": "c021",
-     "case": "18. Uluslararası",
+     "case": "2011: [18. Uluslararası]",
      "label": "ordinal"
     },
     {
      "id": "c023",
-     "case": "2. Basketbol",
+     "case": "Kadınlararası [2. Basketbol]",
      "label": "ordinal"
     },
     {
      "id": "c024",
-     "case": "4. Sezon",
+     "case": "Wild 'N Out (2007) [4. Sezon]",
      "label": "ordinal"
     },
     {
      "id": "c025",
-     "case": "2. Panzer",
+     "case": "birlikleri takviye etmek için [2. Panzer]",
      "label": "ordinal"
     },
     {
      "id": "c026",
-     "case": "32. Ordu",
+     "case": "hava üslerini yok ederek ve Çin 23. ve [32. Ordu]",
      "label": "ordinal"
     },
     {
      "id": "c027",
-     "case": "4. Ordu",
+     "case": "Merkez Ordular Grubu’ndan arta kalan [4. Ordu]",
      "label": "ordinal"
     },
     {
      "id": "c032",
-     "case": "1. Bölge'den",
+     "case": "genel seçiminde AK Parti'den İstanbul [1. Bölge'den]",
      "label": "ordinal"
     },
     {
      "id": "c033",
-     "case": "2. Futbol",
+     "case": "ilini, aynı yıl kurulan Türkiye [2. Futbol]",
      "label": "ordinal"
     },
     {
      "id": "c034",
-     "case": "1. Lig'e",
+     "case": "22 puanla sonuncu olarak yeniden [1. Lig'e]",
      "label": "ordinal"
     },
     {
      "id": "c035",
-     "case": "11. Dönem",
+     "case": "Hüsrev Yürür, TBMM [11. Dönem]",
      "label": "ordinal"
     },
     {
      "id": "c036",
-     "case": "8. Gün",
+     "case": "[8. Gün]",
      "label": "ordinal"
     },
     {
      "id": "c037",
-     "case": "1. Etap",
+     "case": "[1. Etap]",
      "label": "ordinal"
     },
     {
      "id": "c038",
-     "case": "2. Grand",
+     "case": "[2. Grand]",
      "label": "ordinal"
     },
     {
      "id": "c039",
-     "case": "7. Classic",
+     "case": "[7. Classic]",
      "label": "ordinal"
     },
     {
      "id": "c040",
-     "case": "1. Etap",
+     "case": "[1. Etap]",
      "label": "ordinal"
     },
     {
      "id": "c041",
-     "case": "4. Levent",
+     "case": "ilk hizmete girdiğinde Taksim - [4. Levent]",
      "label": "ordinal"
     },
     {
      "id": "c042",
-     "case": "2. Dünya",
+     "case": "Ekim 1923'te Moskova, Rusya'da doğdu. [2. Dünya]",
      "label": "ordinal"
     },
     {
      "id": "c043",
-     "case": "2. Başkanı",
+     "case": "Müsteşarı Hakan Fidan ve Genelkurmay [2. Başkanı]",
      "label": "ordinal"
     },
     {
      "id": "c044",
-     "case": "82. Akademi",
+     "case": "isimli kitabından uyarlanan film, [82. Akademi]",
      "label": "ordinal"
     },
     {
      "id": "c045",
-     "case": "20. Uluslararası",
+     "case": "2013 [20. Uluslararası]",
      "label": "ordinal"
     },
     {
      "id": "c047",
-     "case": "1. Liga",
+     "case": "Grasshopper'in B takımının bulunduğu [1. Liga]",
      "label": "ordinal"
     },
     {
      "id": "c048",
-     "case": "2. Lige",
+     "case": "Burada attığı gollerle takımını [2. Lige]",
      "label": "ordinal"
     },
     {
      "id": "c049",
-     "case": "2. Bölüm)",
+     "case": "([2. Bölüm)]",
      "label": "ordinal"
     },
     {
      "id": "c050",
-     "case": "38. Sıraya",
+     "case": "Mahone Billboard Social 50 listesinde #[38. Sıraya]",
      "label": "ordinal"
     },
     {
      "id": "c051",
-     "case": "2. Lig",
+     "case": "[2. Lig]",
      "label": "ordinal"
     },
     {
      "id": "c052",
-     "case": "1. Lig",
+     "case": "[1. Lig]",
      "label": "ordinal"
     },
     {
      "id": "c053",
-     "case": "2. Futbol",
+     "case": "ilk sezonunda Trabzonspor'u Türkiye [2. Futbol]",
      "label": "ordinal"
     },
     {
      "id": "c054",
-     "case": "2. Futbol",
+     "case": "1973-74 Türkiye [2. Futbol]",
      "label": "ordinal"
     },
     {
      "id": "c055",
-     "case": "1. Lig",
+     "case": "Türkiye [1. Lig]",
      "label": "ordinal"
     },
     {
      "id": "c056",
-     "case": "1. Lig",
+     "case": "Türkiye [1. Lig]",
      "label": "ordinal"
     },
     {
      "id": "c057",
-     "case": "1. Futbol",
+     "case": "Böylece Trabzonspor Türkiye [1. Futbol]",
      "label": "ordinal"
     },
     {
      "id": "c058",
-     "case": "1. Lig",
+     "case": "Türkiye [1. Lig]",
      "label": "ordinal"
     },
     {
      "id": "c059",
-     "case": "1. Futbol",
+     "case": "1979-80 Türkiye [1. Futbol]",
      "label": "ordinal"
     },
     {
      "id": "c060",
-     "case": "2. Hafta",
+     "case": "[2. Hafta]",
      "label": "ordinal"
     },
     {
      "id": "c061",
-     "case": "4. Hafta",
+     "case": "[4. Hafta]",
      "label": "ordinal"
     },
     {
      "id": "c062",
-     "case": "6. Hafta",
+     "case": "[6. Hafta]",
      "label": "ordinal"
     },
     {
      "id": "c063",
-     "case": "10. Hafta",
+     "case": "[10. Hafta]",
      "label": "ordinal"
     },
     {
      "id": "c064",
-     "case": "13. Hafta",
+     "case": "[13. Hafta]",
      "label": "ordinal"
     },
     {
      "id": "c065",
-     "case": "3. Lig'in",
+     "case": "olduğundan tekrar amatör kümeye düştü. [3. Lig'in]",
      "label": "ordinal"
     },
     {
      "id": "c066",
-     "case": "1. Lig",
+     "case": "Temmuz 1991), Rum futbolcudur. Kıbrıs [1. Lig]",
      "label": "ordinal"
     },
     {
      "id": "c067",
-     "case": "2. Ligi,",
+     "case": "1992-93 Türkiye Bayanlar Voleybol [2. Ligi,]",
      "label": "ordinal"
     },
     {
      "id": "c068",
-     "case": "102. Bölüm",
+     "case": "Cennet Mahallesi - [102. Bölüm]",
      "label": "ordinal"
     },
     {
      "id": "c069",
-     "case": "44. Yarışı",
+     "case": "yol bisikleti yarışı organizasyonu. [44. Yarışı]",
      "label": "ordinal"
     },
     {
      "id": "c070",
-     "case": "1. Lig",
+     "case": "[1. Lig]",
      "label": "ordinal"
     },
     {
      "id": "c071",
-     "case": "1. Dünya",
+     "case": "Bunlar gibi marksist olmayan yazarlar [1. Dünya]",
      "label": "ordinal"
     },
     {
      "id": "c072",
-     "case": "4. Cumhurbaşkanı",
+     "case": "İsrail Knesset'i tarafından 66 oyla [4. Cumhurbaşkanı]",
      "label": "ordinal"
     },
     {
      "id": "c073",
-     "case": "1. Ukrayna",
+     "case": "[1. Ukrayna]",
      "label": "ordinal"
     },
     {
      "id": "c074",
-     "case": "3. Ligde",
+     "case": "yılında 3. Lig'e yükseldi. 9 sezon [3. Ligde]",
      "label": "ordinal"
     },
     {
      "id": "c075",
-     "case": "3. Belarus",
+     "case": "Vasilevski 1945 yılının Şubat ayında [3. Belarus]",
      "label": "ordinal"
     },
     {
      "id": "c076",
-     "case": "3. Belarus",
+     "case": "bir çıkarma harekâtı yapılacaktır. [3. Belarus]",
      "label": "ordinal"
     },
     {
      "id": "c077",
-     "case": "551. Volksgrenadier",
+     "case": "115. Piyade Tümeni, cepheyi yararak [551. Volksgrenadier]",
      "label": "ordinal"
     },
     {
      "id": "c078",
-     "case": "9. Ordu,",
+     "case": "Alman Vistül Ordular Grubu'na bağlı [9. Ordu,]",
      "label": "ordinal"
     },
     {
      "id": "c079",
-     "case": "10. SS",
+     "case": "destek birlikleri ([10. SS]",
      "label": "ordinal"
     },
     {
      "id": "c080",
-     "case": "4. Panzer",
+     "case": "tarzı, güneyden geri çekilmekte olan [4. Panzer]",
      "label": "ordinal"
     },
     {
      "id": "c081",
-     "case": "9. Ordu",
+     "case": "emredildi. Sonra fark edildi ki [9. Ordu]",
      "label": "ordinal"
     },
     {
      "id": "c082",
-     "case": "6. Hava",
+     "case": "ayının 25'inde toplanan bu kuvvetlere [6. Hava]",
      "label": "ordinal"
     },
     {
      "id": "c083",
-     "case": "5. Muhafız",
+     "case": "P. Yermakov komutasındaki Sovyet [5. Muhafız]",
      "label": "ordinal"
     },
     {
      "id": "c084",
-     "case": "12. Ordu'nun",
+     "case": "Postdam yönünde ilerlemeye çalışırken, [12. Ordu'nun]",
      "label": "ordinal"
     },
     {
      "id": "c085",
-     "case": "9. Ordu'nun",
+     "case": "General Busse, [9. Ordu'nun]",
      "label": "ordinal"
     },
     {
      "id": "c086",
-     "case": "4. Muhafız",
+     "case": "Beelitz hattına ulaşıp Sovyet [4. Muhafız]",
      "label": "ordinal"
     },
     {
      "id": "c087",
-     "case": "502. SS",
+     "case": "unsurlarının hemen gerisinde olacaktı. [502. SS]",
      "label": "ordinal"
     },
     {
      "id": "c088",
-     "case": "18. Hava",
+     "case": "Sovyet 6. Ordu'su topçusu, 2. ve [18. Hava]",
      "label": "ordinal"
     },
     {
      "id": "c089",
-     "case": "3. Lig'de",
+     "case": "3. Lig'e düştü. Aralıksız 10 yıl [3. Lig'de]",
      "label": "ordinal"
     },
     {
      "id": "c090",
-     "case": "3. Lig",
+     "case": "[3. Lig]",
      "label": "ordinal"
     },
     {
      "id": "c092",
-     "case": "42. Tümen",
+     "case": "General W.R. Marshall komutasındaki [42. Tümen]",
      "label": "ordinal"
     },
     {
      "id": "c093",
-     "case": "18. Osmanlı",
+     "case": "Sultan İbrahim (1615-1648), [18. Osmanlı]",
      "label": "ordinal"
     },
     {
      "id": "c094",
-     "case": "3. Grup",
+     "case": "[3. Grup]",
      "label": "ordinal"
     },
     {
      "id": "c095",
-     "case": "14. Bölüm",
+     "case": "Cennet Mahallesi ([14. Bölüm]",
      "label": "ordinal"
     },
     {
      "id": "c096",
-     "case": "66. Bölüm",
+     "case": "Yedi Numara ([66. Bölüm]",
      "label": "ordinal"
     },
     {
      "id": "c097",
-     "case": "35. İstanbul",
+     "case": "Toz Bezi filmindeki Nesrin rolü ile [35. İstanbul]",
      "label": "ordinal"
     },
     {
      "id": "c098",
-     "case": "21. Nürnberg",
+     "case": "rolü ile 35. İstanbul Film Festivali, [21. Nürnberg]",
      "label": "ordinal"
     },
     {
      "id": "c099",
-     "case": "27. Ankara",
+     "case": "21. Nürnberg Ger-TR Film Festivali ve [27. Ankara]",
      "label": "ordinal"
     },
     {
      "id": "c102",
-     "case": "4. Gazi",
+     "case": "kazandı. Bu Ahmet Çelik'in üst üste [4. Gazi]",
      "label": "ordinal"
     },
     {
      "id": "c103",
-     "case": "15. Yüzyıllar",
+     "case": "14. Ve [15. Yüzyıllar]",
      "label": "ordinal"
     },
     {
      "id": "c104",
-     "case": "87. Akademi",
+     "case": "Sanatları ve Bilimleri Akademisi - [87. Akademi]",
      "label": "ordinal"
     },
     {
      "id": "c106",
-     "case": "1. Lig",
+     "case": "[1. Lig]",
      "label": "ordinal"
     },
     {
      "id": "c107",
-     "case": "1. Alain",
+     "case": "[1. Alain]",
      "label": "ordinal"
     },
     {
      "id": "c108",
-     "case": "1. François",
+     "case": "[1. François]",
      "label": "ordinal"
     },
     {
      "id": "c110",
-     "case": "11. Uluslararası",
+     "case": "Film Festivali'nde yarışan film, [11. Uluslararası]",
      "label": "ordinal"
     },
     {
      "id": "c111",
-     "case": "59. Piyade",
+     "case": "[59. Piyade]",
      "label": "ordinal"
     },
     {
      "id": "c112",
-     "case": "9. TRT",
+     "case": "2017 - [9. TRT]",
      "label": "ordinal"
     },
     {
      "id": "c113",
-     "case": "655. Kırkpınar",
+     "case": "olan Emre Erkal, 2016 yılında [655. Kırkpınar]",
      "label": "ordinal"
     },
     {
      "id": "c114",
-     "case": "654. Kırkpınar",
+     "case": "başaltı boyuna yükseldi. 2015 yılında [654. Kırkpınar]",
      "label": "ordinal"
     },
     {
      "id": "c115",
-     "case": "2. Grubu'nda",
+     "case": "Altı Futbol Şampiyonası elemeleri 'nin [2. Grubu'nda]",
      "label": "ordinal"
     },
     {
      "id": "c117",
-     "case": "1. Hafta",
+     "case": "[1. Hafta]",
      "label": "ordinal"
     },
     {
      "id": "c118",
-     "case": "7. Hafta",
+     "case": "[7. Hafta]",
      "label": "ordinal"
     },
     {
      "id": "c119",
-     "case": "7. Hafta",
+     "case": "[7. Hafta]",
      "label": "ordinal"
     },
     {
      "id": "c120",
-     "case": "10. Hafta",
+     "case": "[10. Hafta]",
      "label": "ordinal"
     },
     {
      "id": "c121",
-     "case": "3. Hafta",
+     "case": "[3. Hafta]",
      "label": "ordinal"
     },
     {
      "id": "c122",
-     "case": "5. Hafta",
+     "case": "[5. Hafta]",
      "label": "ordinal"
     },
     {
      "id": "c123",
-     "case": "1. İdare",
+     "case": "2006- İstanbul [1. İdare]",
      "label": "ordinal"
     },
     {
      "id": "c124",
-     "case": "6. Sulh",
+     "case": "4 Mart 2016 tarihinde İstanbul [6. Sulh]",
      "label": "ordinal"
     },
     {
      "id": "c125",
-     "case": "1. Balkan",
+     "case": "vilayetinin sınırları içierisindeydi. [1. Balkan]",
      "label": "ordinal"
     },
     {
      "id": "c127",
-     "case": "17. Kongresi,",
+     "case": "Tüm Birlik Komünist Partisi (Bolşevik) [17. Kongresi,]",
      "label": "ordinal"
     },
     {
      "id": "c128",
-     "case": "10. Grup",
+     "case": "[10. Grup]",
      "label": "ordinal"
     },
     {
      "id": "c129",
-     "case": "1. Olağanüstü",
+     "case": "Gerçekleşen [1. Olağanüstü]",
      "label": "ordinal"
     },
     {
      "id": "c130",
-     "case": "2. François",
+     "case": "ve milletvekili seçimleri ardından [2. François]",
      "label": "ordinal"
     },
     {
      "id": "c131",
-     "case": "3. Tur",
+     "case": "[3. Tur]",
      "label": "ordinal"
     },
     {
      "id": "c132",
-     "case": "1. Bölge",
+     "case": "Bu listeye sadece [1. Bölge]",
      "label": "ordinal"
     },
     {
      "id": "c133",
-     "case": "2. Süvari",
+     "case": "Süvari Tümeni 2. Alayı Subaylıkları, [2. Süvari]",
      "label": "ordinal"
     },
     {
      "id": "c134",
-     "case": "41. Tümen",
+     "case": "15. Alay Komutanlığı, Gebze 6. Kolordu [41. Tümen]",
      "label": "ordinal"
     },
     {
      "id": "c135",
-     "case": "6. Earl'den",
+     "case": "mülkiyetin sahibi olan İlchester'li [6. Earl'den]",
      "label": "ordinal"
     },
     {
      "id": "c137",
-     "case": "2. Lig'e",
+     "case": "yer almıştır. Bu ligden altı takım TFF [2. Lig'e]",
      "label": "ordinal"
     },
     {
      "id": "c138",
-     "case": "3. Lig",
+     "case": "[3. Lig]",
      "label": "ordinal"
     },
     {
      "id": "c139",
-     "case": "33. İsmet",
+     "case": "oyunundaki Sevil rolüyle 2008 yılında [33. İsmet]",
      "label": "ordinal"
     },
     {
      "id": "c140",
-     "case": "1. Havacılık",
+     "case": "Hava Kolordusu'na kabul edildi ve [1. Havacılık]",
      "label": "ordinal"
     },
     {
      "id": "c141",
-     "case": "274. Filo'nun",
+     "case": "donatılmış olan Bircham Newton'daki [274. Filo'nun]",
      "label": "ordinal"
     },
     {
      "id": "c142",
-     "case": "3. Lig:",
+     "case": "[3. Lig:]",
      "label": "ordinal"
     },
     {
      "id": "c143",
-     "case": "10. Grup'ta",
+     "case": "Kulüp, 1992-1993 sezonu sonunda 3. Lig [10. Grup'ta]",
      "label": "ordinal"
     },
     {
      "id": "c144",
-     "case": "3. Lig:",
+     "case": "[3. Lig:]",
      "label": "ordinal"
     },
     {
      "id": "c145",
-     "case": "3. Lig'e",
+     "case": "ve Ardeşenspor ile birlikte [3. Lig'e]",
      "label": "ordinal"
     },
     {
      "id": "c146",
-     "case": "3. Lig'e",
+     "case": "Lig play-off'larında başarılı olarak [3. Lig'e]",
      "label": "ordinal"
     },
     {
      "id": "c147",
-     "case": "2. Lig",
+     "case": "[2. Lig]",
      "label": "ordinal"
     },
     {
      "id": "c148",
-     "case": "7. Hereford",
+     "case": "olan Henry Bolingbroke ve annesi [7. Hereford]",
      "label": "ordinal"
     },
     {
      "id": "c149",
-     "case": "4. Dünya",
+     "case": "15-16 Haziran 2013'te düzenlenecek [4. Dünya]",
      "label": "ordinal"
     },
     {
      "id": "c150",
-     "case": "1. Ligi'de",
+     "case": "yükseldi. 2008 yılından beri Kadınlar [1. Ligi'de]",
      "label": "ordinal"
     },
     {
      "id": "c151",
-     "case": "16. Uluslararası",
+     "case": "12 yaşında millî takıma girerek [16. Uluslararası]",
      "label": "ordinal"
     },
     {
      "id": "c152",
-     "case": "2. Lig",
+     "case": "döneminde Fenerbahçe tarafından [2. Lig]",
      "label": "ordinal"
     },
     {
      "id": "c153",
-     "case": "2. Lig",
+     "case": "[2. Lig]",
      "label": "ordinal"
     },
     {
      "id": "c154",
-     "case": "11. Basım.",
+     "case": "Management Information Systems. [11. Basım.]",
      "label": "ordinal"
     },
     {
      "id": "c155",
-     "case": "21. Kuzey",
+     "case": "[21. Kuzey]",
      "label": "ordinal"
     },
     {
      "id": "c158",
-     "case": "2. Futbolcusu",
+     "case": "İsviçre'de sezonun en çok gol atan [2. Futbolcusu]",
      "label": "ordinal"
     },
     {
      "id": "c159",
-     "case": "2. Lig'e",
+     "case": "ve 1965-66 sezonunda, o zamanki adıyla [2. Lig'e]",
      "label": "ordinal"
     },
     {
      "id": "c160",
-     "case": "7. Grup",
+     "case": "sonra, 1991-92 sezonu sonunda 3. Lig [7. Grup]",
      "label": "ordinal"
     },
     {
      "id": "c161",
-     "case": "2. Lig'e",
+     "case": "3. Lig'e döndü. 2009-10 sezonunda [2. Lig'e]",
      "label": "ordinal"
     },
     {
      "id": "c162",
-     "case": "3. Lig'e",
+     "case": "sezonu 17. sırada tamamladı ve [3. Lig'e]",
      "label": "ordinal"
     },
     {
      "id": "c163",
-     "case": "3. Lig'e",
+     "case": "yaşamıştır. Balıkesirspor'un [3. Lig'e]",
      "label": "ordinal"
     },
     {
      "id": "c164",
-     "case": "3. Ordu",
+     "case": "[3. Ordu]",
      "label": "ordinal"
     },
     {
      "id": "c165",
-     "case": "29. Priştine",
+     "case": "[29. Priştine]",
      "label": "ordinal"
     },
     {
      "id": "c166",
-     "case": "30. Prizren",
+     "case": "[30. Prizren]",
      "label": "ordinal"
     },
     {
      "id": "c167",
-     "case": "24. Süvari",
+     "case": "[24. Süvari]",
      "label": "ordinal"
     },
     {
      "id": "c168",
-     "case": "8. Aşiret",
+     "case": "[8. Aşiret]",
      "label": "ordinal"
     },
     {
      "id": "c169",
-     "case": "16. Aşiret",
+     "case": "[16. Aşiret]",
      "label": "ordinal"
     },
     {
      "id": "c170",
-     "case": "28. Piyade",
+     "case": "[28. Piyade]",
      "label": "ordinal"
     },
     {
      "id": "c171",
-     "case": "10. Kafkas",
+     "case": "[10. Kafkas]",
      "label": "ordinal"
     },
     {
      "id": "c172",
-     "case": "53. Tümen",
+     "case": "ed Damiye Köprüsü'nü ele geçirirken [53. Tümen]",
      "label": "ordinal"
     },
     {
      "id": "c173",
-     "case": "4. Türk",
+     "case": "sonucunda Ürdün'ün doğusundaki [4. Türk]",
      "label": "ordinal"
     },
     {
      "id": "c174",
-     "case": "1. Piyade",
+     "case": "[1. Piyade]",
      "label": "ordinal"
     },
     {
      "id": "c175",
-     "case": "2. Tümen,",
+     "case": "1. Tümen, [2. Tümen,]",
      "label": "ordinal"
     },
     {
      "id": "c176",
-     "case": "1. Kolordu",
+     "case": "[1. Kolordu]",
      "label": "ordinal"
     },
     {
      "id": "c177",
-     "case": "1. Süvari",
+     "case": "[1. Süvari]",
      "label": "ordinal"
     },
     {
      "id": "c178",
-     "case": "1. Süvari",
+     "case": "[1. Süvari]",
      "label": "ordinal"
     },
     {
      "id": "c179",
-     "case": "25. Tümen",
+     "case": "[25. Tümen]",
      "label": "ordinal"
     },
     {
      "id": "c180",
-     "case": "1. Tümen",
+     "case": "[1. Tümen]",
      "label": "ordinal"
     },
     {
      "id": "c182",
-     "case": "22. Başbakanıdır.",
+     "case": "Partisinin eski başkanı ve Kanada'nın [22. Başbakanıdır.]",
      "label": "ordinal"
     },
     {
      "id": "c183",
-     "case": "5. Bölüm",
+     "case": "[5. Bölüm]",
      "label": "ordinal"
     },
     {
      "id": "c184",
-     "case": "15. Bölüm",
+     "case": "[15. Bölüm]",
      "label": "ordinal"
     },
     {
      "id": "c185",
-     "case": "26. Bölüm",
+     "case": "[26. Bölüm]",
      "label": "ordinal"
     },
     {
      "id": "c186",
-     "case": "27. Bölüm",
+     "case": "[27. Bölüm]",
      "label": "ordinal"
     },
     {
      "id": "c187",
-     "case": "33. Bölüm",
+     "case": "[33. Bölüm]",
      "label": "ordinal"
     },
     {
      "id": "c188",
-     "case": "41. Bölüm",
+     "case": "[41. Bölüm]",
      "label": "ordinal"
     },
     {
      "id": "c189",
-     "case": "3. Ligi'nde",
+     "case": "yılları arasında 8 sezon Türkiye [3. Ligi'nde]",
      "label": "ordinal"
     },
     {
      "id": "c190",
-     "case": "1. Lig'e",
+     "case": "sezon 2. Lig'e düşen Diyarbakırspor, [1. Lig'e]",
      "label": "ordinal"
     },
     {
      "id": "c191",
-     "case": "1. Lig'i",
+     "case": "kez 1. Lig'e çıktı. 1986-87 sezonunda [1. Lig'i]",
      "label": "ordinal"
     },
     {
      "id": "c192",
-     "case": "3. Lig",
+     "case": "[3. Lig]",
      "label": "ordinal"
     },
     {
      "id": "c193",
-     "case": "22. Fecr",
+     "case": "[22. Fecr]",
      "label": "ordinal"
     },
     {
      "id": "c194",
-     "case": "14. Altın",
+     "case": "1977: [14. Altın]",
      "label": "ordinal"
     },
     {
      "id": "c195",
-     "case": "14. Altın",
+     "case": "1977: [14. Altın]",
      "label": "ordinal"
     },
     {
      "id": "c196",
-     "case": "3. Lig'de",
+     "case": "1988'de 2. Lig'den düşen, 1999'a kadar [3. Lig'de]",
      "label": "ordinal"
     },
     {
      "id": "c197",
-     "case": "181. Filo",
+     "case": "[181. Filo]",
      "label": "ordinal"
     },
     {
      "id": "c198",
-     "case": "11. Uçuş",
+     "case": "uçuş eğitimi için Schönwald'deki [11. Uçuş]",
      "label": "ordinal"
     },
     {
      "id": "c199",
-     "case": "363. Avcı",
+     "case": "11'in komutasını devraldı. 4 Mart'da [363. Avcı]",
      "label": "ordinal"
     },
     {
      "id": "c200",
-     "case": "354. Avcı",
+     "case": "Gruppenkommandeur'u oldu. 29 Nisan'da [354. Avcı]",
      "label": "ordinal"
     },
     {
      "id": "c202",
-     "case": "2. Bölüm",
+     "case": "[2. Bölüm]",
      "label": "ordinal"
     },
     {
      "id": "c203",
-     "case": "4. Bölüm",
+     "case": "[4. Bölüm]",
      "label": "ordinal"
     },
     {
      "id": "c204",
-     "case": "2. Bölüm",
+     "case": "[2. Bölüm]",
      "label": "ordinal"
     },
     {
      "id": "c205",
-     "case": "4. Brodmann",
+     "case": "lobun motor korteks bölgesinden ([4. Brodmann]",
      "label": "ordinal"
     },
     {
      "id": "c207",
-     "case": "4. Albümüdür.",
+     "case": "Plak tarafından yayınlandı. Sanatçının [4. Albümüdür.]",
      "label": "ordinal"
     },
     {
      "id": "c210",
-     "case": "5. Baskı\"",
+     "case": "(2002), \"S60 3. Baskı\" (2005) ve \"S60 [5. Baskı\"]",
      "label": "ordinal"
     },
     {
      "id": "c211",
-     "case": "1. Başkan",
+     "case": "getirilerek 6 Eylül 1953 günü, yeni [1. Başkan]",
      "label": "ordinal"
     },
     {
      "id": "c213",
-     "case": "3. Liga",
+     "case": "[3. Liga]",
      "label": "ordinal"
     },
     {
      "id": "c214",
-     "case": "2. Bundesliga",
+     "case": "[2. Bundesliga]",
      "label": "ordinal"
     },
     {
      "id": "c217",
-     "case": "22. Akademi",
+     "case": "[22. Akademi]",
      "label": "ordinal"
     },
     {
      "id": "c220",
-     "case": "810. Deniz",
+     "case": "Rusya'nın Karadeniz Filosuna bağlı [810. Deniz]",
      "label": "ordinal"
     },
     {
      "id": "c221",
-     "case": "1. Ligi'ne",
+     "case": "olarak tamamladıktan sonra Hentbol [1. Ligi'ne]",
      "label": "ordinal"
     },
     {
      "id": "c222",
-     "case": "2. Katman:",
+     "case": "Veri bağlantısı katmanı veya [2. Katman:]",
      "label": "ordinal"
     },
     {
      "id": "c223",
-     "case": "1. Ordu",
+     "case": "lağvedildi; bina ve tesisler önce [1. Ordu]",
      "label": "ordinal"
     },
     {
      "id": "c224",
-     "case": "15. Osmanlı",
+     "case": "Ocak 1639, Topkapı Sarayı, İstanbul), [15. Osmanlı]",
      "label": "ordinal"
     },
     {
      "id": "c225",
-     "case": "94. İslam",
+     "case": "İstanbul), 15. Osmanlı padişahı ve [94. İslam]",
      "label": "ordinal"
     },
     {
      "id": "c226",
-     "case": "18. Sure",
+     "case": "da Surenin bitimine 19 ayet kalır. [18. Sure]",
      "label": "ordinal"
     },
     {
      "id": "c227",
-     "case": "22. Kuzey",
+     "case": "Milletvekili olarak seçildi. [22. Kuzey]",
      "label": "ordinal"
     },
     {
      "id": "c231",
-     "case": "42. Antalya",
+     "case": "2005 yılında [42. Antalya]",
      "label": "ordinal"
     },
     {
      "id": "c232",
-     "case": "21. Altın",
+     "case": "[21. Altın]",
      "label": "ordinal"
     },
     {
      "id": "c233",
-     "case": "6. Grup",
+     "case": "[6. Grup]",
      "label": "ordinal"
     },
     {
      "id": "c234",
-     "case": "1. Avrupa",
+     "case": "2001'de Batum'da (Gürcistan) yapılan [1. Avrupa]",
      "label": "ordinal"
     },
     {
      "id": "c235",
-     "case": "2. Yarı",
+     "case": "20 Mayıs 2021 tarihinde yapılacak [2. Yarı]",
      "label": "ordinal"
     },
     {
      "id": "c236",
-     "case": "4. Turnuvası",
+     "case": "ChickFight [4. Turnuvası]",
      "label": "ordinal"
     },
     {
      "id": "c238",
-     "case": "1. Lig:",
+     "case": "[1. Lig:]",
      "label": "ordinal"
     },
     {
      "id": "c239",
-     "case": "1. Lig",
+     "case": "2011-2012 sezonunun başında Türkiye'de [1. Lig]",
      "label": "ordinal"
     },
     {
      "id": "c240",
-     "case": "16. Ağır",
+     "case": "dava, ilk olarak Özel Yetkili İstanbul [16. Ağır]",
      "label": "ordinal"
     },
     {
      "id": "c241",
-     "case": "2. Lig",
+     "case": "[2. Lig]",
      "label": "ordinal"
     },
     {
      "id": "c242",
-     "case": "1. Jacques",
+     "case": "[1. Jacques]",
      "label": "ordinal"
     },
     {
      "id": "c243",
-     "case": "1. Etap",
+     "case": "[1. Etap]",
      "label": "ordinal"
     },
     {
      "id": "c244",
-     "case": "1. Genç",
+     "case": "[1. Genç]",
      "label": "ordinal"
     },
     {
      "id": "c245",
-     "case": "3. Genel",
+     "case": "[3. Genel]",
      "label": "ordinal"
     },
     {
      "id": "c246",
-     "case": "4. ZLM",
+     "case": "[4. ZLM]",
      "label": "ordinal"
     },
     {
      "id": "c247",
-     "case": "1. Vattenfall",
+     "case": "[1. Vattenfall]",
      "label": "ordinal"
     },
     {
      "id": "c248",
-     "case": "1. Etap",
+     "case": "[1. Etap]",
      "label": "ordinal"
     },
     {
      "id": "c249",
-     "case": "1. Grand",
+     "case": "[1. Grand]",
      "label": "ordinal"
     },
     {
      "id": "c250",
-     "case": "1. RideLondon-Surrey",
+     "case": "[1. RideLondon-Surrey]",
      "label": "ordinal"
     },
     {
      "id": "c251",
-     "case": "9. Genel",
+     "case": "[9. Genel]",
      "label": "ordinal"
     },
     {
      "id": "c252",
-     "case": "1. Etap",
+     "case": "[1. Etap]",
      "label": "ordinal"
     },
     {
      "id": "c253",
-     "case": "6. Grand",
+     "case": "[6. Grand]",
      "label": "ordinal"
     },
     {
      "id": "c254",
-     "case": "1. Puan",
+     "case": "[1. Puan]",
      "label": "ordinal"
     },
     {
      "id": "c255",
-     "case": "2. EuroEyes",
+     "case": "[2. EuroEyes]",
      "label": "ordinal"
     },
     {
      "id": "c256",
-     "case": "2. Grand",
+     "case": "[2. Grand]",
      "label": "ordinal"
     },
     {
      "id": "c257",
-     "case": "1. Puan",
+     "case": "[1. Puan]",
      "label": "ordinal"
     },
     {
      "id": "c258",
-     "case": "1. Hafta",
+     "case": "[1. Hafta]",
      "label": "ordinal"
     },
     {
      "id": "c259",
-     "case": "6. Hafta",
+     "case": "[6. Hafta]",
      "label": "ordinal"
     },
     {
      "id": "c260",
-     "case": "6. Hafta",
+     "case": "[6. Hafta]",
      "label": "ordinal"
     },
     {
      "id": "c261",
-     "case": "2. Grupta",
+     "case": "sezonu itibarıyla İsviçre 1. Lig'i [2. Grupta]",
      "label": "ordinal"
     },
     {
      "id": "c262",
-     "case": "9. Sube",
+     "case": "Şube Müdürlüğü, Emniyet Umûm Müdürlüğü [9. Sube]",
      "label": "ordinal"
     },
     {
      "id": "c263",
-     "case": "5. Bölüm",
+     "case": "futbol maçının yayınlanması sebebiyle, [5. Bölüm]",
      "label": "ordinal"
     },
     {
      "id": "c265",
-     "case": "133. Topçu",
+     "case": "İslamcı sempatizanların bulunduğu [133. Topçu]",
      "label": "ordinal"
     },
     {
      "id": "c266",
-     "case": "30. Ağır",
+     "case": "iddianame 4 Mart 2019'da İstanbul [30. Ağır]",
      "label": "ordinal"
     },
     {
      "id": "c267",
-     "case": "13. Ağır",
+     "case": "İstanbul [13. Ağır]",
      "label": "ordinal"
     },
     {
      "id": "c269",
-     "case": "36. Waffen",
+     "case": "Dirlewanger, daha sonra SS'nin [36. Waffen]",
      "label": "ordinal"
     },
     {
      "id": "c270",
-     "case": "2. Grup).",
+     "case": "takımlı olan 1. Grup ve 4 takımlı olan [2. Grup).]",
      "label": "ordinal"
     },
     {
      "id": "c271",
-     "case": "2. Grup'ta",
+     "case": "alırken, Tayland, İsrail ve Malezya [2. Grup'ta]",
      "label": "ordinal"
     },
     {
      "id": "c272",
-     "case": "67. Altın",
+     "case": "ödül ve adaylık elde etti. Film, [67. Altın]",
      "label": "ordinal"
     },
     {
      "id": "c273",
-     "case": "11. TMTF",
+     "case": "1965 - [11. TMTF]",
      "label": "ordinal"
     },
     {
      "id": "c274",
-     "case": "1. Hisar",
+     "case": "1967 - [1. Hisar]",
      "label": "ordinal"
     },
     {
      "id": "c275",
-     "case": "15. Füze",
+     "case": "[15. Füze]",
      "label": "ordinal"
     },
     {
      "id": "c278",
-     "case": "1. Sınıf",
+     "case": "[1. Sınıf]",
      "label": "ordinal"
     },
     {
      "id": "c279",
-     "case": "39. Hükûmet",
+     "case": "Köyişleri, 31. ve 32. Hükûmet Sanayi, [39. Hükûmet]",
      "label": "ordinal"
     },
     {
      "id": "c280",
-     "case": "3. Lig",
+     "case": "[3. Lig]",
      "label": "ordinal"
     },
     {
      "id": "c281",
-     "case": "3. Lig",
+     "case": "[3. Lig]",
      "label": "ordinal"
     },
     {
      "id": "c282",
-     "case": "1. Lig",
+     "case": "1989), Türk futbolcudur. Günümüzde [1. Lig]",
      "label": "ordinal"
     },
     {
      "id": "c283",
-     "case": "3. Lig",
+     "case": "[3. Lig]",
      "label": "ordinal"
     },
     {
      "id": "c284",
-     "case": "1. Lig",
+     "case": "[1. Lig]",
      "label": "ordinal"
     },
     {
      "id": "c285",
-     "case": "1. Lig",
+     "case": "Brilon, Almanya) Türk futbolcudur. [1. Lig]",
      "label": "ordinal"
     },
     {
      "id": "c286",
-     "case": "110. FA",
+     "case": "arasında Wembley Stadyumu'nda oynanan [110. FA]",
      "label": "ordinal"
     },
     {
      "id": "c287",
-     "case": "1. Lig",
+     "case": "lig maçını ise 6 Ekim 2013 tarihindeki [1. Lig]",
      "label": "ordinal"
     },
     {
      "id": "c288",
-     "case": "1. Ordu",
+     "case": "Gül tarafından imzalandı. Şûrada, [1. Ordu]",
      "label": "ordinal"
     },
     {
      "id": "c289",
-     "case": "1. Futbol",
+     "case": "Kategori:Türkiye [1. Futbol]",
      "label": "ordinal"
     },
     {
      "id": "c290",
-     "case": "1. Futbol",
+     "case": "Kategori:Türkiye [1. Futbol]",
      "label": "ordinal"
     },
     {
      "id": "c291",
-     "case": "1. Tip",
+     "case": "Faustman, [1. Tip]",
      "label": "ordinal"
     },
     {
      "id": "c292",
-     "case": "61. Türkiye",
+     "case": "[61. Türkiye]",
      "label": "ordinal"
     },
     {
      "id": "c293",
-     "case": "14. Ağır",
+     "case": "[14. Ağır]",
      "label": "ordinal"
     },
     {
      "id": "c294",
-     "case": "5. Olağanüstü",
+     "case": "Demokrat Parti, [5. Olağanüstü]",
      "label": "ordinal"
     },
     {
      "id": "c295",
-     "case": "14. Ağır",
+     "case": "talebiyle İstanbul Nöbetçi [14. Ağır]",
      "label": "ordinal"
     },
     {
      "id": "c296",
-     "case": "1. Futbol",
+     "case": "Kategori:Türkiye [1. Futbol]",
      "label": "ordinal"
     },
     {
      "id": "c297",
-     "case": "11. Maddesinin",
+     "case": "Yusuf Ziya İrbeç’in Parti Tüzüğünün [11. Maddesinin]",
      "label": "ordinal"
     },
     {
      "id": "c298",
-     "case": "1. Ordu'dan",
+     "case": "Hayri Kıvrıkoğlu [1. Ordu'dan]",
      "label": "ordinal"
     },
     {
      "id": "c299",
-     "case": "1. Futbol",
+     "case": "Kategori:Türkiye [1. Futbol]",
      "label": "ordinal"
     },
     {
      "id": "c300",
-     "case": "1. Futbol",
+     "case": "Kategori:İspanya [1. Futbol]",
+     "label": "ordinal"
+    }
+   ]
+  },
+  "capitalised_test": {
+   "data": "00663e06edfb",
+   "total": 291,
+   "passed": 19,
+   "by_label": {
+    "ordinal": {
+     "total": 272,
+     "passed": 0
+    },
+    "cardinal": {
+     "total": 19,
+     "passed": 19
+    }
+   },
+   "failures": [
+    {
+     "id": "t001",
+     "case": "[2. Azencross]",
+     "label": "ordinal"
+    },
+    {
+     "id": "t002",
+     "case": "[2. Azencross]",
+     "label": "ordinal"
+    },
+    {
+     "id": "t003",
+     "case": "[2. Cyclo-cross]",
+     "label": "ordinal"
+    },
+    {
+     "id": "t004",
+     "case": "[3. Azencross]",
+     "label": "ordinal"
+    },
+    {
+     "id": "t005",
+     "case": "[1. Kermiscross]",
+     "label": "ordinal"
+    },
+    {
+     "id": "t006",
+     "case": "[3. Cyklokros]",
+     "label": "ordinal"
+    },
+    {
+     "id": "t007",
+     "case": "[1. Noordzeecross]",
+     "label": "ordinal"
+    },
+    {
+     "id": "t008",
+     "case": "[3. Superprestige]",
+     "label": "ordinal"
+    },
+    {
+     "id": "t009",
+     "case": "[1. Binche-Chimay-Binche]",
+     "label": "ordinal"
+    },
+    {
+     "id": "t010",
+     "case": "Devrim'in sağlık sorunları nedeniyle [2. Lig]",
+     "label": "ordinal"
+    },
+    {
+     "id": "t011",
+     "case": "Çapan tekrar yargılandı ve İstanbul [14. Ağır]",
+     "label": "ordinal"
+    },
+    {
+     "id": "t012",
+     "case": "Bobruisk kentini ve dolayısıyla Alman [9. Ordusu’nu]",
+     "label": "ordinal"
+    },
+    {
+     "id": "t015",
+     "case": "2002 yılında İngiltere Kraliçesi'nin [50. Yıl]",
+     "label": "ordinal"
+    },
+    {
+     "id": "t016",
+     "case": "Avusturyalı besteci Joseph Haydn'ın [63. Senfonisi]",
+     "label": "ordinal"
+    },
+    {
+     "id": "t017",
+     "case": "şampiyonu olarak 1. Lig'e çıkmıştır. [1. Lig'de]",
+     "label": "ordinal"
+    },
+    {
+     "id": "t018",
+     "case": "Bandırmaspor'u 5-1 yenerek tekrar [1. Lig'e]",
+     "label": "ordinal"
+    },
+    {
+     "id": "t019",
+     "case": "uzun süre liderlik mücadelesi verdiği [3. Lig]",
+     "label": "ordinal"
+    },
+    {
+     "id": "t020",
+     "case": "Afyonspor futbol takımı ile Kadınlar [2. Ligi'nde]",
+     "label": "ordinal"
+    },
+    {
+     "id": "t021",
+     "case": "Amasyaspor FK BAL(bölgesel amatör lig) [5. Gruptan]",
+     "label": "ordinal"
+    },
+    {
+     "id": "t022",
+     "case": "[1. FC]",
+     "label": "ordinal"
+    },
+    {
+     "id": "t023",
+     "case": "[1. Gün]",
+     "label": "ordinal"
+    },
+    {
+     "id": "t024",
+     "case": "[5. Gün]",
+     "label": "ordinal"
+    },
+    {
+     "id": "t025",
+     "case": "[3. Scratch]",
+     "label": "ordinal"
+    },
+    {
+     "id": "t026",
+     "case": "[2. Grand]",
+     "label": "ordinal"
+    },
+    {
+     "id": "t027",
+     "case": "[5. Genel]",
+     "label": "ordinal"
+    },
+    {
+     "id": "t028",
+     "case": "Bağcılar'ın Mahmutbey Mahallesi'nde [2423. Sokak]",
+     "label": "ordinal"
+    },
+    {
+     "id": "t029",
+     "case": "Gençlerbirliği ASAŞ'a kiralandı. [3. Lig'de]",
+     "label": "ordinal"
+    },
+    {
+     "id": "t030",
+     "case": "[2. Fenerbahçe]",
+     "label": "ordinal"
+    },
+    {
+     "id": "t031",
+     "case": "Gazze daha sonra İslam Devletinin [2. Halifesi]",
+     "label": "ordinal"
+    },
+    {
+     "id": "t032",
+     "case": "Dairesinin Cemaati Sekreterliği. [1. Yuhanna]",
+     "label": "ordinal"
+    },
+    {
+     "id": "t033",
+     "case": "itibarıyla YouTube'da en çok izlenen [2. Türkçe]",
+     "label": "ordinal"
+    },
+    {
+     "id": "t034",
+     "case": "doğdukları yerdeki caddede) 1919 [15. Caddesi'nde]",
+     "label": "ordinal"
+    },
+    {
+     "id": "t035",
+     "case": "([1. Bölüm)]",
+     "label": "ordinal"
+    },
+    {
+     "id": "t036",
+     "case": "kazananları arasında yer aldığı için [8. Muhafız]",
+     "label": "ordinal"
+    },
+    {
+     "id": "t037",
+     "case": "3. Lig'de şampiyonluk yaşayarak [2. Lig'e]",
+     "label": "ordinal"
+    },
+    {
+     "id": "t038",
+     "case": "sezonunda 2. Lig'de şampiyon olarak [1. Lig'e]",
+     "label": "ordinal"
+    },
+    {
+     "id": "t039",
+     "case": "Trabzonspor 1974-75 sezonunda Türkiye [1. Futbol]",
+     "label": "ordinal"
+    },
+    {
+     "id": "t040",
+     "case": "Türkiye [1. Lig]",
+     "label": "ordinal"
+    },
+    {
+     "id": "t041",
+     "case": "[12. Hafta]",
+     "label": "ordinal"
+    },
+    {
+     "id": "t042",
+     "case": "7 Kasım 1993) Rum futbolcudur. Kıbrıs [1. Lig]",
+     "label": "ordinal"
+    },
+    {
+     "id": "t043",
+     "case": "Türk asıllı Alman futbolcudur. [2. Lig]",
+     "label": "ordinal"
+    },
+    {
+     "id": "t047",
+     "case": "Rowland Allanson-Winn, [5. Baron]",
+     "label": "ordinal"
+    },
+    {
+     "id": "t048",
+     "case": "ise altmış altıncı yılıdır. 2018-19 [1. Lig]",
+     "label": "ordinal"
+    },
+    {
+     "id": "t049",
+     "case": "bölgelerden tahliye edilen Alman 2. ve [4. Ordularının]",
+     "label": "ordinal"
+    },
+    {
+     "id": "t050",
+     "case": "aceleyle bir savunma oluşturulmuştu. [11. Muhafız]",
+     "label": "ordinal"
+    },
+    {
+     "id": "t051",
+     "case": "General Martin Unrein komutasındaki [3. SS]",
+     "label": "ordinal"
+    },
+    {
+     "id": "t052",
+     "case": "61. Ordu, 2. Muhafız Tank Ordusu ve [7. Muhafız]",
+     "label": "ordinal"
+    },
+    {
+     "id": "t053",
+     "case": "bölgedeki General Walther Wenck'in [12. Ordu'su]",
+     "label": "ordinal"
+    },
+    {
+     "id": "t054",
+     "case": "[9. Ordu]",
+     "label": "ordinal"
+    },
+    {
+     "id": "t055",
+     "case": "Panzer Kolordusu, 5. SS Dağ Kolordusu, [5. Kolordu)]",
+     "label": "ordinal"
+    },
+    {
+     "id": "t056",
+     "case": "[12. Ordu]",
+     "label": "ordinal"
+    },
+    {
+     "id": "t057",
+     "case": "SS Generali Felix Steiner'in [3. SS]",
+     "label": "ordinal"
+    },
+    {
+     "id": "t058",
+     "case": "bünyesindeki 11. SS Panzer Kolordusu, [5. SS]",
+     "label": "ordinal"
+    },
+    {
+     "id": "t059",
+     "case": "emirleri gereği Sovyet3., 33. ve [69. Orduları]",
+     "label": "ordinal"
+    },
+    {
+     "id": "t060",
+     "case": "kuzeydoğudayken Mareşal Konev, [3. Muhafız]",
+     "label": "ordinal"
+    },
+    {
+     "id": "t061",
+     "case": "12. Ordu taarruzu ve [9. Ordu]",
+     "label": "ordinal"
+    },
+    {
+     "id": "t062",
+     "case": "Busse arasındaki mutabakata uyarak, [9. Ordu]",
+     "label": "ordinal"
+    },
+    {
+     "id": "t063",
+     "case": "yapıldı. Bu sıralarda 5. Kolordu ve [5. SS]",
+     "label": "ordinal"
+    },
+    {
+     "id": "t064",
+     "case": "böylece üniversitelere giriş sağlayan \"[6. Sınıf]",
+     "label": "ordinal"
+    },
+    {
+     "id": "t065",
+     "case": "Osmaniyespor, 1996-1997 sezonu sonunda [3. Lig]",
+     "label": "ordinal"
+    },
+    {
+     "id": "t067",
+     "case": "[6. Grup]",
+     "label": "ordinal"
+    },
+    {
+     "id": "t068",
+     "case": "Muhteşem Yüzyıl ([123. Bölüm]",
+     "label": "ordinal"
+    },
+    {
+     "id": "t070",
+     "case": "2016: [21. Sadri]",
+     "label": "ordinal"
+    },
+    {
+     "id": "t071",
+     "case": "[1. Alain]",
+     "label": "ordinal"
+    },
+    {
+     "id": "t072",
+     "case": "Aynı zamanda dünya çapındaki [3. Yönetim]",
+     "label": "ordinal"
+    },
+    {
+     "id": "t073",
+     "case": "tümenin etrafı sarıldı. Tümen, [15. Ordu]",
+     "label": "ordinal"
+    },
+    {
+     "id": "t074",
+     "case": "[1. FC]",
+     "label": "ordinal"
+    },
+    {
+     "id": "t075",
+     "case": "yeteneğine sahipti. Yukarıdaki sözleri [1. Dünya]",
+     "label": "ordinal"
+    },
+    {
+     "id": "t076",
+     "case": "Ekim 1918 tarihleri arası düzenlenen [6. Olağnüstü]",
+     "label": "ordinal"
+    },
+    {
+     "id": "t078",
+     "case": "[2. İsyan]",
+     "label": "ordinal"
+    },
+    {
+     "id": "t079",
+     "case": "[10. Define]",
+     "label": "ordinal"
+    },
+    {
+     "id": "t080",
+     "case": "[5. Kısım]",
+     "label": "ordinal"
+    },
+    {
+     "id": "t081",
+     "case": "Üyeliğine seçilmiştir. Yargıtay [18. Ceza]",
+     "label": "ordinal"
+    },
+    {
+     "id": "t082",
+     "case": "[2. Hafta]",
+     "label": "ordinal"
+    },
+    {
+     "id": "t083",
+     "case": "[9. Hafta]",
+     "label": "ordinal"
+    },
+    {
+     "id": "t084",
+     "case": "[4. Hafta]",
+     "label": "ordinal"
+    },
+    {
+     "id": "t085",
+     "case": "[11. Hafta]",
+     "label": "ordinal"
+    },
+    {
+     "id": "t086",
+     "case": "Kıbrıslı Türk öğrenci sayısı 943 ve [3. Ülkelerde]",
+     "label": "ordinal"
+    },
+    {
+     "id": "t087",
+     "case": "[11. Grup]",
+     "label": "ordinal"
+    },
+    {
+     "id": "t088",
+     "case": "TKP [12. Kongre]",
+     "label": "ordinal"
+    },
+    {
+     "id": "t089",
+     "case": "Hukuk Fakültesi 3. sınıf terktir. [3. Kore]",
+     "label": "ordinal"
+    },
+    {
+     "id": "t091",
+     "case": "değiştirdi. 1992-1993 sezonu sonunda [3. Lig]",
+     "label": "ordinal"
+    },
+    {
+     "id": "t092",
+     "case": "1992-1993 sezonu sonunda 3. Lig [5. Grup'ta]",
+     "label": "ordinal"
+    },
+    {
+     "id": "t093",
+     "case": "bir spor kulübüdür. 3 sezon boyunca [3. Lig'de]",
+     "label": "ordinal"
+    },
+    {
+     "id": "t094",
+     "case": "sezonu sonunda Ankara 1. Amatör Ligi [4. Grup'ta]",
+     "label": "ordinal"
+    },
+    {
+     "id": "t095",
+     "case": "ve Tunaspor'u yenerek Bursa [1. Amatör]",
+     "label": "ordinal"
+    },
+    {
+     "id": "t097",
+     "case": "[2. Bundesliga]",
+     "label": "ordinal"
+    },
+    {
+     "id": "t098",
+     "case": "sezonunda attığı 25 golle Türkiye [2. Ligi]",
+     "label": "ordinal"
+    },
+    {
+     "id": "t099",
+     "case": "Analysis, Design and Practice. [6. Basım.]",
+     "label": "ordinal"
+    },
+    {
+     "id": "t100",
+     "case": "Management Information Systems. [9. Basım.]",
+     "label": "ordinal"
+    },
+    {
+     "id": "t104",
+     "case": "en üst seviye futbol ligi olan [1. Futbol]",
+     "label": "ordinal"
+    },
+    {
+     "id": "t105",
+     "case": "Beyaz Grup şampiyonu olarak yeniden [1. Lig'e]",
+     "label": "ordinal"
+    },
+    {
+     "id": "t106",
+     "case": "[3. Lig]",
+     "label": "ordinal"
+    },
+    {
+     "id": "t108",
+     "case": "[2. Aşiret]",
+     "label": "ordinal"
+    },
+    {
+     "id": "t109",
+     "case": "[17. Aşiret]",
+     "label": "ordinal"
+    },
+    {
+     "id": "t110",
+     "case": "[17. Piyade]",
+     "label": "ordinal"
+    },
+    {
+     "id": "t111",
+     "case": "[2. Kafkas]",
+     "label": "ordinal"
+    },
+    {
+     "id": "t112",
+     "case": "[1. Gazze]",
+     "label": "ordinal"
+    },
+    {
+     "id": "t113",
+     "case": "[1. Düzenli]",
+     "label": "ordinal"
+    },
+    {
+     "id": "t114",
+     "case": "[1. Süvari]",
+     "label": "ordinal"
+    },
+    {
+     "id": "t115",
+     "case": "[2. Piyade]",
+     "label": "ordinal"
+    },
+    {
+     "id": "t116",
+     "case": "[3. Kolordu,]",
+     "label": "ordinal"
+    },
+    {
+     "id": "t117",
+     "case": "[42. Tümen]",
+     "label": "ordinal"
+    },
+    {
+     "id": "t118",
+     "case": "[17. Kolordu]",
+     "label": "ordinal"
+    },
+    {
+     "id": "t120",
+     "case": "camiasının içindeydi. En küçük amcası [2. Ligde]",
+     "label": "ordinal"
+    },
+    {
+     "id": "t121",
+     "case": "[37. Bölüm]",
+     "label": "ordinal"
+    },
+    {
+     "id": "t122",
+     "case": "[44. Bölüm]",
+     "label": "ordinal"
+    },
+    {
+     "id": "t123",
+     "case": "Süper Lig'i 18. sırada tamamlayıp [1. Lig'e]",
+     "label": "ordinal"
+    },
+    {
+     "id": "t124",
+     "case": "2017-2018 sezonunda Diyarbakır [2. Amatör]",
+     "label": "ordinal"
+    },
+    {
+     "id": "t125",
+     "case": "2 yıl içerisinde hiç ara vermeden [3. Lig'den]",
+     "label": "ordinal"
+    },
+    {
+     "id": "t126",
+     "case": "içerisinde hiç ara vermeden 3. Lig'den [1. Lig'e]",
+     "label": "ordinal"
+    },
+    {
+     "id": "t127",
+     "case": "Diyarbakır [1. Amatör]",
+     "label": "ordinal"
+    },
+    {
+     "id": "t128",
+     "case": "Baraj Grubu Maçları [1. Devre]",
+     "label": "ordinal"
+    },
+    {
+     "id": "t129",
+     "case": "Tevrat'ın Tekvin kitabının [15. Bab'ında]",
+     "label": "ordinal"
+    },
+    {
+     "id": "t130",
+     "case": "Kırıkkalespor, bir yıl sonra yeniden [2. Lig'e]",
+     "label": "ordinal"
+    },
+    {
+     "id": "t132",
+     "case": "- [20. Yüzyıl]",
+     "label": "ordinal"
+    },
+    {
+     "id": "t135",
+     "case": "[53. Baeksang]",
+     "label": "ordinal"
+    },
+    {
+     "id": "t136",
+     "case": "[1. Bölüm]",
+     "label": "ordinal"
+    },
+    {
+     "id": "t137",
+     "case": "[3. Bölüm]",
+     "label": "ordinal"
+    },
+    {
+     "id": "t140",
+     "case": "(Doğu Asya tetrafobisi nedeniyle). S60 [5. Sürüm,]",
+     "label": "ordinal"
+    },
+    {
+     "id": "t141",
+     "case": "Piknik filmi, 1956 yılında gerçekleşen [28. Akademi]",
+     "label": "ordinal"
+    },
+    {
+     "id": "t143",
+     "case": "[1. Lig]",
+     "label": "ordinal"
+    },
+    {
+     "id": "t145",
+     "case": "Kırım'daki Kefe'den gönderilen Rus [810. Muhafız]",
+     "label": "ordinal"
+    },
+    {
+     "id": "t146",
+     "case": "Milli Eğitim Bakanlığı ve [65. Türkiye]",
+     "label": "ordinal"
+    },
+    {
+     "id": "t147",
+     "case": "[4. Levent-Taksim]",
+     "label": "ordinal"
+    },
+    {
+     "id": "t148",
+     "case": "İlk vahyi barındıran [96. Alak]",
+     "label": "ordinal"
+    },
+    {
+     "id": "t149",
+     "case": "sayısı 1235'dir. Bu Sure'den sonraki [19. Sure]",
+     "label": "ordinal"
+    },
+    {
+     "id": "t150",
+     "case": "2008: Arka Sokaklar [3. Sezon]",
+     "label": "ordinal"
+    },
+    {
+     "id": "t151",
+     "case": "Sharlin, İsrail Güzeli olarak [68. Kainat]",
+     "label": "ordinal"
+    },
+    {
+     "id": "t152",
+     "case": "13. Kral TV Video Müzik Ödülleri veya [13. Kral]",
+     "label": "ordinal"
+    },
+    {
+     "id": "t153",
+     "case": "[5. Grup]",
+     "label": "ordinal"
+    },
+    {
+     "id": "t154",
+     "case": "[6. Grup]",
+     "label": "ordinal"
+    },
+    {
+     "id": "t155",
+     "case": "[7. Grup]",
+     "label": "ordinal"
+    },
+    {
+     "id": "t157",
+     "case": "kiralandı. Göztepe'yle sezon sonu [2. Lig]",
+     "label": "ordinal"
+    },
+    {
+     "id": "t158",
+     "case": "[3. Lig:]",
+     "label": "ordinal"
+    },
+    {
+     "id": "t159",
+     "case": "gruplarını 1. bitirerek [3. Lig'e]",
+     "label": "ordinal"
+    },
+    {
+     "id": "t160",
+     "case": "yeni yasa düzenlemesine göre Yargıtay [5. Ceza]",
+     "label": "ordinal"
+    },
+    {
+     "id": "t161",
+     "case": "Bafra, Samsun), Türk futbolcudur. [2. Lig]",
+     "label": "ordinal"
+    },
+    {
+     "id": "t162",
+     "case": "[2. Yol]",
+     "label": "ordinal"
+    },
+    {
+     "id": "t163",
+     "case": "[2. Paris-Roubaix]",
+     "label": "ordinal"
+    },
+    {
+     "id": "t164",
+     "case": "[3. Genel]",
+     "label": "ordinal"
+    },
+    {
+     "id": "t165",
+     "case": "[5. Yol]",
+     "label": "ordinal"
+    },
+    {
+     "id": "t166",
+     "case": "[4. Kuurne-Brussels-Kuurne]",
+     "label": "ordinal"
+    },
+    {
+     "id": "t167",
+     "case": "[3. Brussels]",
+     "label": "ordinal"
+    },
+    {
+     "id": "t168",
+     "case": "[2. Paris-Tours]",
+     "label": "ordinal"
+    },
+    {
+     "id": "t169",
+     "case": "[8. EuroEyes]",
+     "label": "ordinal"
+    },
+    {
+     "id": "t170",
+     "case": "[3. Hafta]",
+     "label": "ordinal"
+    },
+    {
+     "id": "t171",
+     "case": "Kanada'ya karşı 1974 serisinin 5-[8. Oyunları]",
+     "label": "ordinal"
+    },
+    {
+     "id": "t172",
+     "case": "Bozma kararının ardından İstanbul [30. Ağır]",
+     "label": "ordinal"
+    },
+    {
+     "id": "t174",
+     "case": "2007 - [14. Adana]",
+     "label": "ordinal"
+    },
+    {
+     "id": "t175",
+     "case": "[2. Lig]",
+     "label": "ordinal"
+    },
+    {
+     "id": "t176",
+     "case": "[3. Lig]",
+     "label": "ordinal"
+    },
+    {
+     "id": "t177",
+     "case": "Spor Toto [2. Lig]",
+     "label": "ordinal"
+    },
+    {
+     "id": "t178",
+     "case": "13 maça çıkmıştır. 2013-14 sezonunda [1. Lig]",
+     "label": "ordinal"
+    },
+    {
+     "id": "t179",
+     "case": "[3. Liga]",
+     "label": "ordinal"
+    },
+    {
+     "id": "t180",
+     "case": "Öztürk'ün ofisinde ele geçirildiği ve [3. Ergenekon]",
+     "label": "ordinal"
+    },
+    {
+     "id": "t181",
+     "case": "[15. Kral]",
+     "label": "ordinal"
+    },
+    {
+     "id": "t182",
+     "case": "15. Kral Müzik Ödülleri ve [7. MÜ-YAP]",
+     "label": "ordinal"
+    },
+    {
+     "id": "t183",
+     "case": "en kötü konumdaki son 3 ülke ise [180. Sierra]",
+     "label": "ordinal"
+    },
+    {
+     "id": "t184",
+     "case": "son 3 ülke ise 180. Sierra Leone, [181. Afganistan]",
+     "label": "ordinal"
+    },
+    {
+     "id": "t185",
+     "case": "180. Sierra Leone, 181. Afganistan ve [182. Nijerya]",
+     "label": "ordinal"
+    },
+    {
+     "id": "t186",
+     "case": "Kurumu (TRT) tarafından açıklandı. [55. Eurovision]",
+     "label": "ordinal"
+    },
+    {
+     "id": "t187",
+     "case": "erdi. Türkiye Cumhuriyeti Genelkurmay [2. Başkanlığı]",
+     "label": "ordinal"
+    },
+    {
+     "id": "t188",
+     "case": "tutuksuz sanığı Saldıray Berk, [3. Ordu]",
+     "label": "ordinal"
+    },
+    {
+     "id": "t189",
+     "case": "Kategori:Türkiye [1. Futbol]",
+     "label": "ordinal"
+    },
+    {
+     "id": "t190",
+     "case": "Kategori:Türkiye [1. Futbol]",
+     "label": "ordinal"
+    },
+    {
+     "id": "t191",
+     "case": "Kategori:Türkiye [1. Futbol]",
+     "label": "ordinal"
+    },
+    {
+     "id": "t192",
+     "case": "Kategori:Türkiye [1. Futbol]",
+     "label": "ordinal"
+    },
+    {
+     "id": "t193",
+     "case": "alırken bu Robbie Williams'ın aldığı [17. Brit]",
+     "label": "ordinal"
+    },
+    {
+     "id": "t194",
+     "case": "grup üyelerinden Robbie Williams [8. Echo]",
+     "label": "ordinal"
+    },
+    {
+     "id": "t196",
+     "case": "uzmanlar klinik bir deneyde aşının [1. Tip]",
+     "label": "ordinal"
+    },
+    {
+     "id": "t197",
+     "case": "kullanarak TNF hormonunu tetikleyip, [1. Tip]",
+     "label": "ordinal"
+    },
+    {
+     "id": "t198",
+     "case": "1-0 mağlup eden Galatasaray, [54. Ziraat]",
+     "label": "ordinal"
+    },
+    {
+     "id": "t199",
+     "case": "1-0 mağlup eden Galatasaray, [54. Ziraat]",
+     "label": "ordinal"
+    },
+    {
+     "id": "t200",
+     "case": "rağmen gol bulamadı ve Galatasaray [54. Ziraat]",
+     "label": "ordinal"
+    },
+    {
+     "id": "t201",
+     "case": "Cumhurbaşkanı Horst KöhlerAlmanya'da [13. Cumhurbaşkanlığı]",
+     "label": "ordinal"
+    },
+    {
+     "id": "t202",
+     "case": "[61. Türkiye]",
+     "label": "ordinal"
+    },
+    {
+     "id": "t203",
+     "case": "[24. Dönem]",
+     "label": "ordinal"
+    },
+    {
+     "id": "t204",
+     "case": "[61. Türkiye]",
+     "label": "ordinal"
+    },
+    {
+     "id": "t205",
+     "case": "mahkemeye çıkan Çelik'e, İzmir [3. Sulh]",
+     "label": "ordinal"
+    },
+    {
+     "id": "t206",
+     "case": "Turkcell Süper Lig'in [31. Haftasında]",
+     "label": "ordinal"
+    },
+    {
+     "id": "t207",
+     "case": "Kategori:Türkiye [1. Futbol]",
+     "label": "ordinal"
+    },
+    {
+     "id": "t208",
+     "case": "Kategori:Türkiye [1. Basketbol]",
+     "label": "ordinal"
+    },
+    {
+     "id": "t209",
+     "case": "isimlerin adliye işlemleri tamamlandı. [1. Ordu]",
+     "label": "ordinal"
+    },
+    {
+     "id": "t210",
+     "case": "Şike iddiaları 2010-11 Süper Lig ve [1. Lig'i]",
+     "label": "ordinal"
+    },
+    {
+     "id": "t211",
+     "case": "Kategori:Türkiye [1. Futbol]",
+     "label": "ordinal"
+    },
+    {
+     "id": "t212",
+     "case": "Barack Obama yönetimi Amerikan [5. Deniz]",
+     "label": "ordinal"
+    },
+    {
+     "id": "t213",
+     "case": "Denizlispor ve Ankaraspor Bank Asya [1. Lig'e]",
+     "label": "ordinal"
+    },
+    {
+     "id": "t214",
+     "case": "Kategori:Türkiye [1. Futbol]",
+     "label": "ordinal"
+    },
+    {
+     "id": "t215",
+     "case": "kariyerinde 2001-2002 senelerinde [3. Lig]",
+     "label": "ordinal"
+    },
+    {
+     "id": "t216",
+     "case": "Kategori:Türkiye [1. Futbol]",
+     "label": "ordinal"
+    },
+    {
+     "id": "t217",
+     "case": "açıklamasından sonra gittiği [2. Olağanüstü]",
+     "label": "ordinal"
+    },
+    {
+     "id": "t218",
+     "case": "açıklama da, Binali Yıldırım'ın [65. Hükümet'i]",
+     "label": "ordinal"
+    },
+    {
+     "id": "t219",
+     "case": "CHP’nin [36. Olağan]",
+     "label": "ordinal"
+    },
+    {
+     "id": "t220",
+     "case": "[2. Ordu]",
+     "label": "ordinal"
+    },
+    {
+     "id": "t221",
+     "case": "Ordu Komutanı Orgeneral Hasan Iğsız ve [7. Kolordu]",
+     "label": "ordinal"
+    },
+    {
+     "id": "t222",
+     "case": "sunduğu delilleri dikkate alan [14. Ağır]",
+     "label": "ordinal"
+    },
+    {
+     "id": "t223",
+     "case": "yaşandı. Tutuklama kararını veren [14. Ağır]",
+     "label": "ordinal"
+    },
+    {
+     "id": "t224",
+     "case": "[13. Ağır]",
+     "label": "ordinal"
+    },
+    {
+     "id": "t225",
+     "case": "Mahkemesi'ne geçici görevle atandı. [14. Ağır]",
+     "label": "ordinal"
+    },
+    {
+     "id": "t226",
+     "case": "Mahkemesi'ne geçici görevle atandı. [14. Ağır]",
+     "label": "ordinal"
+    },
+    {
+     "id": "t227",
+     "case": "Savcıların mütaalasından sonra [14. Ağır]",
+     "label": "ordinal"
+    },
+    {
+     "id": "t228",
+     "case": "önce 2'ye 1 tutuklama kararı veren [14. Ağır]",
+     "label": "ordinal"
+    },
+    {
+     "id": "t229",
+     "case": "StadyumuDünya Kupası Avrupa elemeleri [5. Grup'ta]",
+     "label": "ordinal"
+    },
+    {
+     "id": "t230",
+     "case": "Dünya Kupası Avrupa elemeleri [5. Grup'ta]",
+     "label": "ordinal"
+    },
+    {
+     "id": "t231",
+     "case": "FIFA Dünya Kupası Avrupa elemeleri [5. Grup'da]",
+     "label": "ordinal"
+    },
+    {
+     "id": "t232",
+     "case": "DP ve Anavatan Partisi [6. Olağanüstü]",
+     "label": "ordinal"
+    },
+    {
+     "id": "t233",
+     "case": "Haber Ajansı kaynağına göre Diyarbakır [8. Ana]",
+     "label": "ordinal"
+    },
+    {
+     "id": "t234",
+     "case": "[2. Mülki]",
+     "label": "ordinal"
+    },
+    {
+     "id": "t235",
+     "case": "Kategori:Türkiye [1. Futbol]",
+     "label": "ordinal"
+    },
+    {
+     "id": "t236",
+     "case": "Kategori:Türkiye [1. Futbol]",
+     "label": "ordinal"
+    },
+    {
+     "id": "t237",
+     "case": "Erzurum'da düzenlenen [25. Üniversiteler]",
+     "label": "ordinal"
+    },
+    {
+     "id": "t238",
+     "case": "Kategori:Türkiye [1. Futbol]",
+     "label": "ordinal"
+    },
+    {
+     "id": "t239",
+     "case": "Bilal Kısa'yla maçın [11. Dakikasında]",
+     "label": "ordinal"
+    },
+    {
+     "id": "t240",
+     "case": "öne geçen Galasaray, Jeremy Bokila'nın [40. Dakikada]",
+     "label": "ordinal"
+    },
+    {
+     "id": "t241",
+     "case": "1-1 berabere bitirdi. Ve Galatasaray, [49. Dakikasında]",
+     "label": "ordinal"
+    },
+    {
+     "id": "t242",
+     "case": "2-1 öne geçti. Dört dakika sonra, [53. Dakikada]",
+     "label": "ordinal"
+    },
+    {
+     "id": "t243",
+     "case": "yakaladı. Anel Hadzic'in golüyle 3-2 [58. Dakikada]",
+     "label": "ordinal"
+    },
+    {
+     "id": "t244",
+     "case": "58. Dakikada öne geçen Eskişehirspor, [68. Dakikada]",
+     "label": "ordinal"
+    },
+    {
+     "id": "t245",
+     "case": "Kaan Kanak golüyle farkı 2'ye çıkardı. [90. Dakikada]",
+     "label": "ordinal"
+    },
+    {
+     "id": "t246",
+     "case": "Kategori:Türkiye [1. Basketbol]",
+     "label": "ordinal"
+    },
+    {
+     "id": "t247",
+     "case": "Kayıp Trilyon davasında Ankara [9. Ağır]",
+     "label": "ordinal"
+    },
+    {
+     "id": "t248",
+     "case": "tutuklanma istemi ile İstanbul Nöbetçi [12. Ağır]",
+     "label": "ordinal"
+    },
+    {
+     "id": "t249",
+     "case": "Kategori:Türkiye [1. Futbol]",
+     "label": "ordinal"
+    },
+    {
+     "id": "t250",
+     "case": "Kategori:İspanya [1. Futbol]",
+     "label": "ordinal"
+    },
+    {
+     "id": "t251",
+     "case": "Kemal Kılıçdaroğlu, [33. Cumhuriyet]",
+     "label": "ordinal"
+    },
+    {
+     "id": "t252",
+     "case": "katılan 1189 oyun tamamını alarak [7. Cumhuriyet]",
+     "label": "ordinal"
+    },
+    {
+     "id": "t253",
+     "case": "etti. Baykal, 2008'de yapılan CHP [32. Kurultayı'nda]",
+     "label": "ordinal"
+    },
+    {
+     "id": "t254",
+     "case": "Kategori:Türkiye [1. Futbol]",
+     "label": "ordinal"
+    },
+    {
+     "id": "t255",
+     "case": "Fransa [1. Futbol]",
+     "label": "ordinal"
+    },
+    {
+     "id": "t256",
+     "case": "Kategori:Fransa [1. Futbol]",
+     "label": "ordinal"
+    },
+    {
+     "id": "t257",
+     "case": "yerine getirmeyerek, Parti Tüzüğünün [78. Maddenin]",
+     "label": "ordinal"
+    },
+    {
+     "id": "t258",
+     "case": "Parti Tüzüğünün 78. Maddenin [4. Fıkrasının]",
+     "label": "ordinal"
+    },
+    {
+     "id": "t259",
+     "case": "Yarışması'nın birincisi Alexander Rybak[54. Eurovision]",
+     "label": "ordinal"
+    },
+    {
+     "id": "t260",
+     "case": "[83. Geleneksel]",
+     "label": "ordinal"
+    },
+    {
+     "id": "t261",
+     "case": "salonu, Voltaire Bulvarı 50 numara, [11. Bölge]",
+     "label": "ordinal"
+    },
+    {
+     "id": "t262",
+     "case": "Alibert sokağı 18 ve 20 numaralar, [10. Bölge]",
+     "label": "ordinal"
+    },
+    {
+     "id": "t263",
+     "case": "cafe, Charonne sokağı 92 numara, [11. Bölge]",
+     "label": "ordinal"
+    },
+    {
+     "id": "t264",
+     "case": "Kategori:İngiltere [1. Futbol]",
+     "label": "ordinal"
+    },
+    {
+     "id": "t265",
+     "case": "Kategori:İngiltere [1. Futbol]",
+     "label": "ordinal"
+    },
+    {
+     "id": "t266",
+     "case": "sahada dizilişleriSon UEFA kupasının ([38. UEFA]",
+     "label": "ordinal"
+    },
+    {
+     "id": "t267",
+     "case": "Zekeriya Öz'ün emriyle, İstanbul [9. Ağır]",
+     "label": "ordinal"
+    },
+    {
+     "id": "t268",
+     "case": "Türkiye Basketbol [2. Ligi'nde]",
+     "label": "ordinal"
+    },
+    {
+     "id": "t269",
+     "case": "Kategori:Türkiye [1. Basketbol]",
+     "label": "ordinal"
+    },
+    {
+     "id": "t270",
+     "case": "Kategori:Türkiye [2. Basketbol]",
+     "label": "ordinal"
+    },
+    {
+     "id": "t271",
+     "case": "4 Ağustos’ta Orgeneral Iğsız’ın yerine [1. Ordu]",
+     "label": "ordinal"
+    },
+    {
+     "id": "t272",
+     "case": "ve yaygınlaşması için düzenleyeceği [2. Uluslararası]",
+     "label": "ordinal"
+    },
+    {
+     "id": "t273",
+     "case": "Türkiye'nin [9. Cumhurbaşkanı]",
+     "label": "ordinal"
+    },
+    {
+     "id": "t274",
+     "case": "Kategori:Türkiye [1. Futbol]",
+     "label": "ordinal"
+    },
+    {
+     "id": "t275",
+     "case": "Komutanı görevindeki Şener Eruygur ve [1. Ordu]",
+     "label": "ordinal"
+    },
+    {
+     "id": "t276",
+     "case": "Kategori:Türkiye [1. Futbol]",
+     "label": "ordinal"
+    },
+    {
+     "id": "t277",
+     "case": "Kategori:Türkiye [1. Futbol]",
+     "label": "ordinal"
+    },
+    {
+     "id": "t278",
+     "case": "11. duruşması bugün görüldü. İstanbul [16. Ağır]",
+     "label": "ordinal"
+    },
+    {
+     "id": "t279",
+     "case": "Türk Silahlı Kuvvetleri eski [1. Ordu]",
+     "label": "ordinal"
+    },
+    {
+     "id": "t280",
+     "case": "İddialara göre plan dönemin [1. Ordu]",
+     "label": "ordinal"
+    },
+    {
+     "id": "t281",
+     "case": "değişiklik sayısı 8.59'du. En kaliteli [3. Vikihaber'di.]",
+     "label": "ordinal"
+    },
+    {
+     "id": "t282",
+     "case": "düşmesi’ başlığı altında Anayasa’nın [84. Maddesi]",
+     "label": "ordinal"
+    },
+    {
+     "id": "t283",
+     "case": "başarısız olunca Doğru Yol Partisi ile [54. Türkiye]",
+     "label": "ordinal"
+    },
+    {
+     "id": "t284",
+     "case": "Komutanı Orgeneral Bekir Kalyoncu ve [2. Ordu]",
+     "label": "ordinal"
+    },
+    {
+     "id": "t285",
+     "case": "Yüksekova'ya geçti. Yüksekova [3. Taktik]",
+     "label": "ordinal"
+    },
+    {
+     "id": "t286",
+     "case": "tanınmayı başardı. Bonomo ayrıca [38. Altın]",
+     "label": "ordinal"
+    },
+    {
+     "id": "t287",
+     "case": "2008’de 103., 2009’da 123., 2010’da da [138. Sırada]",
+     "label": "ordinal"
+    },
+    {
+     "id": "t288",
+     "case": "Dünya Atletizm Şampiyonası'nda ([12. Dünya]",
+     "label": "ordinal"
+    },
+    {
+     "id": "t289",
+     "case": "Merkez Bağlar ilçesi Körhat [70. Sokaktaki]",
+     "label": "ordinal"
+    },
+    {
+     "id": "t290",
+     "case": "engellenmesine ilişkin karar, Ankara [1. Sulh]",
+     "label": "ordinal"
+    },
+    {
+     "id": "t291",
+     "case": "oldu. Kara Kuvvetleri Komutanlığına [1. Ordu]",
+     "label": "ordinal"
+    },
+    {
+     "id": "t292",
+     "case": "Asayiş Bölük Komutanlığı, Kavşak [2. Motorize]",
+     "label": "ordinal"
+    },
+    {
+     "id": "t293",
+     "case": "Barkandi ve Keklikkaya sınır tepeleri, [2. Motorize]",
+     "label": "ordinal"
+    },
+    {
+     "id": "t294",
+     "case": "videoları ile çocuk pornosu bulundu [8. Ağır]",
+     "label": "ordinal"
+    },
+    {
+     "id": "t295",
+     "case": "konuşlandırılan Amerikan donanmasının [5. Filosu,]",
+     "label": "ordinal"
+    },
+    {
+     "id": "t299",
+     "case": "Olayın ardından Türkiye Cumhuriyeti [60. Hükümet]",
+     "label": "ordinal"
+    },
+    {
+     "id": "t300",
+     "case": "Kategori:İtalya [1. Futbol]",
      "label": "ordinal"
     }
    ]

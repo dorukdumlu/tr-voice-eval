@@ -13,7 +13,8 @@ SUITE_NAMES = {
     ("frontend", "numbers"): "sentences with numbers (Wikipedia, Wikinews)",
     ("frontend", "assistant"): "assistant formats (written here)",
     ("ordinals", "lower_case"): "ordinals before a lower-case word (occurrences)",
-    ("ordinals", "capitalised"): "capitalised sample: ordinal or not",
+    ("ordinals", "capitalised"): "capitalised, sample the rule was written on",
+    ("ordinals", "capitalised_test"): "capitalised, held-out sample",
     ("nemo", "assistant"): "assistant formats (written here)",
     ("ha", "intents"): "time and date questions, and non-questions",
     ("ha_responses", "responses"): "answers with realistic entities (thermostat, covers)",
@@ -33,6 +34,14 @@ COMPARISONS = [
         "espeak-upstream",
         "espeak-pr2724",
         "",
+    ),
+    (
+        "Ordinals before a capital: espeak-ng ordinalBeforeCapital (local branch)",
+        ["ordinals"],
+        "espeak-pr2724",
+        "espeak-capital",
+        "The rule was written against the first sample; the held-out sample was drawn and labelled before it was "
+        "run, and is reported as measured. The branch is not public yet.",
     ),
     ("Understanding the question: Home Assistant intents", ["ha"], "ha-upstream", "ha-pr4378-date", ""),
     (

@@ -14,8 +14,15 @@ PY=${PYTHON:-python3}
 
 ESPEAK_UPSTREAM=ee9fa7cc4704d683020526f47a9655f14c8d5f4c  # espeak-ng master, 2026-11-19
 ESPEAK_PR2724=f31ad3fa7d40297c9fff1ded213ffdc153b03e76    # espeak-ng/espeak-ng#2724, Turkish ordinals
+# ordinalBeforeCapital, on top of #2724; not on GitHub yet, so built only with ESPEAK_REPO pointing at a clone
+# that has it and ESPEAK_CAPITAL=1
+ESPEAK_CAPITAL_COMMIT=246639a
 
-for pair in "espeak-upstream $ESPEAK_UPSTREAM" "espeak-pr2724 $ESPEAK_PR2724"; do
+builds=("espeak-upstream $ESPEAK_UPSTREAM" "espeak-pr2724 $ESPEAK_PR2724")
+if [ -n "${ESPEAK_CAPITAL:-}" ]; then
+    builds+=("espeak-capital $(git -C "${ESPEAK_REPO:?}" rev-parse "$ESPEAK_CAPITAL_COMMIT")")
+fi
+for pair in "${builds[@]}"; do
     set -- $pair
     scripts/build_espeak.sh "$2" "$WORK/$1"
     $PY eval/frontend.py --espeak "$WORK/$1/build" --label "$1"

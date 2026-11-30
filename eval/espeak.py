@@ -21,12 +21,12 @@ class Espeak:
 
     @functools.lru_cache(maxsize=None)
     def ipa(self, text: str) -> str:
-        return self._run("-v", self.voice, "-q", "--ipa", text)
+        return self._run("-v", self.voice, "-q", "--ipa", "--", text)  # text may start with "-"
 
     @functools.lru_cache(maxsize=None)
     def mnemonics(self, text: str) -> str:
         """espeak-ng's own phoneme mnemonics (-x), which mark the ordinal suffix as "ndZ"."""
-        return self._run("-v", self.voice, "-q", "-x", text)
+        return self._run("-v", self.voice, "-q", "-x", "--", text)
 
     def describe(self) -> dict:
         version = self._run("--version").split(" Data at:")[0]  # the rest is a local path

@@ -1,0 +1,116 @@
+{
+ "kind": "ordinals",
+ "label": "espeak-capital",
+ "system": {
+  "name": "espeak-ng",
+  "version": "eSpeak NG text-to-speech: 1.53.0",
+  "commit": "246639a3e400fca4d168b1b1a59c40f5ed387cba"
+ },
+ "date": "2026-11-30",
+ "suites": {
+  "lower_case": {
+   "data": "0ef9c5ed2f48",
+   "total": 6156,
+   "passed": 6154,
+   "failures": [
+    {
+     "id": "0. satıra",
+     "count": 1
+    },
+    {
+     "id": "0. şekil",
+     "count": 1
+    }
+   ]
+  },
+  "capitalised": {
+   "data": "331418da814a",
+   "total": 285,
+   "passed": 282,
+   "by_label": {
+    "ordinal": {
+     "total": 266,
+     "passed": 266
+    },
+    "cardinal": {
+     "total": 19,
+     "passed": 16
+    }
+   },
+   "failures": [
+    {
+     "id": "c030",
+     "case": "Today (Institute of Physics) 42 (2): [78. Bibcode:1989PhT....42b..78H.]",
+     "label": "cardinal"
+    },
+    {
+     "id": "c264",
+     "case": "Hermann Höhn (* [27. Aralık]",
+     "label": "cardinal"
+    },
+    {
+     "id": "c276",
+     "case": "of hiding. The Texas Chainsaw Massacre [2. The]",
+     "label": "cardinal"
+    }
+   ]
+  },
+  "capitalised_test": {
+   "data": "00663e06edfb",
+   "total": 291,
+   "passed": 283,
+   "by_label": {
+    "ordinal": {
+     "total": 272,
+     "passed": 270
+    },
+    "cardinal": {
+     "total": 19,
+     "passed": 13
+    }
+   },
+   "failures": [
+    {
+     "id": "t014",
+     "case": "(February 24, 1956) 123 (3191): [307. Bibcode:1956Sci...123..307F.]",
+     "label": "cardinal"
+    },
+    {
+     "id": "t046",
+     "case": "The Edgar Allan Poe Society, 1990. s. [110. ISBN]",
+     "label": "cardinal"
+    },
+    {
+     "id": "t069",
+     "case": "Petaluma, CA: Nar İletişim, Inc. p. [11. ISBN]",
+     "label": "cardinal"
+    },
+    {
+     "id": "t156",
+     "case": "und Texte zur Antike und Christentum [11. Tübingen:]",
+     "label": "cardinal"
+    },
+    {
+     "id": "t171",
+     "case": "Kanada'ya karşı 1974 serisinin 5-[8. Oyunları]",
+     "label": "ordinal"
+    },
+    {
+     "id": "t195",
+     "case": "o zamanlar 27 yaşındaydı, ben de [44. Çocuk]",
+     "label": "cardinal"
+    },
+    {
+     "id": "t259",
+     "case": "Yarışması'nın birincisi Alexander Rybak[54. Eurovision]",
+     "label": "ordinal"
+    },
+    {
+     "id": "t296",
+     "case": "atan Veinstein’ın, “İlk Osmanlı Sefiri [28. Mehmet]",
+     "label": "cardinal"
+    }
+   ]
+  }
+ }
+}

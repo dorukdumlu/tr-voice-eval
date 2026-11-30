@@ -12,6 +12,7 @@ SUITES = {
     "numbers/sentences.tsv": ["id", "source", "title", "written", "spoken", "status", "note"],
     "ordinals/occurrences.tsv": ["source", "title", "number", "next_word", "context"],
     "ordinals/capitalised_sample.tsv": ["id", "line", "number", "next_word", "label", "note", "context"],
+    "ordinals/capitalised_test.tsv": ["id", "line", "source", "number", "next_word", "label", "note", "context"],
     "assistant/formats.tsv": ["id", "category", "written", "spoken"],
     "intents/ha_tr.tsv": ["id", "expected_intent", "sentence", "origin"],
     "responses/ha_tr.tsv": ["id", "question", "situation", "accepted", "note"],
@@ -75,15 +76,21 @@ def test_responses_match_the_cases_home_assistant_is_asked():
     assert asked == [(r["id"], r["question"]) for r in rows("responses/ha_tr.tsv")]
 
 
+def test_held_out_sample_shares_no_case_with_the_first():
+    first = {r["line"] for r in rows("ordinals/capitalised_sample.tsv")}
+    assert not first & {r["line"] for r in rows("ordinals/capitalised_test.tsv")}
+
+
 def test_ordinal_corpus():
     rs = rows("ordinals/occurrences.tsv")
     assert len(rs) == 10120
     assert all(re.fullmatch(r"\d{1,4}", r["number"]) for r in rs)
 
 
-def test_capitalised_sample_points_into_the_corpus():
+@pytest.mark.parametrize("name", ["ordinals/capitalised_sample.tsv", "ordinals/capitalised_test.tsv"])
+def test_capitalised_samples_point_into_the_corpus(name):
     corpus = rows("ordinals/occurrences.tsv")
-    sample = rows("ordinals/capitalised_sample.tsv")
+    sample = rows(name)
     assert len(sample) == 300
     for r in sample:
         assert r["label"] in {"ordinal", "cardinal", "either"}, r["id"]
