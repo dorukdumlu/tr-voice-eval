@@ -4,7 +4,7 @@ a02	time	Toplantı 09:00'da.	Toplantı dokuzda.
 a03	time	Saat 17.30'da kapanır.	Saat on yedi otuzda kapanır.
 a04	time	Alarm 07:15 için kuruldu.	Alarm yedi on beş için kuruldu.
 a05	temperature	Hava 23 °C.	Hava yirmi üç santigrat derece.|Hava yirmi üç derece.
-a06	temperature	Sıcaklık 23,5 °C.	Sıcaklık yirmi üç buçuk santigrat derece.|Sıcaklık yirmi üç virgül beş santigrat derece.|Sıcaklık yirmi üç buçuk derece.
+a06	temperature	Sıcaklık 23,5 °C.	Sıcaklık yirmi üç buçuk santigrat derece.|Sıcaklık yirmi üç virgül beş santigrat derece.|Sıcaklık yirmi üç buçuk derece.|Sıcaklık yirmi üç virgül beş derece.
 a07	temperature	Dışarısı -3 °C.	Dışarısı eksi üç santigrat derece.|Dışarısı eksi üç derece.
 a08	temperature	Salon 21,5 derece.	Salon yirmi bir buçuk derece.|Salon yirmi bir virgül beş derece.
 a09	percent	Nem %45.	Nem yüzde kırk beş.
@@ -22,8 +22,8 @@ a20	decimal	Ortalama 2,5.	Ortalama iki buçuk.|Ortalama iki virgül beş.
 a21	duration	Kalan süre 15 dk.	Kalan süre on beş dakika.
 a22	duration	Pişirme 25 dakika sürer.	Pişirme yirmi beş dakika sürer.
 a23	speed	Rüzgar 15 km/sa.	Rüzgar saatte on beş kilometre.
-a24	range	Sıcaklık 18-24 °C arasında.	Sıcaklık on sekiz ile yirmi dört santigrat derece arasında.|Sıcaklık on sekiz ile yirmi dört derece arasında.
-a25	range	Teslimat 3-5 iş günü.	Teslimat üç ile beş iş günü.
+a24	range	Sıcaklık 18-24 °C arasında.	Sıcaklık on sekiz ile yirmi dört santigrat derece arasında.|Sıcaklık on sekiz ile yirmi dört derece arasında.|Sıcaklık on sekiz yirmi dört santigrat derece arasında.|Sıcaklık on sekiz yirmi dört derece arasında.
+a25	range	Teslimat 3-5 iş günü.	Teslimat üç ile beş iş günü.|Teslimat üç beş iş günü.
 a26	cardinal	Kapıda 2 paket var.	Kapıda iki paket var.
 a27	cardinal	3 ışık açık.	Üç ışık açık.
 a28	cardinal	1990'larda yapıldı.	Bin dokuz yüz doksanlarda yapıldı.

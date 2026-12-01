@@ -53,7 +53,7 @@ def test_numbers():
     for r in rs:
         assert re.search(r"\d", r["written"]), r["id"]
         assert r["status"] == "scored" or r["note"], f"{r['id']}: an excluded row says why"
-        assert r["status"] == "excluded" or r["spoken"], r["id"]
+        assert r["status"] == "excluded" or all(s.strip() for s in r["spoken"].split("|")), r["id"]
 
 
 def test_assistant():

@@ -25,6 +25,10 @@ sentence labelled wrong and a random 20 of those labelled correct, and agreed on
 
 The 15 sentences that are not scored are in the file with `status = excluded` and a note.
 
+`spoken` can hold more than one accepted reading, separated by `|`. NeMo reads a range with "ile" ("on yedi ile yirmi
+dört eylül"); in speech the "ile" is often left out ("on yedi yirmi dört eylül"), so for the seven sentences with a
+range or a season ("2014-15") the reading without it is accepted too. Scores ("2-1 yendi") have no "ile" in either.
+
 Because the references come from NeMo, this suite measures other systems against NeMo's checked output; it does not
 score NeMo itself.
 

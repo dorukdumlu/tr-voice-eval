@@ -15,14 +15,16 @@ PY=${PYTHON:-python3}
 ESPEAK_UPSTREAM=ee9fa7cc4704d683020526f47a9655f14c8d5f4c  # espeak-ng master, 2026-11-19
 ESPEAK_PR2724=f31ad3fa7d40297c9fff1ded213ffdc153b03e76    # espeak-ng/espeak-ng#2724, Turkish ordinals
 # Local branches, not on GitHub yet: built only with ESPEAK_REPO pointing at a clone that has them and
-# ESPEAK_LOCAL=1. ordinalBeforeCapital is on top of #2724; the minus sign is on top of upstream.
+# ESPEAK_LOCAL=1. ordinalBeforeCapital is on top of #2724; the minus sign and the units are on top of upstream.
 ESPEAK_CAPITAL_COMMIT=246639a
 ESPEAK_MINUS_COMMIT=3775e5c
+ESPEAK_UNITS_COMMIT=bd34864
 
 builds=("espeak-upstream $ESPEAK_UPSTREAM" "espeak-pr2724 $ESPEAK_PR2724")
 if [ -n "${ESPEAK_LOCAL:-}" ]; then
     builds+=("espeak-capital $(git -C "${ESPEAK_REPO:?}" rev-parse "$ESPEAK_CAPITAL_COMMIT")")
     builds+=("espeak-minus $(git -C "$ESPEAK_REPO" rev-parse "$ESPEAK_MINUS_COMMIT")")
+    builds+=("espeak-units $(git -C "$ESPEAK_REPO" rev-parse "$ESPEAK_UNITS_COMMIT")")
 fi
 for pair in "${builds[@]}"; do
     set -- $pair

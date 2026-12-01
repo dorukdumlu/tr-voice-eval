@@ -9,21 +9,15 @@
  "date": "2026-12-01",
  "suites": {
   "numbers": {
-   "data": "d00e0cc744fc",
+   "data": "e1d84a84e302",
    "total": 185,
-   "passed": 144,
+   "passed": 150,
    "failures": [
     {
      "id": "001",
      "written": "2021 Times Higher Education Dünya Üniversite Sıralamasında dünya çapında 167. sırada yer almıştır.",
      "spoken": "iki bin yirmi bir Times Higher Education Dünya Üniversite Sıralamasında dünya çapında yüz altmış yedinci sırada yer almıştır.",
      "got": "icˈi bˈin jirmˌibˈir timˈɛs hɪɟhˈɛr edudʒatiˈɔn dønjˈa ynivɛrsitˈɛ sɯɾaɫamasɯndˈa dønjˈa tʃapɯndˈa jˈyz aɫtmˌɯʃjedˈi sˈɯɾada jˈɛr aɫmˈɯʃtɯr"
-    },
-    {
-     "id": "003",
-     "written": "2008 - 2009 döneminde Murat Hacıoğlu Kocaelispor'da top koşturmuştur.",
-     "spoken": "iki bin sekiz ile iki bin dokuz döneminde Murat Hacıoğlu Kocaelispor'da top koşturmuştur.",
-     "got": "icˈi bˈin secˈɪz icˈi bˈin dˈokuz dœnemɪndˈɛ muɾˈat hadʒɯoːɫˈʊ kodʒaelɪspɔrdˈa tˈɔp kɔʃtʊrmˈʊʃtʊr"
     },
     {
      "id": "005",
@@ -74,28 +68,10 @@
      "got": "kœjˈøn hemˈæn yzeɾɪndekˈɪ kajaɫˈɯk aɫandˈa kœjˈɛ adɯnˈɯ veɾˈæn kˈalenɪn uɾartuɫˈar dœnemɪndˈɛ mˌɛˈœ jedˈi jøzjˈɯɫ baʃɫaɾɯndˈa japɯɫdɯːˈɯ dyʃynølmɛktˈedɪr"
     },
     {
-     "id": "037",
-     "written": "Larenjit belirtileri sarkoidozu olan kişilerin sadece %0,5-5'inde bulunur.",
-     "spoken": "Larenjit belirtileri sarkoidozu olan kişilerin sadece yüzde sıfır virgül beş ile beşinde bulunur.",
-     "got": "ɫaɾænʒˈɪt belɪrtileɾˈɪ sarkoidozˈʊ oɫˈan kiʃileɾˈɪn sadˈedʒɛ jøzdˈɛ sɯfˈɯr virɡˌøl bˈɛʃ bˈɛʃ ɪndˈɛ buɫunˈʊr"
-    },
-    {
      "id": "043",
      "written": "Kazakistan'da 19. yüzyıldan bu yana önemli bir Rus nüfusu olmuştur.",
      "spoken": "Kazakistan'da on dokuzuncu yüzyıldan bu yana önemli bir Rus nüfusu olmuştur.",
      "got": "kazakɪstandˈa ˌondˈokuz jøzjɯɫdˈan bʊ janˈa œnæmlˈɪ bɪr rˈʊs nyfusˈʊ ɔɫmˈʊʃtʊr"
-    },
-    {
-     "id": "047",
-     "written": "Adana Altın Koza Film Festivali, 17-24 Eylül 2011 tarihleri arasında Adana Büyükşehir Belediyesi tarafından düzenlenen film festivali.",
-     "spoken": "Adana Altın Koza Film Festivali, on yedi ile yirmi dört eylül iki bin on bir tarihleri arasında Adana Büyükşehir Belediyesi tarafından düzenlenen film festivali.",
-     "got": "adˈana aɫtˈɯn kozˈa fˈɪlm fɛstivalˈɪ ˌonjedˈi jirmˌidˈœrt ɛjlˈøl icˈi bˈin ˈonbir taɾɪhleɾˈɪ aɾasɯndˈa adˈana byjøkʃehˈɪr beledijesˈɪ taɾafɯndˈan dyzænlenˈæn fˈɪlm fɛstivalˈɪ"
-    },
-    {
-     "id": "051",
-     "written": "Türkiye Kupasında ise Final'de Galatasaray'a ile 1 - 0 yenilerek turnuvayı finalist olarak bitirmiştir.Kupa Finalisti olduğundan bir sonraki sene 2014-15 UEFA Avrupa Ligi'ne ikinci öneleme turundan katılacaktır.",
-     "spoken": "Türkiye Kupasında ise Final'de Galatasaray'a ile bir sıfır yenilerek turnuvayı finalist olarak bitirmiştir.Kupa Finalisti olduğundan bir sonraki sene iki bin on dört ile on beş UEFA Avrupa Ligi'ne ikinci öneleme turundan katılacaktır.",
-     "got": "tˈørkijɛ kupasɯndˈa ˈise finaɫdˈɛ ɡaɫatasaɾajˈa ˌilɛ bˈir sɯfˈɯr jenileɾˈɛk tʊrnuvajˈɯ finalˈɪst oɫaɾˈak bitɪrmˈɪʃtɪr kupˈa finalɪstˈɪ ɔɫdʊːndˈan bɪr sɔnrakˈɪ senˈɛ icˈi bˈin ˌondˈœrt ˌonbˈɛʃ uefˈa ˈavrupa liɟinˈɛ ikɪndʒˈɪ œnˈelemɛ tuɾʊndˈan katɯɫadʒˈaktɯr"
     },
     {
      "id": "055",
@@ -230,12 +206,6 @@
      "got": "ɟœsteɾidʒilˈɛr ɟœsteɾijˈɛ jeɾˈæl saˈat ˌilɛ ˌonjedˈi nɔktˈa sɯfˈɯr sɯfˈɯr dˈa ˌutˌɛdʒˈɛ ˌonbˈɛʃ nɔktˈa sɯfˈɯr sɯfˈɯr ˌilɛ baːɫˈɯ ɟynˈɛʃ jenˈɪ pazˈar vɛ ʃɛvkˈɛt symˈɛr mahaɫleleɾɪndˈɛ bˈaʃɫadɯ"
     },
     {
-     "id": "147",
-     "written": "Carvalhal teknik direktörlük kariyerinde 2001-2002 senelerinde 3.",
-     "spoken": "Carvalhal teknik direktörlük kariyerinde iki bin bir ile iki bin iki senelerinde üç.",
-     "got": "dʒarvaɫhˈaɫ tɛknˈɪk diɾɛktœrlˈøk kaɾijeɾɪndˈɛ icˈi bˈin bˈir icˈi bˈin icˈi seneleɾɪndˈɛ ˈytʃ"
-    },
-    {
      "id": "151",
      "written": "Uydunun planlanan yörüngesinin dünya yüzeyinden yaklaşık 700 km yükseklikte olacağı bildirildi.",
      "spoken": "Uydunun planlanan yörüngesinin dünya yüzeyinden yaklaşık yedi yüz kilometre yükseklikte olacağı bildirildi.",
@@ -252,19 +222,13 @@
      "written": "Türkiye, 25 Şubat 2011, Cuma günü saat 19.30'da TRT Müzik kanalında 2011 Eurovision Şarkı Yarışması'nda Yüksek Sadakat'ın seslendireceği şarkıyı TRT Genel Müdürü İbrahim Şahin'in konuşmasının ardından ilk kez açıklayacak.",
      "spoken": "Türkiye, yirmi beş şubat iki bin on bir, Cuma günü saat on dokuz otuzda TRT Müzik kanalında iki bin on bir Eurovision Şarkı Yarışması'nda Yüksek Sadakat'ın seslendireceği şarkıyı TRT Genel Müdürü İbrahim Şahin'in konuşmasının ardından ilk kez açıklayacak.",
      "got": "tˈørkijɛ jirmˌibˈɛʃ ʃubˈat icˈi bˈin ˈonbir dʒˈuma ɟynˈø saˈat ˌondˈokuz nɔktˈa otˈuz dˈa tˌɛɾˌɛtˈɛ myzˈɪk kanaɫɯndˈa icˈi bˈin ˈonbir euɾovisiˈɔn ʃarkˈɯ jaɾɯʃmasɯndˈa jˈøksɛk sadakatˈɯn sɛslændiɾedʒejˈɪ ʃarkɯjˈɯ tˌɛɾˌɛtˈɛ ɟenˈæl mˈydyɾø ɪbrˈahɪm ʃahinˈɪn konʊʃmasɯnˈɯn ardɯndˈan ˈɪlk kˈɛz atʃˈɯkɫajadʒak"
-    },
-    {
-     "id": "191",
-     "written": "Ayrıca, 2008-2009 İsrail-Gazze çatışması sırasında yaklaşık 1300 Filstinli ve 13 İsrailli hayatını kaybetmişti.",
-     "spoken": "Ayrıca, iki bin sekiz ile iki bin dokuz İsrail-Gazze çatışması sırasında yaklaşık bin üç yüz Filstinli ve on üç İsrailli hayatını kaybetmişti.",
-     "got": "ajrɯdʒˈa icˈi bˈin secˈɪz icˈi bˈin dˈokuz ɪsraˈɪlɡazzˈɛ tʃatɯʃmasˈɯ sɯɾasɯndˈa jakɫaʃˈɯk bˈin ˈytʃjˈyz fɪlstɪnlˈɪ vɛ ˌonˈytʃ ɪsraɪllˈɪ hajatɯnˈɯ kajbɛtmɪʃtˈɪ"
     }
    ]
   },
   "assistant": {
-   "data": "cd2167be6f05",
+   "data": "1f5c73c291cf",
    "total": 31,
-   "passed": 14,
+   "passed": 15,
    "failures": [
     {
      "id": "a02",
@@ -355,12 +319,6 @@
      "written": "Sıcaklık 18-24 °C arasında.",
      "spoken": "Sıcaklık on sekiz ile yirmi dört santigrat derece arasında.",
      "got": "sɯdʒakɫˈɯk ˌonsecˈɪz jirmˌidˈœrt deɾedʒˈɛ dʒˈɛ aɾasɯndˈa"
-    },
-    {
-     "id": "a25",
-     "written": "Teslimat 3-5 iş günü.",
-     "spoken": "Teslimat üç ile beş iş günü.",
-     "got": "tɛslimˈat ˈytʃ bˈɛʃ ˈɪʃ ɟynˈø"
     },
     {
      "id": "a30",

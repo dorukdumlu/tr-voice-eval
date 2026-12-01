@@ -12,7 +12,7 @@ Shares with a 95% interval; *fixed* and *broken* count the same items in the two
 | | before | after | fixed / broken |
 |---|---|---|---|
 | espeak-ng (Piper's phonemizer): ordinals before a lower-case word, 6,156 occurrences | 0% | 99.9% with espeak-ng/espeak-ng#2724 | 6154 / 0 |
-| espeak-ng: sentences with numbers, read like the checked reference | 144 of 185 (77.8%, 71.3–83.2) | 154 of 185 (83.2%, 77.2–87.9) | 10 / 0 |
+| espeak-ng: sentences with numbers, read like the checked reference | 150 of 185 (81.1%, 74.8–86.1) | 160 of 185 (86.5%, 80.8–90.7) | 10 / 0 |
 | espeak-ng: ordinals before a capitalised word, labelled sample | 0 of 266 | 0 of 266 | open |
 | Home Assistant: Turkish time and date questions understood | 0 of 25 | 25 of 25 with OHF-Voice/intents#4378 and a date branch | 25 / 0 |
 | Home Assistant: answers right, with realistic devices | 5 of 10 | 8 of 10 with OHF-Voice/intents#4383 | 3 / 0 |

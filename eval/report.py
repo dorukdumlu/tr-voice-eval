@@ -51,6 +51,14 @@ COMPARISONS = [
         'Only `a31` isolates the minus sign; `a07` has it too but still fails on "°C". The branch is not '
         "public yet.",
     ),
+    (
+        "Units: espeak-ng tr_list (local branch)",
+        ["frontend"],
+        "espeak-upstream",
+        "espeak-units",
+        'km, cm, mm, kg, mg, dk, kWh and TL read in full, and °C as "derece". A unit with an apostrophe suffix '
+        '("5 TL\'nin", "3 km\'lik") is still spelled out. The branch is not public yet.',
+    ),
     ("Understanding the question: Home Assistant intents", ["ha"], "ha-upstream", "ha-pr4378-date", ""),
     (
         "What Home Assistant says back",

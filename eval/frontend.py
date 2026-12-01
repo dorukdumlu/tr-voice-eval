@@ -32,7 +32,7 @@ def key(ipa: str) -> str:
 def load_suites() -> dict:
     with open(ROOT / NUMBERS, encoding="utf-8") as fh:
         numbers = [
-            (r["id"], r["written"], [r["spoken"]])
+            (r["id"], r["written"], r["spoken"].split("|"))
             for r in csv.DictReader(fh, delimiter="\t")
             if r["status"] == "scored"
         ]
