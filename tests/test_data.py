@@ -16,6 +16,7 @@ SUITES = {
     "assistant/formats.tsv": ["id", "category", "written", "spoken"],
     "intents/ha_tr.tsv": ["id", "expected_intent", "sentence", "origin"],
     "responses/ha_tr.tsv": ["id", "question", "situation", "accepted", "note"],
+    "suffixes/cases.tsv": ["id", "split", "written", "spoken", "count"],
 }
 
 
@@ -79,6 +80,16 @@ def test_responses_match_the_cases_home_assistant_is_asked():
 def test_held_out_sample_shares_no_case_with_the_first():
     first = {r["line"] for r in rows("ordinals/capitalised_sample.tsv")}
     assert not first & {r["line"] for r in rows("ordinals/capitalised_test.tsv")}
+
+
+def test_suffixes():
+    rs = rows("suffixes/cases.tsv")
+    assert {r["split"] for r in rs} == {"dev", "test", "thousands"}
+    assert sum(r["split"] == "dev" for r in rs) == sum(r["split"] == "test" for r in rs)
+    for r in rs:
+        number, suffix = r["written"].split("'")
+        assert re.fullmatch(r"[\d.]+(,\d{1,2})?", number) and suffix.isalpha(), r["id"]
+        assert r["spoken"] and int(r["count"]) > 0, r["id"]
 
 
 def test_ordinal_corpus():

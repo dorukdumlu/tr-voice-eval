@@ -333,6 +333,2391 @@
      "got": "dɯʃaɾɯsˈɯ ˈytʃ dˈeɾedʒɛ"
     }
    ]
+  },
+  "suffixes_dev": {
+   "data": "46a4b2561ac9",
+   "total": 192,
+   "passed": 0,
+   "by_label": {
+    "sounds": {
+     "total": 192,
+     "passed": 168
+    },
+    "one_word": {
+     "total": 192,
+     "passed": 0
+    }
+   },
+   "failures": [
+    {
+     "id": "s001",
+     "written": "0'lık",
+     "spoken": "sıfırlık",
+     "got": "sɯfˈɯr ɫˈɯk"
+    },
+    {
+     "id": "s002",
+     "written": "1'a",
+     "spoken": "bire",
+     "got": "bˈir ˈa"
+    },
+    {
+     "id": "s003",
+     "written": "1'de",
+     "spoken": "birde",
+     "got": "bˈir dˈɛ"
+    },
+    {
+     "id": "s004",
+     "written": "1'den",
+     "spoken": "birden",
+     "got": "bˈir dˈæn"
+    },
+    {
+     "id": "s006",
+     "written": "1'e",
+     "spoken": "bire",
+     "got": "bˈir ˈɛ"
+    },
+    {
+     "id": "s007",
+     "written": "1'le",
+     "spoken": "birle",
+     "got": "bˈir lˈɛ"
+    },
+    {
+     "id": "s008",
+     "written": "1'lik",
+     "spoken": "birlik",
+     "got": "bˈir lˈɪk"
+    },
+    {
+     "id": "s010",
+     "written": "10'a",
+     "spoken": "ona",
+     "got": "ˈon ˈa"
+    },
+    {
+     "id": "s011",
+     "written": "10'da",
+     "spoken": "onda",
+     "got": "ˈon dˈa"
+    },
+    {
+     "id": "s013",
+     "written": "10'u",
+     "spoken": "onu",
+     "got": "ˈon ˈʊ"
+    },
+    {
+     "id": "s014",
+     "written": "100'de",
+     "spoken": "yüzde",
+     "got": "jˈyz dˈɛ"
+    },
+    {
+     "id": "s017",
+     "written": "1016'da",
+     "spoken": "bin on altıda",
+     "got": "bˈin ˌonaɫtˈɯ dˈa"
+    },
+    {
+     "id": "s019",
+     "written": "102'yi",
+     "spoken": "yüz ikiyi",
+     "got": "jˈyz icˈi jˈɪ"
+    },
+    {
+     "id": "s022",
+     "written": "11'e",
+     "spoken": "on bire",
+     "got": "ˈonbir ˈɛ"
+    },
+    {
+     "id": "s023",
+     "written": "11'in",
+     "spoken": "on birin",
+     "got": "ˈonbir ˈɪn"
+    },
+    {
+     "id": "s025",
+     "written": "11'nda",
+     "spoken": "on birnda",
+     "got": "ˈonbir ndˈa"
+    },
+    {
+     "id": "s026",
+     "written": "1105'ten",
+     "spoken": "bin yüz beşten",
+     "got": "bˈin jˈyz bˈɛʃ tˈæn"
+    },
+    {
+     "id": "s027",
+     "written": "1122'den",
+     "spoken": "bin yüz yirmi ikiden",
+     "got": "bˈin jˈyz jirmˌiicˈi dˈæn"
+    },
+    {
+     "id": "s029",
+     "written": "1150'lerden",
+     "spoken": "bin yüz ellilerden",
+     "got": "bˈin jˈyz ellˈi lɛrdˈæn"
+    },
+    {
+     "id": "s030",
+     "written": "119'd",
+     "spoken": "yüz on dokuzd",
+     "got": "jˈyz ˌondˈokuz d"
+    },
+    {
+     "id": "s031",
+     "written": "12'de",
+     "spoken": "on ikide",
+     "got": "ˈonici dˈɛ"
+    },
+    {
+     "id": "s032",
+     "written": "12'den",
+     "spoken": "on ikiden",
+     "got": "ˈonici dˈæn"
+    },
+    {
+     "id": "s036",
+     "written": "1222'de",
+     "spoken": "bin iki yüz yirmi ikide",
+     "got": "bˈin ˈicijyz jirmˌiicˈi dˈɛ"
+    },
+    {
+     "id": "s037",
+     "written": "1227'de",
+     "spoken": "bin iki yüz yirmi yedide",
+     "got": "bˈin ˈicijyz jirmˌijedˈi dˈɛ"
+    },
+    {
+     "id": "s040",
+     "written": "1258'e",
+     "spoken": "bin iki yüz elli sekize",
+     "got": "bˈin ˈicijyz ellˌisecˈɪz ˈɛ"
+    },
+    {
+     "id": "s042",
+     "written": "1274'ten",
+     "spoken": "bin iki yüz yetmiş dörtten",
+     "got": "bˈin ˈicijyz jetmˌiʃdˈœrt tˈæn"
+    },
+    {
+     "id": "s043",
+     "written": "1297'den",
+     "spoken": "bin iki yüz doksan yediden",
+     "got": "bˈin ˈicijyz doksˌanjedˈi dˈæn"
+    },
+    {
+     "id": "s045",
+     "written": "13'üncü",
+     "spoken": "on üçüncü",
+     "got": "ˌonˈytʃ øndʒˈø"
+    },
+    {
+     "id": "s047",
+     "written": "1336'da",
+     "spoken": "bin üç yüz otuz altıda",
+     "got": "bˈin ˈytʃjˈyz otˌuzaɫtˈɯ dˈa"
+    },
+    {
+     "id": "s051",
+     "written": "1389'dan",
+     "spoken": "bin üç yüz seksen dokuzdan",
+     "got": "bˈin ˈytʃjˈyz seksˌɛndˈokuz dˈan"
+    },
+    {
+     "id": "s054",
+     "written": "1440'lardan",
+     "spoken": "bin dört yüz kırklardan",
+     "got": "bˈin dˈœrtjˈyz kˈɯrk ɫardˈan"
+    },
+    {
+     "id": "s056",
+     "written": "1458'de",
+     "spoken": "bin dört yüz elli sekizde",
+     "got": "bˈin dˈœrtjˈyz ellˌisecˈɪz dˈɛ"
+    },
+    {
+     "id": "s057",
+     "written": "1460'ta",
+     "spoken": "bin dört yüz altmışta",
+     "got": "bˈin dˈœrtjˈyz aɫtmˈɯʃ tˈa"
+    },
+    {
+     "id": "s063",
+     "written": "155'inden",
+     "spoken": "yüz elli beşinden",
+     "got": "jˈyz ellˌibˈɛʃ ɪndˈæn"
+    },
+    {
+     "id": "s069",
+     "written": "1639'da",
+     "spoken": "bin altı yüz otuz dokuzda",
+     "got": "bˈin aɫtˈɯjˈyz otˌuzdˈokuz dˈa"
+    },
+    {
+     "id": "s070",
+     "written": "1655'te",
+     "spoken": "bin altı yüz elli beşte",
+     "got": "bˈin aɫtˈɯjˈyz ellˌibˈɛʃ tˈɛ"
+    },
+    {
+     "id": "s071",
+     "written": "1663'e",
+     "spoken": "bin altı yüz altmış üçe",
+     "got": "bˈin aɫtˈɯjˈyz aɫtmˌɯʃˈytʃ ˈɛ"
+    },
+    {
+     "id": "s074",
+     "written": "17'ler",
+     "spoken": "on yediler",
+     "got": "ˌonjedˈi lˈɛr"
+    },
+    {
+     "id": "s075",
+     "written": "17'si",
+     "spoken": "on yedisi",
+     "got": "ˌonjedˈi sˈɪ"
+    },
+    {
+     "id": "s079",
+     "written": "1750'ler",
+     "spoken": "bin yedi yüz elliler",
+     "got": "bˈin jedˈijˈyz ellˈi lˈɛr"
+    },
+    {
+     "id": "s081",
+     "written": "1764'teki",
+     "spoken": "bin yedi yüz altmış dörtteki",
+     "got": "bˈin jedˈijˈyz aɫtmˌɯʃdˈœrt tekˈɪ"
+    },
+    {
+     "id": "s082",
+     "written": "1781'de",
+     "spoken": "bin yedi yüz seksen birde",
+     "got": "bˈin jedˈijˈyz seksˌɛnbˈir dˈɛ"
+    },
+    {
+     "id": "s083",
+     "written": "1789'da",
+     "spoken": "bin yedi yüz seksen dokuzda",
+     "got": "bˈin jedˈijˈyz seksˌɛndˈokuz dˈa"
+    },
+    {
+     "id": "s086",
+     "written": "1819'da",
+     "spoken": "bin sekiz yüz on dokuzda",
+     "got": "bˈin secˈɪzjˈyz ˌondˈokuz dˈa"
+    },
+    {
+     "id": "s087",
+     "written": "1819'u",
+     "spoken": "bin sekiz yüz on dokuzu",
+     "got": "bˈin secˈɪzjˈyz ˌondˈokuz ˈʊ"
+    },
+    {
+     "id": "s088",
+     "written": "1819'un",
+     "spoken": "bin sekiz yüz on dokuzun",
+     "got": "bˈin secˈɪzjˈyz ˌondˈokuz ˈʊn"
+    },
+    {
+     "id": "s097",
+     "written": "1844'dür",
+     "spoken": "bin sekiz yüz kırk dörttür",
+     "got": "bˈin secˈɪzjˈyz kˌɯrkdˈœrt dˈør"
+    },
+    {
+     "id": "s103",
+     "written": "1866'da",
+     "spoken": "bin sekiz yüz altmış altıda",
+     "got": "bˈin secˈɪzjˈyz aɫtmˌɯʃaɫtˈɯ dˈa"
+    },
+    {
+     "id": "s104",
+     "written": "1867'de",
+     "spoken": "bin sekiz yüz altmış yedide",
+     "got": "bˈin secˈɪzjˈyz aɫtmˌɯʃjedˈi dˈɛ"
+    },
+    {
+     "id": "s107",
+     "written": "1873'te",
+     "spoken": "bin sekiz yüz yetmiş üçte",
+     "got": "bˈin secˈɪzjˈyz jetmˌiʃˈytʃ tˈɛ"
+    },
+    {
+     "id": "s111",
+     "written": "1878'de",
+     "spoken": "bin sekiz yüz yetmiş sekizde",
+     "got": "bˈin secˈɪzjˈyz jetmˌiʃsecˈɪz dˈɛ"
+    },
+    {
+     "id": "s112",
+     "written": "1880'leri",
+     "spoken": "bin sekiz yüz seksenleri",
+     "got": "bˈin secˈɪzjˈyz seksˈɛn leɾˈɪ"
+    },
+    {
+     "id": "s113",
+     "written": "1881'de",
+     "spoken": "bin sekiz yüz seksen birde",
+     "got": "bˈin secˈɪzjˈyz seksˌɛnbˈir dˈɛ"
+    },
+    {
+     "id": "s114",
+     "written": "1883'te",
+     "spoken": "bin sekiz yüz seksen üçte",
+     "got": "bˈin secˈɪzjˈyz seksˌɛnˈytʃ tˈɛ"
+    },
+    {
+     "id": "s117",
+     "written": "1893'te",
+     "spoken": "bin sekiz yüz doksan üçte",
+     "got": "bˈin secˈɪzjˈyz doksˌanˈytʃ tˈɛ"
+    },
+    {
+     "id": "s119",
+     "written": "1896'da",
+     "spoken": "bin sekiz yüz doksan altıda",
+     "got": "bˈin secˈɪzjˈyz doksˌanaɫtˈɯ dˈa"
+    },
+    {
+     "id": "s121",
+     "written": "19'dan",
+     "spoken": "on dokuzdan",
+     "got": "ˌondˈokuz dˈan"
+    },
+    {
+     "id": "s124",
+     "written": "19'un",
+     "spoken": "on dokuzun",
+     "got": "ˌondˈokuz ˈʊn"
+    },
+    {
+     "id": "s125",
+     "written": "1901'de",
+     "spoken": "bin dokuz yüz birde",
+     "got": "bˈin dˈokuzjˈyz bˈir dˈɛ"
+    },
+    {
+     "id": "s129",
+     "written": "1904'te",
+     "spoken": "bin dokuz yüz dörtte",
+     "got": "bˈin dˈokuzjˈyz dˈœrt tˈɛ"
+    },
+    {
+     "id": "s132",
+     "written": "1908'de",
+     "spoken": "bin dokuz yüz sekizde",
+     "got": "bˈin dˈokuzjˈyz secˈɪz dˈɛ"
+    },
+    {
+     "id": "s134",
+     "written": "1910'da",
+     "spoken": "bin dokuz yüz onda",
+     "got": "bˈin dˈokuzjˈyz ˈon dˈa"
+    },
+    {
+     "id": "s136",
+     "written": "1914'te",
+     "spoken": "bin dokuz yüz on dörtte",
+     "got": "bˈin dˈokuzjˈyz ˌondˈœrt tˈɛ"
+    },
+    {
+     "id": "s138",
+     "written": "1916'da",
+     "spoken": "bin dokuz yüz on altıda",
+     "got": "bˈin dˈokuzjˈyz ˌonaɫtˈɯ dˈa"
+    },
+    {
+     "id": "s140",
+     "written": "1917'de",
+     "spoken": "bin dokuz yüz on yedide",
+     "got": "bˈin dˈokuzjˈyz ˌonjedˈi dˈɛ"
+    },
+    {
+     "id": "s141",
+     "written": "1917'nin",
+     "spoken": "bin dokuz yüz on yedinin",
+     "got": "bˈin dˈokuzjˈyz ˌonjedˈi nˈɪn"
+    },
+    {
+     "id": "s142",
+     "written": "1918'de",
+     "spoken": "bin dokuz yüz on sekizde",
+     "got": "bˈin dˈokuzjˈyz ˌonsecˈɪz dˈɛ"
+    },
+    {
+     "id": "s143",
+     "written": "1919'da",
+     "spoken": "bin dokuz yüz on dokuzda",
+     "got": "bˈin dˈokuzjˈyz ˌondˈokuz dˈa"
+    },
+    {
+     "id": "s144",
+     "written": "1920'de",
+     "spoken": "bin dokuz yüz yirmide",
+     "got": "bˈin dˈokuzjˈyz jirmˈi dˈɛ"
+    },
+    {
+     "id": "s148",
+     "written": "1923'e",
+     "spoken": "bin dokuz yüz yirmi üçe",
+     "got": "bˈin dˈokuzjˈyz jirmˌiˈytʃ ˈɛ"
+    },
+    {
+     "id": "s149",
+     "written": "1923'te",
+     "spoken": "bin dokuz yüz yirmi üçte",
+     "got": "bˈin dˈokuzjˈyz jirmˌiˈytʃ tˈɛ"
+    },
+    {
+     "id": "s150",
+     "written": "1924'te",
+     "spoken": "bin dokuz yüz yirmi dörtte",
+     "got": "bˈin dˈokuzjˈyz jirmˌidˈœrt tˈɛ"
+    },
+    {
+     "id": "s151",
+     "written": "1925'te",
+     "spoken": "bin dokuz yüz yirmi beşte",
+     "got": "bˈin dˈokuzjˈyz jirmˌibˈɛʃ tˈɛ"
+    },
+    {
+     "id": "s152",
+     "written": "1927'de",
+     "spoken": "bin dokuz yüz yirmi yedide",
+     "got": "bˈin dˈokuzjˈyz jirmˌijedˈi dˈɛ"
+    },
+    {
+     "id": "s154",
+     "written": "1928'e",
+     "spoken": "bin dokuz yüz yirmi sekize",
+     "got": "bˈin dˈokuzjˈyz jirmˌisecˈɪz ˈɛ"
+    },
+    {
+     "id": "s158",
+     "written": "1933'te",
+     "spoken": "bin dokuz yüz otuz üçte",
+     "got": "bˈin dˈokuzjˈyz otˌuzˈytʃ tˈɛ"
+    },
+    {
+     "id": "s159",
+     "written": "1934'te",
+     "spoken": "bin dokuz yüz otuz dörtte",
+     "got": "bˈin dˈokuzjˈyz otˌuzdˈœrt tˈɛ"
+    },
+    {
+     "id": "s162",
+     "written": "1939'da",
+     "spoken": "bin dokuz yüz otuz dokuzda",
+     "got": "bˈin dˈokuzjˈyz otˌuzdˈokuz dˈa"
+    },
+    {
+     "id": "s163",
+     "written": "1940'da",
+     "spoken": "bin dokuz yüz kırkta",
+     "got": "bˈin dˈokuzjˈyz kˈɯrk dˈa"
+    },
+    {
+     "id": "s164",
+     "written": "1940'ta",
+     "spoken": "bin dokuz yüz kırkta",
+     "got": "bˈin dˈokuzjˈyz kˈɯrk tˈa"
+    },
+    {
+     "id": "s167",
+     "written": "1942'de",
+     "spoken": "bin dokuz yüz kırk ikide",
+     "got": "bˈin dˈokuzjˈyz kˌɯrkicˈi dˈɛ"
+    },
+    {
+     "id": "s170",
+     "written": "1944'e",
+     "spoken": "bin dokuz yüz kırk dörde",
+     "got": "bˈin dˈokuzjˈyz kˌɯrkdˈœrt ˈɛ"
+    },
+    {
+     "id": "s174",
+     "written": "1946'da",
+     "spoken": "bin dokuz yüz kırk altıda",
+     "got": "bˈin dˈokuzjˈyz kˌɯrkaɫtˈɯ dˈa"
+    },
+    {
+     "id": "s176",
+     "written": "1948'de",
+     "spoken": "bin dokuz yüz kırk sekizde",
+     "got": "bˈin dˈokuzjˈyz kˌɯrksecˈɪz dˈɛ"
+    },
+    {
+     "id": "s177",
+     "written": "1948'e",
+     "spoken": "bin dokuz yüz kırk sekize",
+     "got": "bˈin dˈokuzjˈyz kˌɯrksecˈɪz ˈɛ"
+    },
+    {
+     "id": "s178",
+     "written": "1949'da",
+     "spoken": "bin dokuz yüz kırk dokuzda",
+     "got": "bˈin dˈokuzjˈyz kˌɯrkdˈokuz dˈa"
+    },
+    {
+     "id": "s179",
+     "written": "1950'de",
+     "spoken": "bin dokuz yüz ellide",
+     "got": "bˈin dˈokuzjˈyz ellˈi dˈɛ"
+    },
+    {
+     "id": "s180",
+     "written": "1951'de",
+     "spoken": "bin dokuz yüz elli birde",
+     "got": "bˈin dˈokuzjˈyz ellˌibˈir dˈɛ"
+    },
+    {
+     "id": "s182",
+     "written": "1953't",
+     "spoken": "bin dokuz yüz elli üçt",
+     "got": "bˈin dˈokuzjˈyz ellˌiˈytʃ t"
+    },
+    {
+     "id": "s183",
+     "written": "1953'te",
+     "spoken": "bin dokuz yüz elli üçte",
+     "got": "bˈin dˈokuzjˈyz ellˌiˈytʃ tˈɛ"
+    },
+    {
+     "id": "s184",
+     "written": "1955'te",
+     "spoken": "bin dokuz yüz elli beşte",
+     "got": "bˈin dˈokuzjˈyz ellˌibˈɛʃ tˈɛ"
+    },
+    {
+     "id": "s185",
+     "written": "1956'da",
+     "spoken": "bin dokuz yüz elli altıda",
+     "got": "bˈin dˈokuzjˈyz ellˌiaɫtˈɯ dˈa"
+    },
+    {
+     "id": "s188",
+     "written": "1961'de",
+     "spoken": "bin dokuz yüz altmış birde",
+     "got": "bˈin dˈokuzjˈyz aɫtmˌɯʃbˈir dˈɛ"
+    },
+    {
+     "id": "s189",
+     "written": "1962'nin",
+     "spoken": "bin dokuz yüz altmış ikinin",
+     "got": "bˈin dˈokuzjˈyz aɫtmˌɯʃicˈi nˈɪn"
+    },
+    {
+     "id": "s191",
+     "written": "1963'ün",
+     "spoken": "bin dokuz yüz altmış üçün",
+     "got": "bˈin dˈokuzjˈyz aɫtmˌɯʃˈytʃ ˈøn"
+    },
+    {
+     "id": "s192",
+     "written": "1964'te",
+     "spoken": "bin dokuz yüz altmış dörtte",
+     "got": "bˈin dˈokuzjˈyz aɫtmˌɯʃdˈœrt tˈɛ"
+    },
+    {
+     "id": "s194",
+     "written": "1966'nın",
+     "spoken": "bin dokuz yüz altmış altının",
+     "got": "bˈin dˈokuzjˈyz aɫtmˌɯʃaɫtˈɯ nˈɯn"
+    },
+    {
+     "id": "s195",
+     "written": "1967'de",
+     "spoken": "bin dokuz yüz altmış yedide",
+     "got": "bˈin dˈokuzjˈyz aɫtmˌɯʃjedˈi dˈɛ"
+    },
+    {
+     "id": "s196",
+     "written": "1970'ler",
+     "spoken": "bin dokuz yüz yetmişler",
+     "got": "bˈin dˈokuzjˈyz jetmˈiʃ lˈɛr"
+    },
+    {
+     "id": "s197",
+     "written": "1970'lerden",
+     "spoken": "bin dokuz yüz yetmişlerden",
+     "got": "bˈin dˈokuzjˈyz jetmˈiʃ lɛrdˈæn"
+    },
+    {
+     "id": "s198",
+     "written": "1970'lerin",
+     "spoken": "bin dokuz yüz yetmişlerin",
+     "got": "bˈin dˈokuzjˈyz jetmˈiʃ leɾˈɪn"
+    },
+    {
+     "id": "s199",
+     "written": "1970'li",
+     "spoken": "bin dokuz yüz yetmişli",
+     "got": "bˈin dˈokuzjˈyz jetmˈiʃ lˈɪ"
+    },
+    {
+     "id": "s202",
+     "written": "1974'te",
+     "spoken": "bin dokuz yüz yetmiş dörtte",
+     "got": "bˈin dˈokuzjˈyz jetmˌiʃdˈœrt tˈɛ"
+    },
+    {
+     "id": "s206",
+     "written": "1979'dan",
+     "spoken": "bin dokuz yüz yetmiş dokuzdan",
+     "got": "bˈin dˈokuzjˈyz jetmˌiʃdˈokuz dˈan"
+    },
+    {
+     "id": "s208",
+     "written": "1980'den",
+     "spoken": "bin dokuz yüz seksenden",
+     "got": "bˈin dˈokuzjˈyz seksˈɛn dˈæn"
+    },
+    {
+     "id": "s213",
+     "written": "1983'te",
+     "spoken": "bin dokuz yüz seksen üçte",
+     "got": "bˈin dˈokuzjˈyz seksˌɛnˈytʃ tˈɛ"
+    },
+    {
+     "id": "s214",
+     "written": "1983'ten",
+     "spoken": "bin dokuz yüz seksen üçten",
+     "got": "bˈin dˈokuzjˈyz seksˌɛnˈytʃ tˈæn"
+    },
+    {
+     "id": "s217",
+     "written": "1987'de",
+     "spoken": "bin dokuz yüz seksen yedide",
+     "got": "bˈin dˈokuzjˈyz seksˌɛnjedˈi dˈɛ"
+    },
+    {
+     "id": "s219",
+     "written": "1988'de",
+     "spoken": "bin dokuz yüz seksen sekizde",
+     "got": "bˈin dˈokuzjˈyz seksˌɛnsecˈɪz dˈɛ"
+    },
+    {
+     "id": "s224",
+     "written": "1990'ların",
+     "spoken": "bin dokuz yüz doksanların",
+     "got": "bˈin dˈokuzjˈyz doksˈan ɫaɾˈɯn"
+    },
+    {
+     "id": "s228",
+     "written": "1992'de",
+     "spoken": "bin dokuz yüz doksan ikide",
+     "got": "bˈin dˈokuzjˈyz doksˌanicˈi dˈɛ"
+    },
+    {
+     "id": "s230",
+     "written": "1993'te",
+     "spoken": "bin dokuz yüz doksan üçte",
+     "got": "bˈin dˈokuzjˈyz doksˌanˈytʃ tˈɛ"
+    },
+    {
+     "id": "s235",
+     "written": "1996'dan",
+     "spoken": "bin dokuz yüz doksan altıdan",
+     "got": "bˈin dˈokuzjˈyz doksˌanaɫtˈɯ dˈan"
+    },
+    {
+     "id": "s239",
+     "written": "1999'a",
+     "spoken": "bin dokuz yüz doksan dokuza",
+     "got": "bˈin dˈokuzjˈyz doksˌandˈokuz ˈa"
+    },
+    {
+     "id": "s243",
+     "written": "2'lerde",
+     "spoken": "ikilerde",
+     "got": "icˈi lɛrdˈɛ"
+    },
+    {
+     "id": "s246",
+     "written": "2'ye",
+     "spoken": "ikiye",
+     "got": "icˈi jˈɛ"
+    },
+    {
+     "id": "s247",
+     "written": "20'si",
+     "spoken": "yirmisi",
+     "got": "jirmˈi sˈɪ"
+    },
+    {
+     "id": "s253",
+     "written": "2000'in",
+     "spoken": "iki binin",
+     "got": "icˈi bˈin ˈɪn"
+    },
+    {
+     "id": "s254",
+     "written": "2000'lerin",
+     "spoken": "iki binlerin",
+     "got": "icˈi bˈin leɾˈɪn"
+    },
+    {
+     "id": "s255",
+     "written": "2000'li",
+     "spoken": "iki binli",
+     "got": "icˈi bˈin lˈɪ"
+    },
+    {
+     "id": "s256",
+     "written": "2001'de",
+     "spoken": "iki bin birde",
+     "got": "icˈi bˈin bˈir dˈɛ"
+    },
+    {
+     "id": "s257",
+     "written": "2001'deki",
+     "spoken": "iki bin birdeki",
+     "got": "icˈi bˈin bˈir dekˈɪ"
+    },
+    {
+     "id": "s260",
+     "written": "2002'nin",
+     "spoken": "iki bin ikinin",
+     "got": "icˈi bˈin icˈi nˈɪn"
+    },
+    {
+     "id": "s261",
+     "written": "2003'te",
+     "spoken": "iki bin üçte",
+     "got": "icˈi bˈin ˈytʃ tˈɛ"
+    },
+    {
+     "id": "s263",
+     "written": "2004'te",
+     "spoken": "iki bin dörtte",
+     "got": "icˈi bˈin dˈœrt tˈɛ"
+    },
+    {
+     "id": "s265",
+     "written": "2004'ten",
+     "spoken": "iki bin dörtten",
+     "got": "icˈi bˈin dˈœrt tˈæn"
+    },
+    {
+     "id": "s266",
+     "written": "2005'e",
+     "spoken": "iki bin beşe",
+     "got": "icˈi bˈin bˈɛʃ ˈɛ"
+    },
+    {
+     "id": "s267",
+     "written": "2005'te",
+     "spoken": "iki bin beşte",
+     "got": "icˈi bˈin bˈɛʃ tˈɛ"
+    },
+    {
+     "id": "s268",
+     "written": "2005'teki",
+     "spoken": "iki bin beşteki",
+     "got": "icˈi bˈin bˈɛʃ tekˈɪ"
+    },
+    {
+     "id": "s270",
+     "written": "2006'da",
+     "spoken": "iki bin altıda",
+     "got": "icˈi bˈin aɫtˈɯ dˈa"
+    },
+    {
+     "id": "s275",
+     "written": "2008'de",
+     "spoken": "iki bin sekizde",
+     "got": "icˈi bˈin secˈɪz dˈɛ"
+    },
+    {
+     "id": "s278",
+     "written": "2009'un",
+     "spoken": "iki bin dokuzun",
+     "got": "icˈi bˈin dˈokuz ˈʊn"
+    },
+    {
+     "id": "s280",
+     "written": "2010'dan",
+     "spoken": "iki bin ondan",
+     "got": "icˈi bˈin ˈon dˈan"
+    },
+    {
+     "id": "s281",
+     "written": "2010'du",
+     "spoken": "iki bin ondu",
+     "got": "icˈi bˈin ˈon dˈʊ"
+    },
+    {
+     "id": "s283",
+     "written": "2011'den",
+     "spoken": "iki bin on birden",
+     "got": "icˈi bˈin ˈonbir dˈæn"
+    },
+    {
+     "id": "s285",
+     "written": "2011'in",
+     "spoken": "iki bin on birin",
+     "got": "icˈi bˈin ˈonbir ˈɪn"
+    },
+    {
+     "id": "s288",
+     "written": "2013'te",
+     "spoken": "iki bin on üçte",
+     "got": "icˈi bˈin ˌonˈytʃ tˈɛ"
+    },
+    {
+     "id": "s291",
+     "written": "2014'ten",
+     "spoken": "iki bin on dörtten",
+     "got": "icˈi bˈin ˌondˈœrt tˈæn"
+    },
+    {
+     "id": "s292",
+     "written": "2015'e",
+     "spoken": "iki bin on beşe",
+     "got": "icˈi bˈin ˌonbˈɛʃ ˈɛ"
+    },
+    {
+     "id": "s295",
+     "written": "2016'da",
+     "spoken": "iki bin on altıda",
+     "got": "icˈi bˈin ˌonaɫtˈɯ dˈa"
+    },
+    {
+     "id": "s299",
+     "written": "2018'de",
+     "spoken": "iki bin on sekizde",
+     "got": "icˈi bˈin ˌonsecˈɪz dˈɛ"
+    },
+    {
+     "id": "s302",
+     "written": "2019'da",
+     "spoken": "iki bin on dokuzda",
+     "got": "icˈi bˈin ˌondˈokuz dˈa"
+    },
+    {
+     "id": "s304",
+     "written": "2020'de",
+     "spoken": "iki bin yirmide",
+     "got": "icˈi bˈin jirmˈi dˈɛ"
+    },
+    {
+     "id": "s308",
+     "written": "2021'deki",
+     "spoken": "iki bin yirmi birdeki",
+     "got": "icˈi bˈin jirmˌibˈir dekˈɪ"
+    },
+    {
+     "id": "s309",
+     "written": "2022'de",
+     "spoken": "iki bin yirmi ikide",
+     "got": "icˈi bˈin jirmˌiicˈi dˈɛ"
+    },
+    {
+     "id": "s310",
+     "written": "2023'de",
+     "spoken": "iki bin yirmi üçte",
+     "got": "icˈi bˈin jirmˌiˈytʃ dˈɛ"
+    },
+    {
+     "id": "s312",
+     "written": "2024'te",
+     "spoken": "iki bin yirmi dörtte",
+     "got": "icˈi bˈin jirmˌidˈœrt tˈɛ"
+    },
+    {
+     "id": "s313",
+     "written": "21'de",
+     "spoken": "yirmi birde",
+     "got": "jirmˌibˈir dˈɛ"
+    },
+    {
+     "id": "s315",
+     "written": "24'lerin",
+     "spoken": "yirmi dörtlerin",
+     "got": "jirmˌidˈœrt leɾˈɪn"
+    },
+    {
+     "id": "s316",
+     "written": "24'tü",
+     "spoken": "yirmi dörttü",
+     "got": "jirmˌidˈœrt tˈø"
+    },
+    {
+     "id": "s317",
+     "written": "24'ü",
+     "spoken": "yirmi dördü",
+     "got": "jirmˌidˈœrt ˈø"
+    },
+    {
+     "id": "s318",
+     "written": "25'inde",
+     "spoken": "yirmi beşinde",
+     "got": "jirmˌibˈɛʃ ɪndˈɛ"
+    },
+    {
+     "id": "s322",
+     "written": "331'dir",
+     "spoken": "üç yüz otuz birdir",
+     "got": "ˈytʃjˈyz otˌuzbˈir dˈɪr"
+    },
+    {
+     "id": "s325",
+     "written": "35'ye",
+     "spoken": "otuz beşe",
+     "got": "otˌuzbˈɛʃ jˈɛ"
+    },
+    {
+     "id": "s326",
+     "written": "385'teki",
+     "spoken": "üç yüz seksen beşteki",
+     "got": "ˈytʃjˈyz seksˌɛnbˈɛʃ tekˈɪ"
+    },
+    {
+     "id": "s327",
+     "written": "399'daki",
+     "spoken": "üç yüz doksan dokuzdaki",
+     "got": "ˈytʃjˈyz doksˌandˈokuz dakˈɪ"
+    },
+    {
+     "id": "s328",
+     "written": "4'da",
+     "spoken": "dörtte",
+     "got": "dˈœrt dˈa"
+    },
+    {
+     "id": "s329",
+     "written": "4'e",
+     "spoken": "dörde",
+     "got": "dˈœrt ˈɛ"
+    },
+    {
+     "id": "s333",
+     "written": "4'ü",
+     "spoken": "dördü",
+     "got": "dˈœrt ˈø"
+    },
+    {
+     "id": "s334",
+     "written": "4'ün",
+     "spoken": "dördün",
+     "got": "dˈœrt ˈøn"
+    },
+    {
+     "id": "s336",
+     "written": "400'ü",
+     "spoken": "dört yüzü",
+     "got": "dˈœrtjˈyz ˈø"
+    },
+    {
+     "id": "s337",
+     "written": "4200'ün",
+     "spoken": "dört bin iki yüzün",
+     "got": "dˈœrt bˈin ˈicijyz ˈøn"
+    },
+    {
+     "id": "s338",
+     "written": "47'sini",
+     "spoken": "kırk yedisini",
+     "got": "kˌɯrkjedˈi sinˈɪ"
+    },
+    {
+     "id": "s341",
+     "written": "5'e",
+     "spoken": "beşe",
+     "got": "bˈɛʃ ˈɛ"
+    },
+    {
+     "id": "s342",
+     "written": "5'i",
+     "spoken": "beşi",
+     "got": "bˈɛʃ ˈɪ"
+    },
+    {
+     "id": "s343",
+     "written": "5'inde",
+     "spoken": "beşinde",
+     "got": "bˈɛʃ ɪndˈɛ"
+    },
+    {
+     "id": "s344",
+     "written": "5'li",
+     "spoken": "beşli",
+     "got": "bˈɛʃ lˈɪ"
+    },
+    {
+     "id": "s345",
+     "written": "5'teki",
+     "spoken": "beşteki",
+     "got": "bˈɛʃ tekˈɪ"
+    },
+    {
+     "id": "s346",
+     "written": "5,70'lik",
+     "spoken": "beş virgül yetmişlik",
+     "got": "bˈɛʃ virɡˌøl jetmˈiʃ lˈɪk"
+    },
+    {
+     "id": "s347",
+     "written": "50'den",
+     "spoken": "elliden",
+     "got": "ellˈi dˈæn"
+    },
+    {
+     "id": "s348",
+     "written": "50'sini",
+     "spoken": "ellisini",
+     "got": "ellˈi sinˈɪ"
+    },
+    {
+     "id": "s349",
+     "written": "53'üncü",
+     "spoken": "elli üçüncü",
+     "got": "ellˌiˈytʃ øndʒˈø"
+    },
+    {
+     "id": "s350",
+     "written": "56'da",
+     "spoken": "elli altıda",
+     "got": "ellˌiaɫtˈɯ dˈa"
+    },
+    {
+     "id": "s352",
+     "written": "6'sında",
+     "spoken": "altısında",
+     "got": "aɫtˈɯ sɯndˈa"
+    },
+    {
+     "id": "s353",
+     "written": "6'ya",
+     "spoken": "altıya",
+     "got": "aɫtˈɯ jˈa"
+    },
+    {
+     "id": "s354",
+     "written": "60'ın",
+     "spoken": "altmışın",
+     "got": "aɫtmˈɯʃ ˈɯn"
+    },
+    {
+     "id": "s355",
+     "written": "66'lık",
+     "spoken": "altmış altılık",
+     "got": "aɫtmˌɯʃaɫtˈɯ ɫˈɯk"
+    },
+    {
+     "id": "s359",
+     "written": "75'e",
+     "spoken": "yetmiş beşe",
+     "got": "jetmˌiʃbˈɛʃ ˈɛ"
+    },
+    {
+     "id": "s360",
+     "written": "79'u",
+     "spoken": "yetmiş dokuzu",
+     "got": "jetmˌiʃdˈokuz ˈʊ"
+    },
+    {
+     "id": "s361",
+     "written": "8'de",
+     "spoken": "sekizde",
+     "got": "secˈɪz dˈɛ"
+    },
+    {
+     "id": "s362",
+     "written": "8'deki",
+     "spoken": "sekizdeki",
+     "got": "secˈɪz dekˈɪ"
+    },
+    {
+     "id": "s364",
+     "written": "8'e",
+     "spoken": "sekize",
+     "got": "secˈɪz ˈɛ"
+    },
+    {
+     "id": "s367",
+     "written": "80'inin",
+     "spoken": "sekseninin",
+     "got": "seksˈɛn inˈɪn"
+    },
+    {
+     "id": "s368",
+     "written": "80'lerde",
+     "spoken": "seksenlerde",
+     "got": "seksˈɛn lɛrdˈɛ"
+    },
+    {
+     "id": "s369",
+     "written": "80'lerinden",
+     "spoken": "seksenlerinden",
+     "got": "seksˈɛn leɾɪndˈæn"
+    },
+    {
+     "id": "s370",
+     "written": "80'li",
+     "spoken": "seksenli",
+     "got": "seksˈɛn lˈɪ"
+    },
+    {
+     "id": "s371",
+     "written": "800'de",
+     "spoken": "sekiz yüzde",
+     "got": "secˈɪzjˈyz dˈɛ"
+    },
+    {
+     "id": "s372",
+     "written": "81'i",
+     "spoken": "seksen biri",
+     "got": "seksˌɛnbˈir ˈɪ"
+    },
+    {
+     "id": "s376",
+     "written": "87'lik",
+     "spoken": "seksen yedilik",
+     "got": "seksˌɛnjedˈi lˈɪk"
+    },
+    {
+     "id": "s377",
+     "written": "87'si",
+     "spoken": "seksen yedisi",
+     "got": "seksˌɛnjedˈi sˈɪ"
+    },
+    {
+     "id": "s378",
+     "written": "9'a",
+     "spoken": "dokuza",
+     "got": "dˈokuz ˈa"
+    },
+    {
+     "id": "s382",
+     "written": "939'da",
+     "spoken": "dokuz yüz otuz dokuzda",
+     "got": "dˈokuzjˈyz otˌuzdˈokuz dˈa"
+    }
+   ]
+  },
+  "suffixes_test": {
+   "data": "46a4b2561ac9",
+   "total": 192,
+   "passed": 0,
+   "by_label": {
+    "sounds": {
+     "total": 192,
+     "passed": 166
+    },
+    "one_word": {
+     "total": 192,
+     "passed": 0
+    }
+   },
+   "failures": [
+    {
+     "id": "s005",
+     "written": "1'dir",
+     "spoken": "birdir",
+     "got": "bˈir dˈɪr"
+    },
+    {
+     "id": "s009",
+     "written": "1,4'ünün",
+     "spoken": "bir virgül dördünün",
+     "got": "bˈir virɡˌøl dˈœrt ynˈøn"
+    },
+    {
+     "id": "s012",
+     "written": "10'nda",
+     "spoken": "onnda",
+     "got": "ˈon ndˈa"
+    },
+    {
+     "id": "s015",
+     "written": "100'den",
+     "spoken": "yüzden",
+     "got": "jˈyz dˈæn"
+    },
+    {
+     "id": "s016",
+     "written": "1006'dan",
+     "spoken": "bin altıdan",
+     "got": "bˈin aɫtˈɯ dˈan"
+    },
+    {
+     "id": "s018",
+     "written": "1018'e",
+     "spoken": "bin on sekize",
+     "got": "bˈin ˌonsecˈɪz ˈɛ"
+    },
+    {
+     "id": "s020",
+     "written": "1066'da",
+     "spoken": "bin altmış altıda",
+     "got": "bˈin aɫtmˌɯʃaɫtˈɯ dˈa"
+    },
+    {
+     "id": "s021",
+     "written": "11'de",
+     "spoken": "on birde",
+     "got": "ˈonbir dˈɛ"
+    },
+    {
+     "id": "s024",
+     "written": "11'ine",
+     "spoken": "on birine",
+     "got": "ˈonbir inˈɛ"
+    },
+    {
+     "id": "s028",
+     "written": "114'ün",
+     "spoken": "yüz on dördün",
+     "got": "jˈyz ˌondˈœrt ˈøn"
+    },
+    {
+     "id": "s033",
+     "written": "12'si",
+     "spoken": "on ikisi",
+     "got": "ˈonici sˈɪ"
+    },
+    {
+     "id": "s034",
+     "written": "12'ye",
+     "spoken": "on ikiye",
+     "got": "ˈonici jˈɛ"
+    },
+    {
+     "id": "s035",
+     "written": "1200'e",
+     "spoken": "bin iki yüze",
+     "got": "bˈin ˈicijyz ˈɛ"
+    },
+    {
+     "id": "s038",
+     "written": "1235'dir",
+     "spoken": "bin iki yüz otuz beştir",
+     "got": "bˈin ˈicijyz otˌuzbˈɛʃ dˈɪr"
+    },
+    {
+     "id": "s039",
+     "written": "1250'den",
+     "spoken": "bin iki yüz elliden",
+     "got": "bˈin ˈicijyz ellˈi dˈæn"
+    },
+    {
+     "id": "s041",
+     "written": "1264'te",
+     "spoken": "bin iki yüz altmış dörtte",
+     "got": "bˈin ˈicijyz aɫtmˌɯʃdˈœrt tˈɛ"
+    },
+    {
+     "id": "s044",
+     "written": "13'ye",
+     "spoken": "on üçe",
+     "got": "ˌonˈytʃ jˈɛ"
+    },
+    {
+     "id": "s046",
+     "written": "1303'e",
+     "spoken": "bin üç yüz üçe",
+     "got": "bˈin ˈytʃjˈyz ˈytʃ ˈɛ"
+    },
+    {
+     "id": "s048",
+     "written": "1349'dan",
+     "spoken": "bin üç yüz kırk dokuzdan",
+     "got": "bˈin ˈytʃjˈyz kˌɯrkdˈokuz dˈan"
+    },
+    {
+     "id": "s049",
+     "written": "1351'den",
+     "spoken": "bin üç yüz elli birden",
+     "got": "bˈin ˈytʃjˈyz ellˌibˈir dˈæn"
+    },
+    {
+     "id": "s050",
+     "written": "1388'den",
+     "spoken": "bin üç yüz seksen sekizden",
+     "got": "bˈin ˈytʃjˈyz seksˌɛnsecˈɪz dˈæn"
+    },
+    {
+     "id": "s052",
+     "written": "1391'de",
+     "spoken": "bin üç yüz doksan birde",
+     "got": "bˈin ˈytʃjˈyz doksˌanbˈir dˈɛ"
+    },
+    {
+     "id": "s053",
+     "written": "1415'te",
+     "spoken": "bin dört yüz on beşte",
+     "got": "bˈin dˈœrtjˈyz ˌonbˈɛʃ tˈɛ"
+    },
+    {
+     "id": "s055",
+     "written": "1453'te",
+     "spoken": "bin dört yüz elli üçte",
+     "got": "bˈin dˈœrtjˈyz ellˌiˈytʃ tˈɛ"
+    },
+    {
+     "id": "s058",
+     "written": "1465'tir",
+     "spoken": "bin dört yüz altmış beştir",
+     "got": "bˈin dˈœrtjˈyz aɫtmˌɯʃbˈɛʃ tˈɪr"
+    },
+    {
+     "id": "s059",
+     "written": "15'ten",
+     "spoken": "on beşten",
+     "got": "ˌonbˈɛʃ tˈæn"
+    },
+    {
+     "id": "s060",
+     "written": "1500'le",
+     "spoken": "bin beş yüzle",
+     "got": "bˈin bˈɛʃjˈyz lˈɛ"
+    },
+    {
+     "id": "s061",
+     "written": "1522'de",
+     "spoken": "bin beş yüz yirmi ikide",
+     "got": "bˈin bˈɛʃjˈyz jirmˌiicˈi dˈɛ"
+    },
+    {
+     "id": "s062",
+     "written": "1532'nin",
+     "spoken": "bin beş yüz otuz ikinin",
+     "got": "bˈin bˈɛʃjˈyz otˌuzicˈi nˈɪn"
+    },
+    {
+     "id": "s064",
+     "written": "1566'da",
+     "spoken": "bin beş yüz altmış altıda",
+     "got": "bˈin bˈɛʃjˈyz aɫtmˌɯʃaɫtˈɯ dˈa"
+    },
+    {
+     "id": "s065",
+     "written": "1574'te",
+     "spoken": "bin beş yüz yetmiş dörtte",
+     "got": "bˈin bˈɛʃjˈyz jetmˌiʃdˈœrt tˈɛ"
+    },
+    {
+     "id": "s066",
+     "written": "1576'da",
+     "spoken": "bin beş yüz yetmiş altıda",
+     "got": "bˈin bˈɛʃjˈyz jetmˌiʃaɫtˈɯ dˈa"
+    },
+    {
+     "id": "s067",
+     "written": "1581'de",
+     "spoken": "bin beş yüz seksen birde",
+     "got": "bˈin bˈɛʃjˈyz seksˌɛnbˈir dˈɛ"
+    },
+    {
+     "id": "s068",
+     "written": "1598'de",
+     "spoken": "bin beş yüz doksan sekizde",
+     "got": "bˈin bˈɛʃjˈyz doksˌansecˈɪz dˈɛ"
+    },
+    {
+     "id": "s072",
+     "written": "1670'lere",
+     "spoken": "bin altı yüz yetmişlere",
+     "got": "bˈin aɫtˈɯjˈyz jetmˈiʃ leɾˈɛ"
+    },
+    {
+     "id": "s073",
+     "written": "1685'te",
+     "spoken": "bin altı yüz seksen beşte",
+     "got": "bˈin aɫtˈɯjˈyz seksˌɛnbˈɛʃ tˈɛ"
+    },
+    {
+     "id": "s076",
+     "written": "17'yi",
+     "spoken": "on yediyi",
+     "got": "ˌonjedˈi jˈɪ"
+    },
+    {
+     "id": "s077",
+     "written": "1734'de",
+     "spoken": "bin yedi yüz otuz dörtte",
+     "got": "bˈin jedˈijˈyz otˌuzdˈœrt dˈɛ"
+    },
+    {
+     "id": "s078",
+     "written": "1750'de",
+     "spoken": "bin yedi yüz ellide",
+     "got": "bˈin jedˈijˈyz ellˈi dˈɛ"
+    },
+    {
+     "id": "s080",
+     "written": "1752'ye",
+     "spoken": "bin yedi yüz elli ikiye",
+     "got": "bˈin jedˈijˈyz ellˌiicˈi jˈɛ"
+    },
+    {
+     "id": "s084",
+     "written": "1796'da",
+     "spoken": "bin yedi yüz doksan altıda",
+     "got": "bˈin jedˈijˈyz doksˌanaɫtˈɯ dˈa"
+    },
+    {
+     "id": "s085",
+     "written": "18'de",
+     "spoken": "on sekizde",
+     "got": "ˌonsecˈɪz dˈɛ"
+    },
+    {
+     "id": "s089",
+     "written": "1822'de",
+     "spoken": "bin sekiz yüz yirmi ikide",
+     "got": "bˈin secˈɪzjˈyz jirmˌiicˈi dˈɛ"
+    },
+    {
+     "id": "s090",
+     "written": "1823'teki",
+     "spoken": "bin sekiz yüz yirmi üçteki",
+     "got": "bˈin secˈɪzjˈyz jirmˌiˈytʃ tekˈɪ"
+    },
+    {
+     "id": "s091",
+     "written": "1827'de",
+     "spoken": "bin sekiz yüz yirmi yedide",
+     "got": "bˈin secˈɪzjˈyz jirmˌijedˈi dˈɛ"
+    },
+    {
+     "id": "s092",
+     "written": "1828'de",
+     "spoken": "bin sekiz yüz yirmi sekizde",
+     "got": "bˈin secˈɪzjˈyz jirmˌisecˈɪz dˈɛ"
+    },
+    {
+     "id": "s093",
+     "written": "1829'da",
+     "spoken": "bin sekiz yüz yirmi dokuzda",
+     "got": "bˈin secˈɪzjˈyz jirmˌidˈokuz dˈa"
+    },
+    {
+     "id": "s094",
+     "written": "1831'de",
+     "spoken": "bin sekiz yüz otuz birde",
+     "got": "bˈin secˈɪzjˈyz otˌuzbˈir dˈɛ"
+    },
+    {
+     "id": "s095",
+     "written": "1841'da",
+     "spoken": "bin sekiz yüz kırk birde",
+     "got": "bˈin secˈɪzjˈyz kˌɯrkbˈir dˈa"
+    },
+    {
+     "id": "s096",
+     "written": "1844'de",
+     "spoken": "bin sekiz yüz kırk dörtte",
+     "got": "bˈin secˈɪzjˈyz kˌɯrkdˈœrt dˈɛ"
+    },
+    {
+     "id": "s098",
+     "written": "1844'tür",
+     "spoken": "bin sekiz yüz kırk dörttür",
+     "got": "bˈin secˈɪzjˈyz kˌɯrkdˈœrt tˈør"
+    },
+    {
+     "id": "s099",
+     "written": "1848'de",
+     "spoken": "bin sekiz yüz kırk sekizde",
+     "got": "bˈin secˈɪzjˈyz kˌɯrksecˈɪz dˈɛ"
+    },
+    {
+     "id": "s100",
+     "written": "1849'da",
+     "spoken": "bin sekiz yüz kırk dokuzda",
+     "got": "bˈin secˈɪzjˈyz kˌɯrkdˈokuz dˈa"
+    },
+    {
+     "id": "s101",
+     "written": "1854'te",
+     "spoken": "bin sekiz yüz elli dörtte",
+     "got": "bˈin secˈɪzjˈyz ellˌidˈœrt tˈɛ"
+    },
+    {
+     "id": "s102",
+     "written": "1859'da",
+     "spoken": "bin sekiz yüz elli dokuzda",
+     "got": "bˈin secˈɪzjˈyz ellˌidˈokuz dˈa"
+    },
+    {
+     "id": "s105",
+     "written": "1868'de",
+     "spoken": "bin sekiz yüz altmış sekizde",
+     "got": "bˈin secˈɪzjˈyz aɫtmˌɯʃsecˈɪz dˈɛ"
+    },
+    {
+     "id": "s106",
+     "written": "1871'den",
+     "spoken": "bin sekiz yüz yetmiş birden",
+     "got": "bˈin secˈɪzjˈyz jetmˌiʃbˈir dˈæn"
+    },
+    {
+     "id": "s108",
+     "written": "1875'te",
+     "spoken": "bin sekiz yüz yetmiş beşte",
+     "got": "bˈin secˈɪzjˈyz jetmˌiʃbˈɛʃ tˈɛ"
+    },
+    {
+     "id": "s109",
+     "written": "1876'ya",
+     "spoken": "bin sekiz yüz yetmiş altıya",
+     "got": "bˈin secˈɪzjˈyz jetmˌiʃaɫtˈɯ jˈa"
+    },
+    {
+     "id": "s110",
+     "written": "1877'de",
+     "spoken": "bin sekiz yüz yetmiş yedide",
+     "got": "bˈin secˈɪzjˈyz jetmˌiʃjedˈi dˈɛ"
+    },
+    {
+     "id": "s115",
+     "written": "1885'te",
+     "spoken": "bin sekiz yüz seksen beşte",
+     "got": "bˈin secˈɪzjˈyz seksˌɛnbˈɛʃ tˈɛ"
+    },
+    {
+     "id": "s116",
+     "written": "1888'de",
+     "spoken": "bin sekiz yüz seksen sekizde",
+     "got": "bˈin secˈɪzjˈyz seksˌɛnsecˈɪz dˈɛ"
+    },
+    {
+     "id": "s118",
+     "written": "1895'te",
+     "spoken": "bin sekiz yüz doksan beşte",
+     "got": "bˈin secˈɪzjˈyz doksˌanbˈɛʃ tˈɛ"
+    },
+    {
+     "id": "s120",
+     "written": "19'da",
+     "spoken": "on dokuzda",
+     "got": "ˌondˈokuz dˈa"
+    },
+    {
+     "id": "s122",
+     "written": "19'dur",
+     "spoken": "on dokuzdur",
+     "got": "ˌondˈokuz dˈʊr"
+    },
+    {
+     "id": "s123",
+     "written": "19'u",
+     "spoken": "on dokuzu",
+     "got": "ˌondˈokuz ˈʊ"
+    },
+    {
+     "id": "s126",
+     "written": "1902'de",
+     "spoken": "bin dokuz yüz ikide",
+     "got": "bˈin dˈokuzjˈyz icˈi dˈɛ"
+    },
+    {
+     "id": "s127",
+     "written": "1903'le",
+     "spoken": "bin dokuz yüz üçle",
+     "got": "bˈin dˈokuzjˈyz ˈytʃ lˈɛ"
+    },
+    {
+     "id": "s128",
+     "written": "1903'te",
+     "spoken": "bin dokuz yüz üçte",
+     "got": "bˈin dˈokuzjˈyz ˈytʃ tˈɛ"
+    },
+    {
+     "id": "s130",
+     "written": "1905'te",
+     "spoken": "bin dokuz yüz beşte",
+     "got": "bˈin dˈokuzjˈyz bˈɛʃ tˈɛ"
+    },
+    {
+     "id": "s131",
+     "written": "1907'ye",
+     "spoken": "bin dokuz yüz yediye",
+     "got": "bˈin dˈokuzjˈyz jedˈi jˈɛ"
+    },
+    {
+     "id": "s133",
+     "written": "1909'daki",
+     "spoken": "bin dokuz yüz dokuzdaki",
+     "got": "bˈin dˈokuzjˈyz dˈokuz dakˈɪ"
+    },
+    {
+     "id": "s135",
+     "written": "1911'de",
+     "spoken": "bin dokuz yüz on birde",
+     "got": "bˈin dˈokuzjˈyz ˈonbir dˈɛ"
+    },
+    {
+     "id": "s137",
+     "written": "1914'teki",
+     "spoken": "bin dokuz yüz on dörtteki",
+     "got": "bˈin dˈokuzjˈyz ˌondˈœrt tekˈɪ"
+    },
+    {
+     "id": "s139",
+     "written": "1916'nın",
+     "spoken": "bin dokuz yüz on altının",
+     "got": "bˈin dˈokuzjˈyz ˌonaɫtˈɯ nˈɯn"
+    },
+    {
+     "id": "s145",
+     "written": "1920'li",
+     "spoken": "bin dokuz yüz yirmili",
+     "got": "bˈin dˈokuzjˈyz jirmˈi lˈɪ"
+    },
+    {
+     "id": "s146",
+     "written": "1921'de",
+     "spoken": "bin dokuz yüz yirmi birde",
+     "got": "bˈin dˈokuzjˈyz jirmˌibˈir dˈɛ"
+    },
+    {
+     "id": "s147",
+     "written": "1922'den",
+     "spoken": "bin dokuz yüz yirmi ikiden",
+     "got": "bˈin dˈokuzjˈyz jirmˌiicˈi dˈæn"
+    },
+    {
+     "id": "s153",
+     "written": "1928'de",
+     "spoken": "bin dokuz yüz yirmi sekizde",
+     "got": "bˈin dˈokuzjˈyz jirmˌisecˈɪz dˈɛ"
+    },
+    {
+     "id": "s155",
+     "written": "1930'da",
+     "spoken": "bin dokuz yüz otuzda",
+     "got": "bˈin dˈokuzjˈyz otˈuz dˈa"
+    },
+    {
+     "id": "s156",
+     "written": "1932'de",
+     "spoken": "bin dokuz yüz otuz ikide",
+     "got": "bˈin dˈokuzjˈyz otˌuzicˈi dˈɛ"
+    },
+    {
+     "id": "s157",
+     "written": "1932'nin",
+     "spoken": "bin dokuz yüz otuz ikinin",
+     "got": "bˈin dˈokuzjˈyz otˌuzicˈi nˈɪn"
+    },
+    {
+     "id": "s160",
+     "written": "1934'ün",
+     "spoken": "bin dokuz yüz otuz dördün",
+     "got": "bˈin dˈokuzjˈyz otˌuzdˈœrt ˈøn"
+    },
+    {
+     "id": "s161",
+     "written": "1937'de",
+     "spoken": "bin dokuz yüz otuz yedide",
+     "got": "bˈin dˈokuzjˈyz otˌuzjedˈi dˈɛ"
+    },
+    {
+     "id": "s165",
+     "written": "1941'de",
+     "spoken": "bin dokuz yüz kırk birde",
+     "got": "bˈin dˈokuzjˈyz kˌɯrkbˈir dˈɛ"
+    },
+    {
+     "id": "s166",
+     "written": "1941'den",
+     "spoken": "bin dokuz yüz kırk birden",
+     "got": "bˈin dˈokuzjˈyz kˌɯrkbˈir dˈæn"
+    },
+    {
+     "id": "s168",
+     "written": "1943'de",
+     "spoken": "bin dokuz yüz kırk üçte",
+     "got": "bˈin dˈokuzjˈyz kˌɯrkˈytʃ dˈɛ"
+    },
+    {
+     "id": "s169",
+     "written": "1943'te",
+     "spoken": "bin dokuz yüz kırk üçte",
+     "got": "bˈin dˈokuzjˈyz kˌɯrkˈytʃ tˈɛ"
+    },
+    {
+     "id": "s171",
+     "written": "1944'te",
+     "spoken": "bin dokuz yüz kırk dörtte",
+     "got": "bˈin dˈokuzjˈyz kˌɯrkdˈœrt tˈɛ"
+    },
+    {
+     "id": "s172",
+     "written": "1944'teki",
+     "spoken": "bin dokuz yüz kırk dörtteki",
+     "got": "bˈin dˈokuzjˈyz kˌɯrkdˈœrt tekˈɪ"
+    },
+    {
+     "id": "s173",
+     "written": "1945'te",
+     "spoken": "bin dokuz yüz kırk beşte",
+     "got": "bˈin dˈokuzjˈyz kˌɯrkbˈɛʃ tˈɛ"
+    },
+    {
+     "id": "s175",
+     "written": "1946'ya",
+     "spoken": "bin dokuz yüz kırk altıya",
+     "got": "bˈin dˈokuzjˈyz kˌɯrkaɫtˈɯ jˈa"
+    },
+    {
+     "id": "s181",
+     "written": "1952'de",
+     "spoken": "bin dokuz yüz elli ikide",
+     "got": "bˈin dˈokuzjˈyz ellˌiicˈi dˈɛ"
+    },
+    {
+     "id": "s186",
+     "written": "1957'de",
+     "spoken": "bin dokuz yüz elli yedide",
+     "got": "bˈin dˈokuzjˈyz ellˌijedˈi dˈɛ"
+    },
+    {
+     "id": "s187",
+     "written": "1960'lı",
+     "spoken": "bin dokuz yüz altmışlı",
+     "got": "bˈin dˈokuzjˈyz aɫtmˈɯʃ ɫˈɯ"
+    },
+    {
+     "id": "s190",
+     "written": "1963'te",
+     "spoken": "bin dokuz yüz altmış üçte",
+     "got": "bˈin dˈokuzjˈyz aɫtmˌɯʃˈytʃ tˈɛ"
+    },
+    {
+     "id": "s193",
+     "written": "1965'te",
+     "spoken": "bin dokuz yüz altmış beşte",
+     "got": "bˈin dˈokuzjˈyz aɫtmˌɯʃbˈɛʃ tˈɛ"
+    },
+    {
+     "id": "s200",
+     "written": "1971'de",
+     "spoken": "bin dokuz yüz yetmiş birde",
+     "got": "bˈin dˈokuzjˈyz jetmˌiʃbˈir dˈɛ"
+    },
+    {
+     "id": "s201",
+     "written": "1972'de",
+     "spoken": "bin dokuz yüz yetmiş ikide",
+     "got": "bˈin dˈokuzjˈyz jetmˌiʃicˈi dˈɛ"
+    },
+    {
+     "id": "s203",
+     "written": "1975'te",
+     "spoken": "bin dokuz yüz yetmiş beşte",
+     "got": "bˈin dˈokuzjˈyz jetmˌiʃbˈɛʃ tˈɛ"
+    },
+    {
+     "id": "s204",
+     "written": "1978'de",
+     "spoken": "bin dokuz yüz yetmiş sekizde",
+     "got": "bˈin dˈokuzjˈyz jetmˌiʃsecˈɪz dˈɛ"
+    },
+    {
+     "id": "s205",
+     "written": "1979'da",
+     "spoken": "bin dokuz yüz yetmiş dokuzda",
+     "got": "bˈin dˈokuzjˈyz jetmˌiʃdˈokuz dˈa"
+    },
+    {
+     "id": "s207",
+     "written": "1980'de",
+     "spoken": "bin dokuz yüz seksende",
+     "got": "bˈin dˈokuzjˈyz seksˈɛn dˈɛ"
+    },
+    {
+     "id": "s209",
+     "written": "1980'lerdeki",
+     "spoken": "bin dokuz yüz seksenlerdeki",
+     "got": "bˈin dˈokuzjˈyz seksˈɛn lɛrdekˈɪ"
+    },
+    {
+     "id": "s210",
+     "written": "1980'li",
+     "spoken": "bin dokuz yüz seksenli",
+     "got": "bˈin dˈokuzjˈyz seksˈɛn lˈɪ"
+    },
+    {
+     "id": "s211",
+     "written": "1981'de",
+     "spoken": "bin dokuz yüz seksen birde",
+     "got": "bˈin dˈokuzjˈyz seksˌɛnbˈir dˈɛ"
+    },
+    {
+     "id": "s212",
+     "written": "1982'de",
+     "spoken": "bin dokuz yüz seksen ikide",
+     "got": "bˈin dˈokuzjˈyz seksˌɛnicˈi dˈɛ"
+    },
+    {
+     "id": "s215",
+     "written": "1985'te",
+     "spoken": "bin dokuz yüz seksen beşte",
+     "got": "bˈin dˈokuzjˈyz seksˌɛnbˈɛʃ tˈɛ"
+    },
+    {
+     "id": "s216",
+     "written": "1986'da",
+     "spoken": "bin dokuz yüz seksen altıda",
+     "got": "bˈin dˈokuzjˈyz seksˌɛnaɫtˈɯ dˈa"
+    },
+    {
+     "id": "s218",
+     "written": "1988'd",
+     "spoken": "bin dokuz yüz seksen sekizd",
+     "got": "bˈin dˈokuzjˈyz seksˌɛnsecˈɪz d"
+    },
+    {
+     "id": "s220",
+     "written": "1989'da",
+     "spoken": "bin dokuz yüz seksen dokuzda",
+     "got": "bˈin dˈokuzjˈyz seksˌɛndˈokuz dˈa"
+    },
+    {
+     "id": "s221",
+     "written": "1990'da",
+     "spoken": "bin dokuz yüz doksanda",
+     "got": "bˈin dˈokuzjˈyz doksˈan dˈa"
+    },
+    {
+     "id": "s222",
+     "written": "1990'de",
+     "spoken": "bin dokuz yüz doksanda",
+     "got": "bˈin dˈokuzjˈyz doksˈan dˈɛ"
+    },
+    {
+     "id": "s223",
+     "written": "1990'larda",
+     "spoken": "bin dokuz yüz doksanlarda",
+     "got": "bˈin dˈokuzjˈyz doksˈan ɫardˈa"
+    },
+    {
+     "id": "s225",
+     "written": "1990'lı",
+     "spoken": "bin dokuz yüz doksanlı",
+     "got": "bˈin dˈokuzjˈyz doksˈan ɫˈɯ"
+    },
+    {
+     "id": "s226",
+     "written": "1991'de",
+     "spoken": "bin dokuz yüz doksan birde",
+     "got": "bˈin dˈokuzjˈyz doksˌanbˈir dˈɛ"
+    },
+    {
+     "id": "s227",
+     "written": "1991'den",
+     "spoken": "bin dokuz yüz doksan birden",
+     "got": "bˈin dˈokuzjˈyz doksˌanbˈir dˈæn"
+    },
+    {
+     "id": "s229",
+     "written": "1992'den",
+     "spoken": "bin dokuz yüz doksan ikiden",
+     "got": "bˈin dˈokuzjˈyz doksˌanicˈi dˈæn"
+    },
+    {
+     "id": "s231",
+     "written": "1994'te",
+     "spoken": "bin dokuz yüz doksan dörtte",
+     "got": "bˈin dˈokuzjˈyz doksˌandˈœrt tˈɛ"
+    },
+    {
+     "id": "s232",
+     "written": "1994'ten",
+     "spoken": "bin dokuz yüz doksan dörtten",
+     "got": "bˈin dˈokuzjˈyz doksˌandˈœrt tˈæn"
+    },
+    {
+     "id": "s233",
+     "written": "1995'te",
+     "spoken": "bin dokuz yüz doksan beşte",
+     "got": "bˈin dˈokuzjˈyz doksˌanbˈɛʃ tˈɛ"
+    },
+    {
+     "id": "s234",
+     "written": "1996'da",
+     "spoken": "bin dokuz yüz doksan altıda",
+     "got": "bˈin dˈokuzjˈyz doksˌanaɫtˈɯ dˈa"
+    },
+    {
+     "id": "s236",
+     "written": "1997'de",
+     "spoken": "bin dokuz yüz doksan yedide",
+     "got": "bˈin dˈokuzjˈyz doksˌanjedˈi dˈɛ"
+    },
+    {
+     "id": "s237",
+     "written": "1998'de",
+     "spoken": "bin dokuz yüz doksan sekizde",
+     "got": "bˈin dˈokuzjˈyz doksˌansecˈɪz dˈɛ"
+    },
+    {
+     "id": "s238",
+     "written": "1998'den",
+     "spoken": "bin dokuz yüz doksan sekizden",
+     "got": "bˈin dˈokuzjˈyz doksˌansecˈɪz dˈæn"
+    },
+    {
+     "id": "s240",
+     "written": "1999'da",
+     "spoken": "bin dokuz yüz doksan dokuzda",
+     "got": "bˈin dˈokuzjˈyz doksˌandˈokuz dˈa"
+    },
+    {
+     "id": "s241",
+     "written": "1999'dan",
+     "spoken": "bin dokuz yüz doksan dokuzdan",
+     "got": "bˈin dˈokuzjˈyz doksˌandˈokuz dˈan"
+    },
+    {
+     "id": "s242",
+     "written": "2'de",
+     "spoken": "ikide",
+     "got": "icˈi dˈɛ"
+    },
+    {
+     "id": "s244",
+     "written": "2'lik",
+     "spoken": "ikilik",
+     "got": "icˈi lˈɪk"
+    },
+    {
+     "id": "s245",
+     "written": "2'si",
+     "spoken": "ikisi",
+     "got": "icˈi sˈɪ"
+    },
+    {
+     "id": "s248",
+     "written": "20'yi",
+     "spoken": "yirmiyi",
+     "got": "jirmˈi jˈɪ"
+    },
+    {
+     "id": "s249",
+     "written": "200'de",
+     "spoken": "iki yüzde",
+     "got": "ˈicijyz dˈɛ"
+    },
+    {
+     "id": "s250",
+     "written": "200'den",
+     "spoken": "iki yüzden",
+     "got": "ˈicijyz dˈæn"
+    },
+    {
+     "id": "s251",
+     "written": "2000'de",
+     "spoken": "iki binde",
+     "got": "icˈi bˈin dˈɛ"
+    },
+    {
+     "id": "s252",
+     "written": "2000'den",
+     "spoken": "iki binden",
+     "got": "icˈi bˈin dˈæn"
+    },
+    {
+     "id": "s258",
+     "written": "2001'den",
+     "spoken": "iki bin birden",
+     "got": "icˈi bˈin bˈir dˈæn"
+    },
+    {
+     "id": "s259",
+     "written": "2002'de",
+     "spoken": "iki bin ikide",
+     "got": "icˈi bˈin icˈi dˈɛ"
+    },
+    {
+     "id": "s262",
+     "written": "2003'teki",
+     "spoken": "iki bin üçteki",
+     "got": "icˈi bˈin ˈytʃ tekˈɪ"
+    },
+    {
+     "id": "s264",
+     "written": "2004'teki",
+     "spoken": "iki bin dörtteki",
+     "got": "icˈi bˈin dˈœrt tekˈɪ"
+    },
+    {
+     "id": "s269",
+     "written": "2005'ten",
+     "spoken": "iki bin beşten",
+     "got": "icˈi bˈin bˈɛʃ tˈæn"
+    },
+    {
+     "id": "s271",
+     "written": "2006'daki",
+     "spoken": "iki bin altıdaki",
+     "got": "icˈi bˈin aɫtˈɯ dakˈɪ"
+    },
+    {
+     "id": "s272",
+     "written": "2007'de",
+     "spoken": "iki bin yedide",
+     "got": "icˈi bˈin jedˈi dˈɛ"
+    },
+    {
+     "id": "s273",
+     "written": "2007'den",
+     "spoken": "iki bin yediden",
+     "got": "icˈi bˈin jedˈi dˈæn"
+    },
+    {
+     "id": "s274",
+     "written": "2007'dir",
+     "spoken": "iki bin yedidir",
+     "got": "icˈi bˈin jedˈi dˈɪr"
+    },
+    {
+     "id": "s276",
+     "written": "2008'e",
+     "spoken": "iki bin sekize",
+     "got": "icˈi bˈin secˈɪz ˈɛ"
+    },
+    {
+     "id": "s277",
+     "written": "2009'da",
+     "spoken": "iki bin dokuzda",
+     "got": "icˈi bˈin dˈokuz dˈa"
+    },
+    {
+     "id": "s279",
+     "written": "2010'da",
+     "spoken": "iki bin onda",
+     "got": "icˈi bˈin ˈon dˈa"
+    },
+    {
+     "id": "s282",
+     "written": "2011'de",
+     "spoken": "iki bin on birde",
+     "got": "icˈi bˈin ˈonbir dˈɛ"
+    },
+    {
+     "id": "s284",
+     "written": "2011'e",
+     "spoken": "iki bin on bire",
+     "got": "icˈi bˈin ˈonbir ˈɛ"
+    },
+    {
+     "id": "s286",
+     "written": "2012'de",
+     "spoken": "iki bin on ikide",
+     "got": "icˈi bˈin ˈonici dˈɛ"
+    },
+    {
+     "id": "s287",
+     "written": "2012'ye",
+     "spoken": "iki bin on ikiye",
+     "got": "icˈi bˈin ˈonici jˈɛ"
+    },
+    {
+     "id": "s289",
+     "written": "2014'e",
+     "spoken": "iki bin on dörde",
+     "got": "icˈi bˈin ˌondˈœrt ˈɛ"
+    },
+    {
+     "id": "s290",
+     "written": "2014'te",
+     "spoken": "iki bin on dörtte",
+     "got": "icˈi bˈin ˌondˈœrt tˈɛ"
+    },
+    {
+     "id": "s293",
+     "written": "2015'in",
+     "spoken": "iki bin on beşin",
+     "got": "icˈi bˈin ˌonbˈɛʃ ˈɪn"
+    },
+    {
+     "id": "s294",
+     "written": "2015'te",
+     "spoken": "iki bin on beşte",
+     "got": "icˈi bˈin ˌonbˈɛʃ tˈɛ"
+    },
+    {
+     "id": "s296",
+     "written": "2016'dan",
+     "spoken": "iki bin on altıdan",
+     "got": "icˈi bˈin ˌonaɫtˈɯ dˈan"
+    },
+    {
+     "id": "s297",
+     "written": "2016'nın",
+     "spoken": "iki bin on altının",
+     "got": "icˈi bˈin ˌonaɫtˈɯ nˈɯn"
+    },
+    {
+     "id": "s298",
+     "written": "2017'de",
+     "spoken": "iki bin on yedide",
+     "got": "icˈi bˈin ˌonjedˈi dˈɛ"
+    },
+    {
+     "id": "s300",
+     "written": "2018'den",
+     "spoken": "iki bin on sekizden",
+     "got": "icˈi bˈin ˌonsecˈɪz dˈæn"
+    },
+    {
+     "id": "s301",
+     "written": "2019'a",
+     "spoken": "iki bin on dokuza",
+     "got": "icˈi bˈin ˌondˈokuz ˈa"
+    },
+    {
+     "id": "s303",
+     "written": "2019'daki",
+     "spoken": "iki bin on dokuzdaki",
+     "got": "icˈi bˈin ˌondˈokuz dakˈɪ"
+    },
+    {
+     "id": "s305",
+     "written": "2020'lerde",
+     "spoken": "iki bin yirmilerde",
+     "got": "icˈi bˈin jirmˈi lɛrdˈɛ"
+    },
+    {
+     "id": "s306",
+     "written": "2020'ye",
+     "spoken": "iki bin yirmiye",
+     "got": "icˈi bˈin jirmˈi jˈɛ"
+    },
+    {
+     "id": "s307",
+     "written": "2021'de",
+     "spoken": "iki bin yirmi birde",
+     "got": "icˈi bˈin jirmˌibˈir dˈɛ"
+    },
+    {
+     "id": "s311",
+     "written": "2023'te",
+     "spoken": "iki bin yirmi üçte",
+     "got": "icˈi bˈin jirmˌiˈytʃ tˈɛ"
+    },
+    {
+     "id": "s314",
+     "written": "24'e",
+     "spoken": "yirmi dörde",
+     "got": "jirmˌidˈœrt ˈɛ"
+    },
+    {
+     "id": "s319",
+     "written": "3'lük",
+     "spoken": "üçlük",
+     "got": "ˈytʃ lˈøk"
+    },
+    {
+     "id": "s320",
+     "written": "30'lu",
+     "spoken": "otuzlu",
+     "got": "otˈuz ɫˈʊ"
+    },
+    {
+     "id": "s321",
+     "written": "33'e",
+     "spoken": "otuz üçe",
+     "got": "otˌuzˈytʃ ˈɛ"
+    },
+    {
+     "id": "s323",
+     "written": "342'dir",
+     "spoken": "üç yüz kırk ikidir",
+     "got": "ˈytʃjˈyz kˌɯrkicˈi dˈɪr"
+    },
+    {
+     "id": "s324",
+     "written": "35'inci",
+     "spoken": "otuz beşinci",
+     "got": "otˌuzbˈɛʃ ɪndʒˈɪ"
+    },
+    {
+     "id": "s330",
+     "written": "4'lü",
+     "spoken": "dörtlü",
+     "got": "dˈœrt lˈø"
+    },
+    {
+     "id": "s331",
+     "written": "4'lük",
+     "spoken": "dörtlük",
+     "got": "dˈœrt lˈøk"
+    },
+    {
+     "id": "s332",
+     "written": "4'ten",
+     "spoken": "dörtten",
+     "got": "dˈœrt tˈæn"
+    },
+    {
+     "id": "s335",
+     "written": "40'ta",
+     "spoken": "kırkta",
+     "got": "kˈɯrk tˈa"
+    },
+    {
+     "id": "s339",
+     "written": "491'i",
+     "spoken": "dört yüz doksan biri",
+     "got": "dˈœrtjˈyz doksˌanbˈir ˈɪ"
+    },
+    {
+     "id": "s340",
+     "written": "498'de",
+     "spoken": "dört yüz doksan sekizde",
+     "got": "dˈœrtjˈyz doksˌansecˈɪz dˈɛ"
+    },
+    {
+     "id": "s351",
+     "written": "6'lı",
+     "spoken": "altılı",
+     "got": "aɫtˈɯ ɫˈɯ"
+    },
+    {
+     "id": "s356",
+     "written": "70'inin",
+     "spoken": "yetmişinin",
+     "got": "jetmˈiʃ inˈɪn"
+    },
+    {
+     "id": "s357",
+     "written": "73'ü",
+     "spoken": "yetmiş üçü",
+     "got": "jetmˌiʃˈytʃ ˈø"
+    },
+    {
+     "id": "s358",
+     "written": "730'da",
+     "spoken": "yedi yüz otuzda",
+     "got": "jedˈijˈyz otˈuz dˈa"
+    },
+    {
+     "id": "s363",
+     "written": "8'den",
+     "spoken": "sekizden",
+     "got": "secˈɪz dˈæn"
+    },
+    {
+     "id": "s365",
+     "written": "8'in",
+     "spoken": "sekizin",
+     "got": "secˈɪz ˈɪn"
+    },
+    {
+     "id": "s366",
+     "written": "80'i",
+     "spoken": "sekseni",
+     "got": "seksˈɛn ˈɪ"
+    },
+    {
+     "id": "s373",
+     "written": "81'ini",
+     "spoken": "seksen birini",
+     "got": "seksˌɛnbˈir inˈɪ"
+    },
+    {
+     "id": "s374",
+     "written": "82'sine",
+     "spoken": "seksen ikisine",
+     "got": "seksˌɛnicˈi sinˈɛ"
+    },
+    {
+     "id": "s375",
+     "written": "84'te",
+     "spoken": "seksen dörtte",
+     "got": "seksˌɛndˈœrt tˈɛ"
+    },
+    {
+     "id": "s379",
+     "written": "9'da",
+     "spoken": "dokuzda",
+     "got": "dˈokuz dˈa"
+    },
+    {
+     "id": "s380",
+     "written": "9'dur",
+     "spoken": "dokuzdur",
+     "got": "dˈokuz dˈʊr"
+    },
+    {
+     "id": "s381",
+     "written": "90'ların",
+     "spoken": "doksanların",
+     "got": "doksˈan ɫaɾˈɯn"
+    },
+    {
+     "id": "s383",
+     "written": "952'lerde",
+     "spoken": "dokuz yüz elli ikilerde",
+     "got": "dˈokuzjˈyz ellˌiicˈi lɛrdˈɛ"
+    },
+    {
+     "id": "s384",
+     "written": "96'a",
+     "spoken": "doksan altıya",
+     "got": "doksˌanaɫtˈɯ ˈa"
+    }
+   ]
+  },
+  "suffixes_thousands": {
+   "data": "46a4b2561ac9",
+   "total": 5,
+   "passed": 0,
+   "by_label": {
+    "sounds": {
+     "total": 5,
+     "passed": 4
+    },
+    "one_word": {
+     "total": 5,
+     "passed": 0
+    }
+   },
+   "failures": [
+    {
+     "id": "t001",
+     "written": "1.527'dir",
+     "spoken": "bin beş yüz yirmi yedidir",
+     "got": "bˈin bˈɛʃjˈyz jirmˌijedˈi dˈɪr"
+    },
+    {
+     "id": "t002",
+     "written": "15.557'dir",
+     "spoken": "on beş bin beş yüz elli yedidir",
+     "got": "ˌonbˈɛʃ bˈin bˈɛʃjˈyz ellˌijedˈi dˈɪr"
+    },
+    {
+     "id": "t003",
+     "written": "16.000'den",
+     "spoken": "on altı binden",
+     "got": "ˌonaɫtˈɯ bˈin dˈæn"
+    },
+    {
+     "id": "t004",
+     "written": "5.000'i",
+     "spoken": "beş bini",
+     "got": "bˈɛʃ bˈin ˈɪ"
+    },
+    {
+     "id": "t005",
+     "written": "550.000'ya",
+     "spoken": "beş yüz elli bine",
+     "got": "bˈɛʃjˈyz ellˈi bˈin jˈa"
+    }
+   ]
   }
  }
 }

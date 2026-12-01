@@ -17,6 +17,7 @@ from espeak import Espeak
 
 NUMBERS = "data/numbers/sentences.tsv"
 ASSISTANT = "data/assistant/formats.tsv"
+SUFFIXES = "data/suffixes/cases.tsv"
 
 # Allophones espeak-ng chooses differently for the same word in number mode and in word mode, and length.
 ALLOPHONES = str.maketrans(
@@ -39,6 +40,31 @@ def load_suites() -> dict:
     with open(ROOT / ASSISTANT, encoding="utf-8") as fh:
         assistant = [(r["id"], r["written"], r["spoken"].split("|")) for r in csv.DictReader(fh, delimiter="\t")]
     return {"numbers": (NUMBERS, numbers), "assistant": (ASSISTANT, assistant)}
+
+
+def load_suffixes() -> dict:
+    with open(ROOT / SUFFIXES, encoding="utf-8") as fh:
+        rows = list(csv.DictReader(fh, delimiter="\t"))
+    return {
+        f"suffixes_{split}": [(r["id"], r["written"], r["spoken"]) for r in rows if r["split"] == split]
+        for split in ("dev", "test", "thousands")
+    }
+
+
+def score_suffixes(engine: Espeak, items: list) -> tuple[list, dict]:
+    """A case passes when the phonemes match the reading ("dördü", not "dörtü") and the suffix is part of the last
+    word, not a word of its own ("dörde", not "dört e"): the output has as many words as the number read alone."""
+    failures, by_check = [], {"sounds": {"total": 0, "passed": 0}, "one_word": {"total": 0, "passed": 0}}
+    for item_id, written, spoken in items:
+        got = engine.ipa(written)
+        sounds = key(got) == key(engine.ipa(spoken))
+        one_word = len(got.split()) == len(engine.ipa(written.split("'")[0]).split())
+        for name, ok in (("sounds", sounds), ("one_word", one_word)):
+            by_check[name]["total"] += 1
+            by_check[name]["passed"] += ok
+        if not (sounds and one_word):
+            failures.append({"id": item_id, "written": written, "spoken": spoken, "got": got})
+    return failures, by_check
 
 
 def score(engine: Espeak, items: list) -> list:
@@ -67,6 +93,16 @@ def main() -> None:
             "failures": failures,
         }
         print(f"{args.label} {suite}: {suites[suite]['passed']}/{suites[suite]['total']}")
+    for suite, items in load_suffixes().items():
+        failures, by_check = score_suffixes(engine, items)
+        suites[suite] = {
+            "data": data_hash(SUFFIXES),
+            "total": len(items),
+            "passed": len(items) - len(failures),
+            "by_label": by_check,
+            "failures": failures,
+        }
+        print(f"{args.label} {suite}: {suites[suite]['passed']}/{suites[suite]['total']}", by_check)
     write_run("frontend", args.label, engine.describe(), suites)
 
 

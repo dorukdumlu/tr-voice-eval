@@ -1,0 +1,390 @@
+id	split	written	spoken	count
+s001	dev	0'lık	sıfırlık	7
+s002	dev	1'a	bire	2
+s003	dev	1'de	birde	1
+s004	dev	1'den	birden	5
+s005	test	1'dir	birdir	1
+s006	dev	1'e	bire	5
+s007	dev	1'le	birle	1
+s008	dev	1'lik	birlik	6
+s009	test	1,4'ünün	bir virgül dördünün	1
+s010	dev	10'a	ona	2
+s011	dev	10'da	onda	4
+s012	test	10'nda	onnda	2
+s013	dev	10'u	onu	1
+s014	dev	100'de	yüzde	1
+s015	test	100'den	yüzden	1
+s016	test	1006'dan	bin altıdan	1
+s017	dev	1016'da	bin on altıda	1
+s018	test	1018'e	bin on sekize	1
+s019	dev	102'yi	yüz ikiyi	2
+s020	test	1066'da	bin altmış altıda	1
+s021	test	11'de	on birde	3
+s022	dev	11'e	on bire	2
+s023	dev	11'in	on birin	2
+s024	test	11'ine	on birine	2
+s025	dev	11'nda	on birnda	2
+s026	dev	1105'ten	bin yüz beşten	1
+s027	dev	1122'den	bin yüz yirmi ikiden	1
+s028	test	114'ün	yüz on dördün	1
+s029	dev	1150'lerden	bin yüz ellilerden	1
+s030	dev	119'd	yüz on dokuzd	1
+s031	dev	12'de	on ikide	1
+s032	dev	12'den	on ikiden	2
+s033	test	12'si	on ikisi	1
+s034	test	12'ye	on ikiye	2
+s035	test	1200'e	bin iki yüze	2
+s036	dev	1222'de	bin iki yüz yirmi ikide	1
+s037	dev	1227'de	bin iki yüz yirmi yedide	1
+s038	test	1235'dir	bin iki yüz otuz beştir	2
+s039	test	1250'den	bin iki yüz elliden	1
+s040	dev	1258'e	bin iki yüz elli sekize	1
+s041	test	1264'te	bin iki yüz altmış dörtte	1
+s042	dev	1274'ten	bin iki yüz yetmiş dörtten	1
+s043	dev	1297'den	bin iki yüz doksan yediden	1
+s044	test	13'ye	on üçe	2
+s045	dev	13'üncü	on üçüncü	1
+s046	test	1303'e	bin üç yüz üçe	1
+s047	dev	1336'da	bin üç yüz otuz altıda	1
+s048	test	1349'dan	bin üç yüz kırk dokuzdan	1
+s049	test	1351'den	bin üç yüz elli birden	1
+s050	test	1388'den	bin üç yüz seksen sekizden	1
+s051	dev	1389'dan	bin üç yüz seksen dokuzdan	1
+s052	test	1391'de	bin üç yüz doksan birde	1
+s053	test	1415'te	bin dört yüz on beşte	1
+s054	dev	1440'lardan	bin dört yüz kırklardan	1
+s055	test	1453'te	bin dört yüz elli üçte	2
+s056	dev	1458'de	bin dört yüz elli sekizde	2
+s057	dev	1460'ta	bin dört yüz altmışta	1
+s058	test	1465'tir	bin dört yüz altmış beştir	1
+s059	test	15'ten	on beşten	1
+s060	test	1500'le	bin beş yüzle	1
+s061	test	1522'de	bin beş yüz yirmi ikide	1
+s062	test	1532'nin	bin beş yüz otuz ikinin	2
+s063	dev	155'inden	yüz elli beşinden	1
+s064	test	1566'da	bin beş yüz altmış altıda	1
+s065	test	1574'te	bin beş yüz yetmiş dörtte	1
+s066	test	1576'da	bin beş yüz yetmiş altıda	1
+s067	test	1581'de	bin beş yüz seksen birde	1
+s068	test	1598'de	bin beş yüz doksan sekizde	1
+s069	dev	1639'da	bin altı yüz otuz dokuzda	1
+s070	dev	1655'te	bin altı yüz elli beşte	1
+s071	dev	1663'e	bin altı yüz altmış üçe	1
+s072	test	1670'lere	bin altı yüz yetmişlere	1
+s073	test	1685'te	bin altı yüz seksen beşte	2
+s074	dev	17'ler	on yediler	1
+s075	dev	17'si	on yedisi	1
+s076	test	17'yi	on yediyi	3
+s077	test	1734'de	bin yedi yüz otuz dörtte	1
+s078	test	1750'de	bin yedi yüz ellide	1
+s079	dev	1750'ler	bin yedi yüz elliler	1
+s080	test	1752'ye	bin yedi yüz elli ikiye	1
+s081	dev	1764'teki	bin yedi yüz altmış dörtteki	1
+s082	dev	1781'de	bin yedi yüz seksen birde	2
+s083	dev	1789'da	bin yedi yüz seksen dokuzda	1
+s084	test	1796'da	bin yedi yüz doksan altıda	1
+s085	test	18'de	on sekizde	1
+s086	dev	1819'da	bin sekiz yüz on dokuzda	6
+s087	dev	1819'u	bin sekiz yüz on dokuzu	2
+s088	dev	1819'un	bin sekiz yüz on dokuzun	2
+s089	test	1822'de	bin sekiz yüz yirmi ikide	1
+s090	test	1823'teki	bin sekiz yüz yirmi üçteki	1
+s091	test	1827'de	bin sekiz yüz yirmi yedide	1
+s092	test	1828'de	bin sekiz yüz yirmi sekizde	1
+s093	test	1829'da	bin sekiz yüz yirmi dokuzda	2
+s094	test	1831'de	bin sekiz yüz otuz birde	1
+s095	test	1841'da	bin sekiz yüz kırk birde	1
+s096	test	1844'de	bin sekiz yüz kırk dörtte	1
+s097	dev	1844'dür	bin sekiz yüz kırk dörttür	5
+s098	test	1844'tür	bin sekiz yüz kırk dörttür	5
+s099	test	1848'de	bin sekiz yüz kırk sekizde	1
+s100	test	1849'da	bin sekiz yüz kırk dokuzda	1
+s101	test	1854'te	bin sekiz yüz elli dörtte	1
+s102	test	1859'da	bin sekiz yüz elli dokuzda	1
+s103	dev	1866'da	bin sekiz yüz altmış altıda	1
+s104	dev	1867'de	bin sekiz yüz altmış yedide	1
+s105	test	1868'de	bin sekiz yüz altmış sekizde	1
+s106	test	1871'den	bin sekiz yüz yetmiş birden	1
+s107	dev	1873'te	bin sekiz yüz yetmiş üçte	1
+s108	test	1875'te	bin sekiz yüz yetmiş beşte	1
+s109	test	1876'ya	bin sekiz yüz yetmiş altıya	1
+s110	test	1877'de	bin sekiz yüz yetmiş yedide	1
+s111	dev	1878'de	bin sekiz yüz yetmiş sekizde	2
+s112	dev	1880'leri	bin sekiz yüz seksenleri	1
+s113	dev	1881'de	bin sekiz yüz seksen birde	5
+s114	dev	1883'te	bin sekiz yüz seksen üçte	2
+s115	test	1885'te	bin sekiz yüz seksen beşte	1
+s116	test	1888'de	bin sekiz yüz seksen sekizde	1
+s117	dev	1893'te	bin sekiz yüz doksan üçte	2
+s118	test	1895'te	bin sekiz yüz doksan beşte	2
+s119	dev	1896'da	bin sekiz yüz doksan altıda	1
+s120	test	19'da	on dokuzda	1
+s121	dev	19'dan	on dokuzdan	1
+s122	test	19'dur	on dokuzdur	3
+s123	test	19'u	on dokuzu	1
+s124	dev	19'un	on dokuzun	4
+s125	dev	1901'de	bin dokuz yüz birde	2
+s126	test	1902'de	bin dokuz yüz ikide	1
+s127	test	1903'le	bin dokuz yüz üçle	1
+s128	test	1903'te	bin dokuz yüz üçte	1
+s129	dev	1904'te	bin dokuz yüz dörtte	1
+s130	test	1905'te	bin dokuz yüz beşte	1
+s131	test	1907'ye	bin dokuz yüz yediye	2
+s132	dev	1908'de	bin dokuz yüz sekizde	3
+s133	test	1909'daki	bin dokuz yüz dokuzdaki	1
+s134	dev	1910'da	bin dokuz yüz onda	1
+s135	test	1911'de	bin dokuz yüz on birde	1
+s136	dev	1914'te	bin dokuz yüz on dörtte	1
+s137	test	1914'teki	bin dokuz yüz on dörtteki	1
+s138	dev	1916'da	bin dokuz yüz on altıda	6
+s139	test	1916'nın	bin dokuz yüz on altının	1
+s140	dev	1917'de	bin dokuz yüz on yedide	1
+s141	dev	1917'nin	bin dokuz yüz on yedinin	2
+s142	dev	1918'de	bin dokuz yüz on sekizde	4
+s143	dev	1919'da	bin dokuz yüz on dokuzda	5
+s144	dev	1920'de	bin dokuz yüz yirmide	1
+s145	test	1920'li	bin dokuz yüz yirmili	1
+s146	test	1921'de	bin dokuz yüz yirmi birde	5
+s147	test	1922'den	bin dokuz yüz yirmi ikiden	1
+s148	dev	1923'e	bin dokuz yüz yirmi üçe	1
+s149	dev	1923'te	bin dokuz yüz yirmi üçte	2
+s150	dev	1924'te	bin dokuz yüz yirmi dörtte	1
+s151	dev	1925'te	bin dokuz yüz yirmi beşte	1
+s152	dev	1927'de	bin dokuz yüz yirmi yedide	2
+s153	test	1928'de	bin dokuz yüz yirmi sekizde	1
+s154	dev	1928'e	bin dokuz yüz yirmi sekize	1
+s155	test	1930'da	bin dokuz yüz otuzda	1
+s156	test	1932'de	bin dokuz yüz otuz ikide	1
+s157	test	1932'nin	bin dokuz yüz otuz ikinin	1
+s158	dev	1933'te	bin dokuz yüz otuz üçte	3
+s159	dev	1934'te	bin dokuz yüz otuz dörtte	4
+s160	test	1934'ün	bin dokuz yüz otuz dördün	1
+s161	test	1937'de	bin dokuz yüz otuz yedide	3
+s162	dev	1939'da	bin dokuz yüz otuz dokuzda	2
+s163	dev	1940'da	bin dokuz yüz kırkta	1
+s164	dev	1940'ta	bin dokuz yüz kırkta	1
+s165	test	1941'de	bin dokuz yüz kırk birde	1
+s166	test	1941'den	bin dokuz yüz kırk birden	1
+s167	dev	1942'de	bin dokuz yüz kırk ikide	5
+s168	test	1943'de	bin dokuz yüz kırk üçte	5
+s169	test	1943'te	bin dokuz yüz kırk üçte	2
+s170	dev	1944'e	bin dokuz yüz kırk dörde	1
+s171	test	1944'te	bin dokuz yüz kırk dörtte	3
+s172	test	1944'teki	bin dokuz yüz kırk dörtteki	1
+s173	test	1945'te	bin dokuz yüz kırk beşte	4
+s174	dev	1946'da	bin dokuz yüz kırk altıda	1
+s175	test	1946'ya	bin dokuz yüz kırk altıya	2
+s176	dev	1948'de	bin dokuz yüz kırk sekizde	1
+s177	dev	1948'e	bin dokuz yüz kırk sekize	1
+s178	dev	1949'da	bin dokuz yüz kırk dokuzda	1
+s179	dev	1950'de	bin dokuz yüz ellide	1
+s180	dev	1951'de	bin dokuz yüz elli birde	2
+s181	test	1952'de	bin dokuz yüz elli ikide	3
+s182	dev	1953't	bin dokuz yüz elli üçt	1
+s183	dev	1953'te	bin dokuz yüz elli üçte	2
+s184	dev	1955'te	bin dokuz yüz elli beşte	1
+s185	dev	1956'da	bin dokuz yüz elli altıda	1
+s186	test	1957'de	bin dokuz yüz elli yedide	1
+s187	test	1960'lı	bin dokuz yüz altmışlı	2
+s188	dev	1961'de	bin dokuz yüz altmış birde	1
+s189	dev	1962'nin	bin dokuz yüz altmış ikinin	1
+s190	test	1963'te	bin dokuz yüz altmış üçte	2
+s191	dev	1963'ün	bin dokuz yüz altmış üçün	1
+s192	dev	1964'te	bin dokuz yüz altmış dörtte	4
+s193	test	1965'te	bin dokuz yüz altmış beşte	1
+s194	dev	1966'nın	bin dokuz yüz altmış altının	1
+s195	dev	1967'de	bin dokuz yüz altmış yedide	2
+s196	dev	1970'ler	bin dokuz yüz yetmişler	1
+s197	dev	1970'lerden	bin dokuz yüz yetmişlerden	1
+s198	dev	1970'lerin	bin dokuz yüz yetmişlerin	1
+s199	dev	1970'li	bin dokuz yüz yetmişli	1
+s200	test	1971'de	bin dokuz yüz yetmiş birde	1
+s201	test	1972'de	bin dokuz yüz yetmiş ikide	3
+s202	dev	1974'te	bin dokuz yüz yetmiş dörtte	1
+s203	test	1975'te	bin dokuz yüz yetmiş beşte	5
+s204	test	1978'de	bin dokuz yüz yetmiş sekizde	2
+s205	test	1979'da	bin dokuz yüz yetmiş dokuzda	3
+s206	dev	1979'dan	bin dokuz yüz yetmiş dokuzdan	1
+s207	test	1980'de	bin dokuz yüz seksende	1
+s208	dev	1980'den	bin dokuz yüz seksenden	1
+s209	test	1980'lerdeki	bin dokuz yüz seksenlerdeki	2
+s210	test	1980'li	bin dokuz yüz seksenli	1
+s211	test	1981'de	bin dokuz yüz seksen birde	1
+s212	test	1982'de	bin dokuz yüz seksen ikide	1
+s213	dev	1983'te	bin dokuz yüz seksen üçte	1
+s214	dev	1983'ten	bin dokuz yüz seksen üçten	1
+s215	test	1985'te	bin dokuz yüz seksen beşte	2
+s216	test	1986'da	bin dokuz yüz seksen altıda	1
+s217	dev	1987'de	bin dokuz yüz seksen yedide	2
+s218	test	1988'd	bin dokuz yüz seksen sekizd	1
+s219	dev	1988'de	bin dokuz yüz seksen sekizde	7
+s220	test	1989'da	bin dokuz yüz seksen dokuzda	2
+s221	test	1990'da	bin dokuz yüz doksanda	2
+s222	test	1990'de	bin dokuz yüz doksanda	1
+s223	test	1990'larda	bin dokuz yüz doksanlarda	1
+s224	dev	1990'ların	bin dokuz yüz doksanların	1
+s225	test	1990'lı	bin dokuz yüz doksanlı	2
+s226	test	1991'de	bin dokuz yüz doksan birde	4
+s227	test	1991'den	bin dokuz yüz doksan birden	1
+s228	dev	1992'de	bin dokuz yüz doksan ikide	3
+s229	test	1992'den	bin dokuz yüz doksan ikiden	1
+s230	dev	1993'te	bin dokuz yüz doksan üçte	3
+s231	test	1994'te	bin dokuz yüz doksan dörtte	3
+s232	test	1994'ten	bin dokuz yüz doksan dörtten	1
+s233	test	1995'te	bin dokuz yüz doksan beşte	5
+s234	test	1996'da	bin dokuz yüz doksan altıda	2
+s235	dev	1996'dan	bin dokuz yüz doksan altıdan	1
+s236	test	1997'de	bin dokuz yüz doksan yedide	3
+s237	test	1998'de	bin dokuz yüz doksan sekizde	6
+s238	test	1998'den	bin dokuz yüz doksan sekizden	1
+s239	dev	1999'a	bin dokuz yüz doksan dokuza	4
+s240	test	1999'da	bin dokuz yüz doksan dokuzda	5
+s241	test	1999'dan	bin dokuz yüz doksan dokuzdan	1
+s242	test	2'de	ikide	3
+s243	dev	2'lerde	ikilerde	1
+s244	test	2'lik	ikilik	6
+s245	test	2'si	ikisi	2
+s246	dev	2'ye	ikiye	5
+s247	dev	20'si	yirmisi	2
+s248	test	20'yi	yirmiyi	1
+s249	test	200'de	iki yüzde	1
+s250	test	200'den	iki yüzden	1
+s251	test	2000'de	iki binde	6
+s252	test	2000'den	iki binden	2
+s253	dev	2000'in	iki binin	1
+s254	dev	2000'lerin	iki binlerin	1
+s255	dev	2000'li	iki binli	1
+s256	dev	2001'de	iki bin birde	9
+s257	dev	2001'deki	iki bin birdeki	2
+s258	test	2001'den	iki bin birden	4
+s259	test	2002'de	iki bin ikide	6
+s260	dev	2002'nin	iki bin ikinin	1
+s261	dev	2003'te	iki bin üçte	4
+s262	test	2003'teki	iki bin üçteki	1
+s263	dev	2004'te	iki bin dörtte	9
+s264	test	2004'teki	iki bin dörtteki	1
+s265	dev	2004'ten	iki bin dörtten	2
+s266	dev	2005'e	iki bin beşe	1
+s267	dev	2005'te	iki bin beşte	6
+s268	dev	2005'teki	iki bin beşteki	1
+s269	test	2005'ten	iki bin beşten	1
+s270	dev	2006'da	iki bin altıda	12
+s271	test	2006'daki	iki bin altıdaki	3
+s272	test	2007'de	iki bin yedide	13
+s273	test	2007'den	iki bin yediden	1
+s274	test	2007'dir	iki bin yedidir	1
+s275	dev	2008'de	iki bin sekizde	12
+s276	test	2008'e	iki bin sekize	4
+s277	test	2009'da	iki bin dokuzda	15
+s278	dev	2009'un	iki bin dokuzun	1
+s279	test	2010'da	iki bin onda	12
+s280	dev	2010'dan	iki bin ondan	1
+s281	dev	2010'du	iki bin ondu	1
+s282	test	2011'de	iki bin on birde	6
+s283	dev	2011'den	iki bin on birden	1
+s284	test	2011'e	iki bin on bire	1
+s285	dev	2011'in	iki bin on birin	1
+s286	test	2012'de	iki bin on ikide	16
+s287	test	2012'ye	iki bin on ikiye	1
+s288	dev	2013'te	iki bin on üçte	26
+s289	test	2014'e	iki bin on dörde	1
+s290	test	2014'te	iki bin on dörtte	11
+s291	dev	2014'ten	iki bin on dörtten	1
+s292	dev	2015'e	iki bin on beşe	2
+s293	test	2015'in	iki bin on beşin	2
+s294	test	2015'te	iki bin on beşte	10
+s295	dev	2016'da	iki bin on altıda	18
+s296	test	2016'dan	iki bin on altıdan	1
+s297	test	2016'nın	iki bin on altının	1
+s298	test	2017'de	iki bin on yedide	16
+s299	dev	2018'de	iki bin on sekizde	15
+s300	test	2018'den	iki bin on sekizden	3
+s301	test	2019'a	iki bin on dokuza	1
+s302	dev	2019'da	iki bin on dokuzda	18
+s303	test	2019'daki	iki bin on dokuzdaki	1
+s304	dev	2020'de	iki bin yirmide	14
+s305	test	2020'lerde	iki bin yirmilerde	1
+s306	test	2020'ye	iki bin yirmiye	1
+s307	test	2021'de	iki bin yirmi birde	9
+s308	dev	2021'deki	iki bin yirmi birdeki	1
+s309	dev	2022'de	iki bin yirmi ikide	7
+s310	dev	2023'de	iki bin yirmi üçte	1
+s311	test	2023'te	iki bin yirmi üçte	5
+s312	dev	2024'te	iki bin yirmi dörtte	1
+s313	dev	21'de	yirmi birde	1
+s314	test	24'e	yirmi dörde	1
+s315	dev	24'lerin	yirmi dörtlerin	2
+s316	dev	24'tü	yirmi dörttü	1
+s317	dev	24'ü	yirmi dördü	3
+s318	dev	25'inde	yirmi beşinde	3
+s319	test	3'lük	üçlük	1
+s320	test	30'lu	otuzlu	1
+s321	test	33'e	otuz üçe	1
+s322	dev	331'dir	üç yüz otuz birdir	1
+s323	test	342'dir	üç yüz kırk ikidir	7
+s324	test	35'inci	otuz beşinci	1
+s325	dev	35'ye	otuz beşe	2
+s326	dev	385'teki	üç yüz seksen beşteki	1
+s327	dev	399'daki	üç yüz doksan dokuzdaki	1
+s328	dev	4'da	dörtte	1
+s329	dev	4'e	dörde	1
+s330	test	4'lü	dörtlü	4
+s331	test	4'lük	dörtlük	2
+s332	test	4'ten	dörtten	1
+s333	dev	4'ü	dördü	2
+s334	dev	4'ün	dördün	1
+s335	test	40'ta	kırkta	1
+s336	dev	400'ü	dört yüzü	1
+s337	dev	4200'ün	dört bin iki yüzün	1
+s338	dev	47'sini	kırk yedisini	1
+s339	test	491'i	dört yüz doksan biri	1
+s340	test	498'de	dört yüz doksan sekizde	1
+s341	dev	5'e	beşe	1
+s342	dev	5'i	beşi	1
+s343	dev	5'inde	beşinde	1
+s344	dev	5'li	beşli	2
+s345	dev	5'teki	beşteki	1
+s346	dev	5,70'lik	beş virgül yetmişlik	1
+s347	dev	50'den	elliden	1
+s348	dev	50'sini	ellisini	1
+s349	dev	53'üncü	elli üçüncü	1
+s350	dev	56'da	elli altıda	1
+s351	test	6'lı	altılı	2
+s352	dev	6'sında	altısında	1
+s353	dev	6'ya	altıya	1
+s354	dev	60'ın	altmışın	1
+s355	dev	66'lık	altmış altılık	1
+s356	test	70'inin	yetmişinin	1
+s357	test	73'ü	yetmiş üçü	1
+s358	test	730'da	yedi yüz otuzda	1
+s359	dev	75'e	yetmiş beşe	1
+s360	dev	79'u	yetmiş dokuzu	1
+s361	dev	8'de	sekizde	3
+s362	dev	8'deki	sekizdeki	1
+s363	test	8'den	sekizden	1
+s364	dev	8'e	sekize	1
+s365	test	8'in	sekizin	1
+s366	test	80'i	sekseni	1
+s367	dev	80'inin	sekseninin	1
+s368	dev	80'lerde	seksenlerde	1
+s369	dev	80'lerinden	seksenlerinden	1
+s370	dev	80'li	seksenli	1
+s371	dev	800'de	sekiz yüzde	1
+s372	dev	81'i	seksen biri	1
+s373	test	81'ini	seksen birini	1
+s374	test	82'sine	seksen ikisine	1
+s375	test	84'te	seksen dörtte	1
+s376	dev	87'lik	seksen yedilik	1
+s377	dev	87'si	seksen yedisi	1
+s378	dev	9'a	dokuza	3
+s379	test	9'da	dokuzda	2
+s380	test	9'dur	dokuzdur	3
+s381	test	90'ların	doksanların	1
+s382	dev	939'da	dokuz yüz otuz dokuzda	1
+s383	test	952'lerde	dokuz yüz elli ikilerde	1
+s384	test	96'a	doksan altıya	1
+t001	thousands	1.527'dir	bin beş yüz yirmi yedidir	1
+t002	thousands	15.557'dir	on beş bin beş yüz elli yedidir	1
+t003	thousands	16.000'den	on altı binden	1
+t004	thousands	5.000'i	beş bini	1
+t005	thousands	550.000'ya	beş yüz elli bine	1

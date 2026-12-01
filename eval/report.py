@@ -12,6 +12,9 @@ from common import ROOT, RUNS, paired, wilson
 SUITE_NAMES = {
     ("frontend", "numbers"): "sentences with numbers (Wikipedia, Wikinews)",
     ("frontend", "assistant"): "assistant formats (written here)",
+    ("frontend", "suffixes_dev"): "number + apostrophe + suffix, dev half",
+    ("frontend", "suffixes_test"): "number + apostrophe + suffix, held-out half",
+    ("frontend", "suffixes_thousands"): "number with thousands dots + suffix",
     ("ordinals", "lower_case"): "ordinals before a lower-case word (occurrences)",
     ("ordinals", "capitalised"): "capitalised, sample the rule was written on",
     ("ordinals", "capitalised_test"): "capitalised, held-out sample",
@@ -22,6 +25,8 @@ SUITE_NAMES = {
 SUB_NAMES = {
     "ordinal": "of which ordinals",
     "cardinal": "of which not ordinals",
+    "sounds": "of which the sounds are right",
+    "one_word": "of which the suffix is joined to the number",
     "corpus": "from the corpus",
     "native": "native phrasings",
     "stt": "speech-to-text shapes",
@@ -58,6 +63,16 @@ COMPARISONS = [
         "espeak-units",
         'km, cm, mm, kg, mg, dk, kWh and TL read in full, and °C as "derece". A unit with an apostrophe suffix '
         '("5 TL\'nin", "3 km\'lik") is still spelled out. The branch is not public yet.',
+    ),
+    (
+        "Suffixes after numbers: espeak-ng numberSuffixes (local branch)",
+        ["frontend"],
+        "espeak-units",
+        "espeak-suffix",
+        "The readings of the suffix suite are built with the inflection module the C code was ported from, so a full "
+        "score there shows a faithful port that generalises, not that the readings are right; those were checked by a "
+        "native speaker on a sample. The stress is not scored. The branch is on top of the units branch and is not "
+        "public yet.",
     ),
     ("Understanding the question: Home Assistant intents", ["ha"], "ha-upstream", "ha-pr4378-date", ""),
     (
