@@ -43,6 +43,14 @@ COMPARISONS = [
         "The rule was written against the first sample; the held-out sample was drawn and labelled before it was "
         "run, and is reported as measured. The branch is not public yet.",
     ),
+    (
+        "Minus sign: espeak-ng tr_rules (local branch)",
+        ["frontend"],
+        "espeak-upstream",
+        "espeak-minus",
+        'Only `a31` isolates the minus sign; `a07` has it too but still fails on "°C". The branch is not '
+        "public yet.",
+    ),
     ("Understanding the question: Home Assistant intents", ["ha"], "ha-upstream", "ha-pr4378-date", ""),
     (
         "What Home Assistant says back",

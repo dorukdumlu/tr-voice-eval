@@ -1,6 +1,6 @@
 # Assistant suite
 
-30 short sentences of the kind a home or phone assistant says: time, temperature, percent, date, money, decimals,
+31 short sentences of the kind a home or phone assistant says: time, temperature, percent, date, money, decimals,
 durations, speed, ranges, counts, a phone number and an ordinal. Written for this repository.
 
 `spoken` lists the accepted readings, separated by `|`, where Turkish has more than one: "iki buçuk" and "iki
