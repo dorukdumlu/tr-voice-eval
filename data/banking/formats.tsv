@@ -1,0 +1,103 @@
+id	category	written	spoken	note
+b001	money	Bakiyeniz 1.250,50 TL.	Bakiyeniz bin iki yüz elli lira elli kuruş.	
+b002	money	Hesabınıza 15.000 TL yatırıldı.	Hesabınıza on beş bin lira yatırıldı.	
+b003	money	Asgari ödeme tutarı 2.083,33 TL.	Asgari ödeme tutarı iki bin seksen üç lira otuz üç kuruş.	
+b004	money	Kartınızdan 0,75 TL kesildi.	Kartınızdan yetmiş beş kuruş kesildi.	
+b005	money	Kredi tutarı 1.000.000 TL.	Kredi tutarı bir milyon lira.	
+b006	money	Limitiniz 2,5 milyon TL.	Limitiniz iki buçuk milyon lira.|Limitiniz iki virgül beş milyon lira.	
+b007	money	Hesap bakiyeniz -150,00 TL.	Hesap bakiyeniz eksi yüz elli lira.	zero kuruş is not read
+b008	money	Borcunuz 3.499,90 TL'dir.	Borcunuz üç bin dört yüz doksan dokuz lira doksan kuruştur.	
+b009	money	500 TL'lik ödeme alındı.	Beş yüz liralık ödeme alındı.	
+b010	money	Kalan borç 12.750 TL'ye düştü.	Kalan borç on iki bin yedi yüz elli liraya düştü.	
+b011	money	Aylık taksit 1.416,67 TL olacak.	Aylık taksit bin dört yüz on altı lira altmış yedi kuruş olacak.	
+b012	money	Hesabınızda 250 USD var.	Hesabınızda iki yüz elli dolar var.|Hesabınızda iki yüz elli Amerikan doları var.	
+b013	money	Transfer tutarı 1.200 EUR.	Transfer tutarı bin iki yüz avro.|Transfer tutarı bin iki yüz euro.	
+b014	money	Ücret 49,90 ₺.	Ücret kırk dokuz lira doksan kuruş.	
+b015	money	₺1.500 nakit avans.	Bin beş yüz lira nakit avans.	
+b016	money	Faiz tutarı 87,4 TL.	Faiz tutarı seksen yedi lira kırk kuruş.|Faiz tutarı seksen yedi virgül dört lira.	
+b017	money	Toplam 10 bin TL.	Toplam on bin lira.	
+b018	money	Masraf 25 TL + BSMV.	Masraf yirmi beş lira artı be se me ve.	
+b019	money	1.000 TL'den fazla.	Bin liradan fazla.	
+b020	money	Hesabınıza 3.250,00 TRY geçti.	Hesabınıza üç bin iki yüz elli lira geçti.|Hesabınıza üç bin iki yüz elli Türk lirası geçti.	zero kuruş is not read
+b021	money	Kartınıza 1.750,25 TL iade edildi.	Kartınıza bin yedi yüz elli lira yirmi beş kuruş iade edildi.	
+b022	money	Toplam borç 45.678,09 TL.	Toplam borç kırk beş bin altı yüz yetmiş sekiz lira dokuz kuruş.	
+b023	money	Limitiniz 20.000 TL'ye yükseltildi.	Limitiniz yirmi bin liraya yükseltildi.	
+b024	money	Taksit tutarı 833,34 TL.	Taksit tutarı sekiz yüz otuz üç lira otuz dört kuruş.	
+b025	money	100.000 TL'nin üzerindeki işlemler onay ister.	Yüz bin liranın üzerindeki işlemler onay ister.	
+b026	money	En az 50 TL ödeme yapın.	En az elli lira ödeme yapın.	
+b027	money	Kalan limitiniz 7.432,18 TL.	Kalan limitiniz yedi bin dört yüz otuz iki lira on sekiz kuruş.	
+b028	percent	Faiz oranı %3,25.	Faiz oranı yüzde üç virgül yirmi beş.	
+b029	percent	Aylık faiz %4,25'tir.	Aylık faiz yüzde dört virgül yirmi beştir.	
+b030	percent	Yıllık %51 faiz uygulanır.	Yıllık yüzde elli bir faiz uygulanır.	
+b031	percent	%0,5 komisyon alınır.	Yüzde sıfır virgül beş komisyon alınır.|Binde beş komisyon alınır.	
+b032	percent	Gecikme faizi %4,57.	Gecikme faizi yüzde dört virgül elli yedi.	
+b033	percent	Borcun %20'si ödendi.	Borcun yüzde yirmisi ödendi.	
+b034	percent	Faiz %3,5'ten %3,25'e indi.	Faiz yüzde üç buçuktan yüzde üç virgül yirmi beşe indi.|Faiz yüzde üç virgül beşten yüzde üç virgül yirmi beşe indi.	
+b035	percent	Masraf oranı %1.	Masraf oranı yüzde bir.	
+b036	percent	KKDF %15.	Ka ka de fe yüzde on beş.	
+b037	percent	Kampanyada %10 indirim var.	Kampanyada yüzde on indirim var.	
+b038	date	Son ödeme tarihi 15.01.2027.	Son ödeme tarihi on beş ocak iki bin yirmi yedi.	
+b039	date	Ekstreniz 05.02.2027'de kesilecek.	Ekstreniz beş şubat iki bin yirmi yedide kesilecek.	
+b040	date	Ödemeniz 30 Nisan'a kadar.	Ödemeniz otuz nisana kadar.	
+b041	date	Poliçe başlangıcı 01/06/2027.	Poliçe başlangıcı bir haziran iki bin yirmi yedi.	
+b042	date	Vade 3 ay ertelendi.	Vade üç ay ertelendi.	
+b043	date	Ayın 15'inde ödeme alınır.	Ayın on beşinde ödeme alınır.	
+b044	date	Taksitler Mart 2027'de başlar.	Taksitler mart iki bin yirmi yedide başlar.	
+b045	date	Kartınız 12/29'a kadar geçerli.	Kartınız on iki yirmi dokuza kadar geçerli.	card expiry, month and year
+b046	date	Başvurunuz 2 iş günü içinde sonuçlanır.	Başvurunuz iki iş günü içinde sonuçlanır.	
+b047	date	Randevunuz 14 Ocak Salı.	Randevunuz on dört ocak salı.	
+b048	date	1 Ocak 2027 itibarıyla geçerlidir.	Bir ocak iki bin yirmi yedi itibarıyla geçerlidir.	
+b049	date	Son ödeme günü 28.02.2027 Pazar.	Son ödeme günü yirmi sekiz şubat iki bin yirmi yedi pazar.	
+b050	date	Fatura dönemi 01.01.2027-31.01.2027.	Fatura dönemi bir ocak iki bin yirmi yedi ile otuz bir ocak iki bin yirmi yedi.|Fatura dönemi bir ocak iki bin yirmi yedi, otuz bir ocak iki bin yirmi yedi.	
+b051	time	Şubelerimiz 09:00-17:00 arası açık.	Şubelerimiz dokuz ile on yedi arası açık.|Şubelerimiz dokuz on yedi arası açık.	
+b052	time	Çağrı merkezimiz 7/24 hizmet verir.	Çağrı merkezimiz yedi yirmi dört hizmet verir.	
+b053	time	EFT işlemleri 17:00'ye kadar yapılır.	E fe te işlemleri on yediye kadar yapılır.	
+b054	time	Sizi 14.30'da arayacağız.	Sizi on dört otuzda arayacağız.	
+b055	time	Görüşmeniz 10:15'te.	Görüşmeniz on on beşte.	
+b056	time	Ödeme 23:59'a kadar yapılabilir.	Ödeme yirmi üç elli dokuza kadar yapılabilir.	
+b057	time	Sizi yarın 9'da arayalım mı?	Sizi yarın dokuzda arayalım mı?	
+b058	time	Bekleme süresi yaklaşık 3 dk.	Bekleme süresi yaklaşık üç dakika.	
+b059	phone	Çağrı merkezi 0850 222 0 333.	Çağrı merkezi sıfır sekiz yüz elli, iki yüz yirmi iki, sıfır, üç yüz otuz üç.|Çağrı merkezi sıfır sekiz beş sıfır, iki yüz yirmi iki, sıfır, üç yüz otuz üç.	
+b060	phone	444 0 123'ü arayın.	Dört yüz kırk dört, sıfır, yüz yirmi üçü arayın.|Dört dört dört, sıfır, yüz yirmi üçü arayın.	
+b061	phone	Numaranız 0532 123 45 67 mi?	Numaranız sıfır beş yüz otuz iki, yüz yirmi üç, kırk beş, altmış yedi mi?|Numaranız sıfır beş üç iki, yüz yirmi üç, kırk beş, altmış yedi mi?	
+b062	phone	+90 212 555 00 00 numarasından aradık.	Artı doksan, iki yüz on iki, beş yüz elli beş, sıfır sıfır, sıfır sıfır numarasından aradık.	
+b063	phone	Dahili 1234.	Dahili bin iki yüz otuz dört.|Dahili bir iki üç dört.|Dahili on iki otuz dört.	
+b064	phone	Kısa mesajla 3340'a gönderin.	Kısa mesajla üç bin üç yüz kırka gönderin.|Kısa mesajla üç üç dört sıfıra gönderin.|Kısa mesajla otuz üç kırka gönderin.	
+b065	account	IBAN: TR12 0006 4000 0011 2345 6789 01	İban, te re bir iki sıfır sıfır sıfır altı dört sıfır sıfır sıfır sıfır sıfır bir bir iki üç dört beş altı yedi sekiz dokuz sıfır bir	digit by digit only; grouped readings vary too much to list
+b066	account	Hesap numaranız 12345678.	Hesap numaranız bir iki üç dört beş altı yedi sekiz.|Hesap numaranız on iki, otuz dört, elli altı, yetmiş sekiz.	as one number (on iki milyon ...) is wrong here
+b067	account	Sonu 4521 ile biten kartınız.	Sonu dört bin beş yüz yirmi bir ile biten kartınız.|Sonu dört beş iki bir ile biten kartınız.|Sonu kırk beş yirmi bir ile biten kartınız.	
+b068	account	Kart numaranızın son 4 hanesi 0099.	Kart numaranızın son dört hanesi sıfır sıfır doksan dokuz.|Kart numaranızın son dört hanesi sıfır sıfır dokuz dokuz.	
+b069	account	Müşteri numaranız 104 587.	Müşteri numaranız yüz dört, beş yüz seksen yedi.|Müşteri numaranız bir sıfır dört beş sekiz yedi.	
+b070	account	Şifreniz 6 haneli olmalı.	Şifreniz altı haneli olmalı.	
+b071	account	Şube kodu 0123.	Şube kodu sıfır yüz yirmi üç.|Şube kodu sıfır bir iki üç.	
+b072	account	TC kimlik numaranızın son 2 hanesi.	Te ce kimlik numaranızın son iki hanesi.	
+b073	account	Kimlik doğrulaması için 4 haneli şifrenizi girin.	Kimlik doğrulaması için dört haneli şifrenizi girin.	
+b074	insurance	Poliçe numaranız 45871.	Poliçe numaranız kırk beş bin sekiz yüz yetmiş bir.|Poliçe numaranız dört beş sekiz yedi bir.	
+b075	insurance	Hasar dosyanız 2027/118 numarasıyla açıldı.	Hasar dosyanız iki bin yirmi yedi bölü yüz on sekiz numarasıyla açıldı.	file number; the slash is read as bölü
+b076	insurance	Teminat limiti 250.000 TL.	Teminat limiti iki yüz elli bin lira.	
+b077	insurance	Muafiyet tutarı 1.500 TL'dir.	Muafiyet tutarı bin beş yüz liradır.	
+b078	insurance	Prim 4.320 TL, 9 taksit.	Prim dört bin üç yüz yirmi lira, dokuz taksit.	
+b079	insurance	Araç 34 ABC 123 plakalı.	Araç otuz dört, a be ce, yüz yirmi üç plakalı.|Araç otuz dört, a be ce, bir iki üç plakalı.	
+b080	insurance	Kasko değeri 1,2 milyon TL.	Kasko değeri bir virgül iki milyon lira.|Kasko değeri bir milyon iki yüz bin lira.	
+b081	insurance	2. taksit ödenmedi.	İkinci taksit ödenmedi.	
+b082	ordinal	3. taksidiniz gecikti.	Üçüncü taksidiniz gecikti.	
+b083	ordinal	1. derece yakınınız.	Birinci derece yakınınız.	ordinal before a lower-case word
+b084	ordinal	2'nci kartınız onaylandı.	İkinci kartınız onaylandı.	
+b085	cardinal	12 ay vadeli.	On iki ay vadeli.	
+b086	cardinal	Son 3 işleminiz.	Son üç işleminiz.	
+b087	cardinal	3 adet talimatınız var.	Üç adet talimatınız var.	
+b088	cardinal	Peşin fiyatına 6 taksit.	Peşin fiyatına altı taksit.	
+b089	acronym	EFT ücreti 5 TL.	E fe te ücreti beş lira.	
+b090	acronym	FAST ile anında gönderilir.	Fast ile anında gönderilir.	
+b091	acronym	ATM'den çekebilirsiniz.	A te meden çekebilirsiniz.	
+b092	acronym	POS cihazı arızalı.	Pos cihazı arızalı.	
+b093	acronym	PIN kodunuzu girin.	Pin kodunuzu girin.	
+b094	acronym	SMS ile bilgilendirileceksiniz.	Es em es ile bilgilendirileceksiniz.	letter names as in English: es em es
+b095	acronym	BSMV dahil.	Be se me ve dahil.	
+b096	acronym	T.C. kimlik numaranız.	Te ce kimlik numaranız.	
+b097	acronym	Ödemeniz Örnek Sigorta A.Ş. hesabına geçti.	Ödemeniz örnek sigorta a şe hesabına geçti.|Ödemeniz örnek sigorta anonim şirketi hesabına geçti.	
+b098	acronym	KVKK kapsamında kaydedilir.	Ka ve ka ka kapsamında kaydedilir.	
+b099	acronym	TCMB faizi değişmedi.	Te ce me be faizi değişmedi.	
+b100	ivr	Menüye dönmek için 9'a basın.	Menüye dönmek için dokuza basın.	
+b101	ivr	Ana menü için 0'ı tuşlayın.	Ana menü için sıfırı tuşlayın.	
+b102	ivr	1 numaralı tuşa basın.	Bir numaralı tuşa basın.	

@@ -14,6 +14,7 @@ SUITES = {
     "ordinals/capitalised_sample.tsv": ["id", "line", "number", "next_word", "label", "note", "context"],
     "ordinals/capitalised_test.tsv": ["id", "line", "source", "number", "next_word", "label", "note", "context"],
     "assistant/formats.tsv": ["id", "category", "written", "spoken"],
+    "banking/formats.tsv": ["id", "category", "written", "spoken", "note"],
     "intents/ha_tr.tsv": ["id", "expected_intent", "sentence", "origin"],
     "responses/ha_tr.tsv": ["id", "question", "situation", "accepted", "note"],
     "suffixes/cases.tsv": ["id", "split", "written", "spoken", "count"],
@@ -108,6 +109,16 @@ def test_listening_pairs_name_both_builds_and_a_choice():
         assert r["A"] != r["B"], r["pair"]
         assert r["choice"] in {"A", "B", "both", "same", "none"}, r["pair"]
         assert r["item"].split("/")[0] in {"numbers", "suffixes"}, r["pair"]
+
+
+def test_banking():
+    rs = rows("banking/formats.tsv")
+    assert len(rs) == 102
+    for r in rs:
+        assert re.search(r"\d|[A-ZÇĞİÖŞÜ]\.?[A-ZÇĞİÖŞÜ]", r["written"]), r["id"]
+        readings = r["spoken"].split("|")
+        assert all(s.strip() and not re.search(r"\d", s) for s in readings), r["id"]
+        assert len(readings) == len(set(readings)), r["id"]
 
 
 def test_ordinal_corpus():

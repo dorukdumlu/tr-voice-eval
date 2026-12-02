@@ -47,6 +47,7 @@ shows "°C" read as "derece ce", "TL" as letters, "09:00" as "dokuz sıfır sıf
 | `data/numbers` | sentences with digits, spoken references | 200 (185 scored) | Turkish Wikipedia and Wikinews |
 | `data/ordinals` | "number, dot, word" in running text | 10,120, and a labelled sample of 300 capitalised cases | Turkish Wikipedia and Wikinews |
 | `data/assistant` | what a home assistant says: time, temperature, money, dates | 31 | written here |
+| `data/banking` | what a bank's or insurer's voice agent says: amounts, rates, dates, IBAN, phone numbers, acronyms | 102 | written here |
 | `data/intents` | questions a Home Assistant user asks, and some it must not take | 30 | OPUS-100 subtitles, native phrasings |
 | `data/responses` | what Home Assistant answers, with realistic devices | 10 | written here, answers recorded in Home Assistant |
 | `data/suffixes` | "<number>'<suffix>" forms, and a sample with the reading and stress checked | 389, sample 58 | Turkish Wikipedia and Wikinews |
