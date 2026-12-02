@@ -10,6 +10,7 @@
 | `responses/ha_tr.tsv` | written for this repository | CC BY 4.0 |
 | `suffixes/cases.tsv`, `suffixes/check_sample.tsv` | forms taken from the Turkish Wikipedia and Wikinews texts above, readings and labels added here | CC BY-SA 3.0 |
 | `assistant/formats.tsv` | written for this repository | CC BY 4.0 |
+| `audio/listening.tsv` | texts from the suites above, listening results added here | as the suite each text comes from; results CC BY 4.0 |
 | `intents/ha_tr.tsv` | written for this repository; forms marked `corpus` were checked against OPUS-100 en-tr | CC BY 4.0 |
 
 OPUS-100 text is not included. `build/opus_*_questions.py` count question forms in it; download the corpus from

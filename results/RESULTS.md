@@ -105,7 +105,7 @@ km, cm, mm, kg, mg, dk, kWh and TL read in full, and °C as "derece". A unit wit
 | &nbsp;&nbsp;of which the suffix is joined to the number | 0/58 (0.0%, 0.0–6.2) | 58/58 (100.0%, 93.8–100.0) |  |  |
 | &nbsp;&nbsp;of which the stress is on the right syllable | 0/58 (0.0%, 0.0–6.2) | 58/58 (100.0%, 93.8–100.0) |  |  |
 
-The readings of the suffix suite are built with the inflection module the C code was ported from, so a full score there shows that the port applies the same rules, not that the rules are right. The checked sample is the test of the rules: a native speaker confirmed the reading of each case and the stressed syllable. The stress labels were drafted from the stress rule before they were confirmed, so they are not an independent labelling. The branch is on top of upstream and is not public yet.
+The readings of the suffix suite are built with the inflection module the C code was ported from, so a full score there shows that the port applies the same rules, not that the rules are right. The checked sample is the test of the rules: a native speaker confirmed the reading of each case and the stressed syllable. The stress labels were drafted from the stress rule before they were confirmed, so they are not an independent labelling. Through Piper, by ear, the change is heard where it changes the sounds ("dört dür" becomes "dörttür"); in most pairs there is no difference to hear (`data/audio`). The branch is on top of upstream and is not public yet.
 
 ## Stress of the suffix: first version of numberSuffixes against the current one
 

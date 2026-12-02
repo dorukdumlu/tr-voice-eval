@@ -75,7 +75,9 @@ COMPARISONS = [
         "score there shows that the port applies the same rules, not that the rules are right. The checked sample is "
         "the test of the rules: a native speaker confirmed the reading of each case and the stressed syllable. The "
         "stress labels were drafted from the stress rule before they were confirmed, so they are not an independent "
-        "labelling. The branch is on top of upstream and is not public yet.",
+        'labelling. Through Piper, by ear, the change is heard where it changes the sounds ("dört dür" becomes '
+        '"dörttür"); in most pairs there is no difference to hear (`data/audio`). The branch is on top of upstream and '
+        "is not public yet.",
     ),
     (
         "Stress of the suffix: first version of numberSuffixes against the current one",

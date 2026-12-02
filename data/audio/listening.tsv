@@ -1,0 +1,38 @@
+round	pair	item	written	A	B	choice	preferred	note
+1	ab01	numbers/012	Komünün nüfusu 31 Aralık 2010 tarihi itibarıyla 1.527'dir.	numberSuffixes	upstream	both	both right	
+1	ab02	suffixes/k10	1844'dür	upstream	numberSuffixes	B	numberSuffixes	
+1	ab03	numbers/008	Sezon, 4 Haziran 2018'de yayımlanan 12. bölümü ile sona ermiştir.	numberSuffixes	upstream	none	neither	12 bolumu diyor
+1	ab04	numbers/153	Böylece Türkiye'de son 2 günde terör olaylarında hayatını kaybeden asker sayısı 9'a yükseldi.	numberSuffixes	upstream	A	numberSuffixes	
+1	ab05	numbers/048	Davis ve Levi Strauss & Co. ortaklığıyla icat edilmiş, patenti de 1873'te Davis ve Levi Strauss tarafından alınmıştır.	numberSuffixes	upstream	both	both right	
+1	ab06	suffixes/k20	100'lerce	numberSuffixes	upstream	both	both right	
+1	ab07	suffixes/k26	1941'de	upstream	numberSuffixes	both	both right	
+1	ab08	suffixes/k05	53'üncü	numberSuffixes	upstream	both	both right	
+1	ab09	numbers/015	Pembroke Hamilton Club, toplamda 5-3'lük skorla kazandı.	upstream	numberSuffixes	both	both right	
+1	ab10	suffixes/k17	1990'larda	upstream	numberSuffixes	both	both right	
+1	ab11	suffixes/k01	2019'daki	upstream	numberSuffixes	both	both right	
+1	ab12	suffixes/k54	2010'du	upstream	numberSuffixes	both	both right	
+1	ab13	suffixes/k06	80'li	numberSuffixes	upstream	A	numberSuffixes	b 80 i diyor
+1	ab14	suffixes/k15	1903'le	numberSuffixes	upstream	B	upstream	
+1	ab15	numbers/102	Çatışmada 1 geçici köy korucusu hayatını kaybetti, 2'si kadın toplam 7 terörist öldürüldü, 2 asker ile 2 korucuda yaralandı.	upstream	numberSuffixes	both	both right	
+1	ab16	numbers/058	1930'da Türkiye'de kurulan oluşumlar	upstream	numberSuffixes	both	both right	
+1	ab17	suffixes/k04	4'lük	numberSuffixes	upstream	B	upstream	
+1	ab18	suffixes/k50	10'larca	upstream	numberSuffixes	both	both right	
+1	ab19	suffixes/k13	1349'dan	upstream	numberSuffixes	none	neither	n duyulmuyor
+1	ab20	suffixes/k24	2007'dir	numberSuffixes	upstream	B	upstream	
+1	ab21	suffixes/k46	2'yle	numberSuffixes	upstream	none	neither	
+1	ab22	numbers/109	İlk gelen bilgilere göre saldırı yerel saatle 08.35'te NATO karargahı önünde meydana geldi.	upstream	numberSuffixes	none	neither	nokta soylmemesi lazim
+1	ab23	numbers/172	CNN'nin ABD'li bir yetkiliye dayandırdığı haberde, eylül 2019'da İran tarafından yapıldığı öne sürülen insansız hava aracı saldırılarından sonra Suudi petrol tesislerini korumak için ülkeye binlerce ilave ABD askeri gönderildi.	numberSuffixes	upstream	both	both right	
+1	ab24	numbers/107	Ev sahibi Bucaspor, 5 puanda kalıp 11. sıraya düşerken, konuk takım Galatasaray ise elde ettiği bu galibiyetle ligde puanını 9'a yükseltip 7. sıradaki yerini korudu ve Fenerbahçe-Beşiktaş derbisinin yaşanacağı haftada puan kaybetmemiş oldu.	numberSuffixes	upstream	none	neither	11. demiyor
+2	cd01	suffixes/k24	2007'dir	numberSuffixes	numberSuffixes+reduced	B	numberSuffixes+reduced	
+2	cd02	suffixes/k10	1844'dür	numberSuffixes+reduced	numberSuffixes	same	no difference	
+2	cd03	suffixes/k14	4'tü	numberSuffixes+reduced	numberSuffixes	none	neither	
+2	cd04	suffixes/k33	1970'ler	numberSuffixes	numberSuffixes+reduced	B	numberSuffixes+reduced	
+2	cd05	suffixes/k23	1980'den	numberSuffixes	numberSuffixes+reduced	A	numberSuffixes	
+2	cd06	suffixes/k26	1941'de	numberSuffixes	numberSuffixes+reduced	same	no difference	
+2	cd07	suffixes/k54	2010'du	numberSuffixes+reduced	numberSuffixes	B	numberSuffixes	
+2	cd08	suffixes/k46	2'yle	numberSuffixes	numberSuffixes+reduced	none	neither	
+2	cd09	suffixes/k04	4'lük	numberSuffixes+reduced	numberSuffixes	none	neither	k duyulmuyor ikisinde de
+2	cd10	suffixes/k06	80'li	numberSuffixes+reduced	numberSuffixes	same	no difference	
+2	cd11	suffixes/k15	1903'le	numberSuffixes	numberSuffixes+reduced	same	no difference	
+2	cd12	suffixes/k20	100'lerce	numberSuffixes	numberSuffixes+reduced	same	no difference	
+2	cd13	suffixes/k51	3'üyle	numberSuffixes+reduced	numberSuffixes	same	no difference	

@@ -50,6 +50,7 @@ shows "°C" read as "derece ce", "TL" as letters, "09:00" as "dokuz sıfır sıf
 | `data/intents` | questions a Home Assistant user asks, and some it must not take | 30 | OPUS-100 subtitles, native phrasings |
 | `data/responses` | what Home Assistant answers, with realistic devices | 10 | written here, answers recorded in Home Assistant |
 | `data/suffixes` | "<number>'<suffix>" forms, and a sample with the reading and stress checked | 389, sample 58 | Turkish Wikipedia and Wikinews |
+| `data/audio` | the same text through Piper with two espeak-ng builds, compared by ear | 37 pairs | the suites above |
 
 Each `data/*` folder has a README on how it was built.
 
@@ -62,6 +63,9 @@ Each `data/*` folder has a README on how it was built.
   the cases that are not ordinals must come out without it. A number with a suffix ("4'ü") must come out as one
   word with the suffix rebuilt ("dördü"); in the checked sample the stressed syllable must match the label too
   (`eval/suffix_check.py`).
+- **Listening (`eval/audio/`).** espeak-ng's phonemes for a text, made the way Piper makes them, are spoken by
+  Piper's Turkish voice; the two builds' audio is compared by ear, A and B unlabelled. A speech recogniser was
+  tried and does not work as a judge here; `data/audio/README.md` says why.
 - **Text normalization (`eval/nemo_tn.py`).** Output compared with the accepted spoken forms after lower-casing and
   removing punctuation.
 - **Intents (`eval/ha_intents.py`).** Each question parsed with the parser of an OHF-Voice/intents checkout; the

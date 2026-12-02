@@ -18,6 +18,7 @@ SUITES = {
     "responses/ha_tr.tsv": ["id", "question", "situation", "accepted", "note"],
     "suffixes/cases.tsv": ["id", "split", "written", "spoken", "count"],
     "suffixes/check_sample.tsv": ["id", "case", "written", "spoken", "reading_ok", "stress", "note"],
+    "audio/listening.tsv": ["round", "pair", "item", "written", "A", "B", "choice", "preferred", "note"],
 }
 
 
@@ -100,6 +101,13 @@ def test_checked_sample():
         assert r["reading_ok"] == "e" or (r["reading_ok"] == "h" and r["note"]), r["id"]
         for form in r["stress"].split("|"):
             assert re.fullmatch(r"[a-zçğıöşü]*[A-ZÇĞİÖŞÜ]+[a-zçğıöşü]*", form), r["id"]
+
+
+def test_listening_pairs_name_both_builds_and_a_choice():
+    for r in rows("audio/listening.tsv"):
+        assert r["A"] != r["B"], r["pair"]
+        assert r["choice"] in {"A", "B", "both", "same", "none"}, r["pair"]
+        assert r["item"].split("/")[0] in {"numbers", "suffixes"}, r["pair"]
 
 
 def test_ordinal_corpus():
