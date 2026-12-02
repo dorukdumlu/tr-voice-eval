@@ -5,13 +5,122 @@
   "name": "NeMo-text-processing",
   "commit": "1b972390344c84882fcdb5a7caa83fbd573f289b"
  },
- "date": "2026-12-01",
+ "date": "2026-12-02",
  "suites": {
   "assistant": {
    "data": "1f5c73c291cf",
    "total": 31,
    "passed": 31,
    "failures": []
+  },
+  "banking": {
+   "data": "57a9c92cd6a0",
+   "total": 102,
+   "passed": 85,
+   "failures": [
+    {
+     "id": "b007",
+     "written": "Hesap bakiyeniz -150,00 TL.",
+     "spoken": "Hesap bakiyeniz eksi yüz elli lira.",
+     "got": "Hesap bakiyeniz eksi yüz elli virgül sıfır lira."
+    },
+    {
+     "id": "b018",
+     "written": "Masraf 25 TL + BSMV.",
+     "spoken": "Masraf yirmi beş lira artı be se me ve.",
+     "got": "Masraf yirmi beş lira + BSMV."
+    },
+    {
+     "id": "b036",
+     "written": "KKDF %15.",
+     "spoken": "Ka ka de fe yüzde on beş.",
+     "got": "KKDF yüzde on beş."
+    },
+    {
+     "id": "b045",
+     "written": "Kartınız 12/29'a kadar geçerli.",
+     "spoken": "Kartınız on iki yirmi dokuza kadar geçerli.",
+     "got": "Kartınız yirmi dokuzda on ikiye kadar geçerli."
+    },
+    {
+     "id": "b052",
+     "written": "Çağrı merkezimiz 7/24 hizmet verir.",
+     "spoken": "Çağrı merkezimiz yedi yirmi dört hizmet verir.",
+     "got": "Çağrı merkezimiz yirmi dörtte yedi hizmet verir."
+    },
+    {
+     "id": "b053",
+     "written": "EFT işlemleri 17:00'ye kadar yapılır.",
+     "spoken": "E fe te işlemleri on yediye kadar yapılır.",
+     "got": "EFT işlemleri on yediye kadar yapılır."
+    },
+    {
+     "id": "b065",
+     "written": "IBAN: TR12 0006 4000 0011 2345 6789 01",
+     "spoken": "İban, te re bir iki sıfır sıfır sıfır altı dört sıfır sıfır sıfır sıfır sıfır bir bir iki üç dört beş altı yedi sekiz dokuz sıfır bir",
+     "got": "IBAN: TR12 sıfır sıfır sıfır altı dört bin sıfır sıfır bir bir iki bin üç yüz kırk beş altı bin yedi yüz seksen dokuz sıfır bir"
+    },
+    {
+     "id": "b066",
+     "written": "Hesap numaranız 12345678.",
+     "spoken": "Hesap numaranız bir iki üç dört beş altı yedi sekiz.|Hesap numaranız on iki, otuz dört, elli altı, yetmiş sekiz.",
+     "got": "Hesap numaranız on iki milyon üç yüz kırk beş bin altı yüz yetmiş sekiz."
+    },
+    {
+     "id": "b072",
+     "written": "TC kimlik numaranızın son 2 hanesi.",
+     "spoken": "Te ce kimlik numaranızın son iki hanesi.",
+     "got": "TC kimlik numaranızın son iki hanesi."
+    },
+    {
+     "id": "b079",
+     "written": "Araç 34 ABC 123 plakalı.",
+     "spoken": "Araç otuz dört, a be ce, yüz yirmi üç plakalı.|Araç otuz dört, a be ce, bir iki üç plakalı.",
+     "got": "Araç otuz dört ABC yüz yirmi üç plakalı."
+    },
+    {
+     "id": "b089",
+     "written": "EFT ücreti 5 TL.",
+     "spoken": "E fe te ücreti beş lira.",
+     "got": "EFT ücreti beş lira."
+    },
+    {
+     "id": "b091",
+     "written": "ATM'den çekebilirsiniz.",
+     "spoken": "A te meden çekebilirsiniz.",
+     "got": "ATM'den çekebilirsiniz."
+    },
+    {
+     "id": "b093",
+     "written": "PIN kodunuzu girin.",
+     "spoken": "Pin kodunuzu girin.",
+     "got": "PIN kodunuzu girin."
+    },
+    {
+     "id": "b094",
+     "written": "SMS ile bilgilendirileceksiniz.",
+     "spoken": "Es em es ile bilgilendirileceksiniz.",
+     "got": "SMS ile bilgilendirileceksiniz."
+    },
+    {
+     "id": "b095",
+     "written": "BSMV dahil.",
+     "spoken": "Be se me ve dahil.",
+     "got": "BSMV dahil."
+    },
+    {
+     "id": "b098",
+     "written": "KVKK kapsamında kaydedilir.",
+     "spoken": "Ka ve ka ka kapsamında kaydedilir.",
+     "got": "KVKK kapsamında kaydedilir."
+    },
+    {
+     "id": "b099",
+     "written": "TCMB faizi değişmedi.",
+     "spoken": "Te ce me be faizi değişmedi.",
+     "got": "TCMB faizi değişmedi."
+    }
+   ]
   }
  }
 }

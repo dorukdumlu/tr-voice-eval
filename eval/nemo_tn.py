@@ -1,4 +1,4 @@
-"""Score NeMo text normalization (lang=tr) on the assistant suite.
+"""Score NeMo text normalization (lang=tr) on the assistant and banking suites.
 
 The number suite's references are NeMo's own output, checked by hand, so NeMo is not scored against them; its
 result on that set comes from the labelling (data/numbers/README.md). Text is compared after lower-casing and
@@ -15,7 +15,7 @@ from pathlib import Path
 
 from common import ROOT, data_hash, git_commit, write_run
 
-ASSISTANT = "data/assistant/formats.tsv"
+SUITES = {"assistant": "data/assistant/formats.tsv", "banking": "data/banking/formats.tsv"}
 
 
 def plain(text: str) -> str:
@@ -33,22 +33,22 @@ def main() -> None:
     from nemo_text_processing.text_normalization.normalize import Normalizer
 
     normalizer = Normalizer(input_case="cased", lang="tr", cache_dir=None)
-    with open(ROOT / ASSISTANT, encoding="utf-8") as fh:
-        rows = list(csv.DictReader(fh, delimiter="\t"))
-    failures = []
-    for r in rows:
-        got = normalizer.normalize(r["written"], punct_post_process=True)
-        if plain(got) not in {plain(s) for s in r["spoken"].split("|")}:
-            failures.append({"id": r["id"], "written": r["written"], "spoken": r["spoken"], "got": got})
-    suites = {
-        "assistant": {
-            "data": data_hash(ASSISTANT),
+    suites = {}
+    for name, path in SUITES.items():
+        with open(ROOT / path, encoding="utf-8") as fh:
+            rows = list(csv.DictReader(fh, delimiter="\t"))
+        failures = []
+        for r in rows:
+            got = normalizer.normalize(r["written"], punct_post_process=True)
+            if plain(got) not in {plain(s) for s in r["spoken"].split("|")}:
+                failures.append({"id": r["id"], "written": r["written"], "spoken": r["spoken"], "got": got})
+        suites[name] = {
+            "data": data_hash(path),
             "total": len(rows),
             "passed": len(rows) - len(failures),
             "failures": failures,
         }
-    }
-    print(f"{args.label} assistant: {suites['assistant']['passed']}/{len(rows)}")
+        print(f"{args.label} {name}: {suites[name]['passed']}/{len(rows)}")
     write_run("nemo", args.label, {"name": "NeMo-text-processing", "commit": git_commit(args.nemo)}, suites)
 
 

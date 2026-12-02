@@ -6,7 +6,7 @@
   "version": "eSpeak NG text-to-speech: 1.53.0",
   "commit": "3775e5cf07a61938ee14f4d557ff2ed83b7141d2"
  },
- "date": "2026-12-01",
+ "date": "2026-12-02",
  "suites": {
   "numbers": {
    "data": "e1d84a84e302",
@@ -325,6 +325,331 @@
      "written": "3. kat ışığı açık.",
      "spoken": "Üçüncü kat ışığı açık.",
      "got": "ˈytʃ kˈat ɯʃɯːˈɯ atʃˈɯk"
+    }
+   ]
+  },
+  "banking": {
+   "data": "57a9c92cd6a0",
+   "total": 102,
+   "passed": 49,
+   "failures": [
+    {
+     "id": "b001",
+     "written": "Bakiyeniz 1.250,50 TL.",
+     "spoken": "Bakiyeniz bin iki yüz elli lira elli kuruş.",
+     "got": "bakijˈenɪz bˈin ˈicijyz ellˈi virɡˌøl ellˈi tˌɛlˈɛ"
+    },
+    {
+     "id": "b002",
+     "written": "Hesabınıza 15.000 TL yatırıldı.",
+     "spoken": "Hesabınıza on beş bin lira yatırıldı.",
+     "got": "hesˈabɯnɯza ˌonbˈɛʃ bˈin tˌɛlˈɛ jatɯɾɯɫdˈɯ"
+    },
+    {
+     "id": "b003",
+     "written": "Asgari ödeme tutarı 2.083,33 TL.",
+     "spoken": "Asgari ödeme tutarı iki bin seksen üç lira otuz üç kuruş.",
+     "got": "asɡaɾˈɪ œdˈemɛ tutaɾˈɯ icˈi bˈin seksˌɛnˈytʃ virɡˌøl otˌuzˈytʃ tˌɛlˈɛ"
+    },
+    {
+     "id": "b004",
+     "written": "Kartınızdan 0,75 TL kesildi.",
+     "spoken": "Kartınızdan yetmiş beş kuruş kesildi.",
+     "got": "kˈartɯnɯzdan sɯfˈɯr virɡˌøl jetmˌiʃbˈɛʃ tˌɛlˈɛ kesɪldˈɪ"
+    },
+    {
+     "id": "b005",
+     "written": "Kredi tutarı 1.000.000 TL.",
+     "spoken": "Kredi tutarı bir milyon lira.",
+     "got": "kredˈɪ tutaɾˈɯ bˈir miljˈon tˌɛlˈɛ"
+    },
+    {
+     "id": "b006",
+     "written": "Limitiniz 2,5 milyon TL.",
+     "spoken": "Limitiniz iki buçuk milyon lira.",
+     "got": "limˈitinɪz icˈi virɡˌøl bˈɛʃ mɪljˈɔn tˌɛlˈɛ"
+    },
+    {
+     "id": "b007",
+     "written": "Hesap bakiyeniz -150,00 TL.",
+     "spoken": "Hesap bakiyeniz eksi yüz elli lira.",
+     "got": "hesˈap bakijˈenɪz ɛksˈɪ jˈyz ellˈi virɡˌølsɯfˈɯrsɯfˈɯr tˌɛlˈɛ"
+    },
+    {
+     "id": "b008",
+     "written": "Borcunuz 3.499,90 TL'dir.",
+     "spoken": "Borcunuz üç bin dört yüz doksan dokuz lira doksan kuruştur.",
+     "got": "bˈɔrdʒunʊz ˈytʃ bˈin dˈœrtjˈyz doksˌandˈokuz virɡˌøl doksˈan tˌɛlˈɛdˈɪr"
+    },
+    {
+     "id": "b009",
+     "written": "500 TL'lik ödeme alındı.",
+     "spoken": "Beş yüz liralık ödeme alındı.",
+     "got": "bˈɛʃjˈyz tˌɛlˈɛlˈɪk œdˈemɛ aɫɯndˈɯ"
+    },
+    {
+     "id": "b010",
+     "written": "Kalan borç 12.750 TL'ye düştü.",
+     "spoken": "Kalan borç on iki bin yedi yüz elli liraya düştü.",
+     "got": "kaɫˈan bˈɔrtʃ ˈonici bˈin jedˈijˈyz ellˈi tˌɛlˈɛjˈɛ døʃtˈø"
+    },
+    {
+     "id": "b011",
+     "written": "Aylık taksit 1.416,67 TL olacak.",
+     "spoken": "Aylık taksit bin dört yüz on altı lira altmış yedi kuruş olacak.",
+     "got": "ajɫˈɯk taksˈɪt bˈin dˈœrtjˈyz ˌonaɫtˈɯ virɡˌøl aɫtmˌɯʃjedˈi tˌɛlˈɛ oɫadʒˈak"
+    },
+    {
+     "id": "b012",
+     "written": "Hesabınızda 250 USD var.",
+     "spoken": "Hesabınızda iki yüz elli dolar var.",
+     "got": "hesˈabɯnɯzda ˈicijyz ellˈi ˌusˌɛdˈɛ vˈar"
+    },
+    {
+     "id": "b013",
+     "written": "Transfer tutarı 1.200 EUR.",
+     "spoken": "Transfer tutarı bin iki yüz avro.",
+     "got": "transfˈɛr tutaɾˈɯ bˈin ˈicijyz ˌɛˌuɾˈɛ"
+    },
+    {
+     "id": "b014",
+     "written": "Ücret 49,90 ₺.",
+     "spoken": "Ücret kırk dokuz lira doksan kuruş.",
+     "got": "ødʒrˈɛt kˌɯrkdˈokuz virɡˌøl doksˈan tˈørk liɾasˈɯ"
+    },
+    {
+     "id": "b015",
+     "written": "₺1.500 nakit avans.",
+     "spoken": "Bin beş yüz lira nakit avans.",
+     "got": "tˈørk liɾasˈɯ bˈin bˈɛʃjˈyz nakˈɪt avˈans"
+    },
+    {
+     "id": "b016",
+     "written": "Faiz tutarı 87,4 TL.",
+     "spoken": "Faiz tutarı seksen yedi lira kırk kuruş.",
+     "got": "fˈaɪz tutaɾˈɯ seksˌɛnjedˈi virɡˌøl dˈœrt tˌɛlˈɛ"
+    },
+    {
+     "id": "b017",
+     "written": "Toplam 10 bin TL.",
+     "spoken": "Toplam on bin lira.",
+     "got": "tɔpɫˈam ˈon bˈɪn tˌɛlˈɛ"
+    },
+    {
+     "id": "b018",
+     "written": "Masraf 25 TL + BSMV.",
+     "spoken": "Masraf yirmi beş lira artı be se me ve.",
+     "got": "masrˈaf jirmˌibˈɛʃ tˌɛlˈɛ artˈɯ bˌesˌɛmˌɛvˈɛ"
+    },
+    {
+     "id": "b019",
+     "written": "1.000 TL'den fazla.",
+     "spoken": "Bin liradan fazla.",
+     "got": "bˈin tˌɛlˈɛdˈæn fˈazɫa"
+    },
+    {
+     "id": "b020",
+     "written": "Hesabınıza 3.250,00 TRY geçti.",
+     "spoken": "Hesabınıza üç bin iki yüz elli lira geçti.",
+     "got": "hesˈabɯnɯza ˈytʃ bˈin ˈicijyz ellˈi virɡˌølsɯfˈɯrsɯfˈɯr tˌɛɾˌɛjˈɛ ɟɛtʃtˈɪ"
+    },
+    {
+     "id": "b021",
+     "written": "Kartınıza 1.750,25 TL iade edildi.",
+     "spoken": "Kartınıza bin yedi yüz elli lira yirmi beş kuruş iade edildi.",
+     "got": "kˈartɯnɯza bˈin jedˈijˈyz ellˈi virɡˌøl jirmˌibˈɛʃ tˌɛlˈɛ iadˈɛ edɪldˈɪ"
+    },
+    {
+     "id": "b022",
+     "written": "Toplam borç 45.678,09 TL.",
+     "spoken": "Toplam borç kırk beş bin altı yüz yetmiş sekiz lira dokuz kuruş.",
+     "got": "tɔpɫˈam bˈɔrtʃ kˌɯrkbˈɛʃ bˈin aɫtˈɯjˈyz jetmˌiʃsecˈɪz virɡˌølsɯfˈɯr dˈokuz tˌɛlˈɛ"
+    },
+    {
+     "id": "b023",
+     "written": "Limitiniz 20.000 TL'ye yükseltildi.",
+     "spoken": "Limitiniz yirmi bin liraya yükseltildi.",
+     "got": "limˈitinɪz jirmˈi bˈin tˌɛlˈɛjˈɛ jøksæltɪldˈɪ"
+    },
+    {
+     "id": "b024",
+     "written": "Taksit tutarı 833,34 TL.",
+     "spoken": "Taksit tutarı sekiz yüz otuz üç lira otuz dört kuruş.",
+     "got": "taksˈɪt tutaɾˈɯ secˈɪzjˈyz otˌuzˈytʃ virɡˌøl otˌuzdˈœrt tˌɛlˈɛ"
+    },
+    {
+     "id": "b025",
+     "written": "100.000 TL'nin üzerindeki işlemler onay ister.",
+     "spoken": "Yüz bin liranın üzerindeki işlemler onay ister.",
+     "got": "jˈyz bˈin tˌɛlˈɛnˈɪn yzeɾɪndekˈɪ ɪʃlæmlˈɛr onˈaj ɪstˈɛr"
+    },
+    {
+     "id": "b026",
+     "written": "En az 50 TL ödeme yapın.",
+     "spoken": "En az elli lira ödeme yapın.",
+     "got": "ˈæn ˈaz ellˈi tˌɛlˈɛ œdˈemɛ japˈɯn"
+    },
+    {
+     "id": "b027",
+     "written": "Kalan limitiniz 7.432,18 TL.",
+     "spoken": "Kalan limitiniz yedi bin dört yüz otuz iki lira on sekiz kuruş.",
+     "got": "kaɫˈan limˈitinɪz jedˈi bˈin dˈœrtjˈyz otˌuzicˈi virɡˌøl ˌonsecˈɪz tˌɛlˈɛ"
+    },
+    {
+     "id": "b036",
+     "written": "KKDF %15.",
+     "spoken": "Ka ka de fe yüzde on beş.",
+     "got": "kˌɛkˌɛdˌɛfˈɛ jøzdˈɛ ˌonbˈɛʃ"
+    },
+    {
+     "id": "b038",
+     "written": "Son ödeme tarihi 15.01.2027.",
+     "spoken": "Son ödeme tarihi on beş ocak iki bin yirmi yedi.",
+     "got": "sˈɔn œdˈemɛ taɾihˈɪ ˌonbˈɛʃ nɔktˈa sɯfˈɯr bˈir nɔktˈa icˈi bˈin jirmˌijedˈi"
+    },
+    {
+     "id": "b039",
+     "written": "Ekstreniz 05.02.2027'de kesilecek.",
+     "spoken": "Ekstreniz beş şubat iki bin yirmi yedide kesilecek.",
+     "got": "ɛkstrˈenɪz sɯfˈɯr bˈɛʃ nɔktˈa sɯfˈɯr icˈi nɔktˈa icˈi bˈin jirmˌijedˈi dˈɛ kesiledʒˈɛk"
+    },
+    {
+     "id": "b041",
+     "written": "Poliçe başlangıcı 01/06/2027.",
+     "spoken": "Poliçe başlangıcı bir haziran iki bin yirmi yedi.",
+     "got": "polˈitʃɛ baʃɫanɡɯdʒˈɯ sɯfˈɯr bˈir sɯfˈɯr aɫtˈɯ icˈi bˈin jirmˌijedˈi"
+    },
+    {
+     "id": "b049",
+     "written": "Son ödeme günü 28.02.2027 Pazar.",
+     "spoken": "Son ödeme günü yirmi sekiz şubat iki bin yirmi yedi pazar.",
+     "got": "sˈɔn œdˈemɛ ɟynˈø jirmˌisecˈɪz nɔktˈa sɯfˈɯr icˈi nɔktˈa icˈi bˈin jirmˌijedˈi pazˈar"
+    },
+    {
+     "id": "b050",
+     "written": "Fatura dönemi 01.01.2027-31.01.2027.",
+     "spoken": "Fatura dönemi bir ocak iki bin yirmi yedi ile otuz bir ocak iki bin yirmi yedi.",
+     "got": "fatuɾˈa dœnemˈɪ sɯfˈɯr bˈir nɔktˈa sɯfˈɯr bˈir nɔktˈa icˈi bˈin jirmˌijedˈi otˌuzbˈir nɔktˈa sɯfˈɯr bˈir nɔktˈa icˈi bˈin jirmˌijedˈi"
+    },
+    {
+     "id": "b051",
+     "written": "Şubelerimiz 09:00-17:00 arası açık.",
+     "spoken": "Şubelerimiz dokuz ile on yedi arası açık.",
+     "got": "ʃubelˈeɾimɪz dˈokuz sɯfˈɯr sɯfˈɯr ˌonjedˈi sɯfˈɯr sɯfˈɯr aɾasˈɯ atʃˈɯk"
+    },
+    {
+     "id": "b053",
+     "written": "EFT işlemleri 17:00'ye kadar yapılır.",
+     "spoken": "E fe te işlemleri on yediye kadar yapılır.",
+     "got": "ˌɛfˌɛtˈɛ ɪʃlæmleɾˈɪ ˌonjedˈi sɯfˈɯr sɯfˈɯr jˈɛ kadˈar japɯɫˈɯr"
+    },
+    {
+     "id": "b054",
+     "written": "Sizi 14.30'da arayacağız.",
+     "spoken": "Sizi on dört otuzda arayacağız.",
+     "got": "sizˈɪ ˌondˈœrt nɔktˈa otˈuz dˈa aɾajadʒˈaːɯz"
+    },
+    {
+     "id": "b058",
+     "written": "Bekleme süresi yaklaşık 3 dk.",
+     "spoken": "Bekleme süresi yaklaşık üç dakika.",
+     "got": "bˈɛklemɛ syɾesˈɪ jakɫaʃˈɯk ˈytʃ dˌɛkˈɛ"
+    },
+    {
+     "id": "b065",
+     "written": "IBAN: TR12 0006 4000 0011 2345 6789 01",
+     "spoken": "İban, te re bir iki sıfır sıfır sıfır altı dört sıfır sıfır sıfır sıfır sıfır bir bir iki üç dört beş altı yedi sekiz dokuz sıfır bir",
+     "got": "ɯbˈan tˌɛɾˈɛ ˈonici sɯfˈɯrsɯfˈɯrsɯfˈɯɾaɫtˈɯ dˈœrt bˈin sɯfˈɯrsɯfˈɯrbˈɪrbˈɪr icˈi bˈin ˈytʃjˈyz kˌɯrkbˈɛʃ aɫtˈɯ bˈin jedˈijˈyz seksˌɛndˈokuz sɯfˈɯr bˈir"
+    },
+    {
+     "id": "b066",
+     "written": "Hesap numaranız 12345678.",
+     "spoken": "Hesap numaranız bir iki üç dört beş altı yedi sekiz.",
+     "got": "hesˈap numaɾˈanɯz ˈonici miljˈon ˈytʃjˈyz kˌɯrkbˈɛʃ bˈin aɫtˈɯjˈyz jetmˌiʃsecˈɪz"
+    },
+    {
+     "id": "b075",
+     "written": "Hasar dosyanız 2027/118 numarasıyla açıldı.",
+     "spoken": "Hasar dosyanız iki bin yirmi yedi bölü yüz on sekiz numarasıyla açıldı.",
+     "got": "hasˈar dɔsjˈanɯz icˈi bˈin jirmˌijedˈi jˈyz ˌonsecˈɪz numaɾasˈɯjɫa atʃɯɫdˈɯ"
+    },
+    {
+     "id": "b076",
+     "written": "Teminat limiti 250.000 TL.",
+     "spoken": "Teminat limiti iki yüz elli bin lira.",
+     "got": "teminˈat limitˈɪ ˈicijyz ellˈi bˈin tˌɛlˈɛ"
+    },
+    {
+     "id": "b077",
+     "written": "Muafiyet tutarı 1.500 TL'dir.",
+     "spoken": "Muafiyet tutarı bin beş yüz liradır.",
+     "got": "muafijˈɛt tutaɾˈɯ bˈin bˈɛʃjˈyz tˌɛlˈɛdˈɪr"
+    },
+    {
+     "id": "b078",
+     "written": "Prim 4.320 TL, 9 taksit.",
+     "spoken": "Prim dört bin üç yüz yirmi lira, dokuz taksit.",
+     "got": "prˈɪm dˈœrt bˈin ˈytʃjˈyz jirmˈi tˌɛlˈɛ dˈokuz taksˈɪt"
+    },
+    {
+     "id": "b080",
+     "written": "Kasko değeri 1,2 milyon TL.",
+     "spoken": "Kasko değeri bir virgül iki milyon lira.",
+     "got": "kaskˈɔ dejeɾˈɪ bˈir virɡˌøl icˈi mɪljˈɔn tˌɛlˈɛ"
+    },
+    {
+     "id": "b081",
+     "written": "2. taksit ödenmedi.",
+     "spoken": "İkinci taksit ödenmedi.",
+     "got": "icˈi taksˈɪt œdˈænmedɪ"
+    },
+    {
+     "id": "b082",
+     "written": "3. taksidiniz gecikti.",
+     "spoken": "Üçüncü taksidiniz gecikti.",
+     "got": "ˈytʃ taksidinˈɪz ɟedʒɪktˈɪ"
+    },
+    {
+     "id": "b083",
+     "written": "1. derece yakınınız.",
+     "spoken": "Birinci derece yakınınız.",
+     "got": "bˈir dˈeɾedʒɛ jakˈɯnɯnɯz"
+    },
+    {
+     "id": "b089",
+     "written": "EFT ücreti 5 TL.",
+     "spoken": "E fe te ücreti beş lira.",
+     "got": "ˌɛfˌɛtˈɛ ødʒretˈɪ bˈɛʃ tˌɛlˈɛ"
+    },
+    {
+     "id": "b091",
+     "written": "ATM'den çekebilirsiniz.",
+     "spoken": "A te meden çekebilirsiniz.",
+     "got": "atmdˈæn tʃekebilˈɪrsinɪz"
+    },
+    {
+     "id": "b092",
+     "written": "POS cihazı arızalı.",
+     "spoken": "Pos cihazı arızalı.",
+     "got": "pˌɛˌɔsˈɛ dʒihazˈɯ aɾɯzaɫˈɯ"
+    },
+    {
+     "id": "b093",
+     "written": "PIN kodunuzu girin.",
+     "spoken": "Pin kodunuzu girin.",
+     "got": "pˌɛˌɯnˈɛ kodunuzˈʊ ɟiɾˈɪn"
+    },
+    {
+     "id": "b094",
+     "written": "SMS ile bilgilendirileceksiniz.",
+     "spoken": "Es em es ile bilgilendirileceksiniz.",
+     "got": "sˌɛmˌɛsˈɛ ˌilɛ bɪlɟilændiɾiledʒˈɛksinɪz"
+    },
+    {
+     "id": "b098",
+     "written": "KVKK kapsamında kaydedilir.",
+     "spoken": "Ka ve ka ka kapsamında kaydedilir.",
+     "got": "kˌɛvˌɛkˌɛkˈɛ kapsamɯndˈa kajdedilˈɪr"
     }
    ]
   },

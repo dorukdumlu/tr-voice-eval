@@ -12,6 +12,7 @@ from common import ROOT, RUNS, paired, wilson
 SUITE_NAMES = {
     ("frontend", "numbers"): "sentences with numbers (Wikipedia, Wikinews)",
     ("frontend", "assistant"): "assistant formats (written here)",
+    ("frontend", "banking"): "banking and call-centre formats (written here, frozen before scoring)",
     ("frontend", "suffixes_dev"): "number + apostrophe + suffix, dev half",
     ("frontend", "suffixes_test"): "number + apostrophe + suffix, held-out half",
     ("frontend", "suffixes_thousands"): "number with thousands dots + suffix",
@@ -20,6 +21,7 @@ SUITE_NAMES = {
     ("ordinals", "capitalised"): "capitalised, sample the rule was written on",
     ("ordinals", "capitalised_test"): "capitalised, held-out sample",
     ("nemo", "assistant"): "assistant formats (written here)",
+    ("nemo", "banking"): "banking and call-centre formats (written here, frozen before scoring)",
     ("ha", "intents"): "time and date questions, and non-questions",
     ("ha_responses", "responses"): "answers with realistic entities (thermostat, covers)",
 }
@@ -104,7 +106,11 @@ SINGLES = [
         ["nemo"],
         "nemo-pr547",
         "NeMo is not scored on the number suite: those references are its own output, checked by hand. In that "
-        "labelling 185 of 200 sentences were fully correct; see `data/numbers/README.md`.",
+        "labelling 185 of 200 sentences were fully correct; see `data/numbers/README.md`. On the banking suite, 11 of "
+        'the 17 failures are acronyms left as written (EFT, KKDF, SMS, the plate\'s "ABC"), which the speech front '
+        'end may still read right. The other 6 are read wrong: "7/24" and the card expiry "12/29" as fractions '
+        '("yirmi dörtte yedi"), an account number as one number and an IBAN\'s groups as numbers, "-150,00" '
+        'with "virgül sıfır", and "+" left as a symbol.',
     ),
 ]
 
