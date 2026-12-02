@@ -1,0 +1,177 @@
+{
+ "kind": "suffix_check",
+ "label": "espeak-suffix",
+ "system": {
+  "name": "espeak-ng",
+  "version": "eSpeak NG text-to-speech: 1.53.0",
+  "commit": "7a158c7e70261696a1f3e7898fdbe73c28c096e0"
+ },
+ "date": "2026-12-02",
+ "suites": {
+  "native_sample": {
+   "data": "aad667036f85",
+   "total": 58,
+   "passed": 42,
+   "by_label": {
+    "sounds": {
+     "total": 58,
+     "passed": 58
+    },
+    "one_word": {
+     "total": 58,
+     "passed": 58
+    },
+    "stress": {
+     "total": 58,
+     "passed": 42
+    }
+   },
+   "failures": [
+    {
+     "id": "k01",
+     "written": "2019'daki",
+     "stress": "dokuzDAki",
+     "got": "icˈi bˈin ˌondˌokuzdakˈi",
+     "failed": [
+      "stress"
+     ]
+    },
+    {
+     "id": "k09",
+     "written": "2005'teki",
+     "stress": "beşTEki",
+     "got": "icˈi bˈin bˌɛʃtekˈi",
+     "failed": [
+      "stress"
+     ]
+    },
+    {
+     "id": "k15",
+     "written": "1903'le",
+     "stress": "ÜÇle",
+     "got": "bˈin dˈokuzjˈyz ˌytʃlˈe",
+     "failed": [
+      "stress"
+     ]
+    },
+    {
+     "id": "k19",
+     "written": "1914'teki",
+     "stress": "dörtTEki",
+     "got": "bˈin dˈokuzjˈyz ˌondˌœrtːekˈi",
+     "failed": [
+      "stress"
+     ]
+    },
+    {
+     "id": "k20",
+     "written": "100'lerce",
+     "stress": "yüzLERce",
+     "got": "jˌyzlerdʒˈɛ",
+     "failed": [
+      "stress"
+     ]
+    },
+    {
+     "id": "k21",
+     "written": "2004'teki",
+     "stress": "dörtTEki",
+     "got": "icˈi bˈin dˌœrtːekˈi",
+     "failed": [
+      "stress"
+     ]
+    },
+    {
+     "id": "k27",
+     "written": "1764'teki",
+     "stress": "dörtTEki",
+     "got": "bˈin jedˈijˈyz aɫtmˌɯʃdˌœrtːekˈi",
+     "failed": [
+      "stress"
+     ]
+    },
+    {
+     "id": "k37",
+     "written": "1500'le",
+     "stress": "YÜZle",
+     "got": "bˈin bˌɛʃjˌyzlˈe",
+     "failed": [
+      "stress"
+     ]
+    },
+    {
+     "id": "k39",
+     "written": "1909'daki",
+     "stress": "dokuzDAki",
+     "got": "bˈin dˈokuzjˈyz dˌokuzdakˈi",
+     "failed": [
+      "stress"
+     ]
+    },
+    {
+     "id": "k41",
+     "written": "385'teki",
+     "stress": "beşTEki",
+     "got": "ˈytʃjˈyz seksˌɛnbˌɛʃtekˈi",
+     "failed": [
+      "stress"
+     ]
+    },
+    {
+     "id": "k45",
+     "written": "1'le",
+     "stress": "BİRle",
+     "got": "bˌirlˈe",
+     "failed": [
+      "stress"
+     ]
+    },
+    {
+     "id": "k46",
+     "written": "2'yle",
+     "stress": "iKİYle",
+     "got": "icˌijlˈe",
+     "failed": [
+      "stress"
+     ]
+    },
+    {
+     "id": "k49",
+     "written": "1980'lerdeki",
+     "stress": "seksenlerDEki",
+     "got": "bˈin dˈokuzjˈyz seksˌɛnlerdekˈi",
+     "failed": [
+      "stress"
+     ]
+    },
+    {
+     "id": "k50",
+     "written": "10'larca",
+     "stress": "onLARca",
+     "got": "ˌonɫardʒˈa",
+     "failed": [
+      "stress"
+     ]
+    },
+    {
+     "id": "k51",
+     "written": "3'üyle",
+     "stress": "üÇÜYle",
+     "got": "ˌytʃyjlˈe",
+     "failed": [
+      "stress"
+     ]
+    },
+    {
+     "id": "k53",
+     "written": "1990'lardaki",
+     "stress": "doksanlarDAki",
+     "got": "bˈin dˈokuzjˈyz doksˌanɫardakˈi",
+     "failed": [
+      "stress"
+     ]
+    }
+   ]
+  }
+ }
+}

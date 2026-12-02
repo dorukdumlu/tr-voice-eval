@@ -1,0 +1,621 @@
+{
+ "kind": "suffix_check",
+ "label": "espeak-upstream",
+ "system": {
+  "name": "espeak-ng",
+  "version": "eSpeak NG text-to-speech: 1.53.0",
+  "commit": "ee9fa7cc4704d683020526f47a9655f14c8d5f4c"
+ },
+ "date": "2026-12-02",
+ "suites": {
+  "native_sample": {
+   "data": "aad667036f85",
+   "total": 58,
+   "passed": 0,
+   "by_label": {
+    "sounds": {
+     "total": 58,
+     "passed": 50
+    },
+    "one_word": {
+     "total": 58,
+     "passed": 0
+    },
+    "stress": {
+     "total": 58,
+     "passed": 0
+    }
+   },
+   "failures": [
+    {
+     "id": "k01",
+     "written": "2019'daki",
+     "stress": "dokuzDAki",
+     "got": "icˈi bˈin ˌondˈokuz dakˈɪ",
+     "failed": [
+      "one_word",
+      "stress"
+     ]
+    },
+    {
+     "id": "k02",
+     "written": "1966'nın",
+     "stress": "altıNIN",
+     "got": "bˈin dˈokuzjˈyz aɫtmˌɯʃaɫtˈɯ nˈɯn",
+     "failed": [
+      "one_word",
+      "stress"
+     ]
+    },
+    {
+     "id": "k03",
+     "written": "1937'de",
+     "stress": "yediDE",
+     "got": "bˈin dˈokuzjˈyz otˌuzjedˈi dˈɛ",
+     "failed": [
+      "one_word",
+      "stress"
+     ]
+    },
+    {
+     "id": "k04",
+     "written": "4'lük",
+     "stress": "dörtLÜK",
+     "got": "dˈœrt lˈøk",
+     "failed": [
+      "one_word",
+      "stress"
+     ]
+    },
+    {
+     "id": "k05",
+     "written": "53'üncü",
+     "stress": "üçünCÜ",
+     "got": "ellˌiˈytʃ øndʒˈø",
+     "failed": [
+      "one_word",
+      "stress"
+     ]
+    },
+    {
+     "id": "k06",
+     "written": "80'li",
+     "stress": "seksenLİ",
+     "got": "seksˈɛn lˈɪ",
+     "failed": [
+      "one_word",
+      "stress"
+     ]
+    },
+    {
+     "id": "k07",
+     "written": "2002'de",
+     "stress": "ikiDE",
+     "got": "icˈi bˈin icˈi dˈɛ",
+     "failed": [
+      "one_word",
+      "stress"
+     ]
+    },
+    {
+     "id": "k08",
+     "written": "1993'te",
+     "stress": "üçTE",
+     "got": "bˈin dˈokuzjˈyz doksˌanˈytʃ tˈɛ",
+     "failed": [
+      "one_word",
+      "stress"
+     ]
+    },
+    {
+     "id": "k09",
+     "written": "2005'teki",
+     "stress": "beşTEki",
+     "got": "icˈi bˈin bˈɛʃ tekˈɪ",
+     "failed": [
+      "one_word",
+      "stress"
+     ]
+    },
+    {
+     "id": "k10",
+     "written": "1844'dür",
+     "stress": "DÖRTtür",
+     "got": "bˈin secˈɪzjˈyz kˌɯrkdˈœrt dˈør",
+     "failed": [
+      "sounds",
+      "one_word",
+      "stress"
+     ]
+    },
+    {
+     "id": "k11",
+     "written": "1970'li",
+     "stress": "yetmişLİ",
+     "got": "bˈin dˈokuzjˈyz jetmˈiʃ lˈɪ",
+     "failed": [
+      "one_word",
+      "stress"
+     ]
+    },
+    {
+     "id": "k12",
+     "written": "1910'da",
+     "stress": "onDA",
+     "got": "bˈin dˈokuzjˈyz ˈon dˈa",
+     "failed": [
+      "one_word",
+      "stress"
+     ]
+    },
+    {
+     "id": "k13",
+     "written": "1349'dan",
+     "stress": "dokuzDAN",
+     "got": "bˈin ˈytʃjˈyz kˌɯrkdˈokuz dˈan",
+     "failed": [
+      "one_word",
+      "stress"
+     ]
+    },
+    {
+     "id": "k14",
+     "written": "4'tü",
+     "stress": "DÖRTtü",
+     "got": "dˈœrt tˈø",
+     "failed": [
+      "sounds",
+      "one_word",
+      "stress"
+     ]
+    },
+    {
+     "id": "k15",
+     "written": "1903'le",
+     "stress": "ÜÇle",
+     "got": "bˈin dˈokuzjˈyz ˈytʃ lˈɛ",
+     "failed": [
+      "one_word",
+      "stress"
+     ]
+    },
+    {
+     "id": "k16",
+     "written": "24'lerin",
+     "stress": "dörtleRİN",
+     "got": "jirmˌidˈœrt leɾˈɪn",
+     "failed": [
+      "one_word",
+      "stress"
+     ]
+    },
+    {
+     "id": "k17",
+     "written": "1990'larda",
+     "stress": "doksanlarDA",
+     "got": "bˈin dˈokuzjˈyz doksˈan ɫardˈa",
+     "failed": [
+      "one_word",
+      "stress"
+     ]
+    },
+    {
+     "id": "k18",
+     "written": "13'üncü",
+     "stress": "üçünCÜ",
+     "got": "ˌonˈytʃ øndʒˈø",
+     "failed": [
+      "one_word",
+      "stress"
+     ]
+    },
+    {
+     "id": "k19",
+     "written": "1914'teki",
+     "stress": "dörtTEki",
+     "got": "bˈin dˈokuzjˈyz ˌondˈœrt tekˈɪ",
+     "failed": [
+      "sounds",
+      "one_word",
+      "stress"
+     ]
+    },
+    {
+     "id": "k20",
+     "written": "100'lerce",
+     "stress": "yüzLERce",
+     "got": "jˈyz lˈɛrdʒɛ",
+     "failed": [
+      "one_word",
+      "stress"
+     ]
+    },
+    {
+     "id": "k21",
+     "written": "2004'teki",
+     "stress": "dörtTEki",
+     "got": "icˈi bˈin dˈœrt tekˈɪ",
+     "failed": [
+      "sounds",
+      "one_word",
+      "stress"
+     ]
+    },
+    {
+     "id": "k22",
+     "written": "1465'tir",
+     "stress": "BEŞtir",
+     "got": "bˈin dˈœrtjˈyz aɫtmˌɯʃbˈɛʃ tˈɪr",
+     "failed": [
+      "one_word",
+      "stress"
+     ]
+    },
+    {
+     "id": "k23",
+     "written": "1980'den",
+     "stress": "seksenDEN",
+     "got": "bˈin dˈokuzjˈyz seksˈɛn dˈæn",
+     "failed": [
+      "one_word",
+      "stress"
+     ]
+    },
+    {
+     "id": "k24",
+     "written": "2007'dir",
+     "stress": "yeDİdir",
+     "got": "icˈi bˈin jedˈi dˈɪr",
+     "failed": [
+      "one_word",
+      "stress"
+     ]
+    },
+    {
+     "id": "k25",
+     "written": "87'lik",
+     "stress": "yediLİK",
+     "got": "seksˌɛnjedˈi lˈɪk",
+     "failed": [
+      "one_word",
+      "stress"
+     ]
+    },
+    {
+     "id": "k26",
+     "written": "1941'de",
+     "stress": "birDE",
+     "got": "bˈin dˈokuzjˈyz kˌɯrkbˈir dˈɛ",
+     "failed": [
+      "one_word",
+      "stress"
+     ]
+    },
+    {
+     "id": "k27",
+     "written": "1764'teki",
+     "stress": "dörtTEki",
+     "got": "bˈin jedˈijˈyz aɫtmˌɯʃdˈœrt tekˈɪ",
+     "failed": [
+      "sounds",
+      "one_word",
+      "stress"
+     ]
+    },
+    {
+     "id": "k28",
+     "written": "1920'li",
+     "stress": "yirmiLİ",
+     "got": "bˈin dˈokuzjˈyz jirmˈi lˈɪ",
+     "failed": [
+      "one_word",
+      "stress"
+     ]
+    },
+    {
+     "id": "k29",
+     "written": "1522'de",
+     "stress": "ikiDE",
+     "got": "bˈin bˈɛʃjˈyz jirmˌiicˈi dˈɛ",
+     "failed": [
+      "one_word",
+      "stress"
+     ]
+    },
+    {
+     "id": "k30",
+     "written": "35'inci",
+     "stress": "beşinCİ",
+     "got": "otˌuzbˈɛʃ ɪndʒˈɪ",
+     "failed": [
+      "one_word",
+      "stress"
+     ]
+    },
+    {
+     "id": "k31",
+     "written": "2012'de",
+     "stress": "ikiDE",
+     "got": "icˈi bˈin ˈonici dˈɛ",
+     "failed": [
+      "one_word",
+      "stress"
+     ]
+    },
+    {
+     "id": "k32",
+     "written": "1235'dir",
+     "stress": "BEŞtir",
+     "got": "bˈin ˈicijyz otˌuzbˈɛʃ dˈɪr",
+     "failed": [
+      "sounds",
+      "one_word",
+      "stress"
+     ]
+    },
+    {
+     "id": "k33",
+     "written": "1970'ler",
+     "stress": "yetmişLER",
+     "got": "bˈin dˈokuzjˈyz jetmˈiʃ lˈɛr",
+     "failed": [
+      "one_word",
+      "stress"
+     ]
+    },
+    {
+     "id": "k34",
+     "written": "1941'den",
+     "stress": "birDEN",
+     "got": "bˈin dˈokuzjˈyz kˌɯrkbˈir dˈæn",
+     "failed": [
+      "one_word",
+      "stress"
+     ]
+    },
+    {
+     "id": "k35",
+     "written": "19'dan",
+     "stress": "dokuzDAN",
+     "got": "ˌondˈokuz dˈan",
+     "failed": [
+      "one_word",
+      "stress"
+     ]
+    },
+    {
+     "id": "k36",
+     "written": "1844'tür",
+     "stress": "DÖRTtür",
+     "got": "bˈin secˈɪzjˈyz kˌɯrkdˈœrt tˈør",
+     "failed": [
+      "sounds",
+      "one_word",
+      "stress"
+     ]
+    },
+    {
+     "id": "k37",
+     "written": "1500'le",
+     "stress": "YÜZle",
+     "got": "bˈin bˈɛʃjˈyz lˈɛ",
+     "failed": [
+      "one_word",
+      "stress"
+     ]
+    },
+    {
+     "id": "k38",
+     "written": "19'u",
+     "stress": "dokuZU",
+     "got": "ˌondˈokuz ˈʊ",
+     "failed": [
+      "one_word",
+      "stress"
+     ]
+    },
+    {
+     "id": "k39",
+     "written": "1909'daki",
+     "stress": "dokuzDAki",
+     "got": "bˈin dˈokuzjˈyz dˈokuz dakˈɪ",
+     "failed": [
+      "one_word",
+      "stress"
+     ]
+    },
+    {
+     "id": "k40",
+     "written": "2013'te",
+     "stress": "üçTE",
+     "got": "icˈi bˈin ˌonˈytʃ tˈɛ",
+     "failed": [
+      "one_word",
+      "stress"
+     ]
+    },
+    {
+     "id": "k41",
+     "written": "385'teki",
+     "stress": "beşTEki",
+     "got": "ˈytʃjˈyz seksˌɛnbˈɛʃ tekˈɪ",
+     "failed": [
+      "one_word",
+      "stress"
+     ]
+    },
+    {
+     "id": "k42",
+     "written": "2'lik",
+     "stress": "ikiLİK",
+     "got": "icˈi lˈɪk",
+     "failed": [
+      "one_word",
+      "stress"
+     ]
+    },
+    {
+     "id": "k43",
+     "written": "2020'lerde",
+     "stress": "yirmilerDE",
+     "got": "icˈi bˈin jirmˈi lɛrdˈɛ",
+     "failed": [
+      "one_word",
+      "stress"
+     ]
+    },
+    {
+     "id": "k44",
+     "written": "331'dir",
+     "stress": "BİRdir",
+     "got": "ˈytʃjˈyz otˌuzbˈir dˈɪr",
+     "failed": [
+      "one_word",
+      "stress"
+     ]
+    },
+    {
+     "id": "k45",
+     "written": "1'le",
+     "stress": "BİRle",
+     "got": "bˈir lˈɛ",
+     "failed": [
+      "one_word",
+      "stress"
+     ]
+    },
+    {
+     "id": "k46",
+     "written": "2'yle",
+     "stress": "iKİYle",
+     "got": "icˈi jlˈɛ",
+     "failed": [
+      "one_word",
+      "stress"
+     ]
+    },
+    {
+     "id": "k47",
+     "written": "1.527'dir",
+     "stress": "yeDİdir",
+     "got": "bˈin bˈɛʃjˈyz jirmˌijedˈi dˈɪr",
+     "failed": [
+      "one_word",
+      "stress"
+     ]
+    },
+    {
+     "id": "k48",
+     "written": "1970'lerden",
+     "stress": "yetmişlerDEN",
+     "got": "bˈin dˈokuzjˈyz jetmˈiʃ lɛrdˈæn",
+     "failed": [
+      "one_word",
+      "stress"
+     ]
+    },
+    {
+     "id": "k49",
+     "written": "1980'lerdeki",
+     "stress": "seksenlerDEki",
+     "got": "bˈin dˈokuzjˈyz seksˈɛn lɛrdekˈɪ",
+     "failed": [
+      "one_word",
+      "stress"
+     ]
+    },
+    {
+     "id": "k50",
+     "written": "10'larca",
+     "stress": "onLARca",
+     "got": "ˈon ɫardʒˈa",
+     "failed": [
+      "one_word",
+      "stress"
+     ]
+    },
+    {
+     "id": "k51",
+     "written": "3'üyle",
+     "stress": "üÇÜYle",
+     "got": "ˈytʃ ˈøjlɛ",
+     "failed": [
+      "one_word",
+      "stress"
+     ]
+    },
+    {
+     "id": "k52",
+     "written": "1'dir",
+     "stress": "BİRdir",
+     "got": "bˈir dˈɪr",
+     "failed": [
+      "one_word",
+      "stress"
+     ]
+    },
+    {
+     "id": "k53",
+     "written": "1990'lardaki",
+     "stress": "doksanlarDAki",
+     "got": "bˈin dˈokuzjˈyz doksˈan ɫardakˈɪ",
+     "failed": [
+      "one_word",
+      "stress"
+     ]
+    },
+    {
+     "id": "k54",
+     "written": "2010'du",
+     "stress": "ONdu",
+     "got": "icˈi bˈin ˈon dˈʊ",
+     "failed": [
+      "one_word",
+      "stress"
+     ]
+    },
+    {
+     "id": "k55",
+     "written": "1983'te",
+     "stress": "üçTE",
+     "got": "bˈin dˈokuzjˈyz seksˌɛnˈytʃ tˈɛ",
+     "failed": [
+      "one_word",
+      "stress"
+     ]
+    },
+    {
+     "id": "k56",
+     "written": "24'tü",
+     "stress": "DÖRTtü",
+     "got": "jirmˌidˈœrt tˈø",
+     "failed": [
+      "sounds",
+      "one_word",
+      "stress"
+     ]
+    },
+    {
+     "id": "k57",
+     "written": "1440'lardan",
+     "stress": "kırklarDAN",
+     "got": "bˈin dˈœrtjˈyz kˈɯrk ɫardˈan",
+     "failed": [
+      "one_word",
+      "stress"
+     ]
+    },
+    {
+     "id": "k58",
+     "written": "9'da",
+     "stress": "dokuzDA",
+     "got": "dˈokuz dˈa",
+     "failed": [
+      "one_word",
+      "stress"
+     ]
+    }
+   ]
+  }
+ }
+}

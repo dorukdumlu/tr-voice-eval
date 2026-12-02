@@ -8,7 +8,7 @@
 | `ordinals/occurrences.tsv` | Turkish Wikipedia and Wikinews, as above | CC BY-SA 3.0 |
 | `ordinals/capitalised_sample.tsv`, `ordinals/capitalised_test.tsv` | rows of `occurrences.tsv`, labels added here | CC BY-SA 3.0 |
 | `responses/ha_tr.tsv` | written for this repository | CC BY 4.0 |
-| `suffixes/cases.tsv` | forms taken from the Turkish Wikipedia and Wikinews texts above, readings added here | CC BY-SA 3.0 |
+| `suffixes/cases.tsv`, `suffixes/check_sample.tsv` | forms taken from the Turkish Wikipedia and Wikinews texts above, readings and labels added here | CC BY-SA 3.0 |
 | `assistant/formats.tsv` | written for this repository | CC BY 4.0 |
 | `intents/ha_tr.tsv` | written for this repository; forms marked `corpus` were checked against OPUS-100 en-tr | CC BY 4.0 |
 

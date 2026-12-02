@@ -17,6 +17,7 @@ SUITES = {
     "intents/ha_tr.tsv": ["id", "expected_intent", "sentence", "origin"],
     "responses/ha_tr.tsv": ["id", "question", "situation", "accepted", "note"],
     "suffixes/cases.tsv": ["id", "split", "written", "spoken", "count"],
+    "suffixes/check_sample.tsv": ["id", "case", "written", "spoken", "reading_ok", "stress", "note"],
 }
 
 
@@ -90,6 +91,15 @@ def test_suffixes():
         number, suffix = r["written"].split("'")
         assert re.fullmatch(r"[\d.]+(,\d{1,2})?", number) and suffix.isalpha(), r["id"]
         assert r["spoken"] and int(r["count"]) > 0, r["id"]
+
+
+def test_checked_sample():
+    cases = {r["id"]: r for r in rows("suffixes/cases.tsv")}
+    for r in rows("suffixes/check_sample.tsv"):
+        assert r["case"] == "constructed" or cases[r["case"]]["written"] == r["written"], r["id"]
+        assert r["reading_ok"] == "e" or (r["reading_ok"] == "h" and r["note"]), r["id"]
+        for form in r["stress"].split("|"):
+            assert re.fullmatch(r"[a-zçğıöşü]*[A-ZÇĞİÖŞÜ]+[a-zçğıöşü]*", form), r["id"]
 
 
 def test_ordinal_corpus():

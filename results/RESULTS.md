@@ -85,12 +85,12 @@ km, cm, mm, kg, mg, dk, kWh and TL read in full, and °C as "derece". A unit wit
 
 ## Suffixes after numbers: espeak-ng numberSuffixes (local branch)
 
-*before*: `espeak-units`, espeak-ng bd348649d; *after*: `espeak-suffix`, 7a158c7e7.
+*before*: `espeak-upstream`, espeak-ng ee9fa7cc4; *after*: `espeak-suffix-solo`, 053d21bd5.
 
 | suite | before | after | fixed | broken |
 |---|---|---|---|---|
-| sentences with numbers (Wikipedia, Wikinews) | 162/185 (87.6%, 82.0–91.6) | 164/185 (88.6%, 83.3–92.5) | 2 | 0 |
-| assistant formats (written here) | 20/31 (64.5%, 46.9–78.9) | 20/31 (64.5%, 46.9–78.9) | 0 | 0 |
+| sentences with numbers (Wikipedia, Wikinews) | 150/185 (81.1%, 74.8–86.1) | 152/185 (82.2%, 76.0–87.0) | 2 | 0 |
+| assistant formats (written here) | 14/31 (45.2%, 29.2–62.2) | 14/31 (45.2%, 29.2–62.2) | 0 | 0 |
 | number + apostrophe + suffix, dev half | 0/192 (0.0%, 0.0–2.0) | 192/192 (100.0%, 98.0–100.0) | 192 | 0 |
 | &nbsp;&nbsp;of which the sounds are right | 168/192 (87.5%, 82.1–91.5) | 192/192 (100.0%, 98.0–100.0) |  |  |
 | &nbsp;&nbsp;of which the suffix is joined to the number | 0/192 (0.0%, 0.0–2.0) | 192/192 (100.0%, 98.0–100.0) |  |  |
@@ -100,8 +100,25 @@ km, cm, mm, kg, mg, dk, kWh and TL read in full, and °C as "derece". A unit wit
 | number with thousands dots + suffix | 0/5 (0.0%, 0.0–43.4) | 5/5 (100.0%, 56.6–100.0) | 5 | 0 |
 | &nbsp;&nbsp;of which the sounds are right | 4/5 (80.0%, 37.6–96.4) | 5/5 (100.0%, 56.6–100.0) |  |  |
 | &nbsp;&nbsp;of which the suffix is joined to the number | 0/5 (0.0%, 0.0–43.4) | 5/5 (100.0%, 56.6–100.0) |  |  |
+| number + suffix, sample checked by a native speaker | 0/58 (0.0%, 0.0–6.2) | 58/58 (100.0%, 93.8–100.0) | 58 | 0 |
+| &nbsp;&nbsp;of which the sounds are right | 50/58 (86.2%, 75.1–92.8) | 58/58 (100.0%, 93.8–100.0) |  |  |
+| &nbsp;&nbsp;of which the suffix is joined to the number | 0/58 (0.0%, 0.0–6.2) | 58/58 (100.0%, 93.8–100.0) |  |  |
+| &nbsp;&nbsp;of which the stress is on the right syllable | 0/58 (0.0%, 0.0–6.2) | 58/58 (100.0%, 93.8–100.0) |  |  |
 
-The readings of the suffix suite are built with the inflection module the C code was ported from, so a full score there shows a faithful port that generalises, not that the readings are right; those were checked by a native speaker on a sample. The stress is not scored. The branch is on top of the units branch and is not public yet.
+The readings of the suffix suite are built with the inflection module the C code was ported from, so a full score there shows that the port applies the same rules, not that the rules are right. The checked sample is the test of the rules: a native speaker confirmed the reading of each case and the stressed syllable. The stress labels were drafted from the stress rule before they were confirmed, so they are not an independent labelling. The branch is on top of upstream and is not public yet.
+
+## Stress of the suffix: first version of numberSuffixes against the current one
+
+*before*: `espeak-suffix`, espeak-ng 7a158c7e7; *after*: `espeak-suffix-solo`, 053d21bd5.
+
+| suite | before | after | fixed | broken |
+|---|---|---|---|---|
+| number + suffix, sample checked by a native speaker | 42/58 (72.4%, 59.8–82.2) | 58/58 (100.0%, 93.8–100.0) | 16 | 0 |
+| &nbsp;&nbsp;of which the sounds are right | 58/58 (100.0%, 93.8–100.0) | 58/58 (100.0%, 93.8–100.0) |  |  |
+| &nbsp;&nbsp;of which the suffix is joined to the number | 58/58 (100.0%, 93.8–100.0) | 58/58 (100.0%, 93.8–100.0) |  |  |
+| &nbsp;&nbsp;of which the stress is on the right syllable | 42/58 (72.4%, 59.8–82.2) | 58/58 (100.0%, 93.8–100.0) |  |  |
+
+The first version put the stress on the last vowel of every suffix, also on the parts that never take it in Turkish: -ki, the clitic -(y)lA and -CA after the plural. "2019'daki" came out as "dokuzdaKİ" instead of "dokuzDAki", "2'yle" as "ikiyLE" instead of "iKİYle". Every failure of the first version is one of these.
 
 ## Understanding the question: Home Assistant intents
 

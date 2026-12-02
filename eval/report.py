@@ -15,6 +15,7 @@ SUITE_NAMES = {
     ("frontend", "suffixes_dev"): "number + apostrophe + suffix, dev half",
     ("frontend", "suffixes_test"): "number + apostrophe + suffix, held-out half",
     ("frontend", "suffixes_thousands"): "number with thousands dots + suffix",
+    ("suffix_check", "native_sample"): "number + suffix, sample checked by a native speaker",
     ("ordinals", "lower_case"): "ordinals before a lower-case word (occurrences)",
     ("ordinals", "capitalised"): "capitalised, sample the rule was written on",
     ("ordinals", "capitalised_test"): "capitalised, held-out sample",
@@ -27,6 +28,7 @@ SUB_NAMES = {
     "cardinal": "of which not ordinals",
     "sounds": "of which the sounds are right",
     "one_word": "of which the suffix is joined to the number",
+    "stress": "of which the stress is on the right syllable",
     "corpus": "from the corpus",
     "native": "native phrasings",
     "stt": "speech-to-text shapes",
@@ -66,13 +68,23 @@ COMPARISONS = [
     ),
     (
         "Suffixes after numbers: espeak-ng numberSuffixes (local branch)",
-        ["frontend"],
-        "espeak-units",
-        "espeak-suffix",
+        ["frontend", "suffix_check"],
+        "espeak-upstream",
+        "espeak-suffix-solo",
         "The readings of the suffix suite are built with the inflection module the C code was ported from, so a full "
-        "score there shows a faithful port that generalises, not that the readings are right; those were checked by a "
-        "native speaker on a sample. The stress is not scored. The branch is on top of the units branch and is not "
-        "public yet.",
+        "score there shows that the port applies the same rules, not that the rules are right. The checked sample is "
+        "the test of the rules: a native speaker confirmed the reading of each case and the stressed syllable. The "
+        "stress labels were drafted from the stress rule before they were confirmed, so they are not an independent "
+        "labelling. The branch is on top of upstream and is not public yet.",
+    ),
+    (
+        "Stress of the suffix: first version of numberSuffixes against the current one",
+        ["suffix_check"],
+        "espeak-suffix",
+        "espeak-suffix-solo",
+        "The first version put the stress on the last vowel of every suffix, also on the parts that never take it in "
+        'Turkish: -ki, the clitic -(y)lA and -CA after the plural. "2019\'daki" came out as "dokuzdaKİ" instead of '
+        '"dokuzDAki", "2\'yle" as "ikiyLE" instead of "iKİYle". Every failure of the first version is one of these.',
     ),
     ("Understanding the question: Home Assistant intents", ["ha"], "ha-upstream", "ha-pr4378-date", ""),
     (

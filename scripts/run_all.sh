@@ -15,25 +15,31 @@ PY=${PYTHON:-python3}
 ESPEAK_UPSTREAM=ee9fa7cc4704d683020526f47a9655f14c8d5f4c  # espeak-ng master, 2026-11-19
 ESPEAK_PR2724=f31ad3fa7d40297c9fff1ded213ffdc153b03e76    # espeak-ng/espeak-ng#2724, Turkish ordinals
 # Local branches, not on GitHub yet: built only with ESPEAK_REPO pointing at a clone that has them and
-# ESPEAK_LOCAL=1. ordinalBeforeCapital is on top of #2724; the minus sign and the units are on top of upstream;
-# numberSuffixes is on top of the units.
+# ESPEAK_LOCAL=1. ordinalBeforeCapital is on top of #2724; the minus sign, the units and numberSuffixes are on top
+# of upstream. ESPEAK_SUFFIX_FIRST is the first version of numberSuffixes, on top of the units, kept to show the
+# stress it got wrong.
 ESPEAK_CAPITAL_COMMIT=246639a
 ESPEAK_MINUS_COMMIT=3775e5c
 ESPEAK_UNITS_COMMIT=bd34864
-ESPEAK_SUFFIX_COMMIT=7a158c7
+ESPEAK_SUFFIX_FIRST_COMMIT=7a158c7
+ESPEAK_SUFFIX_COMMIT=053d21b
 
 builds=("espeak-upstream $ESPEAK_UPSTREAM" "espeak-pr2724 $ESPEAK_PR2724")
 if [ -n "${ESPEAK_LOCAL:-}" ]; then
     builds+=("espeak-capital $(git -C "${ESPEAK_REPO:?}" rev-parse "$ESPEAK_CAPITAL_COMMIT")")
     builds+=("espeak-minus $(git -C "$ESPEAK_REPO" rev-parse "$ESPEAK_MINUS_COMMIT")")
     builds+=("espeak-units $(git -C "$ESPEAK_REPO" rev-parse "$ESPEAK_UNITS_COMMIT")")
-    builds+=("espeak-suffix $(git -C "$ESPEAK_REPO" rev-parse "$ESPEAK_SUFFIX_COMMIT")")
+    builds+=("espeak-suffix $(git -C "$ESPEAK_REPO" rev-parse "$ESPEAK_SUFFIX_FIRST_COMMIT")")
+    builds+=("espeak-suffix-solo $(git -C "$ESPEAK_REPO" rev-parse "$ESPEAK_SUFFIX_COMMIT")")
 fi
 for pair in "${builds[@]}"; do
     set -- $pair
     scripts/build_espeak.sh "$2" "$WORK/$1"
     $PY eval/frontend.py --espeak "$WORK/$1/build" --label "$1"
-    $PY eval/ordinals.py --espeak "$WORK/$1/build" --label "$1"
+    $PY eval/suffix_check.py --espeak "$WORK/$1/build" --label "$1"
+    case $1 in  # the ordinal suite says nothing about the branches that do not have #2724
+        espeak-upstream | espeak-pr2724 | espeak-capital) $PY eval/ordinals.py --espeak "$WORK/$1/build" --label "$1" ;;
+    esac
 done
 
 if [ -n "${NEMO:-}" ]; then

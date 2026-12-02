@@ -49,6 +49,7 @@ shows "°C" read as "derece ce", "TL" as letters, "09:00" as "dokuz sıfır sıf
 | `data/assistant` | what a home assistant says: time, temperature, money, dates | 31 | written here |
 | `data/intents` | questions a Home Assistant user asks, and some it must not take | 30 | OPUS-100 subtitles, native phrasings |
 | `data/responses` | what Home Assistant answers, with realistic devices | 10 | written here, answers recorded in Home Assistant |
+| `data/suffixes` | "<number>'<suffix>" forms, and a sample with the reading and stress checked | 389, sample 58 | Turkish Wikipedia and Wikinews |
 
 Each `data/*` folder has a README on how it was built.
 
@@ -58,7 +59,9 @@ Each `data/*` folder has a README on how it was built.
   spoken form. The sentence passes when the phonemes are equal, ignoring stress, word boundaries and a few
   allophones espeak-ng picks differently in number mode (`iki` is [ici] as a number, [ikɪ] as a word). An ordinal
   counts as read when the number comes out with the [ndZ] of -ıncı/-inci/-uncu/-üncü. In the capitalised sample
-  the cases that are not ordinals must come out without it.
+  the cases that are not ordinals must come out without it. A number with a suffix ("4'ü") must come out as one
+  word with the suffix rebuilt ("dördü"); in the checked sample the stressed syllable must match the label too
+  (`eval/suffix_check.py`).
 - **Text normalization (`eval/nemo_tn.py`).** Output compared with the accepted spoken forms after lower-casing and
   removing punctuation.
 - **Intents (`eval/ha_intents.py`).** Each question parsed with the parser of an OHF-Voice/intents checkout; the

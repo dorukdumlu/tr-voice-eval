@@ -1,6 +1,7 @@
 import pytest
 from common import paired, wilson
 from frontend import key
+from suffix_check import labelled_from_end, stressed_from_end
 from nemo_tn import plain
 from ordinals import bare, is_ordinal_reading
 from report import percent
@@ -64,3 +65,15 @@ def test_paired_counts_weighted_items():
 )
 def test_percent_is_never_rounded_to_a_false_extreme(passed, total, shown):
     assert percent(passed, total) == shown
+
+
+@pytest.mark.parametrize(
+    "label,expected", [("dokuzDAki", {1}), ("DÖRTtür", {1}), ("üçünCÜ", {0}), ("ONda|onDA", {0, 1})]
+)
+def test_label_counts_the_stress_from_the_end(label, expected):
+    assert labelled_from_end(label) == expected
+
+
+@pytest.mark.parametrize("word,expected", [("ˌondˌokuzdˈaki", 1), ("dˈœrtːyr", 1), ("icˈijle", 1), ("dokuz", None)])
+def test_espeak_stress_counted_from_the_end(word, expected):
+    assert stressed_from_end(word) == expected

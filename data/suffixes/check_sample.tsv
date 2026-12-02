@@ -1,0 +1,59 @@
+id	case	written	spoken	reading_ok	stress	note
+k01	s303	2019'daki	iki bin on dokuzdaki	e	dokuzDAki	
+k02	s194	1966'nın	bin dokuz yüz altmış altının	e	altıNIN	
+k03	s161	1937'de	bin dokuz yüz otuz yedide	e	yediDE	
+k04	s331	4'lük	dörtlük	e	dörtLÜK	
+k05	s349	53'üncü	elli üçüncü	e	üçünCÜ	
+k06	s370	80'li	seksenli	e	seksenLİ	
+k07	s259	2002'de	iki bin ikide	e	ikiDE	
+k08	s230	1993'te	bin dokuz yüz doksan üçte	e	üçTE	
+k09	s268	2005'teki	iki bin beşteki	e	beşTEki	
+k10	s097	1844'dür	bin sekiz yüz kırk dörttür	e	DÖRTtür	
+k11	s199	1970'li	bin dokuz yüz yetmişli	e	yetmişLİ	
+k12	s134	1910'da	bin dokuz yüz onda	e	onDA	
+k13	s048	1349'dan	bin üç yüz kırk dokuzdan	e	dokuzDAN	
+k14	constructed	4'tü	dörttü	e	DÖRTtü	
+k15	s127	1903'le	bin dokuz yüz üçle	e	ÜÇle	
+k16	s315	24'lerin	yirmi dörtlerin	e	dörtleRİN	
+k17	s223	1990'larda	bin dokuz yüz doksanlarda	e	doksanlarDA	
+k18	s045	13'üncü	on üçüncü	e	üçünCÜ	
+k19	s137	1914'teki	bin dokuz yüz on dörtteki	e	dörtTEki	
+k20	constructed	100'lerce	yüzlerce	e	yüzLERce	
+k21	s264	2004'teki	iki bin dörtteki	e	dörtTEki	
+k22	s058	1465'tir	bin dört yüz altmış beştir	e	BEŞtir	
+k23	s208	1980'den	bin dokuz yüz seksenden	e	seksenDEN	
+k24	s274	2007'dir	iki bin yedidir	e	yeDİdir	
+k25	s376	87'lik	seksen yedilik	e	yediLİK	
+k26	s165	1941'de	bin dokuz yüz kırk birde	e	birDE	
+k27	s081	1764'teki	bin yedi yüz altmış dörtteki	e	dörtTEki	
+k28	s145	1920'li	bin dokuz yüz yirmili	e	yirmiLİ	
+k29	s061	1522'de	bin beş yüz yirmi ikide	e	ikiDE	
+k30	s324	35'inci	otuz beşinci	e	beşinCİ	
+k31	s286	2012'de	iki bin on ikide	e	ikiDE	
+k32	s038	1235'dir	bin iki yüz otuz beştir	e	BEŞtir	
+k33	s196	1970'ler	bin dokuz yüz yetmişler	e	yetmişLER	
+k34	s166	1941'den	bin dokuz yüz kırk birden	e	birDEN	
+k35	s121	19'dan	on dokuzdan	e	dokuzDAN	
+k36	s098	1844'tür	bin sekiz yüz kırk dörttür	e	DÖRTtür	
+k37	s060	1500'le	bin beş yüzle	e	YÜZle	
+k38	s123	19'u	on dokuzu	e	dokuZU	
+k39	s133	1909'daki	bin dokuz yüz dokuzdaki	e	dokuzDAki	
+k40	s288	2013'te	iki bin on üçte	e	üçTE	
+k41	s326	385'teki	üç yüz seksen beşteki	e	beşTEki	
+k42	s244	2'lik	ikilik	e	ikiLİK	
+k43	s305	2020'lerde	iki bin yirmilerde	e	yirmilerDE	
+k44	s322	331'dir	üç yüz otuz birdir	e	BİRdir	
+k45	s007	1'le	birle	e	BİRle	
+k46	constructed	2'yle	ikiyle	e	iKİYle	
+k47	t001	1.527'dir	bin beş yüz yirmi yedidir	e	yeDİdir	
+k48	s197	1970'lerden	bin dokuz yüz yetmişlerden	e	yetmişlerDEN	
+k49	s209	1980'lerdeki	bin dokuz yüz seksenlerdeki	e	seksenlerDEki	
+k50	constructed	10'larca	onlarca	e	onLARca	
+k51	constructed	3'üyle	üçüyle	e	üÇÜYle	
+k52	s005	1'dir	birdir	e	BİRdir	
+k53	constructed	1990'lardaki	bin dokuz yüz doksanlardaki	e	doksanlarDAki	
+k54	s281	2010'du	iki bin ondu	e	ONdu	
+k55	s213	1983'te	bin dokuz yüz seksen üçte	e	üçTE	
+k56	s316	24'tü	yirmi dörttü	e	DÖRTtü	
+k57	s054	1440'lardan	bin dört yüz kırklardan	e	kırklarDAN	
+k58	s379	9'da	dokuzda	e	dokuzDA	
