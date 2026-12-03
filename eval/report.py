@@ -103,9 +103,9 @@ COMPARISONS = [
         'Both builds have numberSuffixes, the units and money. "15.01.2027" is read "on beş ocak iki bin yirmi yedi", '
         '"17:00" "on yedi", "10:09\'da" "on sıfır dokuzda"; "14.30" is a time only after "saat" or with a suffix. The '
         "rule was written against the banking suite and frozen before the date and time suite was drawn, and was run "
-        "on it once. The two date and time sentences it fails are errors in the references, not in the rule: "
-        '"saat 22.05" and "saat 20.10" were drafted with "virgül" and missed when they were checked; the branch '
-        "reads both right. "
+        "on it once: 96/98. The two sentences it failed were errors in the references, not in the rule: "
+        '"saat 22.05" and "saat 20.10" had been drafted with "virgül" and missed when they were checked. They are '
+        "corrected, and the table is against the corrected suite. "
         "The branch is not public yet.",
     ),
     (

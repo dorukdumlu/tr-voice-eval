@@ -152,7 +152,7 @@ Both builds have numberSuffixes and the units. The rule was written against the 
 | assistant formats (written here) | 22/31 (71.0%, 53.4–83.9) | 27/31 (87.1%, 71.1–94.9) | 5 | 0 |
 | banking and call-centre formats (written here, frozen before scoring) | 81/102 (79.4%, 70.6–86.1) | 89/102 (87.3%, 79.4–92.4) | 8 | 0 |
 | sentences with amounts of money (Wikipedia, Wikinews; held out) | 74/76 (97.4%, 90.9–99.3) | 74/76 (97.4%, 90.9–99.3) | 0 | 0 |
-| sentences with dates and times in digits (Wikipedia, Wikinews; held out) | 10/98 (10.2%, 5.6–17.8) | 96/98 (98.0%, 92.9–99.4) | 86 | 0 |
+| sentences with dates and times in digits (Wikipedia, Wikinews; held out) | 10/98 (10.2%, 5.6–17.8) | 98/98 (100.0%, 96.2–100.0) | 88 | 0 |
 | number + apostrophe + suffix, dev half | 192/192 (100.0%, 98.0–100.0) | 192/192 (100.0%, 98.0–100.0) | 0 | 0 |
 | &nbsp;&nbsp;of which the sounds are right | 192/192 (100.0%, 98.0–100.0) | 192/192 (100.0%, 98.0–100.0) |  |  |
 | &nbsp;&nbsp;of which the suffix is joined to the number | 192/192 (100.0%, 98.0–100.0) | 192/192 (100.0%, 98.0–100.0) |  |  |
@@ -163,7 +163,7 @@ Both builds have numberSuffixes and the units. The rule was written against the 
 | &nbsp;&nbsp;of which the sounds are right | 5/5 (100.0%, 56.6–100.0) | 5/5 (100.0%, 56.6–100.0) |  |  |
 | &nbsp;&nbsp;of which the suffix is joined to the number | 5/5 (100.0%, 56.6–100.0) | 5/5 (100.0%, 56.6–100.0) |  |  |
 
-Both builds have numberSuffixes, the units and money. "15.01.2027" is read "on beş ocak iki bin yirmi yedi", "17:00" "on yedi", "10:09'da" "on sıfır dokuzda"; "14.30" is a time only after "saat" or with a suffix. The rule was written against the banking suite and frozen before the date and time suite was drawn, and was run on it once. The two date and time sentences it fails are errors in the references, not in the rule: "saat 22.05" and "saat 20.10" were drafted with "virgül" and missed when they were checked; the branch reads both right. The branch is not public yet.
+Both builds have numberSuffixes, the units and money. "15.01.2027" is read "on beş ocak iki bin yirmi yedi", "17:00" "on yedi", "10:09'da" "on sıfır dokuzda"; "14.30" is a time only after "saat" or with a suffix. The rule was written against the banking suite and frozen before the date and time suite was drawn, and was run on it once: 96/98. The two sentences it failed were errors in the references, not in the rule: "saat 22.05" and "saat 20.10" had been drafted with "virgül" and missed when they were checked. They are corrected, and the table is against the corrected suite. The branch is not public yet.
 
 ## Stress of the suffix: first version of numberSuffixes against the current one
 

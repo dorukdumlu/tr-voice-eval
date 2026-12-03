@@ -143,6 +143,8 @@ def test_only_the_spans_differ(name, size, column):
             m = pattern.fullmatch(spoken)
             assert m, r["id"]
             assert not any(re.search(r"\d", g) for g in m.groups()), r["id"]
+            if column == "spans":  # a date or time is never read with a decimal comma; an amount can be
+                assert not any("virgül" in g for g in m.groups()), r["id"]
 
 
 def test_ordinal_corpus():

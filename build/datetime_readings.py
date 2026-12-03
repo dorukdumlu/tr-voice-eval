@@ -42,6 +42,9 @@ DROP = {
 READINGS = {
     ("d085", "21.50"): "yirmi bir elli",
     ("d073", "00.01'den"): "sıfır sıfır birden / sıfır birden",
+    # found only when espeak-ng was scored on the suite: the two sentences it failed had these references
+    ("d115", "22.05"): "yirmi iki sıfır beş",
+    ("d117", "20.10"): "yirmi on",
 }
 
 

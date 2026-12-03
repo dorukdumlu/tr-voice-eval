@@ -29,5 +29,7 @@ sentence in English ("5:57 a.m.").
 
 `build/datetime_readings.py` finds the dates and times and reads them. The readings were drafted with the Turkish
 NeMo grammar (NVIDIA/NeMo-text-processing#547) and checked by hand. One was wrong ("21.50" read with "virgül") and one
-was given a second reading; both are in the script. Since the references start from NeMo's output, NeMo's score here
+was given a second reading; both are in the script. Two more times read with "virgül" ("saat 22.05", "saat 20.10")
+were missed in that check and found when espeak-ng was first scored here, as the two sentences it failed; they are
+corrected, and the score before the correction is kept in `results/RESULTS.md`. Since the references start from NeMo's output, NeMo's score here
 is not independent.
