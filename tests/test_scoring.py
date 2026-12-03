@@ -2,7 +2,7 @@ import pytest
 from common import paired, wilson
 from frontend import key
 from suffix_check import labelled_from_end, stressed_from_end
-from nemo_tn import plain
+from tn import SUITES, load, plain, score
 from ordinals import bare, is_ordinal_reading
 from report import percent
 
@@ -77,3 +77,17 @@ def test_label_counts_the_stress_from_the_end(label, expected):
 @pytest.mark.parametrize("word,expected", [("ˌondˌokuzdˈaki", 1), ("dˈœrtːyr", 1), ("icˈijle", 1), ("dokuz", None)])
 def test_espeak_stress_counted_from_the_end(word, expected):
     assert stressed_from_end(word) == expected
+
+
+@pytest.mark.parametrize("name", list(SUITES))
+def test_tn_scores_a_reference_as_passed_and_the_written_text_as_failed(name):
+    rows = load(name)
+    first = score(name, lambda texts: [r["spoken"].split("|")[0] for r in rows])
+    assert first["passed"] == first["total"] == len(rows) > 0
+    # the written text passes only where it is read as written ("POS cihazı", "FAST ile")
+    same = score(name, lambda texts: texts)
+    as_written = {r["id"] for r in rows if plain(r["written"]) in {plain(s) for s in r["spoken"].split("|")}}
+    assert {r["id"] for r in rows} - {f["id"] for f in same["failures"]} == as_written
+    assert len(as_written) <= 2
+    with pytest.raises(ValueError):
+        score(name, lambda texts: texts[:-1])

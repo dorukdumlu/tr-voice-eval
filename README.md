@@ -69,8 +69,15 @@ Each `data/*` folder has a README on how it was built.
 - **Listening (`eval/audio/`).** espeak-ng's phonemes for a text, made the way Piper makes them, are spoken by
   Piper's Turkish voice; the two builds' audio is compared by ear, A and B unlabelled. A speech recogniser was
   tried and does not work as a judge here; `data/audio/README.md` says why.
-- **Text normalization (`eval/nemo_tn.py`).** Output compared with the accepted spoken forms after lower-casing and
-  removing punctuation.
+- **Text normalization (`eval/nemo_tn.py`, `eval/tn_command.py`).** Output compared with the accepted spoken forms
+  after lower-casing and removing punctuation. `eval/tn_command.py` scores any normalizer that runs as a command,
+  one text per line in and one per line out, on the number, assistant, banking, money and date/time suites:
+
+  ```bash
+  python eval/tn_command.py --label my-tn --name "My normalizer 1.2" -- ./normalize --lang tr
+  ```
+
+  `eval/adapters/nemo_lines.py` wraps NeMo this way and gives the same result as `eval/nemo_tn.py`.
 - **Intents (`eval/ha_intents.py`).** Each question parsed with the parser of an OHF-Voice/intents checkout; the
   intent must be the expected one, or none for the negative rows.
 - **Answers (`eval/ha/test_tr_responses.py`, `eval/ha_responses.py`).** Home Assistant runs with its own test

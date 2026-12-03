@@ -16,7 +16,7 @@ import shutil
 from pathlib import Path
 
 from common import ROOT, data_hash, git_commit, write_run
-from nemo_tn import plain
+from tn import plain
 
 EXPECTED = "data/responses/ha_tr.tsv"
 

@@ -8,20 +8,13 @@ dropping punctuation, so "Saat on yedi otuz." and "saat on yedi otuz" match.
 """
 
 import argparse
-import csv
-import re
 import sys
 from pathlib import Path
 
-from common import ROOT, data_hash, git_commit, write_run
+from common import git_commit, write_run
+from tn import score
 
-SUITES = {"assistant": "data/assistant/formats.tsv", "banking": "data/banking/formats.tsv"}
-
-
-def plain(text: str) -> str:
-    """Lower-case with Turkish dotted and dotless i, punctuation dropped, whitespace collapsed."""
-    text = text.replace("İ", "i").replace("I", "ı").lower()
-    return " ".join(re.sub(r"[^\w]+", " ", text).split())
+SUITES = ["assistant", "banking"]
 
 
 def main() -> None:
@@ -34,21 +27,9 @@ def main() -> None:
 
     normalizer = Normalizer(input_case="cased", lang="tr", cache_dir=None)
     suites = {}
-    for name, path in SUITES.items():
-        with open(ROOT / path, encoding="utf-8") as fh:
-            rows = list(csv.DictReader(fh, delimiter="\t"))
-        failures = []
-        for r in rows:
-            got = normalizer.normalize(r["written"], punct_post_process=True)
-            if plain(got) not in {plain(s) for s in r["spoken"].split("|")}:
-                failures.append({"id": r["id"], "written": r["written"], "spoken": r["spoken"], "got": got})
-        suites[name] = {
-            "data": data_hash(path),
-            "total": len(rows),
-            "passed": len(rows) - len(failures),
-            "failures": failures,
-        }
-        print(f"{args.label} {name}: {suites[name]['passed']}/{len(rows)}")
+    for name in SUITES:
+        suites[name] = score(name, lambda texts: [normalizer.normalize(t, punct_post_process=True) for t in texts])
+        print(f"{args.label} {name}: {suites[name]['passed']}/{suites[name]['total']}")
     write_run("nemo", args.label, {"name": "NeMo-text-processing", "commit": git_commit(args.nemo)}, suites)
 
 
