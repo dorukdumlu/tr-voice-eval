@@ -15,6 +15,7 @@ SUITES = {
     "ordinals/capitalised_test.tsv": ["id", "line", "source", "number", "next_word", "label", "note", "context"],
     "assistant/formats.tsv": ["id", "category", "written", "spoken"],
     "banking/formats.tsv": ["id", "category", "written", "spoken", "note"],
+    "money/sentences.tsv": ["id", "source", "title", "written", "amounts", "spoken"],
     "intents/ha_tr.tsv": ["id", "expected_intent", "sentence", "origin"],
     "responses/ha_tr.tsv": ["id", "question", "situation", "accepted", "note"],
     "suffixes/cases.tsv": ["id", "split", "written", "spoken", "count"],
@@ -119,6 +120,20 @@ def test_banking():
         readings = r["spoken"].split("|")
         assert all(s.strip() and not re.search(r"\d", s) for s in readings), r["id"]
         assert len(readings) == len(set(readings)), r["id"]
+
+
+def test_money_only_the_amounts_differ():
+    rs = rows("money/sentences.tsv")
+    assert len(rs) == 76
+    for r in rs:
+        amounts = r["amounts"].split(" | ")
+        assert all(a in r["written"] for a in amounts), r["id"]
+        for spoken in r["spoken"].split("|"):
+            assert not any(a in spoken for a in amounts), r["id"]
+            rest = r["written"]
+            for a in amounts:
+                rest = rest.replace(a, "", 1)
+            assert all(w in spoken for w in rest.split()), r["id"]
 
 
 def test_ordinal_corpus():
