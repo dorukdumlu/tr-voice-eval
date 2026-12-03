@@ -43,12 +43,17 @@ def score(name: str, normalize: Callable[[list[str]], list[str]]) -> dict:
     if len(outputs) != len(rows):
         raise ValueError(f"{name}: {len(rows)} texts in, {len(outputs)} out")
     failures = []
+    joined = 0
     for r, got in zip(rows, outputs):
-        if plain(got) not in {plain(s) for s in r["spoken"].split("|")}:
+        accepted = {plain(s) for s in r["spoken"].split("|")}
+        if plain(got) not in accepted:
             failures.append({"id": r["id"], "written": r["written"], "spoken": r["spoken"], "got": got})
+            joined += plain(got).replace(" ", "") in {s.replace(" ", "") for s in accepted}
     return {
         "data": data_hash(SUITES[name][0]),
         "total": len(rows),
         "passed": len(rows) - len(failures),
+        # failures that would pass with spaces ignored: "onyedi" for "on yedi", the same when spoken
+        "failures_only_in_spaces": joined,
         "failures": failures,
     }
