@@ -13,6 +13,7 @@ SUITE_NAMES = {
     ("frontend", "numbers"): "sentences with numbers (Wikipedia, Wikinews)",
     ("frontend", "assistant"): "assistant formats (written here)",
     ("frontend", "banking"): "banking and call-centre formats (written here, frozen before scoring)",
+    ("frontend", "money"): "sentences with amounts of money (Wikipedia, Wikinews; held out)",
     ("frontend", "suffixes_dev"): "number + apostrophe + suffix, dev half",
     ("frontend", "suffixes_test"): "number + apostrophe + suffix, held-out half",
     ("frontend", "suffixes_thousands"): "number with thousands dots + suffix",
@@ -80,6 +81,18 @@ COMPARISONS = [
         'labelling. Through Piper, by ear, the change is heard where it changes the sounds ("dört dür" becomes '
         '"dörttür"); in most pairs there is no difference to hear (`data/audio`). The branch is on top of upstream and '
         "is not public yet.",
+    ),
+    (
+        "Amounts of money: lira and kuruş in espeak-ng numberSuffixes (local branch)",
+        ["frontend"],
+        "espeak-suffix-units",
+        "espeak-money",
+        "Both builds have numberSuffixes and the units. The rule was written against the banking suite; the money "
+        "suite was drawn and its readings checked before the rule was written, and was run once, on the finished "
+        'branch. The two money sentences left have "TL" with a suffix after "milyon" or "trilyon" '
+        '("60 milyar 950 milyon TL\'lik"), which the rule does not reach: the currency is not next to the number. '
+        'In the banking suite the amounts left are a minus sign ("-150,00 TL"), which this branch does not have. '
+        "The branch is not public yet.",
     ),
     (
         "Stress of the suffix: first version of numberSuffixes against the current one",

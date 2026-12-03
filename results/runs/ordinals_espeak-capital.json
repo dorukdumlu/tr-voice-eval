@@ -6,7 +6,7 @@
   "version": "eSpeak NG text-to-speech: 1.53.0",
   "commit": "246639a3e400fca4d168b1b1a59c40f5ed387cba"
  },
- "date": "2026-12-02",
+ "date": "2026-12-03",
  "suites": {
   "lower_case": {
    "data": "0ef9c5ed2f48",

@@ -17,12 +17,14 @@ ESPEAK_PR2724=f31ad3fa7d40297c9fff1ded213ffdc153b03e76    # espeak-ng/espeak-ng#
 # Local branches, not on GitHub yet: built only with ESPEAK_REPO pointing at a clone that has them and
 # ESPEAK_LOCAL=1. ordinalBeforeCapital is on top of #2724; the minus sign, the units and numberSuffixes are on top
 # of upstream. ESPEAK_SUFFIX_FIRST is the first version of numberSuffixes, on top of the units, kept to show the
-# stress it got wrong.
+# stress it got wrong. ESPEAK_SUFFIX_UNITS is numberSuffixes with the units on top; ESPEAK_MONEY adds lira and kuruş.
 ESPEAK_CAPITAL_COMMIT=246639a
 ESPEAK_MINUS_COMMIT=3775e5c
 ESPEAK_UNITS_COMMIT=bd34864
 ESPEAK_SUFFIX_FIRST_COMMIT=7a158c7
 ESPEAK_SUFFIX_COMMIT=053d21b
+ESPEAK_SUFFIX_UNITS_COMMIT=61012a1
+ESPEAK_MONEY_COMMIT=f68d8e7
 
 builds=("espeak-upstream $ESPEAK_UPSTREAM" "espeak-pr2724 $ESPEAK_PR2724")
 if [ -n "${ESPEAK_LOCAL:-}" ]; then
@@ -31,6 +33,8 @@ if [ -n "${ESPEAK_LOCAL:-}" ]; then
     builds+=("espeak-units $(git -C "$ESPEAK_REPO" rev-parse "$ESPEAK_UNITS_COMMIT")")
     builds+=("espeak-suffix $(git -C "$ESPEAK_REPO" rev-parse "$ESPEAK_SUFFIX_FIRST_COMMIT")")
     builds+=("espeak-suffix-solo $(git -C "$ESPEAK_REPO" rev-parse "$ESPEAK_SUFFIX_COMMIT")")
+    builds+=("espeak-suffix-units $(git -C "$ESPEAK_REPO" rev-parse "$ESPEAK_SUFFIX_UNITS_COMMIT")")
+    builds+=("espeak-money $(git -C "$ESPEAK_REPO" rev-parse "$ESPEAK_MONEY_COMMIT")")
 fi
 for pair in "${builds[@]}"; do
     set -- $pair

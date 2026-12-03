@@ -6,7 +6,7 @@
   "version": "eSpeak NG text-to-speech: 1.53.0",
   "commit": "bd348649d2574bba7c70603da439074c43c117f1"
  },
- "date": "2026-12-02",
+ "date": "2026-12-03",
  "suites": {
   "numbers": {
    "data": "e1d84a84e302",
@@ -476,6 +476,175 @@
      "written": "KVKK kapsamında kaydedilir.",
      "spoken": "Ka ve ka ka kapsamında kaydedilir.",
      "got": "kˌɛvˌɛkˌɛkˈɛ kapsamɯndˈa kajdedilˈɪr"
+    }
+   ]
+  },
+  "money": {
+   "data": "115638952f55",
+   "total": 76,
+   "passed": 49,
+   "failures": [
+    {
+     "id": "m003",
+     "written": "Cihazın çıkış fiyatı belirtilmemiş olsa da yaklaşık olarak 2.000,00 TL civarında olacağı tahminler arasında bulunuyor.",
+     "spoken": "Cihazın çıkış fiyatı belirtilmemiş olsa da yaklaşık olarak iki bin lira civarında olacağı tahminler arasında bulunuyor.",
+     "got": "dʒihazˈɯn tʃɯkˈɯʃ fijatˈɯ belɪrtɪlmemˈɪʃ ˈɔɫsa da jakɫaʃˈɯk oɫaɾˈak icˈi bˈin virɡˌølsɯfˈɯrsɯfˈɯr liɾˈa dʒivaɾɯndˈa oɫadʒaːˈɯ tahmɪnlˈɛr aɾasɯndˈa buɫunˈujɔr"
+    },
+    {
+     "id": "m008",
+     "written": "Açıklamada metrobüs ücretlerinin üç durağa kadar tam 1,45 TL, öğrenci 0,85 TL olacak.",
+     "spoken": "Açıklamada metrobüs ücretlerinin üç durağa kadar tam bir lira kırk beş kuruş, öğrenci seksen beş kuruş olacak.",
+     "got": "atʃɯkɫˈamada mɛtrobˈøs ødʒrɛtleɾinˈɪn ˈøtʃ duɾˈaː kadˈar tˈam bˈir virɡˌøl kˌɯrkbˈɛʃ liɾˈa œːɾændʒˈɪ sɯfˈɯr virɡˌøl seksˌɛnbˈɛʃ liɾˈa oɫadʒˈak"
+    },
+    {
+     "id": "m010",
+     "written": "Oyunun PC'ler için geliştirilmiş versiyonu 72 TL, Xbox 360 için geliştirilmiş versiyonu 162 TL ve PS3 için geliştirilmiş versiyonunun ise yine Xbox 360 için olduğu gibi 162 TL'den satışa çıkarılması planlanıyor.",
+     "spoken": "Oyunun PC'ler için geliştirilmiş versiyonu yetmiş iki lira, Xbox 360 için geliştirilmiş versiyonu yüz altmış iki lira ve PS3 için geliştirilmiş versiyonunun ise yine Xbox 360 için olduğu gibi yüz altmış iki liradan satışa çıkarılması planlanıyor.",
+     "got": "ojunˈʊn pˌɛdʒˈɛlˈɛr itʃˈɪn ɟelɪʃtiɾɪlmˈɪʃ vɛrsijonˈʊ jetmˌiʃicˈi liɾˈa zbˈɔks ˈytʃjˈyz aɫtmˈɯʃ itʃˈɪn ɟelɪʃtiɾɪlmˈɪʃ vɛrsijonˈʊ jˈyz aɫtmˌɯʃicˈi liɾˈa vɛ pˌɛsˈɛ ˈytʃ itʃˈɪn ɟelɪʃtiɾɪlmˈɪʃ vɛrsijonunˈʊn ˈise jinˈɛ zbˈɔks ˈytʃjˈyz aɫtmˈɯʃ itʃˈɪn ɔɫdˈʊː ɟibˈɪ jˈyz aɫtmˌɯʃicˈi tˌɛlˈɛdˈæn satɯʃˈa tʃɯkaɾɯɫmasˈɯ pɫanɫanˈɯjɔr"
+    },
+    {
+     "id": "m013",
+     "written": "2018 yılında her oturum için başvuru ücreti ₺50 olarak belirlendi ve 2019 yılında başvuru ücreti değişmedi.",
+     "spoken": "2018 yılında her oturum için başvuru ücreti elli lira olarak belirlendi ve 2019 yılında başvuru ücreti değişmedi.",
+     "got": "icˈi bˈin ˌonsecˈɪz jɯɫɯndˈa hˈɛr otˈuɾʊm itʃˈɪn baʃvuɾˈʊ ødʒretˈɪ tˈørk liɾasˈɯ ellˈi oɫaɾˈak belɪrlændˈɪ vɛ icˈi bˈin ˌondˈokuz jɯɫɯndˈa baʃvuɾˈʊ ødʒretˈɪ dejˈɪʃmedɪ"
+    },
+    {
+     "id": "m020",
+     "written": "Aşık Veysel Rekreasyon Alanı içerisinde yer alan Buz Sporları Salonu'nun temeli Mayıs 2009'da atıldı. ₺10,7 milyon maliyetle tamamlanan tesis, 25 Eylül 2010'da İzmir Büyükşehir Belediyesi tarafından hizmete sokuldu.",
+     "spoken": "Aşık Veysel Rekreasyon Alanı içerisinde yer alan Buz Sporları Salonu'nun temeli Mayıs 2009'da atıldı. on virgül yedi milyon lira maliyetle tamamlanan tesis, 25 Eylül 2010'da İzmir Büyükşehir Belediyesi tarafından hizmete sokuldu.",
+     "got": "aʃˈɯk vɛjsˈæl rɛkreasjˈɔn aɫanˈɯ itʃeɾisɪndˈɛ jˈɛr aɫˈan bˈʊz spɔrɫaɾˈɯ saɫonunˈʊn tˈemelɪ majˈɯs icˈi bˈin dˈokuz dˈa atɯɫdˈɯ tˈørk liɾasˈɯ ˈon virɡˌøl jedˈi mɪljˈɔn malijˈɛtlɛ tamamɫanˈan tesˈɪs jirmˌibˈɛʃ ɛjlˈøl icˈi bˈin ˈon dˈa ˈɪzmɪr byjøkʃehˈɪr beledijesˈɪ taɾafɯndˈan hˈɪzmetɛ sokʊɫdˈʊ"
+    },
+    {
+     "id": "m021",
+     "written": "Maliyeti Mayıs 2016'da ₺5 milyar olarak belirlenmiş proje ile yılda ₺500 milyon tasarruf sağlanacağı düşünülmektedir.",
+     "spoken": "Maliyeti Mayıs 2016'da beş milyar lira olarak belirlenmiş proje ile yılda beş yüz milyon lira tasarruf sağlanacağı düşünülmektedir.",
+     "got": "malijetˈɪ majˈɯs icˈi bˈin ˌonaɫtˈɯ dˈa tˈørk liɾasˈɯ bˈɛʃ mɪljˈar oɫaɾˈak belɪrlænmˈɪʃ proʒˈɛ ˌilɛ jɯɫdˈa tˈørk liɾasˈɯ bˈɛʃjˈyz mɪljˈɔn tasarrˈʊf saːɫanadʒaːˈɯ dyʃynølmɛktˈedɪr"
+    },
+    {
+     "id": "m024",
+     "written": "Temizlenen kubbe kurşunla kaplanarak yeniden yerine yerleştirilmiş ve yaklaşık ₺110.000 maliyetle kubbe kalıcı şekilde onarılmıştır.",
+     "spoken": "Temizlenen kubbe kurşunla kaplanarak yeniden yerine yerleştirilmiş ve yaklaşık yüz on bin lira maliyetle kubbe kalıcı şekilde onarılmıştır.",
+     "got": "temɪzlenˈæn kubːˈɛ kʊrʃˈʊnɫa kapɫanaɾˈak jenidˈæn jeɾinˈɛ jɛrlɛʃtiɾɪlmˈɪʃ vɛ jakɫaʃˈɯk tˈørk liɾasˈɯ jˈyz ˈon bˈin malijˈɛtlɛ kubːˈɛ kaɫɯdʒˈɯ ʃekɪldˈɛ onaɾɯɫmˈɯʃtɯr"
+    },
+    {
+     "id": "m027",
+     "written": "İlk haftasonu hasılatı ise 1.696.069,00 TL olmuştur.",
+     "spoken": "İlk haftasonu hasılatı ise bir milyon altı yüz doksan altı bin altmış dokuz lira olmuştur.",
+     "got": "ˈɪlk haftasonˈʊ hasɯɫatˈɯ ˈise bˈir miljˈon aɫtˈɯjˈyz doksˌanaɫtˈɯ bˈin aɫtmˌɯʃdˈokuz virɡˌølsɯfˈɯrsɯfˈɯr liɾˈa ɔɫmˈʊʃtʊr"
+    },
+    {
+     "id": "m030",
+     "written": "Bedelli askerlik, 1 aylık askerlik hizmetidir, 1 Temmuz 2026 itibarıyla, 472.653,60 TL ücret verildikten sonra yapılır.",
+     "spoken": "Bedelli askerlik, 1 aylık askerlik hizmetidir, 1 Temmuz 2026 itibarıyla, dört yüz yetmiş iki bin altı yüz elli üç lira altmış kuruş ücret verildikten sonra yapılır.",
+     "got": "bedællˈɪ askɛrlˈɪk bˈir ajɫˈɯk askɛrlˈɪk hɪzmetˈidɪr bˈir tˈæmmʊz icˈi bˈin jirmˌiaɫtˈɯ itibaɾˈɯjɫa dˈœrtjˈyz jetmˌiʃicˈi bˈin aɫtˈɯjˈyz ellˌiˈytʃ virɡˌøl aɫtmˈɯʃ liɾˈa ødʒrˈɛt veɾɪldɪktˈæn sɔnrˈa japɯɫˈɯr"
+    },
+    {
+     "id": "m031",
+     "written": "Mesela, 1 USD = 1,35 TL ve 1 USD = 0,83 EUR ise; 1 EUR = 1,63 TL olur.",
+     "spoken": "Mesela, 1 USD = bir lira otuz beş kuruş ve 1 USD = 0,83 EUR ise; 1 EUR = bir lira altmış üç kuruş olur.",
+     "got": "mˈeseɫa bˈir ˌusˌɛdˈɛ ɛʃˈɪt bˈir virɡˌøl otˌuzbˈɛʃ liɾˈa vɛ bˈir ˌusˌɛdˈɛ ɛʃˈɪt sɯfˈɯr virɡˌøl seksˌɛnˈytʃ eˈʊr ˈise bˈir eˈʊr ɛʃˈɪt bˈir virɡˌøl aɫtmˌɯʃˈytʃ liɾˈa oɫˈʊr"
+    },
+    {
+     "id": "m032",
+     "written": "Seferlerine 28 Mart 2020'de COVID-19 pandemisi sebebiyle ara verilen ekspres tren 15 Aralık 2021'de yeniden seferlerine başlamış ve biletleri 1300TL’ye satışa sunulmuştur.",
+     "spoken": "Seferlerine 28 Mart 2020'de COVID-19 pandemisi sebebiyle ara verilen ekspres tren 15 Aralık 2021'de yeniden seferlerine başlamış ve biletleri bin üç yüz liraya satışa sunulmuştur.",
+     "got": "sefɛrleɾinˈɛ jirmˌisecˈɪz mˈart icˈi bˈin jirmˈi dˈɛ dʒovˈɯd ˌondˈokuz pandemisˈɪ sebebˈɪjlɛ aɾˈa veɾilˈæn ɛksprˈɛs trˈæn ˌonbˈɛʃ ˈaɾaɫɯk icˈi bˈin jirmˌibˈir dˈɛ jenidˈæn sefɛrleɾinˈɛ baʃɫamˈɯʃ vɛ bilɛtleɾˈɪ bˈin ˈytʃjˈyz tˌɛlˈɛjˈɛ satɯʃˈa sunʊɫmˈʊʃtʊr"
+    },
+    {
+     "id": "m033",
+     "written": "Bu toplantıda final maçının biletleri ₺40, ₺60 ve ₺100 olarak belirlendi.",
+     "spoken": "Bu toplantıda final maçının biletleri kırk lira, altmış lira ve yüz lira olarak belirlendi.",
+     "got": "bʊ tɔpɫantɯdˈa finˈaɫ matʃɯnˈɯn bilɛtleɾˈɪ tˈørk liɾasˈɯ kˈɯrk tˈørk liɾasˈɯ aɫtmˈɯʃ vɛ tˈørk liɾasˈɯ jˈyz oɫaɾˈak belɪrlændˈɪ"
+    },
+    {
+     "id": "m035",
+     "written": "Hiç çalışmamış, çalışamaz durumdaki engellilere bağlanılan malüllük maaşı hakkı, Resmî Gazete'ye göre 200 TL'lik cüzzi bir miktardır.",
+     "spoken": "Hiç çalışmamış, çalışamaz durumdaki engellilere bağlanılan malüllük maaşı hakkı, Resmî Gazete'ye göre iki yüz liralık cüzzi bir miktardır.",
+     "got": "hˈɪtʃ tʃaɫɯʃmamˈɯʃ tʃaɫɯʃamˈaz duɾʊmdakˈɪ ænɟællileɾˈɛ baːɫanɯɫˈan maløllˈøk maaʃˈɯ hakːˈɯ rɛsmˈɪ ɡazetejˈɛ ɟœɾˈɛ ˈicijyz tˌɛlˈɛlˈɪk dʒøzzˈɪ bɪr mɪktˈardɯr"
+    },
+    {
+     "id": "m039",
+     "written": "Şti'nin tasfiye işlemlerini doğrultusunda albümde bulunan Şâhâne adlı şarkının işletme hakları 22 Haziran 2012'de satışa çıkarıldı, şarkının kullanım hakları açık arttırma yöntemi ile 10.000 TL'ye satıldı.",
+     "spoken": "Şti'nin tasfiye işlemlerini doğrultusunda albümde bulunan Şâhâne adlı şarkının işletme hakları 22 Haziran 2012'de satışa çıkarıldı, şarkının kullanım hakları açık arttırma yöntemi ile on bin liraya satıldı.",
+     "got": "ʃtinˈɪn tasfijˈɛ ɪʃlæmleɾinˈɪ doːɾʊɫtusʊndˈa ˈaɫbømdɛ buɫunˈan ʃahanˈɛ adɫˈɯ ʃarkɯnˈɯn ɪʃlˈɛtmɛ hakɫaɾˈɯ jirmˌiicˈi haziɾˈan icˈi bˈin ˈonici dˈɛ satɯʃˈa tʃɯkaɾɯɫdˈɯ ʃarkɯnˈɯn kʊɫɫˈanɯm hakɫaɾˈɯ atʃˈɯk artːˈɯrma jœntemˈɪ ˌilɛ ˈon bˈin tˌɛlˈɛjˈɛ satɯɫdˈɯ"
+    },
+    {
+     "id": "m044",
+     "written": "Şti. firmasıyla 9.624.390.000 TL’ye anlaştı.",
+     "spoken": "Şti. firmasıyla dokuz milyar altı yüz yirmi dört milyon üç yüz doksan bin liraya anlaştı.",
+     "got": "ʃˌɛtˌɛˈɪ fɪrmasˈɯjɫa dˈokuz miljˈar aɫtˈɯjˈyz jirmˌidˈœrt miljˈon ˈytʃjˈyz doksˈan bˈin tˌɛlˈɛjˈɛ anɫaʃtˈɯ"
+    },
+    {
+     "id": "m045",
+     "written": "Bölge Müdürlüğünün 14 Temmuz 2026'da gerçekleştirdiği ihaleyi ₺48,6 milyon bedelle Karbir adlı şirket kazandı.",
+     "spoken": "Bölge Müdürlüğünün 14 Temmuz 2026'da gerçekleştirdiği ihaleyi kırk sekiz virgül altı milyon lira bedelle Karbir adlı şirket kazandı.",
+     "got": "bœlɡˈɛ mydørlyːnˈøn ˌondˈœrt tˈæmmʊz icˈi bˈin jirmˌiaɫtˈɯ dˈa ɟɛrtʃɛklɛʃtɪrdijˈɪ ihˈalejɪ tˈørk liɾasˈɯ kˌɯrksecˈɪz virɡˌøl aɫtˈɯ mɪljˈɔn bedˈællɛ karbˈɪr adɫˈɯ ʃɪrkˈɛt kazandˈɯ"
+    },
+    {
+     "id": "m047",
+     "written": "Fabrikanın kültür merkezi olarak kullanılabilmesi için Mayıs 2007'de başlayan ve ₺1,65 milyon bedelle gerçekleştirilen yenileme çalışmaları, Aralık 2008'de tamamlandı.",
+     "spoken": "Fabrikanın kültür merkezi olarak kullanılabilmesi için Mayıs 2007'de başlayan ve bir virgül altmış beş milyon lira bedelle gerçekleştirilen yenileme çalışmaları, Aralık 2008'de tamamlandı.",
+     "got": "fabrikanˈɯn køltˈør mɛrkezˈɪ oɫaɾˈak kʊɫɫanɯɫabɪlmesˈɪ itʃˈɪn majˈɯs icˈi bˈin jedˈi dˈɛ baʃɫajˈan vɛ tˈørk liɾasˈɯ bˈir virɡˌøl aɫtmˌɯʃbˈɛʃ mɪljˈɔn bedˈællɛ ɟɛrtʃɛklɛʃtiɾilˈæn jenˈilemɛ tʃaɫɯʃmaɫaɾˈɯ ˈaɾaɫɯk icˈi bˈin secˈɪz dˈɛ tamamɫandˈɯ"
+    },
+    {
+     "id": "m050",
+     "written": "Yılın ilk çeyreğinde kredi odaklı büyüme stratejisini koruyan Bankanın nakdi kredileri 3,09 trilyon TL’ye, gayri nakdi kredileri ise 937,6 milyar TL seviyesine ulaştı.",
+     "spoken": "Yılın ilk çeyreğinde kredi odaklı büyüme stratejisini koruyan Bankanın nakdi kredileri üç virgül sıfır dokuz trilyon liraya, gayri nakdi kredileri ise dokuz yüz otuz yedi virgül altı milyar lira seviyesine ulaştı.",
+     "got": "jɯɫˈɯn ˈɪlk tʃɛjrejɪndˈɛ kredˈɪ odakɫˈɯ byjˈymɛ strateʒisinˈɪ koɾujˈan bˈankanɯn nakdˈɪ kredileɾˈɪ ˈytʃ virɡˌølsɯfˈɯr dˈokuz trɪljˈɔn tˌɛlˈɛjˈɛ ɡajrˈɪ nakdˈɪ kredileɾˈɪ ˈise dˈokuzjˈyz otˌuzjedˈi virɡˌøl aɫtˈɯ mɪljˈar liɾˈa sevijesinˈɛ uɫaʃtˈɯ"
+    },
+    {
+     "id": "m051",
+     "written": "Anonim kartlar, geri ödemesiz ₺130'lık bir depozito karşılığında büyük ulaşım merkezlerindeki ofislerden ve Biletmatik'lerden alınabilir.",
+     "spoken": "Anonim kartlar, geri ödemesiz yüz otuz liralık bir depozito karşılığında büyük ulaşım merkezlerindeki ofislerden ve Biletmatik'lerden alınabilir.",
+     "got": "anˈonɪm kartɫˈar ɟeɾˈɪ œdemˈesɪz tˈørk liɾasˈɯ jˈyz otˈuz ɫˈɯk bɪr depozitˈɔ karʃɯɫɯːɯndˈa byjˈøk uɫˈaʃɯm mɛrkɛzleɾɪndekˈɪ ofɪslɛrdˈæn vɛ bilɛtmatɪklɛrdˈæn aɫɯnabilˈɪr"
+    },
+    {
+     "id": "m053",
+     "written": "2019 yılı faaliyet raporuna göre TESEV'in yıllık bütçesi 2.534.635 TL'dir.",
+     "spoken": "2019 yılı faaliyet raporuna göre TESEV'in yıllık bütçesi iki milyon beş yüz otuz dört bin altı yüz otuz beş liradır.",
+     "got": "icˈi bˈin ˌondˈokuz jɯɫˈɯ faalijˈɛt rapoɾunˈa ɟœɾˈɛ tesevˈɪn jɯɫɫˈɯk bøttʃesˈɪ icˈi miljˈon bˈɛʃjˈyz otˌuzdˈœrt bˈin aɫtˈɯjˈyz otˌuzbˈɛʃ tˌɛlˈɛdˈɪr"
+    },
+    {
+     "id": "m054",
+     "written": "Rakamın ya da parasal tutarın solunda olacak şekilde ve boşluk bırakılmadan kullanılması (örnek: ₺150) TCMB tarafından açıklanmıştır.",
+     "spoken": "Rakamın ya da parasal tutarın solunda olacak şekilde ve boşluk bırakılmadan kullanılması (örnek: yüz elli lira) TCMB tarafından açıklanmıştır.",
+     "got": "rakamˈɯn jˈa da paɾasˈaɫ tutaɾˈɯn soɫʊndˈa oɫadʒˈak ʃekɪldˈɛ vɛ bɔʃɫˈʊk bɯɾakˈɯɫmadan kʊɫɫanɯɫmasˈɯ œrnˈɛk tˈørk liɾasˈɯ jˈyz ellˈi tˌɛdʒˌɛmˌɛbˈɛ taɾafɯndˈan atʃɯkɫanmˈɯʃtɯr"
+    },
+    {
+     "id": "m067",
+     "written": "Aşık yönetiminin 1992-93 sezonu için belirlediği 60 milyar 950 milyon TL'lik bütçe kabul edildi.",
+     "spoken": "Aşık yönetiminin 1992-93 sezonu için belirlediği altmış milyar dokuz yüz elli milyon liralık bütçe kabul edildi.",
+     "got": "aʃˈɯk jœnetiminˈɪn bˈin dˈokuzjˈyz doksˌanicˈi doksˌanˈytʃ sezonˈʊ itʃˈɪn belɪrledijˈɪ aɫtmˈɯʃ mɪljˈar dˈokuzjˈyz ellˈi mɪljˈɔn tˌɛlˈɛlˈɪk bˈøttʃɛ kabˈʊɫ edɪldˈɪ"
+    },
+    {
+     "id": "m068",
+     "written": "1978 yılında 550.000 TL'lik bir harcamayla devlet tarafından yaptırılan, Çayırlı ve Peyler derelerinden gelen sularla beslenen Gölünbaşı Göleti ise yaklaşık 5 dönümlük bir arazinin sulanabilmesini sağlamaktadır.",
+     "spoken": "1978 yılında beş yüz elli bin liralık bir harcamayla devlet tarafından yaptırılan, Çayırlı ve Peyler derelerinden gelen sularla beslenen Gölünbaşı Göleti ise yaklaşık 5 dönümlük bir arazinin sulanabilmesini sağlamaktadır.",
+     "got": "bˈin dˈokuzjˈyz jetmˌiʃsecˈɪz jɯɫɯndˈa bˈɛʃjˈyz ellˈi bˈin tˌɛlˈɛlˈɪk bɪr hardʒˈamajɫa dɛvlˈɛt taɾafɯndˈan japtɯɾɯɫˈan tʃajɯrɫˈɯ vɛ pɛjlˈɛr deɾeleɾɪndˈæn ɟelˈæn suɫˈarɫa bɛslenˈæn ɟœlønbaʃˈɯ ɟœletˈɪ ˈise jakɫaʃˈɯk bˈɛʃ dˈœnømløk bɪr aɾazinˈɪn suɫanabɪlmesinˈɪ saːɫamaktˈadɯr"
+    },
+    {
+     "id": "m070",
+     "written": "Ligin ilk dört sezon boyunca üst üste şampiyon olma başarısı gösteren takım bu başarılarının karşılığında ₺2.500 (2024 eşdeğeriyle ₺30.027) gelir elde etmiştir.",
+     "spoken": "Ligin ilk dört sezon boyunca üst üste şampiyon olma başarısı gösteren takım bu başarılarının karşılığında iki bin beş yüz lira (2024 eşdeğeriyle otuz bin yirmi yedi lira) gelir elde etmiştir.",
+     "got": "liɟˈɪn ˈɪlk dˈœrt sezˈɔn bojʊndʒˈa ˈøst østˈɛ ʃampijˈɔn ˈɔɫma baʃaɾɯsˈɯ ɟœsteɾˈæn tˈakɯm bʊ baʃaɾɯɫaɾɯnˈɯn karʃɯɫɯːɯndˈa tˈørk liɾasˈɯ icˈi bˈin bˈɛʃjˈyz icˈi bˈin jirmˌidˈœrt ɛʃdejeɾˈɪjlɛ tˈørk liɾasˈɯ otˈuz bˈin jirmˌijedˈi ɟelˈɪr ældˈɛ ɛtmˈɪʃtɪr"
+    },
+    {
+     "id": "m071",
+     "written": "82.000 TL'ye mal edilen heykel 27 Eylül 1970 tarihinde tamamlanmıştır.",
+     "spoken": "seksen iki bin liraya mal edilen heykel 27 Eylül 1970 tarihinde tamamlanmıştır.",
+     "got": "seksˌɛnicˈi bˈin tˌɛlˈɛjˈɛ mˈaɫ edilˈæn hɛjkˈæl jirmˌijedˈi ɛjlˈøl bˈin dˈokuzjˈyz jetmˈiʃ taɾihɪndˈɛ tamamɫanmˈɯʃtɯr"
+    },
+    {
+     "id": "m082",
+     "written": "Toplam 25 hafta vizyonda kalan film, 601.657,24 TL elde ederken, 90.424 kişi tarafından seyredildi.",
+     "spoken": "Toplam 25 hafta vizyonda kalan film, altı yüz bir bin altı yüz elli yedi lira yirmi dört kuruş elde ederken, 90.424 kişi tarafından seyredildi.",
+     "got": "tɔpɫˈam jirmˌibˈɛʃ haftˈa vɪzjɔndˈa kaɫˈan fˈɪlm aɫtˈɯjˈyz bˈir bˈin aɫtˈɯjˈyz ellˌijedˈi virɡˌøl jirmˌidˈœrt liɾˈa ældˈɛ edˈɛrcæn doksˈan bˈin dˈœrtjˈyz jirmˌidˈœrt kiʃˈɪ taɾafɯndˈan sɛjredɪldˈɪ"
+    },
+    {
+     "id": "m085",
+     "written": "1939 yılında Resmi Gazete'de yayınlanan bilançosunda sermayesinin 500.000 TL'ye çıktığı görülmektedir.",
+     "spoken": "1939 yılında Resmi Gazete'de yayınlanan bilançosunda sermayesinin beş yüz bin liraya çıktığı görülmektedir.",
+     "got": "bˈin dˈokuzjˈyz otˌuzdˈokuz jɯɫɯndˈa rɛsmˈɪ ɡazetedˈɛ jajɯnɫanˈan biɫantʃosʊndˈa sɛrmajesinˈɪn bˈɛʃjˈyz bˈin tˌɛlˈɛjˈɛ tʃɯktɯːˈɯ ɟœɾølmɛktˈedɪr"
     }
    ]
   },

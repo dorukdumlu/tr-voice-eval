@@ -1,0 +1,688 @@
+{
+ "kind": "frontend",
+ "label": "espeak-suffix-units",
+ "system": {
+  "name": "espeak-ng",
+  "version": "eSpeak NG text-to-speech: 1.53.0",
+  "commit": "61012a11ac657d6f905041c7429af1a2011447a1"
+ },
+ "date": "2026-12-03",
+ "suites": {
+  "numbers": {
+   "data": "e1d84a84e302",
+   "total": 185,
+   "passed": 164,
+   "failures": [
+    {
+     "id": "001",
+     "written": "2021 Times Higher Education Dünya Üniversite Sıralamasında dünya çapında 167. sırada yer almıştır.",
+     "spoken": "iki bin yirmi bir Times Higher Education Dünya Üniversite Sıralamasında dünya çapında yüz altmış yedinci sırada yer almıştır.",
+     "got": "icˈi bˈin jirmˌibˈir timˈɛs hɪɟhˈɛr edudʒatiˈɔn dønjˈa ynivɛrsitˈɛ sɯɾaɫamasɯndˈa dønjˈa tʃapɯndˈa jˈyz aɫtmˌɯʃjedˈi sˈɯɾada jˈɛr aɫmˈɯʃtɯr"
+    },
+    {
+     "id": "005",
+     "written": "19. yüzyıl Amerikalı gazetecileri",
+     "spoken": "on dokuzuncu yüzyıl Amerikalı gazetecileri",
+     "got": "ˌondˈokuz jøzjˈɯɫ ameɾikaɫˈɯ ɡazetedʒileɾˈɪ"
+    },
+    {
+     "id": "008",
+     "written": "Sezon, 4 Haziran 2018'de yayımlanan 12. bölümü ile sona ermiştir.",
+     "spoken": "Sezon, dört haziran iki bin on sekizde yayımlanan on ikinci bölümü ile sona ermiştir.",
+     "got": "sezˈɔn dˈœrt haziɾˈan icˈi bˈin ˌonsecˌɪzdˈe jajɯmɫanˈan ˈonici bˈœlymø ˌilɛ sonˈa ɛrmˈɪʃtɪr"
+    },
+    {
+     "id": "017",
+     "written": "2017 EuroBasket Kadınlar'da turnuvanın en iyi beşine seçildi ve 19 sayı ortalaması ile en skorer ikinci oyuncu, 9.6 ribaunt ortalamasıyla da bu kategoride üçüncü oldu.",
+     "spoken": "iki bin on yedi EuroBasket Kadınlar'da turnuvanın en iyi beşine seçildi ve on dokuz sayı ortalaması ile en skorer ikinci oyuncu, dokuz virgül altı ribaunt ortalamasıyla da bu kategoride üçüncü oldu.",
+     "got": "icˈi bˈin ˌonjedˈi euɾˈɔ baskˈɛt kadɯnɫardˈa tʊrnuvanˈɯn ˈæn ijˈi beʃinˈɛ setʃɪldˈɪ vɛ ˌondˈokuz sajˈɯ ɔrtaɫamasˈɯ ˌilɛ ˈæn skoɾˈɛr ikɪndʒˈɪ ojʊndʒˈʊ dˈokuz nɔktˈa aɫtˈɯ ribaˈʊnt ɔrtaɫamasˈɯjɫa da bʊ kateɡoɾidˈɛ ytʃøndʒˈø ɔɫdˈʊ"
+    },
+    {
+     "id": "028",
+     "written": "Bölge, alan bakımından Kamerun'un 2. büyük bölgesidir.",
+     "spoken": "Bölge, alan bakımından Kamerun'un ikinci büyük bölgesidir.",
+     "got": "bœlɡˈɛ aɫˈan bakɯmɯndˈan kameɾunˈʊn icˈi byjˈøk bœlɟesˈidɪr"
+    },
+    {
+     "id": "033",
+     "written": "Köyün hemen üzerindeki kayalık alanda, köye adını veren kalenin Urartular döneminde MÖ 7. yüzyıl başlarında yapıldığı düşünülmektedir.",
+     "spoken": "Köyün hemen üzerindeki kayalık alanda, köye adını veren kalenin Urartular döneminde MÖ yedinci yüzyıl başlarında yapıldığı düşünülmektedir.",
+     "got": "kœjˈøn hemˈæn yzeɾɪndekˈɪ kajaɫˈɯk aɫandˈa kœjˈɛ adɯnˈɯ veɾˈæn kˈalenɪn uɾartuɫˈar dœnemɪndˈɛ mˌɛˈœ jedˈi jøzjˈɯɫ baʃɫaɾɯndˈa japɯɫdɯːˈɯ dyʃynølmɛktˈedɪr"
+    },
+    {
+     "id": "043",
+     "written": "Kazakistan'da 19. yüzyıldan bu yana önemli bir Rus nüfusu olmuştur.",
+     "spoken": "Kazakistan'da on dokuzuncu yüzyıldan bu yana önemli bir Rus nüfusu olmuştur.",
+     "got": "kazakɪstandˈa ˌondˈokuz jøzjɯɫdˈan bʊ janˈa œnæmlˈɪ bɪr rˈʊs nyfusˈʊ ɔɫmˈʊʃtʊr"
+    },
+    {
+     "id": "056",
+     "written": "TBMM 9. dönem Kırşehir milletvekilleri",
+     "spoken": "TBMM dokuzuncu dönem Kırşehir milletvekilleri",
+     "got": "tˌɛbˌemˌɛmˈɛ dˈokuz dœnˈæm kɯrʃehˈɪr mɪllɛtvekɪlleɾˈɪ"
+    },
+    {
+     "id": "073",
+     "written": "21. yüzyılda Amerikalı erkek oyuncular",
+     "spoken": "yirmi birinci yüzyılda Amerikalı erkek oyuncular",
+     "got": "jirmˌibˈir jøzjɯɫdˈa ameɾikaɫˈɯ ɛrkˈɛk ojʊndʒuɫˈar"
+    },
+    {
+     "id": "079",
+     "written": "Fransız astronom Edouard Stephan tarafından 1881 yılında 80,01 cm (31,5 inç) çaplı aynalı tip bir teleskopla keşfedilmiştir.",
+     "spoken": "Fransız astronom Edouard Stephan tarafından bin sekiz yüz seksen bir yılında seksen virgül sıfır bir santimetre (otuz bir buçuk inç) çaplı aynalı tip bir teleskopla keşfedilmiştir.",
+     "got": "frˈansɯz astronˈɔm edouˈard stɛphˈan taɾafɯndˈan bˈin secˈɪzjˈyz seksˌɛnbˈir jɯɫɯndˈa seksˈɛn virɡˌølsɯfˈɯr bˈir santimɛtrˈɛ otˌuzbˈir virɡˌøl bˈɛʃ ˈɪntʃ tʃapɫˈɯ ajnaɫˈɯ tˈɪp bɪr telɛskˈɔpɫa kɛʃfedɪlmˈɪʃtɪr"
+    },
+    {
+     "id": "080",
+     "written": "İngiliz astronom William Herschel tarafından 1785 yılında 47,5 cm (18,7 inç) çaplı aynalı tip bir teleskopla keşfedilmiştir.",
+     "spoken": "İngiliz astronom William Herschel tarafından bin yedi yüz seksen beş yılında kırk yedi buçuk santimetre (on sekiz virgül yedi inç) çaplı aynalı tip bir teleskopla keşfedilmiştir.",
+     "got": "ɪnɟˈilɪz astronˈɔm wɪlliˈam hɛrsdʒhˈæl taɾafɯndˈan bˈin jedˈijˈyz seksˌɛnbˈɛʃ jɯɫɯndˈa kˌɯrkjedˈi virɡˌøl bˈɛʃ santimɛtrˈɛ ˌonsecˈɪz virɡˌøl jedˈi ˈɪntʃ tʃapɫˈɯ ajnaɫˈɯ tˈɪp bɪr telɛskˈɔpɫa kɛʃfedɪlmˈɪʃtɪr"
+    },
+    {
+     "id": "085",
+     "written": "İngiliz astronom John Herschel tarafından 1834 yılında 47,5 cm (18,7 inç) çaplı aynalı tip bir teleskopla keşfedilmiştir.",
+     "spoken": "İngiliz astronom John Herschel tarafından bin sekiz yüz otuz dört yılında kırk yedi buçuk santimetre (on sekiz virgül yedi inç) çaplı aynalı tip bir teleskopla keşfedilmiştir.",
+     "got": "ɪnɟˈilɪz astronˈɔm ʒˈɔhn hɛrsdʒhˈæl taɾafɯndˈan bˈin secˈɪzjˈyz otˌuzdˈœrt jɯɫɯndˈa kˌɯrkjedˈi virɡˌøl bˈɛʃ santimɛtrˈɛ ˌonsecˈɪz virɡˌøl jedˈi ˈɪntʃ tʃapɫˈɯ ajnaɫˈɯ tˈɪp bɪr telɛskˈɔpɫa kɛʃfedɪlmˈɪʃtɪr"
+    },
+    {
+     "id": "087",
+     "written": "Mahalleye yaklaşık 800 mt uzaklıkta bulunan 42.250 m² alanda kireç taşından oluşan tepenin etrafında genç roma dönemine ait MÖ 500 - MS 500 yılarında yapılan kaya mezar bulunmaktadır.",
+     "spoken": "Mahalleye yaklaşık sekiz yüz mt uzaklıkta bulunan kırk iki bin iki yüz elli metrekare alanda kireç taşından oluşan tepenin etrafında genç roma dönemine ait MÖ beş yüz - MS beş yüz yılarında yapılan kaya mezar bulunmaktadır.",
+     "got": "mahˈaɫlejɛ jakɫaʃˈɯk secˈɪzjˈyz mˌɛtˈɛ uzakɫɯktˈa buɫunˈan kˌɯrkicˈi bˈin ˈicijyz ellˈi mˈɛ icˈɪ aɫandˈa kiɾˈɛtʃ taʃɯndˈan oɫuʃˈan tepenˈɪn ɛtrafɯndˈa ɟˈæntʃ rˈoma dœneminˈɛ aˈɪt mˌɛˈœ bˈɛʃjˈyz mˌɛsˈɛ bˈɛʃjˈyz jɯɫaɾɯndˈa japɯɫˈan kajˈa mezˈar buɫʊnmaktˈadɯr"
+    },
+    {
+     "id": "107",
+     "written": "Ev sahibi Bucaspor, 5 puanda kalıp 11. sıraya düşerken, konuk takım Galatasaray ise elde ettiği bu galibiyetle ligde puanını 9'a yükseltip 7. sıradaki yerini korudu ve Fenerbahçe-Beşiktaş derbisinin yaşanacağı haftada puan kaybetmemiş oldu.",
+     "spoken": "Ev sahibi Bucaspor, beş puanda kalıp on birinci sıraya düşerken, konuk takım Galatasaray ise elde ettiği bu galibiyetle ligde puanını dokuza yükseltip yedinci sıradaki yerini korudu ve Fenerbahçe-Beşiktaş derbisinin yaşanacağı haftada puan kaybetmemiş oldu.",
+     "got": "ˈɛv sahibˈɪ budʒaspˈɔr bˈɛʃ puandˈa kaɫˈɯp ˈonbir sˈɯɾaja dyʃˈɛrcæn konˈʊk tˈakɯm ɡaɫˈatasaɾaj ˈise ældˈɛ etːijˈɪ bʊ ɡalibijˈɛtlɛ lɪɟdˈɛ puanɯnˈɯ dˌokuzˈa jøksæltˈɪp jedˈi sɯɾadakˈɪ jeɾinˈɪ koɾudˈʊ vɛ fenˈɛrbahtʃɛbeʃˈɪktaʃ dɛrbisinˈɪn jaʃanadʒaːˈɯ haftadˈa puˈan kajbɛtmemˈɪʃ ɔɫdˈʊ"
+    },
+    {
+     "id": "109",
+     "written": "İlk gelen bilgilere göre saldırı yerel saatle 08.35'te NATO karargahı önünde meydana geldi.",
+     "spoken": "İlk gelen bilgilere göre saldırı yerel saatle sekiz otuz beşte NATO karargahı önünde meydana geldi.",
+     "got": "ˈɪlk ɟelˈæn bɪlɟileɾˈɛ ɟœɾˈɛ sˈaɫdɯɾɯ jeɾˈæl saˈatlɛ sɯfˈɯr secˈɪz nɔktˈa otˌuzbˌɛʃtˈe natˈɔ kaɾarɡahˈɯ œnøndˈɛ mɛjdanˈa ɟældˈɪ"
+    },
+    {
+     "id": "120",
+     "written": "Gösteri sebebiyle, Fransa’nın başkenti Paris’teki ana istasyonlardan birinde tren seferleri 90 dakika (1.5 saat) kadar aksadı, binlerce yolcu birikti.",
+     "spoken": "Gösteri sebebiyle, Fransa’nın başkenti Paris’teki ana istasyonlardan birinde tren seferleri doksan dakika (bir buçuk saat) kadar aksadı, binlerce yolcu birikti.",
+     "got": "ɟœsteɾˈɪ sebebˈɪjlɛ fransanˈɯn baʃkæntˈɪ paɾɪstekˈɪ anˈa ɪstasjɔnɫardˈan biɾɪndˈɛ trˈæn sefɛrleɾˈɪ doksˈan dakikˈa bˈir nɔktˈa bˈɛʃ saˈat kadˈar ˈaksadɯ bɪnlˈɛrdʒɛ jɔɫdʒˈʊ biɾɪktˈɪ"
+    },
+    {
+     "id": "121",
+     "written": "Azerbaycan Silahlı Kuvvetleri'nin 91. kuruluş yıldönümünde konuşan Aliyev, Azerbaycan'ın hala savaş halinde yaşadığını bu sebepten ötürü orduyu sürekli güçlü tutmanın gerektiğini belirtti.",
+     "spoken": "Azerbaycan Silahlı Kuvvetleri'nin doksan birinci kuruluş yıldönümünde konuşan Aliyev, Azerbaycan'ın hala savaş halinde yaşadığını bu sebepten ötürü orduyu sürekli güçlü tutmanın gerektiğini belirtti.",
+     "got": "azɛrbajdʒˈan siɫahɫˈɯ kʊvvɛtleɾinˈɪn doksˌanbˈir kuɾuɫˈʊʃ jɯɫdœnymøndˈɛ konuʃˈan alijˈɛv azɛrbajdʒanˈɯn hˈaɫa savˈaʃ halɪndˈɛ jaʃadɯːɯnˈɯ bʊ sebɛptˈæn œtyɾˈø ˈɔrdujʊ syɾɛklˈɪ ɟøtʃlˈø tˈʊtmanɯn ɟeɾɛktijinˈɪ belɪrtːˈɪ"
+    },
+    {
+     "id": "130",
+     "written": "Ağustos ayı başında benzin yine 5 TL'nin üzerine çıkmış ve Türkiye Cumhuriyeti Enerji Piyasası Düzenleme Kurumu benzin maliyetlerinin Akdeniz'de düşük olmasını gerekçe göstererek, akaryakıt şirketlerini fiyatları düşürmeleri yönünde uyarmıştı.",
+     "spoken": "Ağustos ayı başında benzin yine beş liranın üzerine çıkmış ve Türkiye Cumhuriyeti Enerji Piyasası Düzenleme Kurumu benzin maliyetlerinin Akdeniz'de düşük olmasını gerekçe göstererek, akaryakıt şirketlerini fiyatları düşürmeleri yönünde uyarmıştı.",
+     "got": "aːʊstˈɔs ajˈɯ baʃɯndˈa bænzˈɪn jinˈɛ bˈɛʃ tˌɛlˈɛnˈɪn yzeɾinˈɛ tʃɯkmˈɯʃ vɛ tˈørkijɛ dʒʊmhuɾijetˈɪ enɛrʒˈɪ pijasasˈɯ dyzˈænlemɛ kˈuɾumʊ bænzˈɪn malijɛtleɾinˈɪn akdenɪzdˈɛ dyʃˈøk ɔɫmasɯnˈɯ ɟeɾˈɛktʃɛ ɟœsteɾeɾˈɛk akarjakˈɯt ʃɪrkɛtleɾinˈɪ fijatɫaɾˈɯ dyʃørmeleɾˈɪ jœnøndˈɛ ujarmɯʃtˈɯ"
+    },
+    {
+     "id": "139",
+     "written": "Göstericiler gösteriye yerel saat ile 17.00'da (UTC: 15.00) ile bağlı Güneş, Yeni Pazar ve Şevket Sümer mahallelerinde başladı.",
+     "spoken": "Göstericiler gösteriye yerel saat ile on yedide (UTC: on beş) ile bağlı Güneş, Yeni Pazar ve Şevket Sümer mahallelerinde başladı.",
+     "got": "ɟœsteɾidʒilˈɛr ɟœsteɾijˈɛ jeɾˈæl saˈat ˌilɛ ˌonjedˈi nɔktˈa sɯfˈɯr sɯfˌɯrdˈa ˌutˌɛdʒˈɛ ˌonbˈɛʃ nɔktˈa sɯfˈɯr sɯfˈɯr ˌilɛ baːɫˈɯ ɟynˈɛʃ jenˈɪ pazˈar vɛ ʃɛvkˈɛt symˈɛr mahaɫleleɾɪndˈɛ bˈaʃɫadɯ"
+    },
+    {
+     "id": "163",
+     "written": "Şehri kısmen koruyan bariyerler ise sadece 2.8 metre yüksekliğinde.",
+     "spoken": "Şehri kısmen koruyan bariyerler ise sadece iki virgül sekiz metre yüksekliğinde.",
+     "got": "ʃɛhrˈɪ kɯsmˈæn koɾujˈan baɾijɛrlˈɛr ˈise sadˈedʒɛ icˈi nɔktˈa secˈɪz mɛtrˈɛ jøksɛklijɪndˈɛ"
+    },
+    {
+     "id": "185",
+     "written": "Türkiye, 25 Şubat 2011, Cuma günü saat 19.30'da TRT Müzik kanalında 2011 Eurovision Şarkı Yarışması'nda Yüksek Sadakat'ın seslendireceği şarkıyı TRT Genel Müdürü İbrahim Şahin'in konuşmasının ardından ilk kez açıklayacak.",
+     "spoken": "Türkiye, yirmi beş şubat iki bin on bir, Cuma günü saat on dokuz otuzda TRT Müzik kanalında iki bin on bir Eurovision Şarkı Yarışması'nda Yüksek Sadakat'ın seslendireceği şarkıyı TRT Genel Müdürü İbrahim Şahin'in konuşmasının ardından ilk kez açıklayacak.",
+     "got": "tˈørkijɛ jirmˌibˈɛʃ ʃubˈat icˈi bˈin ˈonbir dʒˈuma ɟynˈø saˈat ˌondˈokuz nɔktˈa otˌuzdˈa tˌɛɾˌɛtˈɛ myzˈɪk kanaɫɯndˈa icˈi bˈin ˈonbir euɾovisiˈɔn ʃarkˈɯ jaɾɯʃmasɯndˈa jˈøksɛk sadakatˈɯn sɛslændiɾedʒejˈɪ ʃarkɯjˈɯ tˌɛɾˌɛtˈɛ ɟenˈæl mˈydyɾø ɪbrˈahɪm ʃahinˈɪn konʊʃmasɯnˈɯn ardɯndˈan ˈɪlk kˈɛz atʃˈɯkɫajadʒak"
+    }
+   ]
+  },
+  "assistant": {
+   "data": "1f5c73c291cf",
+   "total": 31,
+   "passed": 20,
+   "failures": [
+    {
+     "id": "a02",
+     "written": "Toplantı 09:00'da.",
+     "spoken": "Toplantı dokuzda.",
+     "got": "tɔpɫantˈɯ dˈokuz sɯfˈɯr sɯfˌɯrdˈa"
+    },
+    {
+     "id": "a03",
+     "written": "Saat 17.30'da kapanır.",
+     "spoken": "Saat on yedi otuzda kapanır.",
+     "got": "saˈat ˌonjedˈi nɔktˈa otˌuzdˈa kapanˈɯr"
+    },
+    {
+     "id": "a07",
+     "written": "Dışarısı -3 °C.",
+     "spoken": "Dışarısı eksi üç santigrat derece.",
+     "got": "dɯʃaɾɯsˈɯ ˈytʃ deɾedʒˈɛ"
+    },
+    {
+     "id": "a12",
+     "written": "Bugün 14.03.2026.",
+     "spoken": "Bugün on dört mart iki bin yirmi altı.",
+     "got": "buɡˈøn ˌondˈœrt nɔktˈa sɯfˈɯr ˈytʃ nɔktˈa icˈi bˈin jirmˌiaɫtˈɯ"
+    },
+    {
+     "id": "a13",
+     "written": "Randevunuz 05.12.2026 tarihinde.",
+     "spoken": "Randevunuz beş aralık iki bin yirmi altı tarihinde.",
+     "got": "randˈevunʊz sɯfˈɯr bˈɛʃ nɔktˈa ˈonici nɔktˈa icˈi bˈin jirmˌiaɫtˈɯ taɾihɪndˈɛ"
+    },
+    {
+     "id": "a15",
+     "written": "Son tarih 31/12/2026.",
+     "spoken": "Son tarih otuz bir aralık iki bin yirmi altı.",
+     "got": "sˈɔn taɾˈɪh otˌuzbˈir ˈonici icˈi bˈin jirmˌiaɫtˈɯ"
+    },
+    {
+     "id": "a16",
+     "written": "Fatura 1.250,50 TL.",
+     "spoken": "Fatura bin iki yüz elli lira elli kuruş.",
+     "got": "fatuɾˈa bˈin ˈicijyz ellˈi virɡˌøl ellˈi liɾˈa"
+    },
+    {
+     "id": "a18",
+     "written": "Fiyatı 49,90 TL.",
+     "spoken": "Fiyatı kırk dokuz lira doksan kuruş.",
+     "got": "fijatˈɯ kˌɯrkdˈokuz virɡˌøl doksˈan liɾˈa"
+    },
+    {
+     "id": "a23",
+     "written": "Rüzgar 15 km/sa.",
+     "spoken": "Rüzgar saatte on beş kilometre.",
+     "got": "røzɡˈar ˌonbˈɛʃ kiɫomɛtrˈɛ sˈa"
+    },
+    {
+     "id": "a30",
+     "written": "3. kat ışığı açık.",
+     "spoken": "Üçüncü kat ışığı açık.",
+     "got": "ˈytʃ kˈat ɯʃɯːˈɯ atʃˈɯk"
+    },
+    {
+     "id": "a31",
+     "written": "Dışarısı -3 derece.",
+     "spoken": "Dışarısı eksi üç derece.",
+     "got": "dɯʃaɾɯsˈɯ ˈytʃ dˈeɾedʒɛ"
+    }
+   ]
+  },
+  "banking": {
+   "data": "57a9c92cd6a0",
+   "total": 102,
+   "passed": 61,
+   "failures": [
+    {
+     "id": "b001",
+     "written": "Bakiyeniz 1.250,50 TL.",
+     "spoken": "Bakiyeniz bin iki yüz elli lira elli kuruş.",
+     "got": "bakijˈenɪz bˈin ˈicijyz ellˈi virɡˌøl ellˈi liɾˈa"
+    },
+    {
+     "id": "b003",
+     "written": "Asgari ödeme tutarı 2.083,33 TL.",
+     "spoken": "Asgari ödeme tutarı iki bin seksen üç lira otuz üç kuruş.",
+     "got": "asɡaɾˈɪ œdˈemɛ tutaɾˈɯ icˈi bˈin seksˌɛnˈytʃ virɡˌøl otˌuzˈytʃ liɾˈa"
+    },
+    {
+     "id": "b004",
+     "written": "Kartınızdan 0,75 TL kesildi.",
+     "spoken": "Kartınızdan yetmiş beş kuruş kesildi.",
+     "got": "kˈartɯnɯzdan sɯfˈɯr virɡˌøl jetmˌiʃbˈɛʃ liɾˈa kesɪldˈɪ"
+    },
+    {
+     "id": "b007",
+     "written": "Hesap bakiyeniz -150,00 TL.",
+     "spoken": "Hesap bakiyeniz eksi yüz elli lira.",
+     "got": "hesˈap bakijˈenɪz jˈyz ellˈi virɡˌølsɯfˈɯrsɯfˈɯr liɾˈa"
+    },
+    {
+     "id": "b008",
+     "written": "Borcunuz 3.499,90 TL'dir.",
+     "spoken": "Borcunuz üç bin dört yüz doksan dokuz lira doksan kuruştur.",
+     "got": "bˈɔrdʒunʊz ˈytʃ bˈin dˈœrtjˈyz doksˌandˈokuz virɡˌøl doksˈan tˌɛlˈɛdˈɪr"
+    },
+    {
+     "id": "b009",
+     "written": "500 TL'lik ödeme alındı.",
+     "spoken": "Beş yüz liralık ödeme alındı.",
+     "got": "bˈɛʃjˈyz tˌɛlˈɛlˈɪk œdˈemɛ aɫɯndˈɯ"
+    },
+    {
+     "id": "b010",
+     "written": "Kalan borç 12.750 TL'ye düştü.",
+     "spoken": "Kalan borç on iki bin yedi yüz elli liraya düştü.",
+     "got": "kaɫˈan bˈɔrtʃ ˈonici bˈin jedˈijˈyz ellˈi tˌɛlˈɛjˈɛ døʃtˈø"
+    },
+    {
+     "id": "b011",
+     "written": "Aylık taksit 1.416,67 TL olacak.",
+     "spoken": "Aylık taksit bin dört yüz on altı lira altmış yedi kuruş olacak.",
+     "got": "ajɫˈɯk taksˈɪt bˈin dˈœrtjˈyz ˌonaɫtˈɯ virɡˌøl aɫtmˌɯʃjedˈi liɾˈa oɫadʒˈak"
+    },
+    {
+     "id": "b012",
+     "written": "Hesabınızda 250 USD var.",
+     "spoken": "Hesabınızda iki yüz elli dolar var.",
+     "got": "hesˈabɯnɯzda ˈicijyz ellˈi ˌusˌɛdˈɛ vˈar"
+    },
+    {
+     "id": "b013",
+     "written": "Transfer tutarı 1.200 EUR.",
+     "spoken": "Transfer tutarı bin iki yüz avro.",
+     "got": "transfˈɛr tutaɾˈɯ bˈin ˈicijyz ˌɛˌuɾˈɛ"
+    },
+    {
+     "id": "b014",
+     "written": "Ücret 49,90 ₺.",
+     "spoken": "Ücret kırk dokuz lira doksan kuruş.",
+     "got": "ødʒrˈɛt kˌɯrkdˈokuz virɡˌøl doksˈan tˈørk liɾasˈɯ"
+    },
+    {
+     "id": "b015",
+     "written": "₺1.500 nakit avans.",
+     "spoken": "Bin beş yüz lira nakit avans.",
+     "got": "tˈørk liɾasˈɯ bˈin bˈɛʃjˈyz nakˈɪt avˈans"
+    },
+    {
+     "id": "b019",
+     "written": "1.000 TL'den fazla.",
+     "spoken": "Bin liradan fazla.",
+     "got": "bˈin tˌɛlˈɛdˈæn fˈazɫa"
+    },
+    {
+     "id": "b020",
+     "written": "Hesabınıza 3.250,00 TRY geçti.",
+     "spoken": "Hesabınıza üç bin iki yüz elli lira geçti.",
+     "got": "hesˈabɯnɯza ˈytʃ bˈin ˈicijyz ellˈi virɡˌølsɯfˈɯrsɯfˈɯr tˌɛɾˌɛjˈɛ ɟɛtʃtˈɪ"
+    },
+    {
+     "id": "b021",
+     "written": "Kartınıza 1.750,25 TL iade edildi.",
+     "spoken": "Kartınıza bin yedi yüz elli lira yirmi beş kuruş iade edildi.",
+     "got": "kˈartɯnɯza bˈin jedˈijˈyz ellˈi virɡˌøl jirmˌibˈɛʃ liɾˈa iadˈɛ edɪldˈɪ"
+    },
+    {
+     "id": "b022",
+     "written": "Toplam borç 45.678,09 TL.",
+     "spoken": "Toplam borç kırk beş bin altı yüz yetmiş sekiz lira dokuz kuruş.",
+     "got": "tɔpɫˈam bˈɔrtʃ kˌɯrkbˈɛʃ bˈin aɫtˈɯjˈyz jetmˌiʃsecˈɪz virɡˌølsɯfˈɯr dˈokuz liɾˈa"
+    },
+    {
+     "id": "b023",
+     "written": "Limitiniz 20.000 TL'ye yükseltildi.",
+     "spoken": "Limitiniz yirmi bin liraya yükseltildi.",
+     "got": "limˈitinɪz jirmˈi bˈin tˌɛlˈɛjˈɛ jøksæltɪldˈɪ"
+    },
+    {
+     "id": "b024",
+     "written": "Taksit tutarı 833,34 TL.",
+     "spoken": "Taksit tutarı sekiz yüz otuz üç lira otuz dört kuruş.",
+     "got": "taksˈɪt tutaɾˈɯ secˈɪzjˈyz otˌuzˈytʃ virɡˌøl otˌuzdˈœrt liɾˈa"
+    },
+    {
+     "id": "b025",
+     "written": "100.000 TL'nin üzerindeki işlemler onay ister.",
+     "spoken": "Yüz bin liranın üzerindeki işlemler onay ister.",
+     "got": "jˈyz bˈin tˌɛlˈɛnˈɪn yzeɾɪndekˈɪ ɪʃlæmlˈɛr onˈaj ɪstˈɛr"
+    },
+    {
+     "id": "b027",
+     "written": "Kalan limitiniz 7.432,18 TL.",
+     "spoken": "Kalan limitiniz yedi bin dört yüz otuz iki lira on sekiz kuruş.",
+     "got": "kaɫˈan limˈitinɪz jedˈi bˈin dˈœrtjˈyz otˌuzicˈi virɡˌøl ˌonsecˈɪz liɾˈa"
+    },
+    {
+     "id": "b036",
+     "written": "KKDF %15.",
+     "spoken": "Ka ka de fe yüzde on beş.",
+     "got": "kˌɛkˌɛdˌɛfˈɛ jøzdˈɛ ˌonbˈɛʃ"
+    },
+    {
+     "id": "b038",
+     "written": "Son ödeme tarihi 15.01.2027.",
+     "spoken": "Son ödeme tarihi on beş ocak iki bin yirmi yedi.",
+     "got": "sˈɔn œdˈemɛ taɾihˈɪ ˌonbˈɛʃ nɔktˈa sɯfˈɯr bˈir nɔktˈa icˈi bˈin jirmˌijedˈi"
+    },
+    {
+     "id": "b039",
+     "written": "Ekstreniz 05.02.2027'de kesilecek.",
+     "spoken": "Ekstreniz beş şubat iki bin yirmi yedide kesilecek.",
+     "got": "ɛkstrˈenɪz sɯfˈɯr bˈɛʃ nɔktˈa sɯfˈɯr icˈi nɔktˈa icˈi bˈin jirmˌijedˌidˈe kesiledʒˈɛk"
+    },
+    {
+     "id": "b041",
+     "written": "Poliçe başlangıcı 01/06/2027.",
+     "spoken": "Poliçe başlangıcı bir haziran iki bin yirmi yedi.",
+     "got": "polˈitʃɛ baʃɫanɡɯdʒˈɯ sɯfˈɯr bˈir sɯfˈɯr aɫtˈɯ icˈi bˈin jirmˌijedˈi"
+    },
+    {
+     "id": "b049",
+     "written": "Son ödeme günü 28.02.2027 Pazar.",
+     "spoken": "Son ödeme günü yirmi sekiz şubat iki bin yirmi yedi pazar.",
+     "got": "sˈɔn œdˈemɛ ɟynˈø jirmˌisecˈɪz nɔktˈa sɯfˈɯr icˈi nɔktˈa icˈi bˈin jirmˌijedˈi pazˈar"
+    },
+    {
+     "id": "b050",
+     "written": "Fatura dönemi 01.01.2027-31.01.2027.",
+     "spoken": "Fatura dönemi bir ocak iki bin yirmi yedi ile otuz bir ocak iki bin yirmi yedi.",
+     "got": "fatuɾˈa dœnemˈɪ sɯfˈɯr bˈir nɔktˈa sɯfˈɯr bˈir nɔktˈa icˈi bˈin jirmˌijedˈi otˌuzbˈir nɔktˈa sɯfˈɯr bˈir nɔktˈa icˈi bˈin jirmˌijedˈi"
+    },
+    {
+     "id": "b051",
+     "written": "Şubelerimiz 09:00-17:00 arası açık.",
+     "spoken": "Şubelerimiz dokuz ile on yedi arası açık.",
+     "got": "ʃubelˈeɾimɪz dˈokuz sɯfˈɯr sɯfˈɯr ˌonjedˈi sɯfˈɯr sɯfˈɯr aɾasˈɯ atʃˈɯk"
+    },
+    {
+     "id": "b053",
+     "written": "EFT işlemleri 17:00'ye kadar yapılır.",
+     "spoken": "E fe te işlemleri on yediye kadar yapılır.",
+     "got": "ˌɛfˌɛtˈɛ ɪʃlæmleɾˈɪ ˌonjedˈi sɯfˈɯr sɯfˌɯɾˈa kadˈar japɯɫˈɯr"
+    },
+    {
+     "id": "b054",
+     "written": "Sizi 14.30'da arayacağız.",
+     "spoken": "Sizi on dört otuzda arayacağız.",
+     "got": "sizˈɪ ˌondˈœrt nɔktˈa otˌuzdˈa aɾajadʒˈaːɯz"
+    },
+    {
+     "id": "b065",
+     "written": "IBAN: TR12 0006 4000 0011 2345 6789 01",
+     "spoken": "İban, te re bir iki sıfır sıfır sıfır altı dört sıfır sıfır sıfır sıfır sıfır bir bir iki üç dört beş altı yedi sekiz dokuz sıfır bir",
+     "got": "ɯbˈan tˌɛɾˈɛ ˈonici sɯfˈɯrsɯfˈɯrsɯfˈɯɾaɫtˈɯ dˈœrt bˈin sɯfˈɯrsɯfˈɯrbˈɪrbˈɪr icˈi bˈin ˈytʃjˈyz kˌɯrkbˈɛʃ aɫtˈɯ bˈin jedˈijˈyz seksˌɛndˈokuz sɯfˈɯr bˈir"
+    },
+    {
+     "id": "b066",
+     "written": "Hesap numaranız 12345678.",
+     "spoken": "Hesap numaranız bir iki üç dört beş altı yedi sekiz.",
+     "got": "hesˈap numaɾˈanɯz ˈonici miljˈon ˈytʃjˈyz kˌɯrkbˈɛʃ bˈin aɫtˈɯjˈyz jetmˌiʃsecˈɪz"
+    },
+    {
+     "id": "b075",
+     "written": "Hasar dosyanız 2027/118 numarasıyla açıldı.",
+     "spoken": "Hasar dosyanız iki bin yirmi yedi bölü yüz on sekiz numarasıyla açıldı.",
+     "got": "hasˈar dɔsjˈanɯz icˈi bˈin jirmˌijedˈi jˈyz ˌonsecˈɪz numaɾasˈɯjɫa atʃɯɫdˈɯ"
+    },
+    {
+     "id": "b077",
+     "written": "Muafiyet tutarı 1.500 TL'dir.",
+     "spoken": "Muafiyet tutarı bin beş yüz liradır.",
+     "got": "muafijˈɛt tutaɾˈɯ bˈin bˈɛʃjˈyz tˌɛlˈɛdˈɪr"
+    },
+    {
+     "id": "b081",
+     "written": "2. taksit ödenmedi.",
+     "spoken": "İkinci taksit ödenmedi.",
+     "got": "icˈi taksˈɪt œdˈænmedɪ"
+    },
+    {
+     "id": "b082",
+     "written": "3. taksidiniz gecikti.",
+     "spoken": "Üçüncü taksidiniz gecikti.",
+     "got": "ˈytʃ taksidinˈɪz ɟedʒɪktˈɪ"
+    },
+    {
+     "id": "b083",
+     "written": "1. derece yakınınız.",
+     "spoken": "Birinci derece yakınınız.",
+     "got": "bˈir dˈeɾedʒɛ jakˈɯnɯnɯz"
+    },
+    {
+     "id": "b091",
+     "written": "ATM'den çekebilirsiniz.",
+     "spoken": "A te meden çekebilirsiniz.",
+     "got": "atmdˈæn tʃekebilˈɪrsinɪz"
+    },
+    {
+     "id": "b092",
+     "written": "POS cihazı arızalı.",
+     "spoken": "Pos cihazı arızalı.",
+     "got": "pˌɛˌɔsˈɛ dʒihazˈɯ aɾɯzaɫˈɯ"
+    },
+    {
+     "id": "b093",
+     "written": "PIN kodunuzu girin.",
+     "spoken": "Pin kodunuzu girin.",
+     "got": "pˌɛˌɯnˈɛ kodunuzˈʊ ɟiɾˈɪn"
+    },
+    {
+     "id": "b094",
+     "written": "SMS ile bilgilendirileceksiniz.",
+     "spoken": "Es em es ile bilgilendirileceksiniz.",
+     "got": "sˌɛmˌɛsˈɛ ˌilɛ bɪlɟilændiɾiledʒˈɛksinɪz"
+    },
+    {
+     "id": "b098",
+     "written": "KVKK kapsamında kaydedilir.",
+     "spoken": "Ka ve ka ka kapsamında kaydedilir.",
+     "got": "kˌɛvˌɛkˌɛkˈɛ kapsamɯndˈa kajdedilˈɪr"
+    }
+   ]
+  },
+  "money": {
+   "data": "115638952f55",
+   "total": 76,
+   "passed": 49,
+   "failures": [
+    {
+     "id": "m003",
+     "written": "Cihazın çıkış fiyatı belirtilmemiş olsa da yaklaşık olarak 2.000,00 TL civarında olacağı tahminler arasında bulunuyor.",
+     "spoken": "Cihazın çıkış fiyatı belirtilmemiş olsa da yaklaşık olarak iki bin lira civarında olacağı tahminler arasında bulunuyor.",
+     "got": "dʒihazˈɯn tʃɯkˈɯʃ fijatˈɯ belɪrtɪlmemˈɪʃ ˈɔɫsa da jakɫaʃˈɯk oɫaɾˈak icˈi bˈin virɡˌølsɯfˈɯrsɯfˈɯr liɾˈa dʒivaɾɯndˈa oɫadʒaːˈɯ tahmɪnlˈɛr aɾasɯndˈa buɫunˈujɔr"
+    },
+    {
+     "id": "m008",
+     "written": "Açıklamada metrobüs ücretlerinin üç durağa kadar tam 1,45 TL, öğrenci 0,85 TL olacak.",
+     "spoken": "Açıklamada metrobüs ücretlerinin üç durağa kadar tam bir lira kırk beş kuruş, öğrenci seksen beş kuruş olacak.",
+     "got": "atʃɯkɫˈamada mɛtrobˈøs ødʒrɛtleɾinˈɪn ˈøtʃ duɾˈaː kadˈar tˈam bˈir virɡˌøl kˌɯrkbˈɛʃ liɾˈa œːɾændʒˈɪ sɯfˈɯr virɡˌøl seksˌɛnbˈɛʃ liɾˈa oɫadʒˈak"
+    },
+    {
+     "id": "m010",
+     "written": "Oyunun PC'ler için geliştirilmiş versiyonu 72 TL, Xbox 360 için geliştirilmiş versiyonu 162 TL ve PS3 için geliştirilmiş versiyonunun ise yine Xbox 360 için olduğu gibi 162 TL'den satışa çıkarılması planlanıyor.",
+     "spoken": "Oyunun PC'ler için geliştirilmiş versiyonu yetmiş iki lira, Xbox 360 için geliştirilmiş versiyonu yüz altmış iki lira ve PS3 için geliştirilmiş versiyonunun ise yine Xbox 360 için olduğu gibi yüz altmış iki liradan satışa çıkarılması planlanıyor.",
+     "got": "ojunˈʊn pˌɛdʒˈɛlˈɛr itʃˈɪn ɟelɪʃtiɾɪlmˈɪʃ vɛrsijonˈʊ jetmˌiʃicˈi liɾˈa zbˈɔks ˈytʃjˈyz aɫtmˈɯʃ itʃˈɪn ɟelɪʃtiɾɪlmˈɪʃ vɛrsijonˈʊ jˈyz aɫtmˌɯʃicˈi liɾˈa vɛ pˌɛsˈɛ ˈytʃ itʃˈɪn ɟelɪʃtiɾɪlmˈɪʃ vɛrsijonunˈʊn ˈise jinˈɛ zbˈɔks ˈytʃjˈyz aɫtmˈɯʃ itʃˈɪn ɔɫdˈʊː ɟibˈɪ jˈyz aɫtmˌɯʃicˈi tˌɛlˈɛdˈæn satɯʃˈa tʃɯkaɾɯɫmasˈɯ pɫanɫanˈɯjɔr"
+    },
+    {
+     "id": "m013",
+     "written": "2018 yılında her oturum için başvuru ücreti ₺50 olarak belirlendi ve 2019 yılında başvuru ücreti değişmedi.",
+     "spoken": "2018 yılında her oturum için başvuru ücreti elli lira olarak belirlendi ve 2019 yılında başvuru ücreti değişmedi.",
+     "got": "icˈi bˈin ˌonsecˈɪz jɯɫɯndˈa hˈɛr otˈuɾʊm itʃˈɪn baʃvuɾˈʊ ødʒretˈɪ tˈørk liɾasˈɯ ellˈi oɫaɾˈak belɪrlændˈɪ vɛ icˈi bˈin ˌondˈokuz jɯɫɯndˈa baʃvuɾˈʊ ødʒretˈɪ dejˈɪʃmedɪ"
+    },
+    {
+     "id": "m020",
+     "written": "Aşık Veysel Rekreasyon Alanı içerisinde yer alan Buz Sporları Salonu'nun temeli Mayıs 2009'da atıldı. ₺10,7 milyon maliyetle tamamlanan tesis, 25 Eylül 2010'da İzmir Büyükşehir Belediyesi tarafından hizmete sokuldu.",
+     "spoken": "Aşık Veysel Rekreasyon Alanı içerisinde yer alan Buz Sporları Salonu'nun temeli Mayıs 2009'da atıldı. on virgül yedi milyon lira maliyetle tamamlanan tesis, 25 Eylül 2010'da İzmir Büyükşehir Belediyesi tarafından hizmete sokuldu.",
+     "got": "aʃˈɯk vɛjsˈæl rɛkreasjˈɔn aɫanˈɯ itʃeɾisɪndˈɛ jˈɛr aɫˈan bˈʊz spɔrɫaɾˈɯ saɫonunˈʊn tˈemelɪ majˈɯs icˈi bˈin dˌokuzdˈa atɯɫdˈɯ tˈørk liɾasˈɯ ˈon virɡˌøl jedˈi mɪljˈɔn malijˈɛtlɛ tamamɫanˈan tesˈɪs jirmˌibˈɛʃ ɛjlˈøl icˈi bˈin ˌondˈa ˈɪzmɪr byjøkʃehˈɪr beledijesˈɪ taɾafɯndˈan hˈɪzmetɛ sokʊɫdˈʊ"
+    },
+    {
+     "id": "m021",
+     "written": "Maliyeti Mayıs 2016'da ₺5 milyar olarak belirlenmiş proje ile yılda ₺500 milyon tasarruf sağlanacağı düşünülmektedir.",
+     "spoken": "Maliyeti Mayıs 2016'da beş milyar lira olarak belirlenmiş proje ile yılda beş yüz milyon lira tasarruf sağlanacağı düşünülmektedir.",
+     "got": "malijetˈɪ majˈɯs icˈi bˈin ˌonaɫtˌɯdˈa tˈørk liɾasˈɯ bˈɛʃ mɪljˈar oɫaɾˈak belɪrlænmˈɪʃ proʒˈɛ ˌilɛ jɯɫdˈa tˈørk liɾasˈɯ bˈɛʃjˈyz mɪljˈɔn tasarrˈʊf saːɫanadʒaːˈɯ dyʃynølmɛktˈedɪr"
+    },
+    {
+     "id": "m024",
+     "written": "Temizlenen kubbe kurşunla kaplanarak yeniden yerine yerleştirilmiş ve yaklaşık ₺110.000 maliyetle kubbe kalıcı şekilde onarılmıştır.",
+     "spoken": "Temizlenen kubbe kurşunla kaplanarak yeniden yerine yerleştirilmiş ve yaklaşık yüz on bin lira maliyetle kubbe kalıcı şekilde onarılmıştır.",
+     "got": "temɪzlenˈæn kubːˈɛ kʊrʃˈʊnɫa kapɫanaɾˈak jenidˈæn jeɾinˈɛ jɛrlɛʃtiɾɪlmˈɪʃ vɛ jakɫaʃˈɯk tˈørk liɾasˈɯ jˈyz ˈon bˈin malijˈɛtlɛ kubːˈɛ kaɫɯdʒˈɯ ʃekɪldˈɛ onaɾɯɫmˈɯʃtɯr"
+    },
+    {
+     "id": "m027",
+     "written": "İlk haftasonu hasılatı ise 1.696.069,00 TL olmuştur.",
+     "spoken": "İlk haftasonu hasılatı ise bir milyon altı yüz doksan altı bin altmış dokuz lira olmuştur.",
+     "got": "ˈɪlk haftasonˈʊ hasɯɫatˈɯ ˈise bˈir miljˈon aɫtˈɯjˈyz doksˌanaɫtˈɯ bˈin aɫtmˌɯʃdˈokuz virɡˌølsɯfˈɯrsɯfˈɯr liɾˈa ɔɫmˈʊʃtʊr"
+    },
+    {
+     "id": "m030",
+     "written": "Bedelli askerlik, 1 aylık askerlik hizmetidir, 1 Temmuz 2026 itibarıyla, 472.653,60 TL ücret verildikten sonra yapılır.",
+     "spoken": "Bedelli askerlik, 1 aylık askerlik hizmetidir, 1 Temmuz 2026 itibarıyla, dört yüz yetmiş iki bin altı yüz elli üç lira altmış kuruş ücret verildikten sonra yapılır.",
+     "got": "bedællˈɪ askɛrlˈɪk bˈir ajɫˈɯk askɛrlˈɪk hɪzmetˈidɪr bˈir tˈæmmʊz icˈi bˈin jirmˌiaɫtˈɯ itibaɾˈɯjɫa dˈœrtjˈyz jetmˌiʃicˈi bˈin aɫtˈɯjˈyz ellˌiˈytʃ virɡˌøl aɫtmˈɯʃ liɾˈa ødʒrˈɛt veɾɪldɪktˈæn sɔnrˈa japɯɫˈɯr"
+    },
+    {
+     "id": "m031",
+     "written": "Mesela, 1 USD = 1,35 TL ve 1 USD = 0,83 EUR ise; 1 EUR = 1,63 TL olur.",
+     "spoken": "Mesela, 1 USD = bir lira otuz beş kuruş ve 1 USD = 0,83 EUR ise; 1 EUR = bir lira altmış üç kuruş olur.",
+     "got": "mˈeseɫa bˈir ˌusˌɛdˈɛ ɛʃˈɪt bˈir virɡˌøl otˌuzbˈɛʃ liɾˈa vɛ bˈir ˌusˌɛdˈɛ ɛʃˈɪt sɯfˈɯr virɡˌøl seksˌɛnˈytʃ eˈʊr ˈise bˈir eˈʊr ɛʃˈɪt bˈir virɡˌøl aɫtmˌɯʃˈytʃ liɾˈa oɫˈʊr"
+    },
+    {
+     "id": "m032",
+     "written": "Seferlerine 28 Mart 2020'de COVID-19 pandemisi sebebiyle ara verilen ekspres tren 15 Aralık 2021'de yeniden seferlerine başlamış ve biletleri 1300TL’ye satışa sunulmuştur.",
+     "spoken": "Seferlerine 28 Mart 2020'de COVID-19 pandemisi sebebiyle ara verilen ekspres tren 15 Aralık 2021'de yeniden seferlerine başlamış ve biletleri bin üç yüz liraya satışa sunulmuştur.",
+     "got": "sefɛrleɾinˈɛ jirmˌisecˈɪz mˈart icˈi bˈin jirmˌidˈe dʒovˈɯd ˌondˈokuz pandemisˈɪ sebebˈɪjlɛ aɾˈa veɾilˈæn ɛksprˈɛs trˈæn ˌonbˈɛʃ ˈaɾaɫɯk icˈi bˈin jirmˌibˌirdˈe jenidˈæn sefɛrleɾinˈɛ baʃɫamˈɯʃ vɛ bilɛtleɾˈɪ bˈin ˈytʃjˈyz tˌɛlˈɛjˈɛ satɯʃˈa sunʊɫmˈʊʃtʊr"
+    },
+    {
+     "id": "m033",
+     "written": "Bu toplantıda final maçının biletleri ₺40, ₺60 ve ₺100 olarak belirlendi.",
+     "spoken": "Bu toplantıda final maçının biletleri kırk lira, altmış lira ve yüz lira olarak belirlendi.",
+     "got": "bʊ tɔpɫantɯdˈa finˈaɫ matʃɯnˈɯn bilɛtleɾˈɪ tˈørk liɾasˈɯ kˈɯrk tˈørk liɾasˈɯ aɫtmˈɯʃ vɛ tˈørk liɾasˈɯ jˈyz oɫaɾˈak belɪrlændˈɪ"
+    },
+    {
+     "id": "m035",
+     "written": "Hiç çalışmamış, çalışamaz durumdaki engellilere bağlanılan malüllük maaşı hakkı, Resmî Gazete'ye göre 200 TL'lik cüzzi bir miktardır.",
+     "spoken": "Hiç çalışmamış, çalışamaz durumdaki engellilere bağlanılan malüllük maaşı hakkı, Resmî Gazete'ye göre iki yüz liralık cüzzi bir miktardır.",
+     "got": "hˈɪtʃ tʃaɫɯʃmamˈɯʃ tʃaɫɯʃamˈaz duɾʊmdakˈɪ ænɟællileɾˈɛ baːɫanɯɫˈan maløllˈøk maaʃˈɯ hakːˈɯ rɛsmˈɪ ɡazetejˈɛ ɟœɾˈɛ ˈicijyz tˌɛlˈɛlˈɪk dʒøzzˈɪ bɪr mɪktˈardɯr"
+    },
+    {
+     "id": "m039",
+     "written": "Şti'nin tasfiye işlemlerini doğrultusunda albümde bulunan Şâhâne adlı şarkının işletme hakları 22 Haziran 2012'de satışa çıkarıldı, şarkının kullanım hakları açık arttırma yöntemi ile 10.000 TL'ye satıldı.",
+     "spoken": "Şti'nin tasfiye işlemlerini doğrultusunda albümde bulunan Şâhâne adlı şarkının işletme hakları 22 Haziran 2012'de satışa çıkarıldı, şarkının kullanım hakları açık arttırma yöntemi ile on bin liraya satıldı.",
+     "got": "ʃtinˈɪn tasfijˈɛ ɪʃlæmleɾinˈɪ doːɾʊɫtusʊndˈa ˈaɫbømdɛ buɫunˈan ʃahanˈɛ adɫˈɯ ʃarkɯnˈɯn ɪʃlˈɛtmɛ hakɫaɾˈɯ jirmˌiicˈi haziɾˈan icˈi bˈin ˌonicidˈe satɯʃˈa tʃɯkaɾɯɫdˈɯ ʃarkɯnˈɯn kʊɫɫˈanɯm hakɫaɾˈɯ atʃˈɯk artːˈɯrma jœntemˈɪ ˌilɛ ˈon bˈin tˌɛlˈɛjˈɛ satɯɫdˈɯ"
+    },
+    {
+     "id": "m044",
+     "written": "Şti. firmasıyla 9.624.390.000 TL’ye anlaştı.",
+     "spoken": "Şti. firmasıyla dokuz milyar altı yüz yirmi dört milyon üç yüz doksan bin liraya anlaştı.",
+     "got": "ʃˌɛtˌɛˈɪ fɪrmasˈɯjɫa dˈokuz miljˈar aɫtˈɯjˈyz jirmˌidˈœrt miljˈon ˈytʃjˈyz doksˈan bˈin tˌɛlˈɛjˈɛ anɫaʃtˈɯ"
+    },
+    {
+     "id": "m045",
+     "written": "Bölge Müdürlüğünün 14 Temmuz 2026'da gerçekleştirdiği ihaleyi ₺48,6 milyon bedelle Karbir adlı şirket kazandı.",
+     "spoken": "Bölge Müdürlüğünün 14 Temmuz 2026'da gerçekleştirdiği ihaleyi kırk sekiz virgül altı milyon lira bedelle Karbir adlı şirket kazandı.",
+     "got": "bœlɡˈɛ mydørlyːnˈøn ˌondˈœrt tˈæmmʊz icˈi bˈin jirmˌiaɫtˌɯdˈa ɟɛrtʃɛklɛʃtɪrdijˈɪ ihˈalejɪ tˈørk liɾasˈɯ kˌɯrksecˈɪz virɡˌøl aɫtˈɯ mɪljˈɔn bedˈællɛ karbˈɪr adɫˈɯ ʃɪrkˈɛt kazandˈɯ"
+    },
+    {
+     "id": "m047",
+     "written": "Fabrikanın kültür merkezi olarak kullanılabilmesi için Mayıs 2007'de başlayan ve ₺1,65 milyon bedelle gerçekleştirilen yenileme çalışmaları, Aralık 2008'de tamamlandı.",
+     "spoken": "Fabrikanın kültür merkezi olarak kullanılabilmesi için Mayıs 2007'de başlayan ve bir virgül altmış beş milyon lira bedelle gerçekleştirilen yenileme çalışmaları, Aralık 2008'de tamamlandı.",
+     "got": "fabrikanˈɯn køltˈør mɛrkezˈɪ oɫaɾˈak kʊɫɫanɯɫabɪlmesˈɪ itʃˈɪn majˈɯs icˈi bˈin jedˌidˈe baʃɫajˈan vɛ tˈørk liɾasˈɯ bˈir virɡˌøl aɫtmˌɯʃbˈɛʃ mɪljˈɔn bedˈællɛ ɟɛrtʃɛklɛʃtiɾilˈæn jenˈilemɛ tʃaɫɯʃmaɫaɾˈɯ ˈaɾaɫɯk icˈi bˈin secˌɪzdˈe tamamɫandˈɯ"
+    },
+    {
+     "id": "m050",
+     "written": "Yılın ilk çeyreğinde kredi odaklı büyüme stratejisini koruyan Bankanın nakdi kredileri 3,09 trilyon TL’ye, gayri nakdi kredileri ise 937,6 milyar TL seviyesine ulaştı.",
+     "spoken": "Yılın ilk çeyreğinde kredi odaklı büyüme stratejisini koruyan Bankanın nakdi kredileri üç virgül sıfır dokuz trilyon liraya, gayri nakdi kredileri ise dokuz yüz otuz yedi virgül altı milyar lira seviyesine ulaştı.",
+     "got": "jɯɫˈɯn ˈɪlk tʃɛjrejɪndˈɛ kredˈɪ odakɫˈɯ byjˈymɛ strateʒisinˈɪ koɾujˈan bˈankanɯn nakdˈɪ kredileɾˈɪ ˈytʃ virɡˌølsɯfˈɯr dˈokuz trɪljˈɔn tˌɛlˈɛjˈɛ ɡajrˈɪ nakdˈɪ kredileɾˈɪ ˈise dˈokuzjˈyz otˌuzjedˈi virɡˌøl aɫtˈɯ mɪljˈar liɾˈa sevijesinˈɛ uɫaʃtˈɯ"
+    },
+    {
+     "id": "m051",
+     "written": "Anonim kartlar, geri ödemesiz ₺130'lık bir depozito karşılığında büyük ulaşım merkezlerindeki ofislerden ve Biletmatik'lerden alınabilir.",
+     "spoken": "Anonim kartlar, geri ödemesiz yüz otuz liralık bir depozito karşılığında büyük ulaşım merkezlerindeki ofislerden ve Biletmatik'lerden alınabilir.",
+     "got": "anˈonɪm kartɫˈar ɟeɾˈɪ œdemˈesɪz tˈørk liɾasˈɯ jˈyz otˌuzɫˈuk bɪr depozitˈɔ karʃɯɫɯːɯndˈa byjˈøk uɫˈaʃɯm mɛrkɛzleɾɪndekˈɪ ofɪslɛrdˈæn vɛ bilɛtmatɪklɛrdˈæn aɫɯnabilˈɪr"
+    },
+    {
+     "id": "m053",
+     "written": "2019 yılı faaliyet raporuna göre TESEV'in yıllık bütçesi 2.534.635 TL'dir.",
+     "spoken": "2019 yılı faaliyet raporuna göre TESEV'in yıllık bütçesi iki milyon beş yüz otuz dört bin altı yüz otuz beş liradır.",
+     "got": "icˈi bˈin ˌondˈokuz jɯɫˈɯ faalijˈɛt rapoɾunˈa ɟœɾˈɛ tesevˈɪn jɯɫɫˈɯk bøttʃesˈɪ icˈi miljˈon bˈɛʃjˈyz otˌuzdˈœrt bˈin aɫtˈɯjˈyz otˌuzbˈɛʃ tˌɛlˈɛdˈɪr"
+    },
+    {
+     "id": "m054",
+     "written": "Rakamın ya da parasal tutarın solunda olacak şekilde ve boşluk bırakılmadan kullanılması (örnek: ₺150) TCMB tarafından açıklanmıştır.",
+     "spoken": "Rakamın ya da parasal tutarın solunda olacak şekilde ve boşluk bırakılmadan kullanılması (örnek: yüz elli lira) TCMB tarafından açıklanmıştır.",
+     "got": "rakamˈɯn jˈa da paɾasˈaɫ tutaɾˈɯn soɫʊndˈa oɫadʒˈak ʃekɪldˈɛ vɛ bɔʃɫˈʊk bɯɾakˈɯɫmadan kʊɫɫanɯɫmasˈɯ œrnˈɛk tˈørk liɾasˈɯ jˈyz ellˈi tˌɛdʒˌɛmˌɛbˈɛ taɾafɯndˈan atʃɯkɫanmˈɯʃtɯr"
+    },
+    {
+     "id": "m067",
+     "written": "Aşık yönetiminin 1992-93 sezonu için belirlediği 60 milyar 950 milyon TL'lik bütçe kabul edildi.",
+     "spoken": "Aşık yönetiminin 1992-93 sezonu için belirlediği altmış milyar dokuz yüz elli milyon liralık bütçe kabul edildi.",
+     "got": "aʃˈɯk jœnetiminˈɪn bˈin dˈokuzjˈyz doksˌanicˈi doksˌanˈytʃ sezonˈʊ itʃˈɪn belɪrledijˈɪ aɫtmˈɯʃ mɪljˈar dˈokuzjˈyz ellˈi mɪljˈɔn tˌɛlˈɛlˈɪk bˈøttʃɛ kabˈʊɫ edɪldˈɪ"
+    },
+    {
+     "id": "m068",
+     "written": "1978 yılında 550.000 TL'lik bir harcamayla devlet tarafından yaptırılan, Çayırlı ve Peyler derelerinden gelen sularla beslenen Gölünbaşı Göleti ise yaklaşık 5 dönümlük bir arazinin sulanabilmesini sağlamaktadır.",
+     "spoken": "1978 yılında beş yüz elli bin liralık bir harcamayla devlet tarafından yaptırılan, Çayırlı ve Peyler derelerinden gelen sularla beslenen Gölünbaşı Göleti ise yaklaşık 5 dönümlük bir arazinin sulanabilmesini sağlamaktadır.",
+     "got": "bˈin dˈokuzjˈyz jetmˌiʃsecˈɪz jɯɫɯndˈa bˈɛʃjˈyz ellˈi bˈin tˌɛlˈɛlˈɪk bɪr hardʒˈamajɫa dɛvlˈɛt taɾafɯndˈan japtɯɾɯɫˈan tʃajɯrɫˈɯ vɛ pɛjlˈɛr deɾeleɾɪndˈæn ɟelˈæn suɫˈarɫa bɛslenˈæn ɟœlønbaʃˈɯ ɟœletˈɪ ˈise jakɫaʃˈɯk bˈɛʃ dˈœnømløk bɪr aɾazinˈɪn suɫanabɪlmesinˈɪ saːɫamaktˈadɯr"
+    },
+    {
+     "id": "m070",
+     "written": "Ligin ilk dört sezon boyunca üst üste şampiyon olma başarısı gösteren takım bu başarılarının karşılığında ₺2.500 (2024 eşdeğeriyle ₺30.027) gelir elde etmiştir.",
+     "spoken": "Ligin ilk dört sezon boyunca üst üste şampiyon olma başarısı gösteren takım bu başarılarının karşılığında iki bin beş yüz lira (2024 eşdeğeriyle otuz bin yirmi yedi lira) gelir elde etmiştir.",
+     "got": "liɟˈɪn ˈɪlk dˈœrt sezˈɔn bojʊndʒˈa ˈøst østˈɛ ʃampijˈɔn ˈɔɫma baʃaɾɯsˈɯ ɟœsteɾˈæn tˈakɯm bʊ baʃaɾɯɫaɾɯnˈɯn karʃɯɫɯːɯndˈa tˈørk liɾasˈɯ icˈi bˈin bˈɛʃjˈyz icˈi bˈin jirmˌidˈœrt ɛʃdejeɾˈɪjlɛ tˈørk liɾasˈɯ otˈuz bˈin jirmˌijedˈi ɟelˈɪr ældˈɛ ɛtmˈɪʃtɪr"
+    },
+    {
+     "id": "m071",
+     "written": "82.000 TL'ye mal edilen heykel 27 Eylül 1970 tarihinde tamamlanmıştır.",
+     "spoken": "seksen iki bin liraya mal edilen heykel 27 Eylül 1970 tarihinde tamamlanmıştır.",
+     "got": "seksˌɛnicˈi bˈin tˌɛlˈɛjˈɛ mˈaɫ edilˈæn hɛjkˈæl jirmˌijedˈi ɛjlˈøl bˈin dˈokuzjˈyz jetmˈiʃ taɾihɪndˈɛ tamamɫanmˈɯʃtɯr"
+    },
+    {
+     "id": "m082",
+     "written": "Toplam 25 hafta vizyonda kalan film, 601.657,24 TL elde ederken, 90.424 kişi tarafından seyredildi.",
+     "spoken": "Toplam 25 hafta vizyonda kalan film, altı yüz bir bin altı yüz elli yedi lira yirmi dört kuruş elde ederken, 90.424 kişi tarafından seyredildi.",
+     "got": "tɔpɫˈam jirmˌibˈɛʃ haftˈa vɪzjɔndˈa kaɫˈan fˈɪlm aɫtˈɯjˈyz bˈir bˈin aɫtˈɯjˈyz ellˌijedˈi virɡˌøl jirmˌidˈœrt liɾˈa ældˈɛ edˈɛrcæn doksˈan bˈin dˈœrtjˈyz jirmˌidˈœrt kiʃˈɪ taɾafɯndˈan sɛjredɪldˈɪ"
+    },
+    {
+     "id": "m085",
+     "written": "1939 yılında Resmi Gazete'de yayınlanan bilançosunda sermayesinin 500.000 TL'ye çıktığı görülmektedir.",
+     "spoken": "1939 yılında Resmi Gazete'de yayınlanan bilançosunda sermayesinin beş yüz bin liraya çıktığı görülmektedir.",
+     "got": "bˈin dˈokuzjˈyz otˌuzdˈokuz jɯɫɯndˈa rɛsmˈɪ ɡazetedˈɛ jajɯnɫanˈan biɫantʃosʊndˈa sɛrmajesinˈɪn bˈɛʃjˈyz bˈin tˌɛlˈɛjˈɛ tʃɯktɯːˈɯ ɟœɾølmɛktˈedɪr"
+    }
+   ]
+  },
+  "suffixes_dev": {
+   "data": "46a4b2561ac9",
+   "total": 192,
+   "passed": 192,
+   "by_label": {
+    "sounds": {
+     "total": 192,
+     "passed": 192
+    },
+    "one_word": {
+     "total": 192,
+     "passed": 192
+    }
+   },
+   "failures": []
+  },
+  "suffixes_test": {
+   "data": "46a4b2561ac9",
+   "total": 192,
+   "passed": 192,
+   "by_label": {
+    "sounds": {
+     "total": 192,
+     "passed": 192
+    },
+    "one_word": {
+     "total": 192,
+     "passed": 192
+    }
+   },
+   "failures": []
+  },
+  "suffixes_thousands": {
+   "data": "46a4b2561ac9",
+   "total": 5,
+   "passed": 5,
+   "by_label": {
+    "sounds": {
+     "total": 5,
+     "passed": 5
+    },
+    "one_word": {
+     "total": 5,
+     "passed": 5
+    }
+   },
+   "failures": []
+  }
+ }
+}
