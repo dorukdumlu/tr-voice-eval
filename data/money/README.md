@@ -18,12 +18,14 @@ a year) is the same on both sides and does not count.
 
 `TL` and `₺` are read "lira" or "Türk lirası" ("liraya", "Türk lirasına"); with kuruş after it only "lira" ("bir lira
 kırk beş kuruş"). A decimal before "milyon" or "milyar" is read with "virgül" ("₺10,7 milyon": "on virgül yedi milyon
-lira"). A decimal amount written with "lira" or "kuruş" is accepted with "virgül" or as lira and kuruş.
+lira"). A decimal written before the word "lira" or "kuruş" is accepted with "virgül" too ("918,24 lira": "dokuz
+yüz on sekiz lira yirmi dört kuruş" or "dokuz yüz on sekiz virgül yirmi dört lira").
 
 Left out: a citation line, a heading, two cut-off sentences, an Ottoman coin name ("6'lık"), an asteroid designation
 ("1924 TL"), an amount garbled in the source ("₺3 milyon 963 lira"), a suffix written as its own word ("110TL den")
 and a sentence with YTL, which is no longer said.
 
-The readings were drafted with the Turkish NeMo grammar (NVIDIA/NeMo-text-processing#547) and checked by hand. Six
-were wrong and were corrected, all amounts in "₺" with "milyon" or "milyar" ("₺10,7 milyon" came out
-"on lira yetmiş kuruş milyon"). Since the references start from NeMo's output, NeMo's score here is not independent.
+`build/money_readings.py` finds the amounts and reads them. The readings were drafted with the Turkish NeMo grammar
+(NVIDIA/NeMo-text-processing#547) and checked by hand. Six were wrong and were corrected, all amounts in "₺" with
+"milyon" or "milyar" ("₺10,7 milyon" came out "on lira yetmiş kuruş milyon"). Since the references start from NeMo's
+output, NeMo's score here is not independent.
