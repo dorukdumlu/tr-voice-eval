@@ -16,6 +16,7 @@ SUITES = {
     "assistant/formats.tsv": ["id", "category", "written", "spoken"],
     "banking/formats.tsv": ["id", "category", "written", "spoken", "note"],
     "money/sentences.tsv": ["id", "source", "title", "written", "amounts", "spoken"],
+    "datetime/sentences.tsv": ["id", "kind", "source", "title", "written", "spans", "spoken"],
     "intents/ha_tr.tsv": ["id", "expected_intent", "sentence", "origin"],
     "responses/ha_tr.tsv": ["id", "question", "situation", "accepted", "note"],
     "suffixes/cases.tsv": ["id", "split", "written", "spoken", "count"],
@@ -122,18 +123,26 @@ def test_banking():
         assert len(readings) == len(set(readings)), r["id"]
 
 
-def test_money_only_the_amounts_differ():
-    rs = rows("money/sentences.tsv")
-    assert len(rs) == 76
+@pytest.mark.parametrize(
+    "name,size,column", [("money/sentences.tsv", 76, "amounts"), ("datetime/sentences.tsv", 98, "spans")]
+)
+def test_only_the_spans_differ(name, size, column):
+    rs = rows(name)
+    assert len(rs) == size
     for r in rs:
-        amounts = r["amounts"].split(" | ")
-        assert all(a in r["written"] for a in amounts), r["id"]
+        spans = r[column].split(" | ")
+        # the text around the spans, in order; each spoken form must be that text with a reading in each gap
+        pieces, rest = [], r["written"]
+        for s in spans:
+            before, found, rest = rest.partition(s)
+            assert found, r["id"]
+            pieces.append(before)
+        pieces.append(rest)
+        pattern = re.compile("(.+?)".join(re.escape(x) for x in pieces), re.S)
         for spoken in r["spoken"].split("|"):
-            assert not any(a in spoken for a in amounts), r["id"]
-            rest = r["written"]
-            for a in amounts:
-                rest = rest.replace(a, "", 1)
-            assert all(w in spoken for w in rest.split()), r["id"]
+            m = pattern.fullmatch(spoken)
+            assert m, r["id"]
+            assert not any(re.search(r"\d", g) for g in m.groups()), r["id"]
 
 
 def test_ordinal_corpus():

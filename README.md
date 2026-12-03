@@ -49,6 +49,7 @@ shows "°C" read as "derece ce", "TL" as letters, "09:00" as "dokuz sıfır sıf
 | `data/assistant` | what a home assistant says: time, temperature, money, dates | 31 | written here |
 | `data/banking` | what a bank's or insurer's voice agent says: amounts, rates, dates, IBAN, phone numbers, acronyms | 102 | written here |
 | `data/money` | sentences with an amount of money, held out from the work on amounts | 76 | Turkish Wikipedia and Wikinews |
+| `data/datetime` | sentences with a date or time in digits, held out from the work on dates and times | 98 | Turkish Wikipedia and Wikinews |
 | `data/intents` | questions a Home Assistant user asks, and some it must not take | 30 | OPUS-100 subtitles, native phrasings |
 | `data/responses` | what Home Assistant answers, with realistic devices | 10 | written here, answers recorded in Home Assistant |
 | `data/suffixes` | "<number>'<suffix>" forms, and a sample with the reading and stress checked | 389, sample 58 | Turkish Wikipedia and Wikinews |
