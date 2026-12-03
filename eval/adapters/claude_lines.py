@@ -16,13 +16,7 @@ import sys
 from concurrent.futures import ThreadPoolExecutor
 
 import anthropic
-
-SYSTEM = (
-    "Sen bir Türkçe ses sentezleyicinin önündeki metin normalleştiricisin. Sana verilen metinde sayıları, tarihleri, "
-    "saatleri, para tutarlarını, yüzdeleri, birimleri, telefon ve hesap numaralarını, kısaltmaları ve sembolleri bir "
-    "Türkçe konuşanın yüksek sesle okuyacağı gibi yazıyla yaz; ekleri okunuşa göre çekimle. Metnin geri kalanını "
-    "değiştirme, açıklama ekleme. Yalnızca dönüştürülmüş metni yaz."
-)
+from tn_prompt import SYSTEM
 
 
 def main() -> None:
