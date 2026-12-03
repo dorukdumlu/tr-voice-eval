@@ -1,0 +1,389 @@
+{
+ "kind": "tn",
+ "label": "claude-code-subagents",
+ "system": {
+  "name": "Claude Opus 5.5 as Claude Code subagents, one batch per suite",
+  "command": [
+   "python3",
+   "adapters/answers_lines.py",
+   "../results/answers/tn/claude-code-subagents/assistant.tsv",
+   "../results/answers/tn/claude-code-subagents/banking.tsv",
+   "../results/answers/tn/claude-code-subagents/datetime.tsv",
+   "../results/answers/tn/claude-code-subagents/money.tsv",
+   "../results/answers/tn/claude-code-subagents/numbers.tsv"
+  ]
+ },
+ "date": "2026-12-03",
+ "suites": {
+  "numbers": {
+   "data": "e1d84a84e302",
+   "total": 185,
+   "passed": 146,
+   "failures_only_in_spaces": 3,
+   "failures": [
+    {
+     "id": "014",
+     "written": "ABD Nüfus Sayımı'nın 2016 yılı Topluluk Anketi (Community Survey), kökenleri bir veya fazla ırktan oluşan Çin asıllı Amerikalıların nüfusunun olduğunu tahmin etmektedir.",
+     "spoken": "ABD Nüfus Sayımı'nın iki bin on altı yılı Topluluk Anketi (Community Survey), kökenleri bir veya fazla ırktan oluşan Çin asıllı Amerikalıların nüfusunun olduğunu tahmin etmektedir.",
+     "got": "a be de Nüfus Sayımı'nın iki bin on altı yılı Topluluk Anketi (Community Survey), kökenleri bir veya fazla ırktan oluşan Çin asıllı Amerikalıların nüfusunun olduğunu tahmin etmektedir."
+    },
+    {
+     "id": "018",
+     "written": "10 Mart 2018'de SXSW film festivalinde gösterime giren film, 1 Haziran 2018'de ABD'de, 14 Haziran 2018'de Avustralya'da ve 31 Ağustos 2018’de Türkiye'de gösterime girdi.",
+     "spoken": "on mart iki bin on sekizde SXSW film festivalinde gösterime giren film, bir haziran iki bin on sekizde ABD'de, on dört haziran iki bin on sekizde Avustralya'da ve otuz bir ağustos iki bin on sekizde Türkiye'de gösterime girdi.",
+     "got": "On Mart iki bin on sekizde South by Southwest film festivalinde gösterime giren film, bir Haziran iki bin on sekizde a be de'de, on dört Haziran iki bin on sekizde Avustralya'da ve otuz bir Ağustos iki bin on sekizde Türkiye'de gösterime girdi."
+    },
+    {
+     "id": "033",
+     "written": "Köyün hemen üzerindeki kayalık alanda, köye adını veren kalenin Urartular döneminde MÖ 7. yüzyıl başlarında yapıldığı düşünülmektedir.",
+     "spoken": "Köyün hemen üzerindeki kayalık alanda, köye adını veren kalenin Urartular döneminde MÖ yedinci yüzyıl başlarında yapıldığı düşünülmektedir.",
+     "got": "Köyün hemen üzerindeki kayalık alanda, köye adını veren kalenin Urartular döneminde milattan önce yedinci yüzyıl başlarında yapıldığı düşünülmektedir."
+    },
+    {
+     "id": "036",
+     "written": "Ateni Sioni Kilisesi'ndeki MS 735 tarihli yazıtlarda Stepanoz'dan bahsedilmektedir.",
+     "spoken": "Ateni Sioni Kilisesi'ndeki MS yedi yüz otuz beş tarihli yazıtlarda Stepanoz'dan bahsedilmektedir.",
+     "got": "Ateni Sioni Kilisesi'ndeki milattan sonra yedi yüz otuz beş tarihli yazıtlarda Stepanoz'dan bahsedilmektedir."
+    },
+    {
+     "id": "037",
+     "written": "Larenjit belirtileri sarkoidozu olan kişilerin sadece %0,5-5'inde bulunur.",
+     "spoken": "Larenjit belirtileri sarkoidozu olan kişilerin sadece yüzde sıfır virgül beş ile beşinde bulunur.|Larenjit belirtileri sarkoidozu olan kişilerin sadece yüzde sıfır virgül beş beşinde bulunur.",
+     "got": "Larenjit belirtileri sarkoidozu olan kişilerin sadece yüzde sıfır virgül beş ila beşinde bulunur."
+    },
+    {
+     "id": "048",
+     "written": "Davis ve Levi Strauss & Co. ortaklığıyla icat edilmiş, patenti de 1873'te Davis ve Levi Strauss tarafından alınmıştır.",
+     "spoken": "Davis ve Levi Strauss & Co. ortaklığıyla icat edilmiş, patenti de bin sekiz yüz yetmiş üçte Davis ve Levi Strauss tarafından alınmıştır.",
+     "got": "Davis ve Levi Strauss and Co. ortaklığıyla icat edilmiş, patenti de bin sekiz yüz yetmiş üçte Davis ve Levi Strauss tarafından alınmıştır."
+    },
+    {
+     "id": "050",
+     "written": "Windows 8, büyük diskleri (TB) daha iyi kullanma özelliği de eklenmiştir.",
+     "spoken": "Windows sekiz, büyük diskleri (TB) daha iyi kullanma özelliği de eklenmiştir.",
+     "got": "Windows sekiz, büyük diskleri (terabayt) daha iyi kullanma özelliği de eklenmiştir."
+    },
+    {
+     "id": "056",
+     "written": "TBMM 9. dönem Kırşehir milletvekilleri",
+     "spoken": "TBMM dokuzuncu dönem Kırşehir milletvekilleri",
+     "got": "te be me me dokuzuncu dönem Kırşehir milletvekilleri"
+    },
+    {
+     "id": "057",
+     "written": "2013 Akdeniz Oyunları'nda erkekler 5000 metre mücadelesi 29 Haziran'da Nevin Yanıt Atletizm Kompleksi'nde yapıldı.",
+     "spoken": "iki bin on üç Akdeniz Oyunları'nda erkekler beş bin metre mücadelesi yirmi dokuz haziranda Nevin Yanıt Atletizm Kompleksi'nde yapıldı.",
+     "got": "İki bin on üç Akdeniz Oyunları'nda erkekler beş bin metre mücadelesi yirmi dokuz Haziran'da Nevin Yanıt Atletizm Kompleksi'nde yapıldı."
+    },
+    {
+     "id": "061",
+     "written": "Belediyede 18 bucak (Por.: freguesia) yer almaktadır.",
+     "spoken": "Belediyede on sekiz bucak (Por.: freguesia) yer almaktadır.",
+     "got": "Belediyede on sekiz bucak (Portekizce: freguesia) yer almaktadır."
+    },
+    {
+     "id": "062",
+     "written": "Belediyede 20 bucak (Por.: freguesia) yer almaktadır.",
+     "spoken": "Belediyede yirmi bucak (Por.: freguesia) yer almaktadır.",
+     "got": "Belediyede yirmi bucak (Portekizce: freguesia) yer almaktadır."
+    },
+    {
+     "id": "064",
+     "written": "Belediyede 5 bucak (Por.: freguesia) yer almaktadır.",
+     "spoken": "Belediyede beş bucak (Por.: freguesia) yer almaktadır.",
+     "got": "Belediyede beş bucak (Portekizce: freguesia) yer almaktadır."
+    },
+    {
+     "id": "072",
+     "written": "7 Nisan 2016 tarihinden önce işlenmiş olan kişisel verilerin KVKK’ya uyumu için verilen süre 7 Nisan 2018 tarihinde sona ermiştir.",
+     "spoken": "yedi nisan iki bin on altı tarihinden önce işlenmiş olan kişisel verilerin KVKK’ya uyumu için verilen süre yedi nisan iki bin on sekiz tarihinde sona ermiştir.",
+     "got": "Yedi Nisan iki bin on altı tarihinden önce işlenmiş olan kişisel verilerin ka ve ka ka'ya uyumu için verilen süre yedi Nisan iki bin on sekiz tarihinde sona ermiştir."
+    },
+    {
+     "id": "079",
+     "written": "Fransız astronom Edouard Stephan tarafından 1881 yılında 80,01 cm (31,5 inç) çaplı aynalı tip bir teleskopla keşfedilmiştir.",
+     "spoken": "Fransız astronom Edouard Stephan tarafından bin sekiz yüz seksen bir yılında seksen virgül sıfır bir santimetre (otuz bir buçuk inç) çaplı aynalı tip bir teleskopla keşfedilmiştir.",
+     "got": "Fransız astronom Edouard Stephan tarafından bin sekiz yüz seksen bir yılında seksen virgül sıfır bir santimetre (otuz bir virgül beş inç) çaplı aynalı tip bir teleskopla keşfedilmiştir."
+    },
+    {
+     "id": "080",
+     "written": "İngiliz astronom William Herschel tarafından 1785 yılında 47,5 cm (18,7 inç) çaplı aynalı tip bir teleskopla keşfedilmiştir.",
+     "spoken": "İngiliz astronom William Herschel tarafından bin yedi yüz seksen beş yılında kırk yedi buçuk santimetre (on sekiz virgül yedi inç) çaplı aynalı tip bir teleskopla keşfedilmiştir.",
+     "got": "İngiliz astronom William Herschel tarafından bin yedi yüz seksen beş yılında kırk yedi virgül beş santimetre (on sekiz virgül yedi inç) çaplı aynalı tip bir teleskopla keşfedilmiştir."
+    },
+    {
+     "id": "083",
+     "written": "NGC 1297, Yeni Genel Katalog'da yer alan bir galaksidir.",
+     "spoken": "NGC bin iki yüz doksan yedi, Yeni Genel Katalog'da yer alan bir galaksidir.",
+     "got": "en ge ce bin iki yüz doksan yedi, Yeni Genel Katalog'da yer alan bir galaksidir."
+    },
+    {
+     "id": "085",
+     "written": "İngiliz astronom John Herschel tarafından 1834 yılında 47,5 cm (18,7 inç) çaplı aynalı tip bir teleskopla keşfedilmiştir.",
+     "spoken": "İngiliz astronom John Herschel tarafından bin sekiz yüz otuz dört yılında kırk yedi buçuk santimetre (on sekiz virgül yedi inç) çaplı aynalı tip bir teleskopla keşfedilmiştir.",
+     "got": "İngiliz astronom John Herschel tarafından bin sekiz yüz otuz dört yılında kırk yedi virgül beş santimetre (on sekiz virgül yedi inç) çaplı aynalı tip bir teleskopla keşfedilmiştir."
+    },
+    {
+     "id": "087",
+     "written": "Mahalleye yaklaşık 800 mt uzaklıkta bulunan 42.250 m² alanda kireç taşından oluşan tepenin etrafında genç roma dönemine ait MÖ 500 - MS 500 yılarında yapılan kaya mezar bulunmaktadır.",
+     "spoken": "Mahalleye yaklaşık sekiz yüz mt uzaklıkta bulunan kırk iki bin iki yüz elli metrekare alanda kireç taşından oluşan tepenin etrafında genç roma dönemine ait MÖ beş yüz - MS beş yüz yılarında yapılan kaya mezar bulunmaktadır.",
+     "got": "Mahalleye yaklaşık sekiz yüz metre uzaklıkta bulunan kırk iki bin iki yüz elli metrekare alanda kireç taşından oluşan tepenin etrafında genç roma dönemine ait milattan önce beş yüz ile milattan sonra beş yüz yılarında yapılan kaya mezar bulunmaktadır."
+    },
+    {
+     "id": "097",
+     "written": "1974 yapımı başrolünde olduğu Grizzly Adams adlı tv yapımı ile bilinir.",
+     "spoken": "bin dokuz yüz yetmiş dört yapımı başrolünde olduğu Grizzly Adams adlı tv yapımı ile bilinir.",
+     "got": "Bin dokuz yüz yetmiş dört yapımı başrolünde olduğu Grizzly Adams adlı televizyon yapımı ile bilinir."
+    },
+    {
+     "id": "101",
+     "written": "Yaşları 15 ila 17 arasında değişen ve Türkiye Gençlik Birliği (TGB) üyesi olduğu belirtilen yaklaşık 10 kişilik bir grup İtalyan gemilerini protesto etmek için limana gelmişti.",
+     "spoken": "Yaşları on beş ila on yedi arasında değişen ve Türkiye Gençlik Birliği (TGB) üyesi olduğu belirtilen yaklaşık on kişilik bir grup İtalyan gemilerini protesto etmek için limana gelmişti.",
+     "got": "Yaşları on beş ila on yedi arasında değişen ve Türkiye Gençlik Birliği (te ge be) üyesi olduğu belirtilen yaklaşık on kişilik bir grup İtalyan gemilerini protesto etmek için limana gelmişti."
+    },
+    {
+     "id": "113",
+     "written": "Türkiye'de Hakkari'nin Çukurca ilçesinde güvenlik güçlerine ve sınırdaki Kekliktepe’de askeri birliğe dün gece PKK tarafından yapılan saldırılarda 24 asker yaşamını yitirdi.",
+     "spoken": "Türkiye'de Hakkari'nin Çukurca ilçesinde güvenlik güçlerine ve sınırdaki Kekliktepe’de askeri birliğe dün gece PKK tarafından yapılan saldırılarda yirmi dört asker yaşamını yitirdi.",
+     "got": "Türkiye'de Hakkari'nin Çukurca ilçesinde güvenlik güçlerine ve sınırdaki Kekliktepe’de askeri birliğe dün gece pe ka ka tarafından yapılan saldırılarda yirmi dört asker yaşamını yitirdi."
+    },
+    {
+     "id": "130",
+     "written": "Ağustos ayı başında benzin yine 5 TL'nin üzerine çıkmış ve Türkiye Cumhuriyeti Enerji Piyasası Düzenleme Kurumu benzin maliyetlerinin Akdeniz'de düşük olmasını gerekçe göstererek, akaryakıt şirketlerini fiyatları düşürmeleri yönünde uyarmıştı.",
+     "spoken": "Ağustos ayı başında benzin yine beş liranın üzerine çıkmış ve Türkiye Cumhuriyeti Enerji Piyasası Düzenleme Kurumu benzin maliyetlerinin Akdeniz'de düşük olmasını gerekçe göstererek, akaryakıt şirketlerini fiyatları düşürmeleri yönünde uyarmıştı.",
+     "got": "Ağustos ayı başında benzin yine beş Türk lirasının üzerine çıkmış ve Türkiye Cumhuriyeti Enerji Piyasası Düzenleme Kurumu benzin maliyetlerinin Akdeniz'de düşük olmasını gerekçe göstererek, akaryakıt şirketlerini fiyatları düşürmeleri yönünde uyarmıştı."
+    },
+    {
+     "id": "131",
+     "written": "Aziz Yıldırım'ın toplamda 6 yıl 3 ay hapis ve 1 milyon TL para cezasına çarptırılması kararlaştırıldı.",
+     "spoken": "Aziz Yıldırım'ın toplamda altı yıl üç ay hapis ve bir milyon lira para cezasına çarptırılması kararlaştırıldı.",
+     "got": "Aziz Yıldırım'ın toplamda altı yıl üç ay hapis ve bir milyon Türk lirası para cezasına çarptırılması kararlaştırıldı."
+    },
+    {
+     "id": "133",
+     "written": "Sanatçı TRT kurumunda da görev yapmış, fakat 1962 yılında politik sebeplerden dolayı ayrılmak durumunda kalmıştı.",
+     "spoken": "Sanatçı TRT kurumunda da görev yapmış, fakat bin dokuz yüz altmış iki yılında politik sebeplerden dolayı ayrılmak durumunda kalmıştı.",
+     "got": "Sanatçı Te Re Te kurumunda da görev yapmış, fakat bin dokuz yüz altmış iki yılında politik sebeplerden dolayı ayrılmak durumunda kalmıştı."
+    },
+    {
+     "id": "139",
+     "written": "Göstericiler gösteriye yerel saat ile 17.00'da (UTC: 15.00) ile bağlı Güneş, Yeni Pazar ve Şevket Sümer mahallelerinde başladı.",
+     "spoken": "Göstericiler gösteriye yerel saat ile on yedide (UTC: on beş) ile bağlı Güneş, Yeni Pazar ve Şevket Sümer mahallelerinde başladı.",
+     "got": "Göstericiler gösteriye yerel saat ile on yedide (U Te Ce: on beş) ile bağlı Güneş, Yeni Pazar ve Şevket Sümer mahallelerinde başladı."
+    },
+    {
+     "id": "142",
+     "written": "1 Aralık'ta yürürlüğe girecek olan Lizbon Antlaşmasına göre yapılan bu değişiklikle, Avrupa Birliği'nde her altı ayda bir değişen dönem başkanlığı görevinin de bir işlevi kalmıyacak.",
+     "spoken": "bir aralıkta yürürlüğe girecek olan Lizbon Antlaşmasına göre yapılan bu değişiklikle, Avrupa Birliği'nde her altı ayda bir değişen dönem başkanlığı görevinin de bir işlevi kalmıyacak.",
+     "got": "Bir Aralık'ta yürürlüğe girecek olan Lizbon Antlaşmasına göre yapılan bu değişiklikle, Avrupa Birliği'nde her altı ayda bir değişen dönem başkanlığı görevinin de bir işlevi kalmıyacak."
+    },
+    {
+     "id": "147",
+     "written": "Carvalhal teknik direktörlük kariyerinde 2001-2002 senelerinde 3.",
+     "spoken": "Carvalhal teknik direktörlük kariyerinde iki bin bir ile iki bin iki senelerinde üç.|Carvalhal teknik direktörlük kariyerinde iki bin bir iki bin iki senelerinde üç.",
+     "got": "Carvalhal teknik direktörlük kariyerinde iki bin bir iki bin iki senelerinde üçüncü."
+    },
+    {
+     "id": "155",
+     "written": "31 Aralık’ta sona erecek Belçika Dönem Başkanlığı için de durum aynı.",
+     "spoken": "otuz bir aralıkta sona erecek Belçika Dönem Başkanlığı için de durum aynı.",
+     "got": "Otuz bir Aralık’ta sona erecek Belçika Dönem Başkanlığı için de durum aynı."
+    },
+    {
+     "id": "160",
+     "written": "Muhalefet partileri CHP %23, MHP %16, ve DTP %6 oy aldı.",
+     "spoken": "Muhalefet partileri CHP yüzde yirmi üç, MHP yüzde on altı, ve DTP yüzde altı oy aldı.",
+     "got": "Muhalefet partileri Ce He Pe yüzde yirmi üç, Me He Pe yüzde on altı, ve De Te Pe yüzde altı oy aldı."
+    },
+    {
+     "id": "161",
+     "written": "Türkiye Değişim Hareketi (TDH) 29 Eylül 2009 tarihinde Mustafa Sarıgül tarafından kurulmuştu.",
+     "spoken": "Türkiye Değişim Hareketi (TDH) yirmi dokuz eylül iki bin dokuz tarihinde Mustafa Sarıgül tarafından kurulmuştu.",
+     "got": "Türkiye Değişim Hareketi (Te De He) yirmi dokuz Eylül iki bin dokuz tarihinde Mustafa Sarıgül tarafından kurulmuştu."
+    },
+    {
+     "id": "169",
+     "written": "ABD ile İran'ın 30 yıldır diplomatik ilişkileri bulunmuyor.",
+     "spoken": "ABD ile İran'ın otuz yıldır diplomatik ilişkileri bulunmuyor.",
+     "got": "A Be De ile İran'ın otuz yıldır diplomatik ilişkileri bulunmuyor."
+    },
+    {
+     "id": "172",
+     "written": "CNN'nin ABD'li bir yetkiliye dayandırdığı haberde, eylül 2019'da İran tarafından yapıldığı öne sürülen insansız hava aracı saldırılarından sonra Suudi petrol tesislerini korumak için ülkeye binlerce ilave ABD askeri gönderildi.",
+     "spoken": "CNN'nin ABD'li bir yetkiliye dayandırdığı haberde, eylül iki bin on dokuzda İran tarafından yapıldığı öne sürülen insansız hava aracı saldırılarından sonra Suudi petrol tesislerini korumak için ülkeye binlerce ilave ABD askeri gönderildi.",
+     "got": "Si En En'in A Be De'li bir yetkiliye dayandırdığı haberde, eylül iki bin on dokuzda İran tarafından yapıldığı öne sürülen insansız hava aracı saldırılarından sonra Suudi petrol tesislerini korumak için ülkeye binlerce ilave A Be De askeri gönderildi."
+    },
+    {
+     "id": "185",
+     "written": "Türkiye, 25 Şubat 2011, Cuma günü saat 19.30'da TRT Müzik kanalında 2011 Eurovision Şarkı Yarışması'nda Yüksek Sadakat'ın seslendireceği şarkıyı TRT Genel Müdürü İbrahim Şahin'in konuşmasının ardından ilk kez açıklayacak.",
+     "spoken": "Türkiye, yirmi beş şubat iki bin on bir, Cuma günü saat on dokuz otuzda TRT Müzik kanalında iki bin on bir Eurovision Şarkı Yarışması'nda Yüksek Sadakat'ın seslendireceği şarkıyı TRT Genel Müdürü İbrahim Şahin'in konuşmasının ardından ilk kez açıklayacak.",
+     "got": "Türkiye, yirmi beş Şubat iki bin on bir, Cuma günü saat on dokuz otuzda Te Re Te Müzik kanalında iki bin on bir Eurovision Şarkı Yarışması'nda Yüksek Sadakat'ın seslendireceği şarkıyı Te Re Te Genel Müdürü İbrahim Şahin'in konuşmasının ardından ilk kez açıklayacak."
+    },
+    {
+     "id": "186",
+     "written": "ABD'nin Beyrut büyükelçiliğinden 5 Temmuz 1985 tarihinde \"çok gizli\" olarak gönderilen raporda, Mehmet Uzun'la 15 Haziran 1985'te yapılan görüşmenin ayrıntıları aktarıldı.",
+     "spoken": "ABD'nin Beyrut büyükelçiliğinden beş temmuz bin dokuz yüz seksen beş tarihinde \"çok gizli\" olarak gönderilen raporda, Mehmet Uzun'la on beş haziran bin dokuz yüz seksen beşte yapılan görüşmenin ayrıntıları aktarıldı.",
+     "got": "A Be De'nin Beyrut büyükelçiliğinden beş Temmuz bin dokuz yüz seksen beş tarihinde \"çok gizli\" olarak gönderilen raporda, Mehmet Uzun'la on beş Haziran bin dokuz yüz seksen beşte yapılan görüşmenin ayrıntıları aktarıldı."
+    },
+    {
+     "id": "189",
+     "written": "Malezya, Tayvan ve ABD'den olmak üzere toplam 11 ülkeden yolcular bulunduğu bildirildi.",
+     "spoken": "Malezya, Tayvan ve ABD'den olmak üzere toplam on bir ülkeden yolcular bulunduğu bildirildi.",
+     "got": "Malezya, Tayvan ve A Be De'den olmak üzere toplam on bir ülkeden yolcular bulunduğu bildirildi."
+    },
+    {
+     "id": "190",
+     "written": "50 Cent yaptığı açıklamada şu sözlere yer verdi; \"Uzun zamandır Robbie Williams ile çalışmak istiyordum.",
+     "spoken": "elli Cent yaptığı açıklamada şu sözlere yer verdi; \"Uzun zamandır Robbie Williams ile çalışmak istiyordum.",
+     "got": "Fifty Cent yaptığı açıklamada şu sözlere yer verdi; \"Uzun zamandır Robbie Williams ile çalışmak istiyordum."
+    },
+    {
+     "id": "192",
+     "written": "Türkiye'nin Mardin ilinin Ömerli kırsalında terör örgütü PKK tarafından düzenlenen pusuda Türk Silahlı Kuvvetleri'nın İkipınar Jandarma Karakolu görev yapan 3 Türk askeri vatani görevlerini yaparken yaşamını yitirdi.",
+     "spoken": "Türkiye'nin Mardin ilinin Ömerli kırsalında terör örgütü PKK tarafından düzenlenen pusuda Türk Silahlı Kuvvetleri'nın İkipınar Jandarma Karakolu görev yapan üç Türk askeri vatani görevlerini yaparken yaşamını yitirdi.",
+     "got": "Türkiye'nin Mardin ilinin Ömerli kırsalında terör örgütü Pe Ka Ka tarafından düzenlenen pusuda Türk Silahlı Kuvvetleri'nın İkipınar Jandarma Karakolu görev yapan üç Türk askeri vatani görevlerini yaparken yaşamını yitirdi."
+    },
+    {
+     "id": "197",
+     "written": "CHP’ye MHP’ye BDP’ye oy vermiş kitlelerde bizi anlıyor.” demiş ve 12 Eylül 2010 tarihinde yapılacak olan refandumda evet denilmesini istedi.",
+     "spoken": "CHP’ye MHP’ye BDP’ye oy vermiş kitlelerde bizi anlıyor.” demiş ve on iki eylül iki bin on tarihinde yapılacak olan refandumda evet denilmesini istedi.",
+     "got": "Ce He Pe’ye Me He Pe’ye Be De Pe’ye oy vermiş kitlelerde bizi anlıyor.” demiş ve on iki Eylül iki bin on tarihinde yapılacak olan refandumda evet denilmesini istedi."
+    },
+    {
+     "id": "200",
+     "written": "Ayrıca 24 PKK'lının teslim olduğu bildirildi.",
+     "spoken": "Ayrıca yirmi dört PKK'lının teslim olduğu bildirildi.",
+     "got": "Ayrıca yirmi dört Pe Ka Ka'lının teslim olduğu bildirildi."
+    }
+   ]
+  },
+  "assistant": {
+   "data": "1f5c73c291cf",
+   "total": 31,
+   "passed": 29,
+   "failures_only_in_spaces": 0,
+   "failures": [
+    {
+     "id": "a02",
+     "written": "Toplantı 09:00'da.",
+     "spoken": "Toplantı dokuzda.",
+     "got": "Toplantı saat dokuzda."
+    },
+    {
+     "id": "a25",
+     "written": "Teslimat 3-5 iş günü.",
+     "spoken": "Teslimat üç ile beş iş günü.|Teslimat üç beş iş günü.",
+     "got": "Teslimat üç ila beş iş günü."
+    }
+   ]
+  },
+  "banking": {
+   "data": "57a9c92cd6a0",
+   "total": 102,
+   "passed": 97,
+   "failures_only_in_spaces": 1,
+   "failures": [
+    {
+     "id": "b036",
+     "written": "KKDF %15.",
+     "spoken": "Ka ka de fe yüzde on beş.",
+     "got": "Ka ka de ef yüzde on beş."
+    },
+    {
+     "id": "b040",
+     "written": "Ödemeniz 30 Nisan'a kadar.",
+     "spoken": "Ödemeniz otuz nisana kadar.",
+     "got": "Ödemeniz otuz Nisan'a kadar."
+    },
+    {
+     "id": "b050",
+     "written": "Fatura dönemi 01.01.2027-31.01.2027.",
+     "spoken": "Fatura dönemi bir ocak iki bin yirmi yedi ile otuz bir ocak iki bin yirmi yedi.|Fatura dönemi bir ocak iki bin yirmi yedi, otuz bir ocak iki bin yirmi yedi.",
+     "got": "Fatura dönemi bir Ocak iki bin yirmi yediden otuz bir Ocak iki bin yirmi yediye kadar."
+    },
+    {
+     "id": "b052",
+     "written": "Çağrı merkezimiz 7/24 hizmet verir.",
+     "spoken": "Çağrı merkezimiz yedi yirmi dört hizmet verir.",
+     "got": "Çağrı merkezimiz yedi gün yirmi dört saat hizmet verir."
+    },
+    {
+     "id": "b065",
+     "written": "IBAN: TR12 0006 4000 0011 2345 6789 01",
+     "spoken": "İban, te re bir iki sıfır sıfır sıfır altı dört sıfır sıfır sıfır sıfır sıfır bir bir iki üç dört beş altı yedi sekiz dokuz sıfır bir",
+     "got": "İban: te re on iki, sıfır sıfır sıfır altı, kırk sıfır sıfır, sıfır sıfır on bir, yirmi üç kırk beş, altmış yedi seksen dokuz, sıfır bir"
+    }
+   ]
+  },
+  "money": {
+   "data": "115638952f55",
+   "total": 76,
+   "passed": 72,
+   "failures_only_in_spaces": 0,
+   "failures": [
+    {
+     "id": "m008",
+     "written": "Açıklamada metrobüs ücretlerinin üç durağa kadar tam 1,45 TL, öğrenci 0,85 TL olacak.",
+     "spoken": "Açıklamada metrobüs ücretlerinin üç durağa kadar tam bir lira kırk beş kuruş, öğrenci seksen beş kuruş olacak.",
+     "got": "Açıklamada metrobüs ücretlerinin üç durağa kadar tam bir Türk lirası kırk beş kuruş, öğrenci seksen beş kuruş olacak."
+    },
+    {
+     "id": "m030",
+     "written": "Bedelli askerlik, 1 aylık askerlik hizmetidir, 1 Temmuz 2026 itibarıyla, 472.653,60 TL ücret verildikten sonra yapılır.",
+     "spoken": "Bedelli askerlik, 1 aylık askerlik hizmetidir, 1 Temmuz 2026 itibarıyla, dört yüz yetmiş iki bin altı yüz elli üç lira altmış kuruş ücret verildikten sonra yapılır.",
+     "got": "Bedelli askerlik, bir aylık askerlik hizmetidir, bir Temmuz iki bin yirmi altı itibarıyla, dört yüz yetmiş iki bin altı yüz elli üç Türk lirası altmış kuruş ücret verildikten sonra yapılır."
+    },
+    {
+     "id": "m031",
+     "written": "Mesela, 1 USD = 1,35 TL ve 1 USD = 0,83 EUR ise; 1 EUR = 1,63 TL olur.",
+     "spoken": "Mesela, 1 USD = bir lira otuz beş kuruş ve 1 USD = 0,83 EUR ise; 1 EUR = bir lira altmış üç kuruş olur.",
+     "got": "Mesela, bir Amerikan doları eşittir bir Türk lirası otuz beş kuruş ve bir Amerikan doları eşittir sıfır virgül seksen üç avro ise; bir avro eşittir bir Türk lirası altmış üç kuruş olur."
+    },
+    {
+     "id": "m082",
+     "written": "Toplam 25 hafta vizyonda kalan film, 601.657,24 TL elde ederken, 90.424 kişi tarafından seyredildi.",
+     "spoken": "Toplam 25 hafta vizyonda kalan film, altı yüz bir bin altı yüz elli yedi lira yirmi dört kuruş elde ederken, 90.424 kişi tarafından seyredildi.",
+     "got": "Toplam yirmi beş hafta vizyonda kalan film, altı yüz bir bin altı yüz elli yedi Türk lirası yirmi dört kuruş elde ederken, doksan bin dört yüz yirmi dört kişi tarafından seyredildi."
+    }
+   ]
+  },
+  "datetime": {
+   "data": "ced67043571c",
+   "total": 98,
+   "passed": 93,
+   "failures_only_in_spaces": 1,
+   "failures": [
+    {
+     "id": "d005",
+     "written": "Sel bölgesinde 08.09.2009 06:00 (UTC) - 09.09.2009 06:00 (UTC) arası en yüksek yağışı 182,6 kg/m2 ile Balıkesir'in Bandırma ilçesinin aldığı belirlendi.",
+     "spoken": "Sel bölgesinde sekiz eylül iki bin dokuz altı (UTC) - dokuz eylül iki bin dokuz altı (UTC) arası en yüksek yağışı 182,6 kg/m2 ile Balıkesir'in Bandırma ilçesinin aldığı belirlendi.",
+     "got": "Sel bölgesinde sekiz Eylül iki bin dokuz saat altı (ü te ce) - dokuz Eylül iki bin dokuz saat altı (ü te ce) arası en yüksek yağışı yüz seksen iki virgül altı kilogram bölü metrekare ile Balıkesir'in Bandırma ilçesinin aldığı belirlendi."
+    },
+    {
+     "id": "d051",
+     "written": "Moloch, bilgisayarda Buffy'yi araştırırken ilk sahnede Buffy'nin doğum tarihi 10/24/1980 olarak görünüyor ama görüntüyü Fritz'in bilgisayarına gönderdiğinde (Fritz'in, Buffy'yi izlemesi için) tarih 05/06/1979 olarak değişiyor.",
+     "spoken": "Moloch, bilgisayarda Buffy'yi araştırırken ilk sahnede Buffy'nin doğum tarihi 10/24/1980 olarak görünüyor ama görüntüyü Fritz'in bilgisayarına gönderdiğinde (Fritz'in, Buffy'yi izlemesi için) tarih beş haziran bin dokuz yüz yetmiş dokuz olarak değişiyor.",
+     "got": "Moloch, bilgisayarda Buffy'yi araştırırken ilk sahnede Buffy'nin doğum tarihi yirmi dört Ekim bin dokuz yüz seksen olarak görünüyor ama görüntüyü Fritz'in bilgisayarına gönderdiğinde (Fritz'in, Buffy'yi izlemesi için) tarih altı Mayıs bin dokuz yüz yetmiş dokuz olarak değişiyor."
+    },
+    {
+     "id": "d067",
+     "written": "Birlik, yerel saatle saat 1:30'da Kuveyt sınırından geçerek ülkeyi terk etti.",
+     "spoken": "Birlik, yerel saatle saat bir otuzda Kuveyt sınırından geçerek ülkeyi terk etti.",
+     "got": "Birlik, yerel saatle saat bir buçukta Kuveyt sınırından geçerek ülkeyi terk etti."
+    },
+    {
+     "id": "d069",
+     "written": "Saat 20:37 (UTC)'de Japon Meteroloji Ajansı açıklama yaptı.",
+     "spoken": "Saat yirmi otuz yedi (UTC)'de Japon Meteroloji Ajansı açıklama yaptı.",
+     "got": "Saat yirmi otuz yedide (ü te ce) Japon Meteroloji Ajansı açıklama yaptı."
+    },
+    {
+     "id": "d073",
+     "written": "Bugün, saat 00.01'den itibaren Türkiye'deki GSM abonelerine 4,5G hizmeti sunulmaya başlandı.",
+     "spoken": "Bugün, saat sıfır sıfır birden itibaren Türkiye'deki GSM abonelerine 4,5G hizmeti sunulmaya başlandı.|Bugün, saat sıfır birden itibaren Türkiye'deki GSM abonelerine 4,5G hizmeti sunulmaya başlandı.",
+     "got": "Bugün, saat sıfırı bir geçeden itibaren Türkiye'deki ge se me abonelerine dört buçuk ge hizmeti sunulmaya başlandı."
+    }
+   ]
+  }
+ }
+}

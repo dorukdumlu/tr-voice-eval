@@ -3,6 +3,11 @@
 A system gets the written text and must return what a speech synthesizer should read. It passes an item when its
 output equals one of the accepted spoken forms after lower-casing (with Turkish dotted and dotless i) and dropping
 punctuation, so "Saat on yedi otuz." and "saat on yedi otuz" match.
+
+The money and date/time suites were made for a speech front end that reads the whole sentence: only the amounts or
+the dates and times are written out in their references, and the other numbers stay as digits. A normalizer
+writes those out too, so there it is scored on the spans alone: the accepted reading of each span must appear in
+its output, in order, as whole words.
 """
 
 import csv
@@ -27,6 +32,42 @@ def plain(text: str) -> str:
     return " ".join(re.sub(r"[^\w]+", " ", text).split())
 
 
+# suites scored on their spans, and the column that lists them
+SPANS = {"money": "amounts", "datetime": "spans"}
+
+
+def span_readings(row: dict, column: str) -> list[set[str]]:
+    """For each span of a row, its accepted readings, taken from the spoken forms."""
+    spans = row[column].split(" | ")
+    pieces, rest = [], row["written"]
+    for s in spans:
+        before, _, rest = rest.partition(s)
+        pieces.append(before)
+    pieces.append(rest)
+    pattern = re.compile("(.+?)".join(re.escape(x) for x in pieces), re.S)
+    readings = [set() for _ in spans]
+    for spoken in row["spoken"].split("|"):
+        for i, said in enumerate(pattern.fullmatch(spoken).groups()):
+            readings[i].add(plain(said))
+    return readings
+
+
+def spans_read(readings: list[set[str]], got: str, spaces: bool = True) -> bool:
+    """Does each span's reading appear in the output, in order, as whole words (or anywhere, with spaces ignored)?"""
+    text, pos, edge = " " + plain(got) + " ", 0, " "
+    if not spaces:
+        text, edge = text.replace(" ", ""), ""
+        readings = [{r.replace(" ", "") for r in accepted} for accepted in readings]
+    for accepted in readings:
+        found = [text.find(edge + r + edge, pos) for r in accepted]
+        found = [(i, r) for i, r in zip(found, accepted) if i >= 0]
+        if not found:
+            return False
+        i, r = min(found)
+        pos = i + len(r) + 1
+    return True
+
+
 def load(name: str) -> list[dict]:
     path, keep = SUITES[name]
     # the numbers suite is quoted CSV; the others hold sentences that start with a quote and are not
@@ -46,9 +87,16 @@ def score(name: str, normalize: Callable[[list[str]], list[str]]) -> dict:
     joined = 0
     for r, got in zip(rows, outputs):
         accepted = {plain(s) for s in r["spoken"].split("|")}
-        if plain(got) not in accepted:
+        if name in SPANS:
+            ok = spans_read(span_readings(r, SPANS[name]), got)
+        else:
+            ok = plain(got) in accepted
+        if not ok:
             failures.append({"id": r["id"], "written": r["written"], "spoken": r["spoken"], "got": got})
-            joined += plain(got).replace(" ", "") in {s.replace(" ", "") for s in accepted}
+            if name in SPANS:
+                joined += spans_read(span_readings(r, SPANS[name]), got, spaces=False)
+            else:
+                joined += plain(got).replace(" ", "") in {s.replace(" ", "") for s in accepted}
     return {
         "data": data_hash(SUITES[name][0]),
         "total": len(rows),
