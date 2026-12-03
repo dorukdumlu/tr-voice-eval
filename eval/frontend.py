@@ -1,4 +1,5 @@
-"""Score a phonemizer front end (espeak-ng, which Piper uses) on the number, assistant, banking and money suites.
+"""Score a phonemizer front end (espeak-ng, which Piper uses) on the number, assistant, banking, money and date/time
+suites.
 
 A sentence passes when the phonemes of the written text equal the phonemes of an accepted spoken form. Stress,
 word boundaries and a few allophones are ignored: espeak-ng picks different allophones in number mode and in word
@@ -19,6 +20,7 @@ NUMBERS = "data/numbers/sentences.tsv"
 ASSISTANT = "data/assistant/formats.tsv"
 BANKING = "data/banking/formats.tsv"
 MONEY = "data/money/sentences.tsv"
+DATETIME = "data/datetime/sentences.tsv"
 SUFFIXES = "data/suffixes/cases.tsv"
 
 # Allophones espeak-ng chooses differently for the same word in number mode and in word mode, and length.
@@ -40,9 +42,9 @@ def load_suites() -> dict:
             if r["status"] == "scored"
         ]
     suites = {"numbers": (NUMBERS, numbers)}
-    for name, path in (("assistant", ASSISTANT), ("banking", BANKING), ("money", MONEY)):
+    for name, path in (("assistant", ASSISTANT), ("banking", BANKING), ("money", MONEY), ("datetime", DATETIME)):
         with open(ROOT / path, encoding="utf-8") as fh:
-            rows = csv.DictReader(fh, delimiter="\t")
+            rows = csv.DictReader(fh, delimiter="\t", quoting=csv.QUOTE_NONE)  # sentences may start with a quote
             suites[name] = (path, [(r["id"], r["written"], r["spoken"].split("|")) for r in rows])
     return suites
 

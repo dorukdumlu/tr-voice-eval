@@ -1,0 +1,329 @@
+{
+ "kind": "frontend",
+ "label": "espeak-datetime",
+ "system": {
+  "name": "espeak-ng",
+  "version": "eSpeak NG text-to-speech: 1.53.0",
+  "commit": "071ac933728bbfa4155426dddb4028625dd9600d"
+ },
+ "date": "2026-12-03",
+ "suites": {
+  "numbers": {
+   "data": "e1d84a84e302",
+   "total": 185,
+   "passed": 167,
+   "failures": [
+    {
+     "id": "001",
+     "written": "2021 Times Higher Education Dünya Üniversite Sıralamasında dünya çapında 167. sırada yer almıştır.",
+     "spoken": "iki bin yirmi bir Times Higher Education Dünya Üniversite Sıralamasında dünya çapında yüz altmış yedinci sırada yer almıştır.",
+     "got": "icˈi bˈin jirmˌibˈir timˈɛs hɪɟhˈɛr edudʒatiˈɔn dønjˈa ynivɛrsitˈɛ sɯɾaɫamasɯndˈa dønjˈa tʃapɯndˈa jˈyz aɫtmˌɯʃjedˈi sˈɯɾada jˈɛr aɫmˈɯʃtɯr"
+    },
+    {
+     "id": "005",
+     "written": "19. yüzyıl Amerikalı gazetecileri",
+     "spoken": "on dokuzuncu yüzyıl Amerikalı gazetecileri",
+     "got": "ˌondˈokuz jøzjˈɯɫ ameɾikaɫˈɯ ɡazetedʒileɾˈɪ"
+    },
+    {
+     "id": "008",
+     "written": "Sezon, 4 Haziran 2018'de yayımlanan 12. bölümü ile sona ermiştir.",
+     "spoken": "Sezon, dört haziran iki bin on sekizde yayımlanan on ikinci bölümü ile sona ermiştir.",
+     "got": "sezˈɔn dˈœrt haziɾˈan icˈi bˈin ˌonsecˌɪzdˈe jajɯmɫanˈan ˈonici bˈœlymø ˌilɛ sonˈa ɛrmˈɪʃtɪr"
+    },
+    {
+     "id": "017",
+     "written": "2017 EuroBasket Kadınlar'da turnuvanın en iyi beşine seçildi ve 19 sayı ortalaması ile en skorer ikinci oyuncu, 9.6 ribaunt ortalamasıyla da bu kategoride üçüncü oldu.",
+     "spoken": "iki bin on yedi EuroBasket Kadınlar'da turnuvanın en iyi beşine seçildi ve on dokuz sayı ortalaması ile en skorer ikinci oyuncu, dokuz virgül altı ribaunt ortalamasıyla da bu kategoride üçüncü oldu.",
+     "got": "icˈi bˈin ˌonjedˈi euɾˈɔ baskˈɛt kadɯnɫardˈa tʊrnuvanˈɯn ˈæn ijˈi beʃinˈɛ setʃɪldˈɪ vɛ ˌondˈokuz sajˈɯ ɔrtaɫamasˈɯ ˌilɛ ˈæn skoɾˈɛr ikɪndʒˈɪ ojʊndʒˈʊ dˈokuz nɔktˈa aɫtˈɯ ribaˈʊnt ɔrtaɫamasˈɯjɫa da bʊ kateɡoɾidˈɛ ytʃøndʒˈø ɔɫdˈʊ"
+    },
+    {
+     "id": "028",
+     "written": "Bölge, alan bakımından Kamerun'un 2. büyük bölgesidir.",
+     "spoken": "Bölge, alan bakımından Kamerun'un ikinci büyük bölgesidir.",
+     "got": "bœlɡˈɛ aɫˈan bakɯmɯndˈan kameɾunˈʊn icˈi byjˈøk bœlɟesˈidɪr"
+    },
+    {
+     "id": "033",
+     "written": "Köyün hemen üzerindeki kayalık alanda, köye adını veren kalenin Urartular döneminde MÖ 7. yüzyıl başlarında yapıldığı düşünülmektedir.",
+     "spoken": "Köyün hemen üzerindeki kayalık alanda, köye adını veren kalenin Urartular döneminde MÖ yedinci yüzyıl başlarında yapıldığı düşünülmektedir.",
+     "got": "kœjˈøn hemˈæn yzeɾɪndekˈɪ kajaɫˈɯk aɫandˈa kœjˈɛ adɯnˈɯ veɾˈæn kˈalenɪn uɾartuɫˈar dœnemɪndˈɛ mˌɛˈœ jedˈi jøzjˈɯɫ baʃɫaɾɯndˈa japɯɫdɯːˈɯ dyʃynølmɛktˈedɪr"
+    },
+    {
+     "id": "043",
+     "written": "Kazakistan'da 19. yüzyıldan bu yana önemli bir Rus nüfusu olmuştur.",
+     "spoken": "Kazakistan'da on dokuzuncu yüzyıldan bu yana önemli bir Rus nüfusu olmuştur.",
+     "got": "kazakɪstandˈa ˌondˈokuz jøzjɯɫdˈan bʊ janˈa œnæmlˈɪ bɪr rˈʊs nyfusˈʊ ɔɫmˈʊʃtʊr"
+    },
+    {
+     "id": "056",
+     "written": "TBMM 9. dönem Kırşehir milletvekilleri",
+     "spoken": "TBMM dokuzuncu dönem Kırşehir milletvekilleri",
+     "got": "tˌɛbˌemˌɛmˈɛ dˈokuz dœnˈæm kɯrʃehˈɪr mɪllɛtvekɪlleɾˈɪ"
+    },
+    {
+     "id": "073",
+     "written": "21. yüzyılda Amerikalı erkek oyuncular",
+     "spoken": "yirmi birinci yüzyılda Amerikalı erkek oyuncular",
+     "got": "jirmˌibˈir jøzjɯɫdˈa ameɾikaɫˈɯ ɛrkˈɛk ojʊndʒuɫˈar"
+    },
+    {
+     "id": "079",
+     "written": "Fransız astronom Edouard Stephan tarafından 1881 yılında 80,01 cm (31,5 inç) çaplı aynalı tip bir teleskopla keşfedilmiştir.",
+     "spoken": "Fransız astronom Edouard Stephan tarafından bin sekiz yüz seksen bir yılında seksen virgül sıfır bir santimetre (otuz bir buçuk inç) çaplı aynalı tip bir teleskopla keşfedilmiştir.",
+     "got": "frˈansɯz astronˈɔm edouˈard stɛphˈan taɾafɯndˈan bˈin secˈɪzjˈyz seksˌɛnbˈir jɯɫɯndˈa seksˈɛn virɡˌølsɯfˈɯr bˈir santimɛtrˈɛ otˌuzbˈir virɡˌøl bˈɛʃ ˈɪntʃ tʃapɫˈɯ ajnaɫˈɯ tˈɪp bɪr telɛskˈɔpɫa kɛʃfedɪlmˈɪʃtɪr"
+    },
+    {
+     "id": "080",
+     "written": "İngiliz astronom William Herschel tarafından 1785 yılında 47,5 cm (18,7 inç) çaplı aynalı tip bir teleskopla keşfedilmiştir.",
+     "spoken": "İngiliz astronom William Herschel tarafından bin yedi yüz seksen beş yılında kırk yedi buçuk santimetre (on sekiz virgül yedi inç) çaplı aynalı tip bir teleskopla keşfedilmiştir.",
+     "got": "ɪnɟˈilɪz astronˈɔm wɪlliˈam hɛrsdʒhˈæl taɾafɯndˈan bˈin jedˈijˈyz seksˌɛnbˈɛʃ jɯɫɯndˈa kˌɯrkjedˈi virɡˌøl bˈɛʃ santimɛtrˈɛ ˌonsecˈɪz virɡˌøl jedˈi ˈɪntʃ tʃapɫˈɯ ajnaɫˈɯ tˈɪp bɪr telɛskˈɔpɫa kɛʃfedɪlmˈɪʃtɪr"
+    },
+    {
+     "id": "085",
+     "written": "İngiliz astronom John Herschel tarafından 1834 yılında 47,5 cm (18,7 inç) çaplı aynalı tip bir teleskopla keşfedilmiştir.",
+     "spoken": "İngiliz astronom John Herschel tarafından bin sekiz yüz otuz dört yılında kırk yedi buçuk santimetre (on sekiz virgül yedi inç) çaplı aynalı tip bir teleskopla keşfedilmiştir.",
+     "got": "ɪnɟˈilɪz astronˈɔm ʒˈɔhn hɛrsdʒhˈæl taɾafɯndˈan bˈin secˈɪzjˈyz otˌuzdˈœrt jɯɫɯndˈa kˌɯrkjedˈi virɡˌøl bˈɛʃ santimɛtrˈɛ ˌonsecˈɪz virɡˌøl jedˈi ˈɪntʃ tʃapɫˈɯ ajnaɫˈɯ tˈɪp bɪr telɛskˈɔpɫa kɛʃfedɪlmˈɪʃtɪr"
+    },
+    {
+     "id": "087",
+     "written": "Mahalleye yaklaşık 800 mt uzaklıkta bulunan 42.250 m² alanda kireç taşından oluşan tepenin etrafında genç roma dönemine ait MÖ 500 - MS 500 yılarında yapılan kaya mezar bulunmaktadır.",
+     "spoken": "Mahalleye yaklaşık sekiz yüz mt uzaklıkta bulunan kırk iki bin iki yüz elli metrekare alanda kireç taşından oluşan tepenin etrafında genç roma dönemine ait MÖ beş yüz - MS beş yüz yılarında yapılan kaya mezar bulunmaktadır.",
+     "got": "mahˈaɫlejɛ jakɫaʃˈɯk secˈɪzjˈyz mˌɛtˈɛ uzakɫɯktˈa buɫunˈan kˌɯrkicˈi bˈin ˈicijyz ellˈi mˈɛ icˈɪ aɫandˈa kiɾˈɛtʃ taʃɯndˈan oɫuʃˈan tepenˈɪn ɛtrafɯndˈa ɟˈæntʃ rˈoma dœneminˈɛ aˈɪt mˌɛˈœ bˈɛʃjˈyz mˌɛsˈɛ bˈɛʃjˈyz jɯɫaɾɯndˈa japɯɫˈan kajˈa mezˈar buɫʊnmaktˈadɯr"
+    },
+    {
+     "id": "107",
+     "written": "Ev sahibi Bucaspor, 5 puanda kalıp 11. sıraya düşerken, konuk takım Galatasaray ise elde ettiği bu galibiyetle ligde puanını 9'a yükseltip 7. sıradaki yerini korudu ve Fenerbahçe-Beşiktaş derbisinin yaşanacağı haftada puan kaybetmemiş oldu.",
+     "spoken": "Ev sahibi Bucaspor, beş puanda kalıp on birinci sıraya düşerken, konuk takım Galatasaray ise elde ettiği bu galibiyetle ligde puanını dokuza yükseltip yedinci sıradaki yerini korudu ve Fenerbahçe-Beşiktaş derbisinin yaşanacağı haftada puan kaybetmemiş oldu.",
+     "got": "ˈɛv sahibˈɪ budʒaspˈɔr bˈɛʃ puandˈa kaɫˈɯp ˈonbir sˈɯɾaja dyʃˈɛrcæn konˈʊk tˈakɯm ɡaɫˈatasaɾaj ˈise ældˈɛ etːijˈɪ bʊ ɡalibijˈɛtlɛ lɪɟdˈɛ puanɯnˈɯ dˌokuzˈa jøksæltˈɪp jedˈi sɯɾadakˈɪ jeɾinˈɪ koɾudˈʊ vɛ fenˈɛrbahtʃɛbeʃˈɪktaʃ dɛrbisinˈɪn jaʃanadʒaːˈɯ haftadˈa puˈan kajbɛtmemˈɪʃ ɔɫdˈʊ"
+    },
+    {
+     "id": "120",
+     "written": "Gösteri sebebiyle, Fransa’nın başkenti Paris’teki ana istasyonlardan birinde tren seferleri 90 dakika (1.5 saat) kadar aksadı, binlerce yolcu birikti.",
+     "spoken": "Gösteri sebebiyle, Fransa’nın başkenti Paris’teki ana istasyonlardan birinde tren seferleri doksan dakika (bir buçuk saat) kadar aksadı, binlerce yolcu birikti.",
+     "got": "ɟœsteɾˈɪ sebebˈɪjlɛ fransanˈɯn baʃkæntˈɪ paɾɪstekˈɪ anˈa ɪstasjɔnɫardˈan biɾɪndˈɛ trˈæn sefɛrleɾˈɪ doksˈan dakikˈa bˈir nɔktˈa bˈɛʃ saˈat kadˈar ˈaksadɯ bɪnlˈɛrdʒɛ jɔɫdʒˈʊ biɾɪktˈɪ"
+    },
+    {
+     "id": "121",
+     "written": "Azerbaycan Silahlı Kuvvetleri'nin 91. kuruluş yıldönümünde konuşan Aliyev, Azerbaycan'ın hala savaş halinde yaşadığını bu sebepten ötürü orduyu sürekli güçlü tutmanın gerektiğini belirtti.",
+     "spoken": "Azerbaycan Silahlı Kuvvetleri'nin doksan birinci kuruluş yıldönümünde konuşan Aliyev, Azerbaycan'ın hala savaş halinde yaşadığını bu sebepten ötürü orduyu sürekli güçlü tutmanın gerektiğini belirtti.",
+     "got": "azɛrbajdʒˈan siɫahɫˈɯ kʊvvɛtleɾinˈɪn doksˌanbˈir kuɾuɫˈʊʃ jɯɫdœnymøndˈɛ konuʃˈan alijˈɛv azɛrbajdʒanˈɯn hˈaɫa savˈaʃ halɪndˈɛ jaʃadɯːɯnˈɯ bʊ sebɛptˈæn œtyɾˈø ˈɔrdujʊ syɾɛklˈɪ ɟøtʃlˈø tˈʊtmanɯn ɟeɾɛktijinˈɪ belɪrtːˈɪ"
+    },
+    {
+     "id": "139",
+     "written": "Göstericiler gösteriye yerel saat ile 17.00'da (UTC: 15.00) ile bağlı Güneş, Yeni Pazar ve Şevket Sümer mahallelerinde başladı.",
+     "spoken": "Göstericiler gösteriye yerel saat ile on yedide (UTC: on beş) ile bağlı Güneş, Yeni Pazar ve Şevket Sümer mahallelerinde başladı.",
+     "got": "ɟœsteɾidʒilˈɛr ɟœsteɾijˈɛ jeɾˈæl saˈat ˌilɛ ˌonjedˌidˈe ˌutˌɛdʒˈɛ ˌonbˈɛʃ nɔktˈa sɯfˈɯr sɯfˈɯr ˌilɛ baːɫˈɯ ɟynˈɛʃ jenˈɪ pazˈar vɛ ʃɛvkˈɛt symˈɛr mahaɫleleɾɪndˈɛ bˈaʃɫadɯ"
+    },
+    {
+     "id": "163",
+     "written": "Şehri kısmen koruyan bariyerler ise sadece 2.8 metre yüksekliğinde.",
+     "spoken": "Şehri kısmen koruyan bariyerler ise sadece iki virgül sekiz metre yüksekliğinde.",
+     "got": "ʃɛhrˈɪ kɯsmˈæn koɾujˈan baɾijɛrlˈɛr ˈise sadˈedʒɛ icˈi nɔktˈa secˈɪz mɛtrˈɛ jøksɛklijɪndˈɛ"
+    }
+   ]
+  },
+  "assistant": {
+   "data": "1f5c73c291cf",
+   "total": 31,
+   "passed": 27,
+   "failures": [
+    {
+     "id": "a07",
+     "written": "Dışarısı -3 °C.",
+     "spoken": "Dışarısı eksi üç santigrat derece.",
+     "got": "dɯʃaɾɯsˈɯ ˈytʃ deɾedʒˈɛ"
+    },
+    {
+     "id": "a23",
+     "written": "Rüzgar 15 km/sa.",
+     "spoken": "Rüzgar saatte on beş kilometre.",
+     "got": "røzɡˈar ˌonbˈɛʃ kiɫomɛtrˈɛ sˈa"
+    },
+    {
+     "id": "a30",
+     "written": "3. kat ışığı açık.",
+     "spoken": "Üçüncü kat ışığı açık.",
+     "got": "ˈytʃ kˈat ɯʃɯːˈɯ atʃˈɯk"
+    },
+    {
+     "id": "a31",
+     "written": "Dışarısı -3 derece.",
+     "spoken": "Dışarısı eksi üç derece.",
+     "got": "dɯʃaɾɯsˈɯ ˈytʃ dˈeɾedʒɛ"
+    }
+   ]
+  },
+  "banking": {
+   "data": "57a9c92cd6a0",
+   "total": 102,
+   "passed": 89,
+   "failures": [
+    {
+     "id": "b007",
+     "written": "Hesap bakiyeniz -150,00 TL.",
+     "spoken": "Hesap bakiyeniz eksi yüz elli lira.",
+     "got": "hesˈap bakijˈenɪz jˈyz ellˈi liɾˈa"
+    },
+    {
+     "id": "b036",
+     "written": "KKDF %15.",
+     "spoken": "Ka ka de fe yüzde on beş.",
+     "got": "kˌɛkˌɛdˌɛfˈɛ jøzdˈɛ ˌonbˈɛʃ"
+    },
+    {
+     "id": "b065",
+     "written": "IBAN: TR12 0006 4000 0011 2345 6789 01",
+     "spoken": "İban, te re bir iki sıfır sıfır sıfır altı dört sıfır sıfır sıfır sıfır sıfır bir bir iki üç dört beş altı yedi sekiz dokuz sıfır bir",
+     "got": "ɯbˈan tˌɛɾˈɛ ˈonici sɯfˈɯrsɯfˈɯrsɯfˈɯɾaɫtˈɯ dˈœrt bˈin sɯfˈɯrsɯfˈɯrbˈɪrbˈɪr icˈi bˈin ˈytʃjˈyz kˌɯrkbˈɛʃ aɫtˈɯ bˈin jedˈijˈyz seksˌɛndˈokuz sɯfˈɯr bˈir"
+    },
+    {
+     "id": "b066",
+     "written": "Hesap numaranız 12345678.",
+     "spoken": "Hesap numaranız bir iki üç dört beş altı yedi sekiz.",
+     "got": "hesˈap numaɾˈanɯz ˈonici miljˈon ˈytʃjˈyz kˌɯrkbˈɛʃ bˈin aɫtˈɯjˈyz jetmˌiʃsecˈɪz"
+    },
+    {
+     "id": "b075",
+     "written": "Hasar dosyanız 2027/118 numarasıyla açıldı.",
+     "spoken": "Hasar dosyanız iki bin yirmi yedi bölü yüz on sekiz numarasıyla açıldı.",
+     "got": "hasˈar dɔsjˈanɯz icˈi bˈin jirmˌijedˈi jˈyz ˌonsecˈɪz numaɾasˈɯjɫa atʃɯɫdˈɯ"
+    },
+    {
+     "id": "b081",
+     "written": "2. taksit ödenmedi.",
+     "spoken": "İkinci taksit ödenmedi.",
+     "got": "icˈi taksˈɪt œdˈænmedɪ"
+    },
+    {
+     "id": "b082",
+     "written": "3. taksidiniz gecikti.",
+     "spoken": "Üçüncü taksidiniz gecikti.",
+     "got": "ˈytʃ taksidinˈɪz ɟedʒɪktˈɪ"
+    },
+    {
+     "id": "b083",
+     "written": "1. derece yakınınız.",
+     "spoken": "Birinci derece yakınınız.",
+     "got": "bˈir dˈeɾedʒɛ jakˈɯnɯnɯz"
+    },
+    {
+     "id": "b091",
+     "written": "ATM'den çekebilirsiniz.",
+     "spoken": "A te meden çekebilirsiniz.",
+     "got": "atmdˈæn tʃekebilˈɪrsinɪz"
+    },
+    {
+     "id": "b092",
+     "written": "POS cihazı arızalı.",
+     "spoken": "Pos cihazı arızalı.",
+     "got": "pˌɛˌɔsˈɛ dʒihazˈɯ aɾɯzaɫˈɯ"
+    },
+    {
+     "id": "b093",
+     "written": "PIN kodunuzu girin.",
+     "spoken": "Pin kodunuzu girin.",
+     "got": "pˌɛˌɯnˈɛ kodunuzˈʊ ɟiɾˈɪn"
+    },
+    {
+     "id": "b094",
+     "written": "SMS ile bilgilendirileceksiniz.",
+     "spoken": "Es em es ile bilgilendirileceksiniz.",
+     "got": "sˌɛmˌɛsˈɛ ˌilɛ bɪlɟilændiɾiledʒˈɛksinɪz"
+    },
+    {
+     "id": "b098",
+     "written": "KVKK kapsamında kaydedilir.",
+     "spoken": "Ka ve ka ka kapsamında kaydedilir.",
+     "got": "kˌɛvˌɛkˌɛkˈɛ kapsamɯndˈa kajdedilˈɪr"
+    }
+   ]
+  },
+  "money": {
+   "data": "115638952f55",
+   "total": 76,
+   "passed": 74,
+   "failures": [
+    {
+     "id": "m050",
+     "written": "Yılın ilk çeyreğinde kredi odaklı büyüme stratejisini koruyan Bankanın nakdi kredileri 3,09 trilyon TL’ye, gayri nakdi kredileri ise 937,6 milyar TL seviyesine ulaştı.",
+     "spoken": "Yılın ilk çeyreğinde kredi odaklı büyüme stratejisini koruyan Bankanın nakdi kredileri üç virgül sıfır dokuz trilyon liraya, gayri nakdi kredileri ise dokuz yüz otuz yedi virgül altı milyar lira seviyesine ulaştı.",
+     "got": "jɯɫˈɯn ˈɪlk tʃɛjrejɪndˈɛ kredˈɪ odakɫˈɯ byjˈymɛ strateʒisinˈɪ koɾujˈan bˈankanɯn nakdˈɪ kredileɾˈɪ ˈytʃ virɡˌølsɯfˈɯr dˈokuz trɪljˈɔn tˌɛlˈɛjˈɛ ɡajrˈɪ nakdˈɪ kredileɾˈɪ ˈise dˈokuzjˈyz otˌuzjedˈi virɡˌøl aɫtˈɯ mɪljˈar liɾˈa sevijesinˈɛ uɫaʃtˈɯ"
+    },
+    {
+     "id": "m067",
+     "written": "Aşık yönetiminin 1992-93 sezonu için belirlediği 60 milyar 950 milyon TL'lik bütçe kabul edildi.",
+     "spoken": "Aşık yönetiminin 1992-93 sezonu için belirlediği altmış milyar dokuz yüz elli milyon liralık bütçe kabul edildi.",
+     "got": "aʃˈɯk jœnetiminˈɪn bˈin dˈokuzjˈyz doksˌanicˈi doksˌanˈytʃ sezonˈʊ itʃˈɪn belɪrledijˈɪ aɫtmˈɯʃ mɪljˈar dˈokuzjˈyz ellˈi mɪljˈɔn tˌɛlˈɛlˈɪk bˈøttʃɛ kabˈʊɫ edɪldˈɪ"
+    }
+   ]
+  },
+  "datetime": {
+   "data": "4054bb1577ee",
+   "total": 98,
+   "passed": 96,
+   "failures": [
+    {
+     "id": "d115",
+     "written": "Raporda; kazanın saat 22.05 EST'de 44°02′22″K 70°17′30″B koordinatlarında gerçekleştiği ve çarpışma noktasının havalimanına 1 mil (1,6 km) uzaklıkta olduğu ifade edildi.",
+     "spoken": "Raporda; kazanın saat yirmi iki virgül sıfır beş EST'de 44°02′22″K 70°17′30″B koordinatlarında gerçekleştiği ve çarpışma noktasının havalimanına 1 mil (1,6 km) uzaklıkta olduğu ifade edildi.",
+     "got": "rapɔrdˈa kazanˈɯn saˈat jirmˌiicˈi sɯfˈɯr bˈɛʃ ɛstdˈɛ kˌɯrkdˈœrt deɾedʒˈɛ sɯfˈɯr icˈi jirmˌiicˈi kˈɛ jetmˈiʃ deɾedʒˈɛ ˌonjedˈi otˈuz bˈe koɔrdinatɫaɾɯndˈa ɟɛrtʃɛklɛʃtijˈɪ vɛ tʃarpˈɯʃma nɔktasɯnˈɯn havalimanɯnˈa bˈir mˈɪl bˈir virɡˌøl aɫtˈɯ kiɫomɛtrˈɛ uzakɫɯktˈa ɔɫdˈʊː ifadˈɛ edɪldˈɪ"
+    },
+    {
+     "id": "d117",
+     "written": "Barış Akarsu, geçirdiği trafik kazası sonrası kaldırıldığı Özel Bodrum Hastanesi'nde beş gün yoğun bakımda tedavi gördü. 4 Temmuz 2007 Çarşamba günü saat 20.10 civarında kalbi durdu; yapılan müdahalelere rağmen kurtarılamadı.",
+     "spoken": "Barış Akarsu, geçirdiği trafik kazası sonrası kaldırıldığı Özel Bodrum Hastanesi'nde beş gün yoğun bakımda tedavi gördü. 4 Temmuz 2007 Çarşamba günü saat yirmi virgül on civarında kalbi durdu; yapılan müdahalelere rağmen kurtarılamadı.",
+     "got": "baɾˈɯʃ akarsˈʊ ɟetʃɪrdijˈɪ trafˈɪk kazasˈɯ sɔnrasˈɯ kaɫdɯɾɯɫdɯːˈɯ œzˈæl bˈɔdrʊm hastanesɪndˈɛ bˈɛʃ ɟˈøn joːˈʊn bˈakɯmda tedavˈɪ ɟœrdˈø dˈœrt tˈæmmʊz icˈi bˈin jedˈi tʃarʃambˈa ɟynˈø saˈat jirmˈi ˈon dʒivaɾɯndˈa kaɫbˈɪ dʊrdˈʊ japɯɫˈan mydahaleleɾˈɛ raːmˈæn kʊrtaɾɯɫˈamadɯ"
+    }
+   ]
+  },
+  "suffixes_dev": {
+   "data": "46a4b2561ac9",
+   "total": 192,
+   "passed": 192,
+   "by_label": {
+    "sounds": {
+     "total": 192,
+     "passed": 192
+    },
+    "one_word": {
+     "total": 192,
+     "passed": 192
+    }
+   },
+   "failures": []
+  },
+  "suffixes_test": {
+   "data": "46a4b2561ac9",
+   "total": 192,
+   "passed": 192,
+   "by_label": {
+    "sounds": {
+     "total": 192,
+     "passed": 192
+    },
+    "one_word": {
+     "total": 192,
+     "passed": 192
+    }
+   },
+   "failures": []
+  },
+  "suffixes_thousands": {
+   "data": "46a4b2561ac9",
+   "total": 5,
+   "passed": 5,
+   "by_label": {
+    "sounds": {
+     "total": 5,
+     "passed": 5
+    },
+    "one_word": {
+     "total": 5,
+     "passed": 5
+    }
+   },
+   "failures": []
+  }
+ }
+}

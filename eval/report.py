@@ -14,6 +14,7 @@ SUITE_NAMES = {
     ("frontend", "assistant"): "assistant formats (written here)",
     ("frontend", "banking"): "banking and call-centre formats (written here, frozen before scoring)",
     ("frontend", "money"): "sentences with amounts of money (Wikipedia, Wikinews; held out)",
+    ("frontend", "datetime"): "sentences with dates and times in digits (Wikipedia, Wikinews; held out)",
     ("frontend", "suffixes_dev"): "number + apostrophe + suffix, dev half",
     ("frontend", "suffixes_test"): "number + apostrophe + suffix, held-out half",
     ("frontend", "suffixes_thousands"): "number with thousands dots + suffix",
@@ -92,6 +93,19 @@ COMPARISONS = [
         'branch. The two money sentences left have "TL" with a suffix after "milyon" or "trilyon" '
         '("60 milyar 950 milyon TL\'lik"), which the rule does not reach: the currency is not next to the number. '
         'In the banking suite the amounts left are a minus sign ("-150,00 TL"), which this branch does not have. '
+        "The branch is not public yet.",
+    ),
+    (
+        "Dates and times: day and month by name, hours and minutes, in espeak-ng numberSuffixes (local branch)",
+        ["frontend"],
+        "espeak-money",
+        "espeak-datetime",
+        'Both builds have numberSuffixes, the units and money. "15.01.2027" is read "on beş ocak iki bin yirmi yedi", '
+        '"17:00" "on yedi", "10:09\'da" "on sıfır dokuzda"; "14.30" is a time only after "saat" or with a suffix. The '
+        "rule was written against the banking suite and frozen before the date and time suite was drawn, and was run "
+        "on it once. The two date and time sentences it fails are errors in the references, not in the rule: "
+        '"saat 22.05" and "saat 20.10" were drafted with "virgül" and missed when they were checked; the branch '
+        "reads both right. "
         "The branch is not public yet.",
     ),
     (
