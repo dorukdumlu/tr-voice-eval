@@ -4,7 +4,7 @@
  "system": {
   "name": "espeak-ng",
   "version": "eSpeak NG text-to-speech: 1.53.0",
-  "commit": "071ac933728bbfa4155426dddb4028625dd9600d"
+  "commit": "28c155774ce29d80bf136f692e68f980f7b9e23e"
  },
  "date": "2026-12-03",
  "suites": {

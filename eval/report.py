@@ -87,26 +87,38 @@ COMPARISONS = [
         "Amounts of money: lira and kuruş in espeak-ng numberSuffixes (local branch)",
         ["frontend"],
         "espeak-suffix-units",
+        "espeak-money-amounts",
+        "Both builds have numberSuffixes and the units. An amount followed by its currency (TL, TRY, ₺, USD, $, EUR, "
+        '€) is read with lira and kuruş: "1.250,50 TL" is "bin iki yüz elli lira elli kuruş", "100 TL\'den" "yüz '
+        'liradan". The money sentences it leaves are mostly signs written before the number ("₺1.500"), which the '
+        "next change reads. The branch is not public yet.",
+    ),
+    (
+        "A currency sign before the number in espeak-ng numberSuffixes (local branch)",
+        ["frontend"],
+        "espeak-money-amounts",
         "espeak-money",
-        "Both builds have numberSuffixes and the units. The rule was written against the banking suite; the money "
-        "suite was drawn and its readings checked before the rule was written, and was run once, on the finished "
-        'branch. The two money sentences left have "TL" with a suffix after "milyon" or "trilyon" '
-        '("60 milyar 950 milyon TL\'lik"), which the rule does not reach: the currency is not next to the number. '
-        'In the banking suite the amounts left are a minus sign ("-150,00 TL"), which this branch does not have. '
-        "The branch is not public yet.",
+        '"₺1.500" is read "bin beş yüz lira", "₺10,7 milyon" "on virgül yedi milyon lira". The rule for amounts was '
+        "written against the banking suite; the money suite was drawn and its readings checked before it was "
+        "written, and was run once, on the two changes together (f68d8e7): 74/76, as here. Splitting them for "
+        'review, a test with a sign after one number and before the next ("49,90 ₺ 250 USD") showed the sign moved '
+        "to the second number; that is fixed, and the scores did not change. The two money sentences left have "
+        '"TL" with a suffix after "milyon" or "trilyon" ("60 milyar 950 milyon TL\'lik"), which the rule does not '
+        "reach: the currency is not next to the number. In the banking suite the amounts left are a minus sign "
+        '("-150,00 TL"), which this branch does not have. The branch is not public yet.',
     ),
     (
         "Dates and times: day and month by name, hours and minutes, in espeak-ng numberSuffixes (local branch)",
         ["frontend"],
-        "espeak-money",
+        "espeak-suffix-solo",
         "espeak-datetime",
-        'Both builds have numberSuffixes, the units and money. "15.01.2027" is read "on beş ocak iki bin yirmi yedi", '
-        '"17:00" "on yedi", "10:09\'da" "on sıfır dokuzda"; "14.30" is a time only after "saat" or with a suffix. The '
-        "rule was written against the banking suite and frozen before the date and time suite was drawn, and was run "
-        "on it once: 96/98. The two sentences it failed were errors in the references, not in the rule: "
-        '"saat 22.05" and "saat 20.10" had been drafted with "virgül" and missed when they were checked. They are '
-        "corrected, and the table is against the corrected suite. "
-        "The branch is not public yet.",
+        '"15.01.2027" is read "on beş ocak iki bin yirmi yedi", "17:00" "on yedi", "10:09\'da" "on sıfır dokuzda"; '
+        '"14.30" is a time only after "saat" or with a suffix. The rule was written against the banking suite and '
+        "frozen before the date and time suite was drawn, and was run on it once, on top of the money changes "
+        '(071ac93): 96/98. The two sentences it failed were errors in the references, not in the rule: "saat '
+        '22.05" and "saat 20.10" had been drafted with "virgül" and missed when they were checked. They are '
+        "corrected, and the table is against the corrected suite. The branch is now on top of numberSuffixes alone, "
+        "with the same code. It is not public yet.",
     ),
     (
         "Stress of the suffix: first version of numberSuffixes against the current one",

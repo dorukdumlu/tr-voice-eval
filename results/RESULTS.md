@@ -121,14 +121,14 @@ The readings of the suffix suite are built with the inflection module the C code
 
 ## Amounts of money: lira and kuruş in espeak-ng numberSuffixes (local branch)
 
-*before*: `espeak-suffix-units`, espeak-ng 61012a11a; *after*: `espeak-money`, f68d8e71b.
+*before*: `espeak-suffix-units`, espeak-ng 61012a11a; *after*: `espeak-money-amounts`, 18ec12d62.
 
 | suite | before | after | fixed | broken |
 |---|---|---|---|---|
 | sentences with numbers (Wikipedia, Wikinews) | 164/185 (88.6%, 83.3–92.5) | 165/185 (89.2%, 83.9–92.9) | 1 | 0 |
 | assistant formats (written here) | 20/31 (64.5%, 46.9–78.9) | 22/31 (71.0%, 53.4–83.9) | 2 | 0 |
-| banking and call-centre formats (written here, frozen before scoring) | 61/102 (59.8%, 50.1–68.8) | 81/102 (79.4%, 70.6–86.1) | 20 | 0 |
-| sentences with amounts of money (Wikipedia, Wikinews; held out) | 49/76 (64.5%, 53.3–74.3) | 74/76 (97.4%, 90.9–99.3) | 25 | 0 |
+| banking and call-centre formats (written here, frozen before scoring) | 61/102 (59.8%, 50.1–68.8) | 80/102 (78.4%, 69.5–85.3) | 19 | 0 |
+| sentences with amounts of money (Wikipedia, Wikinews; held out) | 49/76 (64.5%, 53.3–74.3) | 64/76 (84.2%, 74.4–90.7) | 15 | 0 |
 | sentences with dates and times in digits (Wikipedia, Wikinews; held out) | 10/98 (10.2%, 5.6–17.8) | 10/98 (10.2%, 5.6–17.8) | 0 | 0 |
 | number + apostrophe + suffix, dev half | 192/192 (100.0%, 98.0–100.0) | 192/192 (100.0%, 98.0–100.0) | 0 | 0 |
 | &nbsp;&nbsp;of which the sounds are right | 192/192 (100.0%, 98.0–100.0) | 192/192 (100.0%, 98.0–100.0) |  |  |
@@ -140,18 +140,41 @@ The readings of the suffix suite are built with the inflection module the C code
 | &nbsp;&nbsp;of which the sounds are right | 5/5 (100.0%, 56.6–100.0) | 5/5 (100.0%, 56.6–100.0) |  |  |
 | &nbsp;&nbsp;of which the suffix is joined to the number | 5/5 (100.0%, 56.6–100.0) | 5/5 (100.0%, 56.6–100.0) |  |  |
 
-Both builds have numberSuffixes and the units. The rule was written against the banking suite; the money suite was drawn and its readings checked before the rule was written, and was run once, on the finished branch. The two money sentences left have "TL" with a suffix after "milyon" or "trilyon" ("60 milyar 950 milyon TL'lik"), which the rule does not reach: the currency is not next to the number. In the banking suite the amounts left are a minus sign ("-150,00 TL"), which this branch does not have. The branch is not public yet.
+Both builds have numberSuffixes and the units. An amount followed by its currency (TL, TRY, ₺, USD, $, EUR, €) is read with lira and kuruş: "1.250,50 TL" is "bin iki yüz elli lira elli kuruş", "100 TL'den" "yüz liradan". The money sentences it leaves are mostly signs written before the number ("₺1.500"), which the next change reads. The branch is not public yet.
 
-## Dates and times: day and month by name, hours and minutes, in espeak-ng numberSuffixes (local branch)
+## A currency sign before the number in espeak-ng numberSuffixes (local branch)
 
-*before*: `espeak-money`, espeak-ng f68d8e71b; *after*: `espeak-datetime`, 071ac9337.
+*before*: `espeak-money-amounts`, espeak-ng 18ec12d62; *after*: `espeak-money`, c0dfa8d33.
 
 | suite | before | after | fixed | broken |
 |---|---|---|---|---|
-| sentences with numbers (Wikipedia, Wikinews) | 165/185 (89.2%, 83.9–92.9) | 167/185 (90.3%, 85.1–93.8) | 2 | 0 |
-| assistant formats (written here) | 22/31 (71.0%, 53.4–83.9) | 27/31 (87.1%, 71.1–94.9) | 5 | 0 |
-| banking and call-centre formats (written here, frozen before scoring) | 81/102 (79.4%, 70.6–86.1) | 89/102 (87.3%, 79.4–92.4) | 8 | 0 |
-| sentences with amounts of money (Wikipedia, Wikinews; held out) | 74/76 (97.4%, 90.9–99.3) | 74/76 (97.4%, 90.9–99.3) | 0 | 0 |
+| sentences with numbers (Wikipedia, Wikinews) | 165/185 (89.2%, 83.9–92.9) | 165/185 (89.2%, 83.9–92.9) | 0 | 0 |
+| assistant formats (written here) | 22/31 (71.0%, 53.4–83.9) | 22/31 (71.0%, 53.4–83.9) | 0 | 0 |
+| banking and call-centre formats (written here, frozen before scoring) | 80/102 (78.4%, 69.5–85.3) | 81/102 (79.4%, 70.6–86.1) | 1 | 0 |
+| sentences with amounts of money (Wikipedia, Wikinews; held out) | 64/76 (84.2%, 74.4–90.7) | 74/76 (97.4%, 90.9–99.3) | 10 | 0 |
+| sentences with dates and times in digits (Wikipedia, Wikinews; held out) | 10/98 (10.2%, 5.6–17.8) | 10/98 (10.2%, 5.6–17.8) | 0 | 0 |
+| number + apostrophe + suffix, dev half | 192/192 (100.0%, 98.0–100.0) | 192/192 (100.0%, 98.0–100.0) | 0 | 0 |
+| &nbsp;&nbsp;of which the sounds are right | 192/192 (100.0%, 98.0–100.0) | 192/192 (100.0%, 98.0–100.0) |  |  |
+| &nbsp;&nbsp;of which the suffix is joined to the number | 192/192 (100.0%, 98.0–100.0) | 192/192 (100.0%, 98.0–100.0) |  |  |
+| number + apostrophe + suffix, held-out half | 192/192 (100.0%, 98.0–100.0) | 192/192 (100.0%, 98.0–100.0) | 0 | 0 |
+| &nbsp;&nbsp;of which the sounds are right | 192/192 (100.0%, 98.0–100.0) | 192/192 (100.0%, 98.0–100.0) |  |  |
+| &nbsp;&nbsp;of which the suffix is joined to the number | 192/192 (100.0%, 98.0–100.0) | 192/192 (100.0%, 98.0–100.0) |  |  |
+| number with thousands dots + suffix | 5/5 (100.0%, 56.6–100.0) | 5/5 (100.0%, 56.6–100.0) | 0 | 0 |
+| &nbsp;&nbsp;of which the sounds are right | 5/5 (100.0%, 56.6–100.0) | 5/5 (100.0%, 56.6–100.0) |  |  |
+| &nbsp;&nbsp;of which the suffix is joined to the number | 5/5 (100.0%, 56.6–100.0) | 5/5 (100.0%, 56.6–100.0) |  |  |
+
+"₺1.500" is read "bin beş yüz lira", "₺10,7 milyon" "on virgül yedi milyon lira". The rule for amounts was written against the banking suite; the money suite was drawn and its readings checked before it was written, and was run once, on the two changes together (f68d8e7): 74/76, as here. Splitting them for review, a test with a sign after one number and before the next ("49,90 ₺ 250 USD") showed the sign moved to the second number; that is fixed, and the scores did not change. The two money sentences left have "TL" with a suffix after "milyon" or "trilyon" ("60 milyar 950 milyon TL'lik"), which the rule does not reach: the currency is not next to the number. In the banking suite the amounts left are a minus sign ("-150,00 TL"), which this branch does not have. The branch is not public yet.
+
+## Dates and times: day and month by name, hours and minutes, in espeak-ng numberSuffixes (local branch)
+
+*before*: `espeak-suffix-solo`, espeak-ng 053d21bd5; *after*: `espeak-datetime`, 28c155774.
+
+| suite | before | after | fixed | broken |
+|---|---|---|---|---|
+| sentences with numbers (Wikipedia, Wikinews) | 152/185 (82.2%, 76.0–87.0) | 154/185 (83.2%, 77.2–87.9) | 2 | 0 |
+| assistant formats (written here) | 14/31 (45.2%, 29.2–62.2) | 19/31 (61.3%, 43.8–76.3) | 5 | 0 |
+| banking and call-centre formats (written here, frozen before scoring) | 49/102 (48.0%, 38.6–57.6) | 57/102 (55.9%, 46.2–65.1) | 8 | 0 |
+| sentences with amounts of money (Wikipedia, Wikinews; held out) | 25/76 (32.9%, 23.4–44.1) | 25/76 (32.9%, 23.4–44.1) | 0 | 0 |
 | sentences with dates and times in digits (Wikipedia, Wikinews; held out) | 10/98 (10.2%, 5.6–17.8) | 98/98 (100.0%, 96.2–100.0) | 88 | 0 |
 | number + apostrophe + suffix, dev half | 192/192 (100.0%, 98.0–100.0) | 192/192 (100.0%, 98.0–100.0) | 0 | 0 |
 | &nbsp;&nbsp;of which the sounds are right | 192/192 (100.0%, 98.0–100.0) | 192/192 (100.0%, 98.0–100.0) |  |  |
@@ -163,7 +186,7 @@ Both builds have numberSuffixes and the units. The rule was written against the 
 | &nbsp;&nbsp;of which the sounds are right | 5/5 (100.0%, 56.6–100.0) | 5/5 (100.0%, 56.6–100.0) |  |  |
 | &nbsp;&nbsp;of which the suffix is joined to the number | 5/5 (100.0%, 56.6–100.0) | 5/5 (100.0%, 56.6–100.0) |  |  |
 
-Both builds have numberSuffixes, the units and money. "15.01.2027" is read "on beş ocak iki bin yirmi yedi", "17:00" "on yedi", "10:09'da" "on sıfır dokuzda"; "14.30" is a time only after "saat" or with a suffix. The rule was written against the banking suite and frozen before the date and time suite was drawn, and was run on it once: 96/98. The two sentences it failed were errors in the references, not in the rule: "saat 22.05" and "saat 20.10" had been drafted with "virgül" and missed when they were checked. They are corrected, and the table is against the corrected suite. The branch is not public yet.
+"15.01.2027" is read "on beş ocak iki bin yirmi yedi", "17:00" "on yedi", "10:09'da" "on sıfır dokuzda"; "14.30" is a time only after "saat" or with a suffix. The rule was written against the banking suite and frozen before the date and time suite was drawn, and was run on it once, on top of the money changes (071ac93): 96/98. The two sentences it failed were errors in the references, not in the rule: "saat 22.05" and "saat 20.10" had been drafted with "virgül" and missed when they were checked. They are corrected, and the table is against the corrected suite. The branch is now on top of numberSuffixes alone, with the same code. It is not public yet.
 
 ## Stress of the suffix: first version of numberSuffixes against the current one
 
