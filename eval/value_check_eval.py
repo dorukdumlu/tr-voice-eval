@@ -9,10 +9,11 @@ The check was frozen (committed) before this was first run on the normalizers' a
 import csv
 import json
 import random
+import re
 
 from common import ROOT
 from tn import SUITES, load
-from value_check import MONTHS, STEMS, TENS, UNITS, agrees, lower
+from value_check import MONTHS, STEMS, TENS, UNITS, agrees, lower, word
 
 OUT = ROOT / "results/VALUE_CHECK.md"
 RUNS = ROOT / "results/runs"
@@ -34,7 +35,8 @@ REPLACE = {
 
 def mutate(text: str, rng: random.Random):
     """The text with one number word or month changed (or a "bin", "milyon", "yüz" left out), or None if it has
-    none. The rest of the word, its suffix, is kept."""
+    none. The rest of the word, its suffix, is kept. Also whether the word changed is a number word as the check
+    reads it: the mutation looks only at how a word starts, so it also changes "onay" to "yetmişay"."""
     words = text.split(" ")
     found = []
     for i, w in enumerate(words):
@@ -56,24 +58,30 @@ def mutate(text: str, rng: random.Random):
     else:
         same = {s for s, v in (UNITS | TENS | MONTHS).items() if (UNITS | TENS | MONTHS)[stem] == v}
         new = rng.choice([w for w in REPLACE[kind] if w not in same]) + rest
+    number = word(re.sub(r"[^\w]", "", words[i])) is not None
     words = words[:i] + ([new] if new else []) + words[i + 1 :]
-    return " ".join(words)
+    return " ".join(words), number
 
 
 def references() -> list[str]:
-    rows = ["| suite | accepted forms | refused | forms with one value changed | refused |", "|---|---|---|---|---|"]
+    rows = [
+        "| suite | accepted forms | refused | forms with one word changed | of them a number word | refused |",
+        "|---|---|---|---|---|---|",
+    ]
     rng = random.Random(SEED)
-    total = [0, 0, 0, 0]
+    total = [0, 0, 0, 0, 0]
     for name in SUITES:
         forms = [(r, s) for r in load(name) for s in r["spoken"].split("|")]
         refused = sum(not agrees(r["written"], s) for r, s in forms)
         changed = [(r, mutate(s, rng)) for r, s in forms]
         changed = [(r, m) for r, m in changed if m is not None]
-        caught = sum(not agrees(r["written"], m) for r, m in changed)
-        rows.append(f"| {name} | {len(forms)} | {refused} | {len(changed)} | {caught} |")
-        for k, n in enumerate([len(forms), refused, len(changed), caught]):
+        numbers = [(r, m) for r, (m, number) in changed if number]
+        caught = sum(not agrees(r["written"], m) for r, m in numbers)
+        counts = [len(forms), refused, len(changed), len(numbers), caught]
+        rows.append(f"| {name} | " + " | ".join(map(str, counts)) + " |")
+        for k, n in enumerate(counts):
             total[k] += n
-    rows.append(f"| all | {total[0]} | {total[1]} | {total[2]} | {total[3]} |")
+    rows.append("| all | " + " | ".join(map(str, total)) + " |")
     return rows
 
 
@@ -147,9 +155,15 @@ NOTE = (
     "values, lira and kuruş, percent signs and minus signs, not wording.\n\n"
     "It was written against the references alone, and committed before it was run on the normalizers' answers. "
     "Its author had read the Qwen 2.5 72B banking failures, so the labelled count below is not blind; the forms "
-    "with one value changed are: one number word or month in each accepted form is replaced by another (or a "
+    "with one word changed are: one number word or month in each accepted form is replaced by another (or a "
     '"bin", "milyon", "yüz" is left out), chosen at random with a fixed seed. A run record keeps only the failed '
-    "items' answers, so for the Qwen runs an item they passed is checked on its reference."
+    "items' answers, so for the Qwen runs an item they passed is checked on its reference.\n\n"
+    'What it misses: all 17 changed forms it lets through leave out a "bin", "yüz" or "milyon" where the '
+    'numbers left read as the same digits ("üç bin iki yüz elli" as "üç iki yüz elli", 3 and 250). Digit '
+    "strings are compared whole so that a telephone number may be grouped in any way; this is the cost. What it "
+    'refuses wrongly in Claude\'s answers: "kg/m2" read "kilogram bölü metrekare" (the 2 is not said), and a '
+    'month-first date, 10/24/1980 as "yirmi dört ekim", which it accepts only when day and month are both 12 or '
+    "less. Neither is a value error."
 )
 
 
@@ -165,7 +179,7 @@ def main() -> None:
             "",
             NOTE,
             "",
-            "## References, and references with one value changed",
+            "## References, and references with one word changed",
             "",
             *ref,
             "",
