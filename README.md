@@ -27,13 +27,13 @@ public yet.
 The text a speech synthesizer gets can be rewritten first by a normalizer. Five ways of doing that, scored on the
 same items (`eval/tn_command.py`):
 
-| suite | num2words | Qwen 2.5 7B, 4-bit, local | Claude Opus 5.5 | NeMo (NVIDIA/NeMo-text-processing#547) |
-|---|---|---|---|---|
-| sentences with numbers | 32 / 185 | 22 / 185 | 150 / 185 | not scored: the references are its output |
-| assistant formats | 3 / 31 | 8 / 31 | 30 / 31 | 31 / 31 |
-| banking formats | 10 / 102 | 17 / 102 | 98 / 102 | 85 / 102 |
-| amounts of money, held out | 3 / 76 | 7 / 76 | 72 / 76 | not scored |
-| dates and times, held out | 2 / 98 | 9 / 98 | 94 / 98 | not scored |
+| suite | num2words | Qwen 2.5 7B, 4-bit, laptop GPU | Qwen 2.5 72B, 4-bit, A100 | Claude Opus 5.5 | NeMo (NVIDIA/NeMo-text-processing#547) |
+|---|---|---|---|---|---|
+| sentences with numbers | 32 / 185 | 22 / 185 | 112 / 185 | 150 / 185 | not scored: the references are its output |
+| assistant formats | 3 / 31 | 8 / 31 | 16 / 31 | 30 / 31 | 31 / 31 |
+| banking formats | 10 / 102 | 17 / 102 | 43 / 102 | 98 / 102 | 85 / 102 |
+| amounts of money, held out | 3 / 76 | 7 / 76 | 47 / 76 | 72 / 76 | not scored |
+| dates and times, held out | 2 / 98 | 9 / 98 | 40 / 98 | 94 / 98 | not scored |
 
 ## What the suites found
 
@@ -41,8 +41,15 @@ same items (`eval/tn_command.py`):
 same instruction as Claude, reads "1.250,50 TL" as "bir bin beş yüz kuruş elli TL", "0,75 TL" as "yirmi beş
 kuruş" and "1975'te" as "yüz yedi milyon yedi bin beşte", and adds words ("09:00'da" becomes "dokuz buçukta
 başlıyor"). For a bank's voice agent that is worse than leaving the digits: it says a wrong amount in a fluent
-sentence. It took 0.84 s per sentence (median) on that GPU. A model a bank would host on its own servers is larger;
-this is a lower bound.
+sentence. It took 0.84 s per sentence (median) on that GPU.
+
+**A model a bank could host makes the same errors, less often.** Qwen 2.5 72B, the same family and instruction on
+one A100 80 GB, passes 43 of the 102 bank formats. In 20 of them it says a different value: "1.250,50 TL" is "bir
+bin iki yüz elli kuruş", "0,75 TL" is "sıfır virgül yirmi beş lira", every 2027 date has "bin yirmi yedi",
+"10:15'te" is "on bir beşte", "09:00-17:00" is "dokuz buçuk ile on yedi buçuk". It also expands acronyms into
+names that do not exist: "BSMV" is "Birleşik Şirketler Madencilik ve Taşınmazlar", "KVKK" is "Kısa Vade Kredi
+Kurumu". The other 35 failures keep the value ("Türk lirası", "kurus" for "kuruş", acronyms spelled out where the suite keeps
+them). It took 1.97 s per sentence (median), including the network round trip.
 
 **A large model reads them well, and its failures are mostly conventions.** Of Claude's 55 failures on the first
 run, 6 were misreadings (a suffix written apart, "haziran da"; "ef" for the F of KKDF). Most of the rest were

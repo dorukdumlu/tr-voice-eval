@@ -34,7 +34,10 @@ def main() -> None:
             "messages": [{"role": "system", "content": SYSTEM}, {"role": "user", "content": text}],
         }
         request = urllib.request.Request(
-            args.url, json.dumps(body).encode("utf-8"), {"Content-Type": "application/json"}
+            args.url,
+            json.dumps(body).encode("utf-8"),
+            # a proxy in front of a hosted server (RunPod's) refuses urllib's default User-Agent
+            {"Content-Type": "application/json", "User-Agent": "tr-voice-eval"},
         )
         start = time.perf_counter()
         with urllib.request.urlopen(request, timeout=300) as response:
