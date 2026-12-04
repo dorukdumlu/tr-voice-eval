@@ -158,6 +158,7 @@ SINGLES = [
 
 NORMALIZERS = [
     ("tn", "num2words", "num2words"),
+    ("tn", "qwen2.5-7b-instruct", "Qwen 2.5 7B"),
     ("tn", "claude-code-subagents", "Claude"),
     ("nemo", "nemo-pr547", "NeMo"),
 ]
@@ -175,8 +176,11 @@ TN_NOTE = (
     "are conventions of the suites: the number suite leaves acronyms as written where Claude spells them out "
     '("a be de"), and "Türk lirası" before kuruş is not accepted. Reading its answers also showed seven '
     'references that were too strict or wrong ("ila" in a range, "fifty Cent", a month-first date); they '
-    "were changed and every system was scored again. Latency and cost are not measured here: a voice agent that "
-    "calls a model on every sentence waits for it."
+    "were changed and every system was scored again. Qwen 2.5 7B Instruct (4-bit) ran on Ollama on an 8 GB laptop "
+    "GPU with the same instruction, one request at a time: median 0.84 s per sentence, 1.86 s at the 90th "
+    'percentile. It does not only fail more, it reads amounts as other amounts ("1.250,50 TL" as "bir bin beş '
+    'yüz kuruş elli TL", "1975\'te" as "yüz yedi milyon yedi bin beşte") and adds words; a model of this size '
+    "is a lower bound, not what a bank would run on its own servers. Claude's latency and cost were not measured."
 )
 
 

@@ -1,0 +1,2639 @@
+{
+ "kind": "tn",
+ "label": "qwen2.5-7b-instruct",
+ "system": {
+  "name": "Qwen 2.5 7B Instruct (Q4_K_M) on Ollama 0.40.19, RTX 4070 Laptop 8 GB",
+  "command": [
+   "python",
+   "eval/adapters/ollama_lines.py",
+   "--model",
+   "qwen2.5:7b-instruct",
+   "--timings",
+   "timings.json"
+  ],
+  "latency_seconds": {
+   "requests": 492,
+   "median": 0.84,
+   "p90": 1.86,
+   "max": 4.75,
+   "how": "one request at a time, after a warm-up request, measured around the HTTP call to Ollama on the same machine"
+  }
+ },
+ "date": "2026-12-03",
+ "suites": {
+  "numbers": {
+   "data": "01df6c1f872a",
+   "total": 185,
+   "passed": 22,
+   "failures_only_in_spaces": 0,
+   "failures": [
+    {
+     "id": "001",
+     "written": "2021 Times Higher Education Dünya Üniversite Sıralamasında dünya çapında 167. sırada yer almıştır.",
+     "spoken": "iki bin yirmi bir Times Higher Education Dünya Üniversite Sıralamasında dünya çapında yüz altmış yedinci sırada yer almıştır.",
+     "got": "2021 Times Higher Education Dünya Üniversite Sıralamasında dünya çapında 167. sırada yer almıştır."
+    },
+    {
+     "id": "002",
+     "written": "Fodiator - Jordan and Meek, 1885",
+     "spoken": "Fodiator - Jordan and Meek, bin sekiz yüz seksen beş",
+     "got": "Fodiator - Jordan ve Meek, sekiz ve kırk beş senedir."
+    },
+    {
+     "id": "003",
+     "written": "2008 - 2009 döneminde Murat Hacıoğlu Kocaelispor'da top koşturmuştur.",
+     "spoken": "iki bin sekiz ile iki bin dokuz döneminde Murat Hacıoğlu Kocaelispor'da top koşturmuştur.|iki bin sekiz iki bin dokuz döneminde Murat Hacıoğlu Kocaelispor'da top koşturmuştur.|iki bin sekiz ila iki bin dokuz döneminde Murat Hacıoğlu Kocaelispor'da top koşturmuştur.",
+     "got": "2 bin 8 - 2 bin 9 döneminde Murat Hacıoğlu Kocaelispor'da top koşturmuştur."
+    },
+    {
+     "id": "004",
+     "written": "1975'te uluslararası ilişkiler",
+     "spoken": "bin dokuz yüz yetmiş beşte uluslararası ilişkiler",
+     "got": "yüz yedi milyon yedi bin beşte uluslararası ilişkiler"
+    },
+    {
+     "id": "005",
+     "written": "19. yüzyıl Amerikalı gazetecileri",
+     "spoken": "on dokuzuncu yüzyıl Amerikalı gazetecileri",
+     "got": "doksan dokuzuncu yüzyıl Amerikalı gazetecileri"
+    },
+    {
+     "id": "007",
+     "written": "1970'lerin Yeşilçam filmlerinde kullanılan çok sayıda şarkının müziği Rahbani kardeşlere aittir.",
+     "spoken": "bin dokuz yüz yetmişlerin Yeşilçam filmlerinde kullanılan çok sayıda şarkının müziği Rahbani kardeşlere aittir.",
+     "got": "Rahbani kardeşlere ait müzikli çok sayıda şarkı, 1970'lerin Yeşilçam filmlerinde kullanılmıştır."
+    },
+    {
+     "id": "008",
+     "written": "Sezon, 4 Haziran 2018'de yayımlanan 12. bölümü ile sona ermiştir.",
+     "spoken": "Sezon, dört haziran iki bin on sekizde yayımlanan on ikinci bölümü ile sona ermiştir.",
+     "got": "Sezon, dördüncü Haziran二零一八年发表的第十二集之后结束了。"
+    },
+    {
+     "id": "010",
+     "written": "Keçeçioğlu Muhammed 1864 yılında Şuşa şehrinde doğmuştur.",
+     "spoken": "Keçeçioğlu Muhammed bin sekiz yüz altmış dört yılında Şuşa şehrinde doğmuştur.",
+     "got": "Keçeçioğlu Muhammed 1864 yılında Şuşa şehrinde doğmuştur."
+    },
+    {
+     "id": "011",
+     "written": "2020'lerde Amerika Birleşik Devletleri animasyon filmleri",
+     "spoken": "iki bin yirmilerde Amerika Birleşik Devletleri animasyon filmleri",
+     "got": "yüzlerde Amerika Birleşik Devletleri animasyon filmleri"
+    },
+    {
+     "id": "012",
+     "written": "Komünün nüfusu 31 Aralık 2010 tarihi itibarıyla 1.527'dir.",
+     "spoken": "Komünün nüfusu otuz bir aralık iki bin on tarihi itibarıyla bin beş yüz yirmi yedidir.",
+     "got": "Komünün nüfusu 31 Aralık 2010 tarihi itibarıyla bir bin beş yüz yirmi yedi'dir."
+    },
+    {
+     "id": "014",
+     "written": "ABD Nüfus Sayımı'nın 2016 yılı Topluluk Anketi (Community Survey), kökenleri bir veya fazla ırktan oluşan Çin asıllı Amerikalıların nüfusunun olduğunu tahmin etmektedir.",
+     "spoken": "ABD Nüfus Sayımı'nın iki bin on altı yılı Topluluk Anketi (Community Survey), kökenleri bir veya fazla ırktan oluşan Çin asıllı Amerikalıların nüfusunun olduğunu tahmin etmektedir.",
+     "got": "ABD Nüfus Sayımı'nın 2016 yılı Topluluk Anketi, kökenleri bir veya fazla ırktan oluşan Çin asıllı Amerikalıların nüfusunun bir kısmını oluşturduğunu tahmin etmektedir."
+    },
+    {
+     "id": "017",
+     "written": "2017 EuroBasket Kadınlar'da turnuvanın en iyi beşine seçildi ve 19 sayı ortalaması ile en skorer ikinci oyuncu, 9.6 ribaunt ortalamasıyla da bu kategoride üçüncü oldu.",
+     "spoken": "iki bin on yedi EuroBasket Kadınlar'da turnuvanın en iyi beşine seçildi ve on dokuz sayı ortalaması ile en skorer ikinci oyuncu, dokuz virgül altı ribaunt ortalamasıyla da bu kategoride üçüncü oldu.",
+     "got": "2017 EuroBasket Kadınlar'da turnuvanın en iyi beşine seçildi ve 19 sayı ortalaması ile en skorer ikinci oyuncu oldu, 9,6 ribaunt ortalamasıyla da bu kategoride üçüncü oldu."
+    },
+    {
+     "id": "018",
+     "written": "10 Mart 2018'de SXSW film festivalinde gösterime giren film, 1 Haziran 2018'de ABD'de, 14 Haziran 2018'de Avustralya'da ve 31 Ağustos 2018’de Türkiye'de gösterime girdi.",
+     "spoken": "on mart iki bin on sekizde SXSW film festivalinde gösterime giren film, bir haziran iki bin on sekizde ABD'de, on dört haziran iki bin on sekizde Avustralya'da ve otuz bir ağustos iki bin on sekizde Türkiye'de gösterime girdi.",
+     "got": "10 Mart 2018'de SXSW film festivalinde gösterime giren film, 1 Haziran 2018'de ABD'de, 14 Haziran 2018'de Avustralya'da ve 31 Ağustos 2018'de Türkiye'de gösterime girdi."
+    },
+    {
+     "id": "021",
+     "written": "2017 yılında Miss Universe güzellik yarışmasında Myanmar'ı temsil etmiştir.",
+     "spoken": "iki bin on yedi yılında Miss Universe güzellik yarışmasında Myanmar'ı temsil etmiştir.",
+     "got": "2017 yılında Miss Universe güzellik yarışmasında Myanmar'ı temsil etmiştir."
+    },
+    {
+     "id": "022",
+     "written": "Aynı çalışma, Joseph-Louis Lagrange'in yararlılığını fark ettiği ve onu \"diferansiyel hesabın ana temeli\" olarak adlandırdığı 1772 yılına kadar önemi bilinmeyen, tanınmış Taylor teoremini içermektedir.",
+     "spoken": "Aynı çalışma, Joseph-Louis Lagrange'in yararlılığını fark ettiği ve onu \"diferansiyel hesabın ana temeli\" olarak adlandırdığı bin yedi yüz yetmiş iki yılına kadar önemi bilinmeyen, tanınmış Taylor teoremini içermektedir.",
+     "got": "Aynı çalışma, Joseph-Louis Lagrange'in yararlılığını fark ettiği ve onu \"diferansiyel hesabın ana temeli\" olarak adlandırdığı 1772 yılına kadar önemi bilinmeyen, tanınmış Taylor teoremini içermektedir."
+    },
+    {
+     "id": "023",
+     "written": "Salamat Bölgesi, Çad'ın 22 bölgesinden birisidir.",
+     "spoken": "Salamat Bölgesi, Çad'ın yirmi iki bölgesinden birisidir.",
+     "got": "Salamat Bölgesi, Çad'ın dokuzuncu bölgesinden biridir."
+    },
+    {
+     "id": "024",
+     "written": "4 alt ile (department) ayrılır.",
+     "spoken": "dört alt ile (department) ayrılır.",
+     "got": "dört alt ile (departman) ayrılır."
+    },
+    {
+     "id": "025",
+     "written": "2013 yılında Alanyaspor'a imza atmıştır.",
+     "spoken": "iki bin on üç yılında Alanyaspor'a imza atmıştır.",
+     "got": "2013 yılında Alanyaspor'a imza atmıştır."
+    },
+    {
+     "id": "026",
+     "written": "Haftada 140.000 kere basılan dergi, Macaristan'ın önde gelen haber yayınlarındandır.",
+     "spoken": "Haftada yüz kırk bin kere basılan dergi, Macaristan'ın önde gelen haber yayınlarındandır.",
+     "got": "Haftada 140 bin kere basılan dergi, Macaristan'ın önde gelen haber yayınlarındandır."
+    },
+    {
+     "id": "027",
+     "written": "Logone Oriental Bölgesi (Fransızca: Doğu Logone), Çad'ın 22 bölgesinden birisidir.",
+     "spoken": "Logone Oriental Bölgesi (Fransızca: Doğu Logone), Çad'ın yirmi iki bölgesinden birisidir.",
+     "got": "Logone Oriental Bölgesi (Fransızca: Doğu Logone), Çad'ın 22 bölgesinden biridir."
+    },
+    {
+     "id": "029",
+     "written": "Tunceli iline 25 km, Mazgirt ilçesine 21 km uzaklıktadır.",
+     "spoken": "Tunceli iline yirmi beş kilometre, Mazgirt ilçesine yirmi bir kilometre uzaklıktadır.",
+     "got": "Tunceli iline yirmi beş kilometre, Mazgirt ilçesine on bir kilometre uzaklıktadır."
+    },
+    {
+     "id": "030",
+     "written": "1840 yılında 87 Müslüman ve 6 Ermeni olmak üzere 93 hane bulunan köyde, 303 Müslüman ve 25 Ermeni (4'ü İstanbul'a gitmiş) olmak üzere 328 erkek yaşamaktaydı.",
+     "spoken": "bin sekiz yüz kırk yılında seksen yedi Müslüman ve altı Ermeni olmak üzere doksan üç hane bulunan köyde, üç yüz üç Müslüman ve yirmi beş Ermeni (dördü İstanbul'a gitmiş) olmak üzere üç yüz yirmi sekiz erkek yaşamaktaydı.",
+     "got": "1840 yılında 87 Müslüman ve 6 Ermeni olmak üzere toplam 93 hane bulunan köyde, 303 Müslüman ve 25 Ermeni (4'si İstanbul'a gitmiş) olmak üzere 328 erkek yaşamaktaydı."
+    },
+    {
+     "id": "031",
+     "written": "Daha önceleri Karapınarşeyhbızınlı köyüne bağlı bir mahalle iken, 20 Mart 1952'de köy statüsü kazandı.",
+     "spoken": "Daha önceleri Karapınarşeyhbızınlı köyüne bağlı bir mahalle iken, yirmi mart bin dokuz yüz elli ikide köy statüsü kazandı.",
+     "got": "Daha önceleri Karapınarşeyhbızınlı köyüne bağlı bir mahalle iken, 20 Mart 1952'de köy statüsü kazandı."
+    },
+    {
+     "id": "032",
+     "written": "Tunceli iline 143 km, Elazığ iline 90 km, Çemişgezek ilçesine 20 km uzaklıktadır.",
+     "spoken": "Tunceli iline yüz kırk üç kilometre, Elazığ iline doksan kilometre, Çemişgezek ilçesine yirmi kilometre uzaklıktadır.",
+     "got": "Tunceli iline yarım bin dört yüz kilometre, Elazığ iline doksan kilometre, Çemişgezek ilçesine yirmi kilometre uzaklıktadır."
+    },
+    {
+     "id": "033",
+     "written": "Köyün hemen üzerindeki kayalık alanda, köye adını veren kalenin Urartular döneminde MÖ 7. yüzyıl başlarında yapıldığı düşünülmektedir.",
+     "spoken": "Köyün hemen üzerindeki kayalık alanda, köye adını veren kalenin Urartular döneminde MÖ yedinci yüzyıl başlarında yapıldığı düşünülmektedir.",
+     "got": "Köyün hemen üzerindeki kayalık alanda, köye adını veren kalenin Urartular döneminde MÖ 7. yüzyıl başlarında yapıldığı düşünülmektedir."
+    },
+    {
+     "id": "034",
+     "written": "Sadece 99 günlük bir saltanattan sonra her iki Senatör kökenli İmparator Roma Senatosu'na gösterdiler ki, imparatorlukta iktidar için orduya karşı mücadele etmek artık mümkün değildi.",
+     "spoken": "Sadece doksan dokuz günlük bir saltanattan sonra her iki Senatör kökenli İmparator Roma Senatosu'na gösterdiler ki, imparatorlukta iktidar için orduya karşı mücadele etmek artık mümkün değildi.",
+     "got": "Sadece 99 günlik bir saltanattan sonra her iki senatör kökenli İmparator Roma Senatosu'na gösterdiler ki, imparatorlukta iktidar için orduya karşı mücadele artık mümkün değildi."
+    },
+    {
+     "id": "035",
+     "written": "2004 Avrupa Futbol Şampiyonası futbolcuları",
+     "spoken": "iki bin dört Avrupa Futbol Şampiyonası futbolcuları",
+     "got": "yüz yirmi dört Avrupa Futbol Şampiyonası futbolcuları"
+    },
+    {
+     "id": "036",
+     "written": "Ateni Sioni Kilisesi'ndeki MS 735 tarihli yazıtlarda Stepanoz'dan bahsedilmektedir.",
+     "spoken": "Ateni Sioni Kilisesi'ndeki MS yedi yüz otuz beş tarihli yazıtlarda Stepanoz'dan bahsedilmektedir.",
+     "got": "Ateni Sioni Kilisesi'ndeki MS 735 tarihli yazıtlarda Stepanoz'dan bahsedilmektedir."
+    },
+    {
+     "id": "037",
+     "written": "Larenjit belirtileri sarkoidozu olan kişilerin sadece %0,5-5'inde bulunur.",
+     "spoken": "Larenjit belirtileri sarkoidozu olan kişilerin sadece yüzde sıfır virgül beş ile beşinde bulunur.|Larenjit belirtileri sarkoidozu olan kişilerin sadece yüzde sıfır virgül beş beşinde bulunur.|Larenjit belirtileri sarkoidozu olan kişilerin sadece yüzde sıfır virgül beş ila beşinde bulunur.",
+     "got": "Larenjit belirtileri sarkoidozu olan kişilerin sadece yüzde 0,5 ile 5'inde bulunur."
+    },
+    {
+     "id": "038",
+     "written": "Namazu-e: Earthquake catfish prints from the period after the Great Ansei Earthquake struck the city of Edo (now Tokyo) in November 1855.",
+     "spoken": "Namazu-e: Earthquake catfish prints from the period after the Great Ansei Earthquake struck the city of Edo (now Tokyo) in November bin sekiz yüz elli beş.",
+     "got": "Namazu-e: Earthquake catfish prints from the period after the Great Ansei Earthquake struck the city of Edo (now Tokyo) in November 1855."
+    },
+    {
+     "id": "041",
+     "written": "Komünün nüfusu 31 Aralık 2004 tarihi itibarıyla 15.557'dir.",
+     "spoken": "Komünün nüfusu otuz bir aralık iki bin dört tarihi itibarıyla on beş bin beş yüz elli yedidir.",
+     "got": "Komünün nüfusu 31 Aralık Ekim Bin Dört tarihi itibarıyla On Beş Bin Beş Yüz Yedi'dir."
+    },
+    {
+     "id": "043",
+     "written": "Kazakistan'da 19. yüzyıldan bu yana önemli bir Rus nüfusu olmuştur.",
+     "spoken": "Kazakistan'da on dokuzuncu yüzyıldan bu yana önemli bir Rus nüfusu olmuştur.",
+     "got": "Kazakistan'da 19. yüzyıldan bu yana önemli bir Rus nüfusu vardır."
+    },
+    {
+     "id": "044",
+     "written": "Gişe Memuru filminde konuk oyuncu olarak yer almış, 2011 yılı Kasım ayında vizyona giren Musallat 2: Lanet isimli filmde rol almıştır ve Tatar Ramazan dizisinde Ayşe karakterini canlandırmıştır.",
+     "spoken": "Gişe Memuru filminde konuk oyuncu olarak yer almış, iki bin on bir yılı Kasım ayında vizyona giren Musallat iki: Lanet isimli filmde rol almıştır ve Tatar Ramazan dizisinde Ayşe karakterini canlandırmıştır.",
+     "got": "Gişe Memuru filminde konuk oyuncu olarak yer almış, 2011 Kasım ayında vizyona giren Musallat 2: Lanet isimli filmde rol almıştır ve Tatar Ramazan dizisinde Ayşe karakterini canlandırmıştır."
+    },
+    {
+     "id": "045",
+     "written": "2015 yılında Riot Games Türkiye bünyesinde maç sunumu ve yorumculuğuna başlamıştır.",
+     "spoken": "iki bin on beş yılında Riot Games Türkiye bünyesinde maç sunumu ve yorumculuğuna başlamıştır.",
+     "got": "2015 yılında Riot Games Türkiye bünyesinde maç sunumu ve yorumculuğuna başlamıştır."
+    },
+    {
+     "id": "046",
+     "written": "1988 yılında Apple IIGS platformu için satışa sunulan oyun, sonradan Amiga platformuna da uyarlandı.",
+     "spoken": "bin dokuz yüz seksen sekiz yılında Apple IIGS platformu için satışa sunulan oyun, sonradan Amiga platformuna da uyarlandı.",
+     "got": "1988 yılında Apple IIGS platformu için satışa sunulan oyun, sonradan Amiga platformuna da uyarlandı."
+    },
+    {
+     "id": "047",
+     "written": "Adana Altın Koza Film Festivali, 17-24 Eylül 2011 tarihleri arasında Adana Büyükşehir Belediyesi tarafından düzenlenen film festivali.",
+     "spoken": "Adana Altın Koza Film Festivali, on yedi ile yirmi dört eylül iki bin on bir tarihleri arasında Adana Büyükşehir Belediyesi tarafından düzenlenen film festivali.|Adana Altın Koza Film Festivali, on yedi yirmi dört eylül iki bin on bir tarihleri arasında Adana Büyükşehir Belediyesi tarafından düzenlenen film festivali.|Adana Altın Koza Film Festivali, on yedi ila yirmi dört eylül iki bin on bir tarihleri arasında Adana Büyükşehir Belediyesi tarafından düzenlenen film festivali.",
+     "got": "Adana Altın Koza Film Festivali, 17-24 Eylül 2011 tarihleri arasında Adana Büyükşehir Belediyesi tarafından düzenlenen film festivali."
+    },
+    {
+     "id": "048",
+     "written": "Davis ve Levi Strauss & Co. ortaklığıyla icat edilmiş, patenti de 1873'te Davis ve Levi Strauss tarafından alınmıştır.",
+     "spoken": "Davis ve Levi Strauss & Co. ortaklığıyla icat edilmiş, patenti de bin sekiz yüz yetmiş üçte Davis ve Levi Strauss tarafından alınmıştır.|Davis ve Levi Strauss and Co. ortaklığıyla icat edilmiş, patenti de bin sekiz yüz yetmiş üçte Davis ve Levi Strauss tarafından alınmıştır.",
+     "got": "Davis ve Levi Strauss & Co. ortaklığıyla icat edilmiş, patenti de 1873'te Davis ve Levi Strauss tarafından alınmıştır."
+    },
+    {
+     "id": "049",
+     "written": "Punk ve Rock kültürünü taşıyan seri, 1 Mayıs 2004 ve 15 Ocak 2005 tarihleri arasında toplam 2 sezon (26 bölüm) olarak Toonami kuşağında yayınlanmış, düşük reytinglerden dolayı seri iptal edilmiştir.",
+     "spoken": "Punk ve Rock kültürünü taşıyan seri, bir mayıs iki bin dört ve on beş ocak iki bin beş tarihleri arasında toplam iki sezon (yirmi altı bölüm) olarak Toonami kuşağında yayınlanmış, düşük reytinglerden dolayı seri iptal edilmiştir.",
+     "got": "Punk ve Rock kültürünü taşıyan seri, 1 Mayıs 2004 ve 15 Ocak 2005 tarihleri arasında toplam 2 sezon (26 bölüm) olarak Toonami kuşağında yayınlanmış, düşük reytinglerden dolayı seri iptal edilmiştir."
+    },
+    {
+     "id": "050",
+     "written": "Windows 8, büyük diskleri (TB) daha iyi kullanma özelliği de eklenmiştir.",
+     "spoken": "Windows sekiz, büyük diskleri (TB) daha iyi kullanma özelliği de eklenmiştir.",
+     "got": "Windows 8, büyük diskleri (terabiytlere) daha iyi kullanma özelliği de eklenmiştir."
+    },
+    {
+     "id": "051",
+     "written": "Türkiye Kupasında ise Final'de Galatasaray'a ile 1 - 0 yenilerek turnuvayı finalist olarak bitirmiştir.Kupa Finalisti olduğundan bir sonraki sene 2014-15 UEFA Avrupa Ligi'ne ikinci öneleme turundan katılacaktır.",
+     "spoken": "Türkiye Kupasında ise Final'de Galatasaray'a ile bir sıfır yenilerek turnuvayı finalist olarak bitirmiştir.Kupa Finalisti olduğundan bir sonraki sene iki bin on dört ile on beş UEFA Avrupa Ligi'ne ikinci öneleme turundan katılacaktır.|Türkiye Kupasında ise Final'de Galatasaray'a ile bir sıfır yenilerek turnuvayı finalist olarak bitirmiştir.Kupa Finalisti olduğundan bir sonraki sene iki bin on dört on beş UEFA Avrupa Ligi'ne ikinci öneleme turundan katılacaktır.|Türkiye Kupasında ise Final'de Galatasaray'a ile bir sıfır yenilerek turnuvayı finalist olarak bitirmiştir.Kupa Finalisti olduğundan bir sonraki sene iki bin on dört ila on beş UEFA Avrupa Ligi'ne ikinci öneleme turundan katılacaktır.",
+     "got": "Türkiye Kupasında ise Final'de Galatasaray'a ile 1-0 yenilerek turnuvayı finalist olarak bitirmiştir. Kupa Finalisti olduğundan bir sonraki sezon 2014-15 UEFA Avrupa Ligi'ne ikinci oneme turundan katılacaktır."
+    },
+    {
+     "id": "052",
+     "written": "EuroBasket Kadınlar 2013 kadrosudur.",
+     "spoken": "EuroBasket Kadınlar iki bin on üç kadrosudur.",
+     "got": "EuroBasket Kadınlar 2013 kadrosudur."
+    },
+    {
+     "id": "054",
+     "written": "Başkanlığını, 2001'den beri Bernard Amsalem yürütmektedir.",
+     "spoken": "Başkanlığını, iki bin birden beri Bernard Amsalem yürütmektedir.",
+     "got": "Başkanlığını, yirmi birinci yılından beri Bernard Amsalem yürütmektedir."
+    },
+    {
+     "id": "055",
+     "written": "60–90 cm uzunluğunda bir sapa takılı, genellikle bronz veya çelikten bir kancadan oluşmaktadır.",
+     "spoken": "altmış ile doksan santimetre uzunluğunda bir sapa takılı, genellikle bronz veya çelikten bir kancadan oluşmaktadır.|altmış doksan santimetre uzunluğunda bir sapa takılı, genellikle bronz veya çelikten bir kancadan oluşmaktadır.|altmış ila doksan santimetre uzunluğunda bir sapa takılı, genellikle bronz veya çelikten bir kancadan oluşmaktadır.",
+     "got": "altı_on_bakır_üzerinde_ doksan santimetre uzunluğunda_bir_sapa_takılı,_genellikle_bronz_veya_çelikten_bir_kancadan_oluşmaktadır."
+    },
+    {
+     "id": "056",
+     "written": "TBMM 9. dönem Kırşehir milletvekilleri",
+     "spoken": "TBMM dokuzuncu dönem Kırşehir milletvekilleri",
+     "got": "TBMM dokuz. dönem Kırşehir milletvekilleri"
+    },
+    {
+     "id": "057",
+     "written": "2013 Akdeniz Oyunları'nda erkekler 5000 metre mücadelesi 29 Haziran'da Nevin Yanıt Atletizm Kompleksi'nde yapıldı.",
+     "spoken": "iki bin on üç Akdeniz Oyunları'nda erkekler beş bin metre mücadelesi yirmi dokuz haziranda Nevin Yanıt Atletizm Kompleksi'nde yapıldı.",
+     "got": "2013 Akdeniz Oyunları'nda erkekler 5000 metre mücadelesi 29 Haziran'da Nevin Yanıt Atletizm Kompleksi'nde yapıldı."
+    },
+    {
+     "id": "058",
+     "written": "1930'da Türkiye'de kurulan oluşumlar",
+     "spoken": "bin dokuz yüz otuzda Türkiye'de kurulan oluşumlar",
+     "got": "yüz otuz da Türkiye'de kurulan oluşumlar"
+    },
+    {
+     "id": "061",
+     "written": "Belediyede 18 bucak (Por.: freguesia) yer almaktadır.",
+     "spoken": "Belediyede on sekiz bucak (Por.: freguesia) yer almaktadır.",
+     "got": "Belediyedeonestlyeightbucak(Por.:freguesia)yeralmaktadır."
+    },
+    {
+     "id": "062",
+     "written": "Belediyede 20 bucak (Por.: freguesia) yer almaktadır.",
+     "spoken": "Belediyede yirmi bucak (Por.: freguesia) yer almaktadır.",
+     "got": "Belediyede 20 bucak yer almaktadır."
+    },
+    {
+     "id": "063",
+     "written": "Mart 2002'de dergi ile birlikte kitap olarak yayınlanan kadın ile aile odaklı Şebnem, Temmuz 2002'de ek dergi olarak üç ayda bir dergiyle birlikte verilmeye başlandı.",
+     "spoken": "Mart iki bin ikide dergi ile birlikte kitap olarak yayınlanan kadın ile aile odaklı Şebnem, Temmuz iki bin ikide ek dergi olarak üç ayda bir dergiyle birlikte verilmeye başlandı.",
+     "got": "Mart iki bin iki'de dergi ile birlikte kitap olarak yayınlanan Kadın ve Aile odaklı Şebnem, Temmuz iki bin iki'de ek dergi olarak üç ayda bir dergiyle birlikte verilmeye başladı."
+    },
+    {
+     "id": "064",
+     "written": "Belediyede 5 bucak (Por.: freguesia) yer almaktadır.",
+     "spoken": "Belediyede beş bucak (Por.: freguesia) yer almaktadır.",
+     "got": "Belediyede beş bucak yer almaktadır."
+    },
+    {
+     "id": "065",
+     "written": "Daha önceleri Erentepe'ye bağlı bir mahalle iken, 21 Haziran 1955'te köy statüsü kazandı.",
+     "spoken": "Daha önceleri Erentepe'ye bağlı bir mahalle iken, yirmi bir haziran bin dokuz yüz elli beşte köy statüsü kazandı.",
+     "got": "Daha önceleri Erentepe'ye bağlı bir mahalle iken, 21 Haziran 1955'te köy statüsü kazandı."
+    },
+    {
+     "id": "066",
+     "written": "1997 yılında çekilen The A.C.S.",
+     "spoken": "bin dokuz yüz doksan yedi yılında çekilen The A.C.S.",
+     "got": "1997 yılında çekilen The A. C. S."
+    },
+    {
+     "id": "067",
+     "written": "Türkiye 21 yaş altı millî futbol takımı futbolcuları",
+     "spoken": "Türkiye yirmi bir yaş altı millî futbol takımı futbolcuları",
+     "got": "Türkiye yirmi bir yaş altı milli futbol takımının futbolcuları"
+    },
+    {
+     "id": "068",
+     "written": "Nüfusu, 31 Mart 2007 itibarıyla 41293 olarak tespit edilmiştir.",
+     "spoken": "Nüfusu, otuz bir mart iki bin yedi itibarıyla kırk bir bin iki yüz doksan üç olarak tespit edilmiştir.",
+     "got": "Nüfusu, üç milyon bir yüz doksan üç olarak tespit edilmiştir, 31 Mart 2007 itibarıyla."
+    },
+    {
+     "id": "069",
+     "written": "1960 yılında Albay rütbesindeyken 27 Mayıs 1960 darbesini hazırlayan gruba katıldı.",
+     "spoken": "bin dokuz yüz altmış yılında Albay rütbesindeyken yirmi yedi mayıs bin dokuz yüz altmış darbesini hazırlayan gruba katıldı.",
+     "got": "1960 yılında albay rütbesindeyken 27 Mayıs 1960 darbesini hazırlayan gruba katıldı."
+    },
+    {
+     "id": "070",
+     "written": "İbişin Rüyası : Tarık Buğra - Konya Devlet Tiyatrosu - 2011",
+     "spoken": "İbişin Rüyası : Tarık Buğra - Konya Devlet Tiyatrosu - iki bin on bir",
+     "got": "İbişin Rüyası : Tarık Buğra - Konya Devlet Tiyatrosu - 2011"
+    },
+    {
+     "id": "071",
+     "written": "Kelly 14 Eylül 1982 tarihinde geçirdiği bir trafik kazası sonucu 52 yaşında ölmüştür.",
+     "spoken": "Kelly on dört eylül bin dokuz yüz seksen iki tarihinde geçirdiği bir trafik kazası sonucu elli iki yaşında ölmüştür.",
+     "got": "Kelly 14 Eylül 1982 tarihinde geçirdiği bir trafik kazası sonucu 52 yaşında ölmüştür."
+    },
+    {
+     "id": "072",
+     "written": "7 Nisan 2016 tarihinden önce işlenmiş olan kişisel verilerin KVKK’ya uyumu için verilen süre 7 Nisan 2018 tarihinde sona ermiştir.",
+     "spoken": "yedi nisan iki bin on altı tarihinden önce işlenmiş olan kişisel verilerin KVKK’ya uyumu için verilen süre yedi nisan iki bin on sekiz tarihinde sona ermiştir.",
+     "got": "7 Nisan 2016 tarihinden önce işlenmiş olan kişisel verilerin KVKK'a uyumu için verilen süre 7 Nisan 2018 tarihinde sona ermiştir."
+    },
+    {
+     "id": "074",
+     "written": "Koleksiyon, Klee'nin Arab Song (1932) ve Picture Album (1937) gibi eşit sayıda eserinin yanı sıra soyut dışavurumcu sanatçı Mark Rothko'nun yedi parçasını içermektedir.",
+     "spoken": "Koleksiyon, Klee'nin Arab Song (bin dokuz yüz otuz iki) ve Picture Album (bin dokuz yüz otuz yedi) gibi eşit sayıda eserinin yanı sıra soyut dışavurumcu sanatçı Mark Rothko'nun yedi parçasını içermektedir.",
+     "got": "Koleksiyon, Klee'nin \"Arab Song\" (1932) ve \"Picture Album\" (1937) gibi eşit sayıda eserinin yanı sıra, soyut dışavurumcu sanatçı Mark Rothko'nun yedi parçasını içermektedir."
+    },
+    {
+     "id": "075",
+     "written": "Mehmet Halit Demir (15 Haziran 1970, Kızıltepe, Mardin) Türk siyasetçidir.",
+     "spoken": "Mehmet Halit Demir (on beş haziran bin dokuz yüz yetmiş, Kızıltepe, Mardin) Türk siyasetçidir.",
+     "got": "Mehmet Halit Demir (onbeş Haziran yediyişi bin yirmi, Kızıltepe, Mardin) Türk siyasetçidir."
+    },
+    {
+     "id": "077",
+     "written": "2007 Türkiye genel seçimlerinde Adalet ve Kalkınma Partisi'nden Kütahya milletvekili seçilmiştir.",
+     "spoken": "iki bin yedi Türkiye genel seçimlerinde Adalet ve Kalkınma Partisi'nden Kütahya milletvekili seçilmiştir.",
+     "got": "Yıl 二零零七年土耳其 geral seçimlerinde Adalet ve Kalkınma Partisi'nden Kütahya milletvekili seçilmiştir."
+    },
+    {
+     "id": "078",
+     "written": "2007 Türkiye genel seçimlerinde bağımsız olarak Bitlis milletvekili seçilmiştir.",
+     "spoken": "iki bin yedi Türkiye genel seçimlerinde bağımsız olarak Bitlis milletvekili seçilmiştir.",
+     "got": "2007 Türkiye genel seçimlerinde bağımsız olarak Bitlis milletvekili seçilmiştir."
+    },
+    {
+     "id": "079",
+     "written": "Fransız astronom Edouard Stephan tarafından 1881 yılında 80,01 cm (31,5 inç) çaplı aynalı tip bir teleskopla keşfedilmiştir.",
+     "spoken": "Fransız astronom Edouard Stephan tarafından bin sekiz yüz seksen bir yılında seksen virgül sıfır bir santimetre (otuz bir buçuk inç) çaplı aynalı tip bir teleskopla keşfedilmiştir.",
+     "got": "Fransız astronom Edouard Stephan tarafından 1881 yılında 80,01 cm (31,5 inci) çaplı aynalı tip bir teleskopla keşfedilmiştir."
+    },
+    {
+     "id": "080",
+     "written": "İngiliz astronom William Herschel tarafından 1785 yılında 47,5 cm (18,7 inç) çaplı aynalı tip bir teleskopla keşfedilmiştir.",
+     "spoken": "İngiliz astronom William Herschel tarafından bin yedi yüz seksen beş yılında kırk yedi buçuk santimetre (on sekiz virgül yedi inç) çaplı aynalı tip bir teleskopla keşfedilmiştir.",
+     "got": "İngiliz astronom William Herschel tarafından 1785 yılında 47,5 cm (18,7 inç) çaplı aynalı tip bir teleskopla keşfedilmiştir."
+    },
+    {
+     "id": "081",
+     "written": "Amerikan astronom Ormond Stone tarafından 1886 yılında 66,04 cm (26 inç) çaplı mercekli tip bir teleskopla keşfedilmiştir.",
+     "spoken": "Amerikan astronom Ormond Stone tarafından bin sekiz yüz seksen altı yılında altmış altı virgül sıfır dört santimetre (yirmi altı inç) çaplı mercekli tip bir teleskopla keşfedilmiştir.",
+     "got": "Amerikan astronom Ormond Stone tarafından 1886 yılında 66,04 cm (26 inç) çaplı mercekli tip bir teleskopla keşfi yapılmıştır."
+    },
+    {
+     "id": "083",
+     "written": "NGC 1297, Yeni Genel Katalog'da yer alan bir galaksidir.",
+     "spoken": "NGC bin iki yüz doksan yedi, Yeni Genel Katalog'da yer alan bir galaksidir.",
+     "got": "NGC 1297, Yeni Genel Katalog'da yer alan bir galaksidir."
+    },
+    {
+     "id": "085",
+     "written": "İngiliz astronom John Herschel tarafından 1834 yılında 47,5 cm (18,7 inç) çaplı aynalı tip bir teleskopla keşfedilmiştir.",
+     "spoken": "İngiliz astronom John Herschel tarafından bin sekiz yüz otuz dört yılında kırk yedi buçuk santimetre (on sekiz virgül yedi inç) çaplı aynalı tip bir teleskopla keşfedilmiştir.",
+     "got": "İngiliz astronom John Herschel tarafından 1834 yılında 47,5 cm (18,7 inç) çaplı aynalı tip bir teleskopla keşfedilmiştir."
+    },
+    {
+     "id": "087",
+     "written": "Mahalleye yaklaşık 800 mt uzaklıkta bulunan 42.250 m² alanda kireç taşından oluşan tepenin etrafında genç roma dönemine ait MÖ 500 - MS 500 yılarında yapılan kaya mezar bulunmaktadır.",
+     "spoken": "Mahalleye yaklaşık sekiz yüz mt uzaklıkta bulunan kırk iki bin iki yüz elli metrekare alanda kireç taşından oluşan tepenin etrafında genç roma dönemine ait MÖ beş yüz - MS beş yüz yılarında yapılan kaya mezar bulunmaktadır.",
+     "got": "Mahalleye yaklaşık 800 metre uzaklıkta bulunan 42.250 metrekare alanda kireç taşından oluşan tepenin etrafında genç Roma dönemine ait MÖ 500 - MS 500 yılları arasında yapılan kaya mezar bulunmaktadır."
+    },
+    {
+     "id": "089",
+     "written": "Diyarbakır il merkezine 40 km, Eğil ilçesine 11 km uzaklıktadır.",
+     "spoken": "Diyarbakır il merkezine kırk kilometre, Eğil ilçesine on bir kilometre uzaklıktadır.",
+     "got": "Diyarbakır il merkezine elli dokuz kilometre, Eğil ilçesine on bir kilometre uzaklıktadır."
+    },
+    {
+     "id": "090",
+     "written": "Diyarbakır il merkezine 72 km, Ergani ilçesine 12 km uzaklıktadır.",
+     "spoken": "Diyarbakır il merkezine yetmiş iki kilometre, Ergani ilçesine on iki kilometre uzaklıktadır.",
+     "got": "Diyarbakır il merkezine 72 kilometre, Ergani ilçesine 12 kilometre uzaklıktadır."
+    },
+    {
+     "id": "091",
+     "written": "Diyarbakır iline 104 km, Dicle ilçesine 20 km uzaklıktadır.",
+     "spoken": "Diyarbakır iline yüz dört kilometre, Dicle ilçesine yirmi kilometre uzaklıktadır.",
+     "got": "Diyarbakır iline 104 kilometre, Dicle ilçesine 20 kilometre uzaklıktadır."
+    },
+    {
+     "id": "092",
+     "written": "Diyarbakır il merkezine 40 km, Ergani ilçesine 19 km uzaklıktadır.",
+     "spoken": "Diyarbakır il merkezine kırk kilometre, Ergani ilçesine on dokuz kilometre uzaklıktadır.",
+     "got": "Diyarbakır il merkezine 40 kilometre, Ergani ilçesine 19 kilometre uzaklıktadır."
+    },
+    {
+     "id": "093",
+     "written": "Bu, bilinen 5 ile 10 yaş arası biyolojik annelerin bir listesidir.",
+     "spoken": "Bu, bilinen beş ile on yaş arası biyolojik annelerin bir listesidir.",
+     "got": "Bu, bilinen beş ile on yaş arası biyolojik annelerin bir listesidır."
+    },
+    {
+     "id": "094",
+     "written": "Şehirdeki nüfus dağılımı ise %97,7 Beyaz, %0,3 Yerli Amerikan, ve %1,4'ünün ise diğer halklardan oluştuğu tespit edilmiştir.",
+     "spoken": "Şehirdeki nüfus dağılımı ise yüzde doksan yedi virgül yedi Beyaz, yüzde sıfır virgül üç Yerli Amerikan, ve yüzde bir virgül dördünün ise diğer halklardan oluştuğu tespit edilmiştir.",
+     "got": "Şehirdeki nüfus dağılımı ise %97,7 Beyaz, %0,3 Yerli Amerikan ve %1,4'sü diğer halklardan oluştuğu tespit edilmiştir."
+    },
+    {
+     "id": "096",
+     "written": "15 Mart 2010 tarihinde yapılan bir nüfus sayımına göre şehrin nüfusunun 1044 kişiden, 374 evden ve 191 aileden oluştuğu tespit edilmiştir.",
+     "spoken": "on beş mart iki bin on tarihinde yapılan bir nüfus sayımına göre şehrin nüfusunun bin kırk dört kişiden, üç yüz yetmiş dört evden ve yüz doksan bir aileden oluştuğu tespit edilmiştir.",
+     "got": "15 Mart 2010 tarihinde yapılan bir nüfus sayımına göre şehrin nüfusunun 1044 kişiden, 374 evden ve 191 aileden oluştuğu tespit edilmiştir."
+    },
+    {
+     "id": "097",
+     "written": "1974 yapımı başrolünde olduğu Grizzly Adams adlı tv yapımı ile bilinir.",
+     "spoken": "bin dokuz yüz yetmiş dört yapımı başrolünde olduğu Grizzly Adams adlı tv yapımı ile bilinir.",
+     "got": "1974 yapımı, başrolünde olduğu \"Grizzly Adams\" adlı TV yapımı ile bilinir."
+    },
+    {
+     "id": "099",
+     "written": "Second edition: Facts on File, 2004.",
+     "spoken": "Second edition: Facts on File, iki bin dört.",
+     "got": "İkinci baskısı: Facts on File,二〇�四 年。"
+    },
+    {
+     "id": "100",
+     "written": "İnşası 1904 ile 1907 yılları arasında yer aldı.",
+     "spoken": "İnşası bin dokuz yüz dört ile bin dokuz yüz yedi yılları arasında yer aldı.",
+     "got": "İnşası doksan dört ile dokuzyüzyedi yılları arasında yer aldı."
+    },
+    {
+     "id": "101",
+     "written": "Yaşları 15 ila 17 arasında değişen ve Türkiye Gençlik Birliği (TGB) üyesi olduğu belirtilen yaklaşık 10 kişilik bir grup İtalyan gemilerini protesto etmek için limana gelmişti.",
+     "spoken": "Yaşları on beş ila on yedi arasında değişen ve Türkiye Gençlik Birliği (TGB) üyesi olduğu belirtilen yaklaşık on kişilik bir grup İtalyan gemilerini protesto etmek için limana gelmişti.",
+     "got": "Yaşları on beş ila yirmi yedilik arasında değişen ve Türkiye Gençlik Birliği TGB üyesi olduğu belirtilen yaklaşık on kişilik bir grup İtalyan gemilerini protesto etmek için limana gelmişti."
+    },
+    {
+     "id": "102",
+     "written": "Çatışmada 1 geçici köy korucusu hayatını kaybetti, 2'si kadın toplam 7 terörist öldürüldü, 2 asker ile 2 korucuda yaralandı.",
+     "spoken": "Çatışmada bir geçici köy korucusu hayatını kaybetti, ikisi kadın toplam yedi terörist öldürüldü, iki asker ile iki korucuda yaralandı.",
+     "got": "Çatışmada bir geçici köy korucusu hayatını kaybetti, iki kadın toplam yedi terörist öldürüldü, iki asker ve iki korucu yaralandı."
+    },
+    {
+     "id": "104",
+     "written": "10 Nisan 2010 günü yerel saatle 10:56'da gerçekleşen kazada, uçak mürettebatı ve aralarında cumhurbaşkanı ile eşinin de bulunduğu yolcuların tümü yaşamını yitirdi.",
+     "spoken": "on nisan iki bin on günü yerel saatle on elli altıda gerçekleşen kazada, uçak mürettebatı ve aralarında cumhurbaşkanı ile eşinin de bulunduğu yolcuların tümü yaşamını yitirdi.",
+     "got": "10 Nisan 2010'ta yerel saat 10:56'da gerçekleşen kazada, uçak mürettebatı ve aralarında cumhurbaşkanı ile eşinin de bulunduğu yolcuların tümü yaşamını yitirdi."
+    },
+    {
+     "id": "107",
+     "written": "Ev sahibi Bucaspor, 5 puanda kalıp 11. sıraya düşerken, konuk takım Galatasaray ise elde ettiği bu galibiyetle ligde puanını 9'a yükseltip 7. sıradaki yerini korudu ve Fenerbahçe-Beşiktaş derbisinin yaşanacağı haftada puan kaybetmemiş oldu.",
+     "spoken": "Ev sahibi Bucaspor, beş puanda kalıp on birinci sıraya düşerken, konuk takım Galatasaray ise elde ettiği bu galibiyetle ligde puanını dokuza yükseltip yedinci sıradaki yerini korudu ve Fenerbahçe-Beşiktaş derbisinin yaşanacağı haftada puan kaybetmemiş oldu.",
+     "got": "Ev sahibi Bucaspor, 5 puanda kalıp 11. sıraya düşerken, konuk takım Galatasaray ise elde ettiği bu galibiyetle ligde puanını dokuz'a yükseltip yedinci sıradaki yerini korudu ve Fenerbahçe-Beşiktaş derbisinin yaşanacağı haftada puан kaybetmemiş oldu."
+    },
+    {
+     "id": "109",
+     "written": "İlk gelen bilgilere göre saldırı yerel saatle 08.35'te NATO karargahı önünde meydana geldi.",
+     "spoken": "İlk gelen bilgilere göre saldırı yerel saatle sekiz otuz beşte NATO karargahı önünde meydana geldi.",
+     "got": "İlk gelen bilgilere göre saldırı yerel saatle sekizirtyükle NATO karargahı önünde meydana geldi."
+    },
+    {
+     "id": "110",
+     "written": "Yunan ekibinde Slaughter 23, Batista 14, Fotsis 13 sayıyla oynarken, Fenerbahçe'de ise Bjelica 16, Vesely 13, Bogdanovic 10 sayı üretti.",
+     "spoken": "Yunan ekibinde Slaughter yirmi üç, Batista on dört, Fotsis on üç sayıyla oynarken, Fenerbahçe'de ise Bjelica on altı, Vesely on üç, Bogdanovic on sayı üretti.",
+     "got": "Yunan ekibinde Slaughter 23, Batista 14, Fotsis 13 sayılarıyla oynarken, Fenerbahçe'de ise Bjelica 16, Vesely 13, Bogdanovic 10 sayı üretti."
+    },
+    {
+     "id": "111",
+     "written": "Ülkede yaklaşık olarak 100 bin kişi sokaklara döküldü.",
+     "spoken": "Ülkede yaklaşık olarak yüz bin kişi sokaklara döküldü.",
+     "got": "Ülkede yaklaşık olarak bir yüz bin kişi sokaklara döküldü."
+    },
+    {
+     "id": "112",
+     "written": "Öte yandan Mehmet Topuz'un Fenerbahçe'de Kayserispor'un bir anısı olaraktan 38 numarayı giyeceği duyuruldu.",
+     "spoken": "Öte yandan Mehmet Topuz'un Fenerbahçe'de Kayserispor'un bir anısı olaraktan otuz sekiz numarayı giyeceği duyuruldu.",
+     "got": "Öte yandan Mehmet Topuz'un Fenerbahçe'de Kayserispor'un bir anısı olarak 38 numarayı giyeceği duyuruldu."
+    },
+    {
+     "id": "113",
+     "written": "Türkiye'de Hakkari'nin Çukurca ilçesinde güvenlik güçlerine ve sınırdaki Kekliktepe’de askeri birliğe dün gece PKK tarafından yapılan saldırılarda 24 asker yaşamını yitirdi.",
+     "spoken": "Türkiye'de Hakkari'nin Çukurca ilçesinde güvenlik güçlerine ve sınırdaki Kekliktepe’de askeri birliğe dün gece PKK tarafından yapılan saldırılarda yirmi dört asker yaşamını yitirdi.",
+     "got": "Türkiye'de Hakkari'nin Çukurca ilçesinde güvenlik güçlerine ve sınırdaki Kekliktepe'de askeri birliğe dün gece PKK tarafından yapılan saldırılarda 24 asker yaşamını yitirdi."
+    },
+    {
+     "id": "114",
+     "written": "25 Haziran 2009'da yaşamını yitiren pop yıldızı Michael Jackson, ölümünden 70 gün sonra Los Angeles'ta toprağa verildi.",
+     "spoken": "yirmi beş haziran iki bin dokuzda yaşamını yitiren pop yıldızı Michael Jackson, ölümünden yetmiş gün sonra Los Angeles'ta toprağa verildi.",
+     "got": "25 Haziran 2009'da yaşamını yitiren pop yıldızı Michael Jackson, ölümünden 70 gün sonra Los Angeles'ta toprağa verildi."
+    },
+    {
+     "id": "116",
+     "written": "Amerika - Güney Kore Serbest Ticaret Anlaşması, 1994 yılında onaylanan Kuzey Amerika Serbest Ticaret Anlaşması’ndan (NAFTA) bu yana hazırlanan en büyük anlaşma.",
+     "spoken": "Amerika - Güney Kore Serbest Ticaret Anlaşması, bin dokuz yüz doksan dört yılında onaylanan Kuzey Amerika Serbest Ticaret Anlaşması’ndan (NAFTA) bu yana hazırlanan en büyük anlaşma.",
+     "got": "Amerika - Güney Kore Serbest Ticaret Anlaşması, 1994 yılında onaylanan Kuzey Amerika Serbest Ticaret Anlaşması (NAFTA) dan bu yana hazırlanan en büyük anlaşma."
+    },
+    {
+     "id": "117",
+     "written": "Burma’da altı gün önce, 20 yıl aradan sonra seçim yapıldı.",
+     "spoken": "Burma’da altı gün önce, yirmi yıl aradan sonra seçim yapıldı.",
+     "got": "Burma'da altı gün önce, 20 yıl aradan sonra seçim yapıldı."
+    },
+    {
+     "id": "118",
+     "written": "Firmanın direktörü Sophie Le Guen İngiliz Daily Mail gazetesine yaptığı açıklamada klavyenin 28 santime kadar suya girebildiğini söyledi.",
+     "spoken": "Firmanın direktörü Sophie Le Guen İngiliz Daily Mail gazetesine yaptığı açıklamada klavyenin yirmi sekiz santime kadar suya girebildiğini söyledi.",
+     "got": "Firmanın direktörü Sophie Le Guen İngiliz Daily Mail gazetesine yaptığı açıklamada klavyenin 28 santim kadar suya girebildiğini söyledi."
+    },
+    {
+     "id": "119",
+     "written": "Tam Ay tutulması 100 dakikadan uzun sürdü ve böylece bu 2000'den beridir meydana gelen en uzun Ay tutulması olmuş oldu.",
+     "spoken": "Tam Ay tutulması yüz dakikadan uzun sürdü ve böylece bu iki binden beridir meydana gelen en uzun Ay tutulması olmuş oldu.",
+     "got": "Tam Ay tutulması 100 dakikadan uzun sürdü ve böylece bu 2000'den beri meydana gelen en uzun Ay tutulması olmuş oldu."
+    },
+    {
+     "id": "120",
+     "written": "Gösteri sebebiyle, Fransa’nın başkenti Paris’teki ana istasyonlardan birinde tren seferleri 90 dakika (1.5 saat) kadar aksadı, binlerce yolcu birikti.",
+     "spoken": "Gösteri sebebiyle, Fransa’nın başkenti Paris’teki ana istasyonlardan birinde tren seferleri doksan dakika (bir buçuk saat) kadar aksadı, binlerce yolcu birikti.",
+     "got": "Gösteri sebebiyle, Fransa'nın başkenti Paris'teki ana istasyonlardan birinde tren seferleri 90 dakika (bir yarım saat) kadar aksadı, binlerce yolcu birikti."
+    },
+    {
+     "id": "121",
+     "written": "Azerbaycan Silahlı Kuvvetleri'nin 91. kuruluş yıldönümünde konuşan Aliyev, Azerbaycan'ın hala savaş halinde yaşadığını bu sebepten ötürü orduyu sürekli güçlü tutmanın gerektiğini belirtti.",
+     "spoken": "Azerbaycan Silahlı Kuvvetleri'nin doksan birinci kuruluş yıldönümünde konuşan Aliyev, Azerbaycan'ın hala savaş halinde yaşadığını bu sebepten ötürü orduyu sürekli güçlü tutmanın gerektiğini belirtti.",
+     "got": "Azerbaycan Silahlı Kuvvetleri'nin 91. kuruluş yıldönümünde konuşan Aliyev, Azerbaycan'ın hala savaş halinde yaşadığını ve bu sebepten ötürü orduyu sürekli güçlü tutmanın gerektiğini belirtti."
+    },
+    {
+     "id": "122",
+     "written": "Tüm bu kentlerde hızı saatte 136 kilometreyi bulan şiddetli rüzgarların etkisiyle sel oluştu.",
+     "spoken": "Tüm bu kentlerde hızı saatte yüz otuz altı kilometreyi bulan şiddetli rüzgarların etkisiyle sel oluştu.",
+     "got": "Tüm bu kentlerde hızı saatte 136 kilometreyi bulan şiddetli rüzgarların etkisiyle sel oluştu."
+    },
+    {
+     "id": "123",
+     "written": "Sözleşme imzalandıktan sonra 20 Mayıs 2016 tarihinde Erdem Şen, sözleşmesini alarak ülke dışına çıkarken havaalanında yakalandı.",
+     "spoken": "Sözleşme imzalandıktan sonra yirmi mayıs iki bin on altı tarihinde Erdem Şen, sözleşmesini alarak ülke dışına çıkarken havaalanında yakalandı.",
+     "got": "Sözleşme imzalandıktan sonra yirmi beş Mayıs yirmi altıncı tarihinde Erdem Şen, sözleşmesini alarak ülke dışına çıkarken havaalanında yakalandı."
+    },
+    {
+     "id": "124",
+     "written": "9 militan, 1 sivil ve 4 güvenlik görevlisi hayatını kaybetti.",
+     "spoken": "dokuz militan, bir sivil ve dört güvenlik görevlisi hayatını kaybetti.",
+     "got": "9 militan, 1 sivil ve 4 güvenlik görevlisi hayatını kaybetti."
+    },
+    {
+     "id": "126",
+     "written": "Diğer 5 yolcu Ermenistan, 2'si ise Gürcistan vatandaşıydı.",
+     "spoken": "Diğer beş yolcu Ermenistan, ikisi ise Gürcistan vatandaşıydı.",
+     "got": "Diğer beş yolcu Ermenistan vatandaşıydı, ikisi ise Gürcistan vatandaşıydı."
+    },
+    {
+     "id": "127",
+     "written": "Copa America'nın üçüncülük maçında Peru, Venezula'yı 4-1 yenerek üçüncü oldu.",
+     "spoken": "Copa America'nın üçüncülük maçında Peru, Venezula'yı dört bir yenerek üçüncü oldu.",
+     "got": "Copa America'nın üçüncülük maçında Peru, Venezuela'yı 4-1 yenerek üçüncü oldu."
+    },
+    {
+     "id": "128",
+     "written": "Davutoğlu'nun ziyaretinde ayrıca Irak ile 2008'de oluşturulan Yüksek Düzeyli Stratejik İşbirliği Konseyi ele alındı.",
+     "spoken": "Davutoğlu'nun ziyaretinde ayrıca Irak ile iki bin sekizde oluşturulan Yüksek Düzeyli Stratejik İşbirliği Konseyi ele alındı.",
+     "got": "Davutoğlu'nun ziyaretinde ayrıca Irak ile 2008'de oluşturulan Yüksek Düzeyli Stratejik İşbirliği Konseyi ele alındı."
+    },
+    {
+     "id": "129",
+     "written": "Sınavda erkeklerin %79'u, kızların ise %87'si 180 puanı aştı.",
+     "spoken": "Sınavda erkeklerin yüzde yetmiş dokuzu, kızların ise yüzde seksen yedisi yüz seksen puanı aştı.",
+     "got": "Sınavda erkeklerin yüzde yetmişi, kızların ise yüzde seksen yedisinin 180 puanı aştı."
+    },
+    {
+     "id": "130",
+     "written": "Ağustos ayı başında benzin yine 5 TL'nin üzerine çıkmış ve Türkiye Cumhuriyeti Enerji Piyasası Düzenleme Kurumu benzin maliyetlerinin Akdeniz'de düşük olmasını gerekçe göstererek, akaryakıt şirketlerini fiyatları düşürmeleri yönünde uyarmıştı.",
+     "spoken": "Ağustos ayı başında benzin yine beş liranın üzerine çıkmış ve Türkiye Cumhuriyeti Enerji Piyasası Düzenleme Kurumu benzin maliyetlerinin Akdeniz'de düşük olmasını gerekçe göstererek, akaryakıt şirketlerini fiyatları düşürmeleri yönünde uyarmıştı.",
+     "got": "Ağustos ayı başında benzin yine 5 TL'nin üzerine çıkmış ve Türkiye Cumhuriyeti Enerji Piyasası Düzenleme Kurumu benzin maliyetlerinin Akdeniz'de düşük olmasını gerekçe göstererek, akaryakıt şirketlerini fiyatları düşürmeleri yönünde uyarmıştı."
+    },
+    {
+     "id": "131",
+     "written": "Aziz Yıldırım'ın toplamda 6 yıl 3 ay hapis ve 1 milyon TL para cezasına çarptırılması kararlaştırıldı.",
+     "spoken": "Aziz Yıldırım'ın toplamda altı yıl üç ay hapis ve bir milyon lira para cezasına çarptırılması kararlaştırıldı.",
+     "got": "Aziz Yıldırım'ın toplamda altı yıl üç ay hapis ve bir milyon TL para cezasına çarptırılması kararlaştırıldı."
+    },
+    {
+     "id": "132",
+     "written": "1 milyon 300 bin nüfuslu Bahreyn’de yaklaşık 600 bin yabancı çalışıyor.",
+     "spoken": "bir milyon üç yüz bin nüfuslu Bahreyn’de yaklaşık altı yüz bin yabancı çalışıyor.",
+     "got": "1 milyon 300 bin nüfuslu Bahreyn'de yaklaşık 600 bin yabancı çalışıyor."
+    },
+    {
+     "id": "133",
+     "written": "Sanatçı TRT kurumunda da görev yapmış, fakat 1962 yılında politik sebeplerden dolayı ayrılmak durumunda kalmıştı.",
+     "spoken": "Sanatçı TRT kurumunda da görev yapmış, fakat bin dokuz yüz altmış iki yılında politik sebeplerden dolayı ayrılmak durumunda kalmıştı.",
+     "got": "Sanatçı TRT kurumunda da görev yapmış, fakat 1962 yılında politik sebeplerden dolayı ayrılmak zorunda kalmıştı."
+    },
+    {
+     "id": "134",
+     "written": "Malik Nadal Hasan'ın 2 silah taşıdığı ve olay yerindeki acil müdehale ekipleri tarafından öldürüldüğü belirtilmektedir.",
+     "spoken": "Malik Nadal Hasan'ın iki silah taşıdığı ve olay yerindeki acil müdehale ekipleri tarafından öldürüldüğü belirtilmektedir.",
+     "got": "Malik Nadal Hasan'ın 2 silah taşıdığı ve olay yerindeki acil müdehale ekipleri tarafından öldürüldüğü belirtilmektedir."
+    },
+    {
+     "id": "136",
+     "written": "Şu ana kadar uçaktan 15 kişi kurtarıldı, 19 yaralı yakındaki hastaneye nakledildi.",
+     "spoken": "Şu ana kadar uçaktan on beş kişi kurtarıldı, on dokuz yaralı yakındaki hastaneye nakledildi.",
+     "got": "Şu ana kadar uçaktan пятнадцать человек спасены, девятнадцать раненых доставлены в ближайшую больницу."
+    },
+    {
+     "id": "137",
+     "written": "Geçen yıl Brüksel'de 29 kadın burka giydikleri için para cezasına çarptırılmıştı.",
+     "spoken": "Geçen yıl Brüksel'de yirmi dokuz kadın burka giydikleri için para cezasına çarptırılmıştı.",
+     "got": "Geçen yıl Brüksel'de 29 kadın burka giydikleri için para cezasına çarptırılmışlardı."
+    },
+    {
+     "id": "138",
+     "written": "Obama'nın iki günlük ziyareti 7 Nisanda sona erecek.",
+     "spoken": "Obama'nın iki günlük ziyareti yedi Nisanda sona erecek.",
+     "got": "Obama'nın iki günlük ziyareti 7 Nisan'a sona erecek."
+    },
+    {
+     "id": "139",
+     "written": "Göstericiler gösteriye yerel saat ile 17.00'da (UTC: 15.00) ile bağlı Güneş, Yeni Pazar ve Şevket Sümer mahallelerinde başladı.",
+     "spoken": "Göstericiler gösteriye yerel saat ile on yedide (UTC: on beş) ile bağlı Güneş, Yeni Pazar ve Şevket Sümer mahallelerinde başladı.",
+     "got": "Göstericiler gösteriye yerel saat ile yediyiğimde (UTC: beşiyiğimde) ile bağlı Güneş, Yeni Pazar ve Şevket Sümer mahallelerinde başladı."
+    },
+    {
+     "id": "140",
+     "written": "2012 yılında da sıralamanın en gerisindeki ülkeler değişmedi.",
+     "spoken": "iki bin on iki yılında da sıralamanın en gerisindeki ülkeler değişmedi.",
+     "got": "2012 yılında da sıralamanın en gerisindeki ülkeler değişmedi."
+    },
+    {
+     "id": "141",
+     "written": "Süper Lig yayın haklarını içeren A paketine 2, özetleri içeren B paketine 1, mobil hakları kapsayan C paketi için ise 1 teklif geldi.",
+     "spoken": "Süper Lig yayın haklarını içeren A paketine iki, özetleri içeren B paketine bir, mobil hakları kapsayan C paketi için ise bir teklif geldi.",
+     "got": "Süper Lig yayın haklarını içeren A paketine 2, özetleri içeren B paketine 1, mobil hakları kapsayan C paketi için ise 1 teklif geldi."
+    },
+    {
+     "id": "142",
+     "written": "1 Aralık'ta yürürlüğe girecek olan Lizbon Antlaşmasına göre yapılan bu değişiklikle, Avrupa Birliği'nde her altı ayda bir değişen dönem başkanlığı görevinin de bir işlevi kalmıyacak.",
+     "spoken": "bir aralıkta yürürlüğe girecek olan Lizbon Antlaşmasına göre yapılan bu değişiklikle, Avrupa Birliği'nde her altı ayda bir değişen dönem başkanlığı görevinin de bir işlevi kalmıyacak.",
+     "got": "1 Aralık'ta yürürlüğe girecek olan Lizbon Antlaşması'na göre yapılan bu değişiklikle, Avrupa Birliği'nde her altı ayda bir değişen dönem başkanlığı görevinin de bir işlevi kalmayacak."
+    },
+    {
+     "id": "143",
+     "written": "21 Nisan 2009 tarihinde İngiltere'de Liverpool ile Arsenal takımları arasında Anfield Road Stadyumu'nda oynanan Premier Lig müsabakasında taraflar 4-4 berabere ayrıldı.",
+     "spoken": "yirmi bir nisan iki bin dokuz tarihinde İngiltere'de Liverpool ile Arsenal takımları arasında Anfield Road Stadyumu'nda oynanan Premier Lig müsabakasında taraflar dört dört berabere ayrıldı.",
+     "got": "Yirmi Bir Nisan Yeni Şarlotan Tarihinde İngiltere'de Liverpool ile Arsenal Takımları Arasında Anfield Road Stadyumu'nda Oynanan Premier Lig Müsabakasında Taraflar Dört Dört Berabere Ayrıldı."
+    },
+    {
+     "id": "145",
+     "written": "Guardian tarafından 15 Ekim 2018'de yayınlanan bir veri tabanı , İngiliz polisinin 1970'lerden beri 124 harekete sızdığını ortaya çıkardı.",
+     "spoken": "Guardian tarafından on beş ekim iki bin on sekizde yayınlanan bir veri tabanı , İngiliz polisinin bin dokuz yüz yetmişlerden beri yüz yirmi dört harekete sızdığını ortaya çıkardı.",
+     "got": "Guardian tarafından 15 Ekim 2018'de yayınlanan bir veri tabanı, İngiliz polisinin 1970'lerden beri 124'e kadar harekete sızdığını ortaya çıkardı."
+    },
+    {
+     "id": "146",
+     "written": "Milliyetçi Hareket Partisi 16 yıl sonra Diyarbakır ilinde miting düzenledi.",
+     "spoken": "Milliyetçi Hareket Partisi on altı yıl sonra Diyarbakır ilinde miting düzenledi.",
+     "got": "Milliyetçi Hareket Partisi 16 yıl sonra Diyarbakır ilinde miting düzenledi."
+    },
+    {
+     "id": "147",
+     "written": "Carvalhal teknik direktörlük kariyerinde 2001-2002 senelerinde 3.",
+     "spoken": "Carvalhal teknik direktörlük kariyerinde iki bin bir ile iki bin iki senelerinde üç.|Carvalhal teknik direktörlük kariyerinde iki bin bir iki bin iki senelerinde üç.|Carvalhal teknik direktörlük kariyerinde iki bin bir ile iki bin iki senelerinde üçüncü.|Carvalhal teknik direktörlük kariyerinde iki bin bir iki bin iki senelerinde üçüncü.|Carvalhal teknik direktörlük kariyerinde iki bin bir ila iki bin iki senelerinde üç.|Carvalhal teknik direktörlük kariyerinde iki bin bir ila iki bin iki senelerinde üçüncü.",
+     "got": "Carvalhal teknik direktörlük kariyerinde 2001-2002 yıllarında 3."
+    },
+    {
+     "id": "149",
+     "written": "Sular nedeniyle çevre kentlerle bağlantısı kesilen 75 bin nüfuslu Rockhampton kasabasına havadan yardım malzemeleri ulaştırılıyor.",
+     "spoken": "Sular nedeniyle çevre kentlerle bağlantısı kesilen yetmiş beş bin nüfuslu Rockhampton kasabasına havadan yardım malzemeleri ulaştırılıyor.",
+     "got": "Sular nedeniyle çevre kentlerle bağlantısı kesilen 75 bin nüfuslu Rockhampton kasabasına havadan yardım malzemeleri ulaştırılıyor."
+    },
+    {
+     "id": "150",
+     "written": "Böylelikle Facebook, 1,35 milyarlık nüfusuyla dünyanın en kalabalık ülkesi konumundaki Çin'in nüfusuyla aynı sayıda üyeye sahip oldu.",
+     "spoken": "Böylelikle Facebook, bir virgül otuz beş milyarlık nüfusuyla dünyanın en kalabalık ülkesi konumundaki Çin'in nüfusuyla aynı sayıda üyeye sahip oldu.",
+     "got": "Böylelikle Facebook, 1,35 milyar üyeye ulaşarak dünyanın en kalabalık ülkesi Çin'in nüfusuyla aynı sayıda üyeye sahip oldu."
+    },
+    {
+     "id": "151",
+     "written": "Uydunun planlanan yörüngesinin dünya yüzeyinden yaklaşık 700 km yükseklikte olacağı bildirildi.",
+     "spoken": "Uydunun planlanan yörüngesinin dünya yüzeyinden yaklaşık yedi yüz kilometre yükseklikte olacağı bildirildi.",
+     "got": "Uydunun planlanan yörüngesinin Dünya yüzeyinden yaklaşık 700 kilometre yükseklikte olacağı bildirildi."
+    },
+    {
+     "id": "152",
+     "written": "Pilotlar sıralamasında ise Jenson Button 72 puan ile yarışı önde götürüyor.",
+     "spoken": "Pilotlar sıralamasında ise Jenson Button yetmiş iki puan ile yarışı önde götürüyor.",
+     "got": "Pilotlar sıralamasında ise Jenson Button 72 puan ile yarışı önde götürüyor."
+    },
+    {
+     "id": "153",
+     "written": "Böylece Türkiye'de son 2 günde terör olaylarında hayatını kaybeden asker sayısı 9'a yükseldi.",
+     "spoken": "Böylece Türkiye'de son iki günde terör olaylarında hayatını kaybeden asker sayısı dokuza yükseldi.",
+     "got": "Böylece Türkiye'de son iki günde terör olaylarında hayatını kaybeden asker sayısı dokuya yükseldi."
+    },
+    {
+     "id": "154",
+     "written": "Pazar yerinde yapılan iki intihar saldırısında 13 kişi öldü, onlarca yaralı var.",
+     "spoken": "Pazar yerinde yapılan iki intihar saldırısında on üç kişi öldü, onlarca yaralı var.",
+     "got": "Pazar yerinde yapılan iki intihar saldırısında üçte bir kişi öldü, onca kişi yaralandı."
+    },
+    {
+     "id": "155",
+     "written": "31 Aralık’ta sona erecek Belçika Dönem Başkanlığı için de durum aynı.",
+     "spoken": "otuz bir aralıkta sona erecek Belçika Dönem Başkanlığı için de durum aynı.",
+     "got": "31 Aralık'ta sona erecek Belçika Dönem Başkanlığı için de durum aynı."
+    },
+    {
+     "id": "156",
+     "written": "100 kişinin halen kayıp olduğu kazada, iki kişinin cesedine ulaşıldı.",
+     "spoken": "yüz kişinin halen kayıp olduğu kazada, iki kişinin cesedine ulaşıldı.",
+     "got": "Yüz bin kişinin halen kayıp olduğu kazada, iki kişinin cesedine ulaşıldı."
+    },
+    {
+     "id": "157",
+     "written": "Dubai World adlı şirketin 59 milyar doları bulan borçları, 6 ay geç ödeme isteği üzerine, Asya borsaları düşmeye başladı.",
+     "spoken": "Dubai World adlı şirketin elli dokuz milyar doları bulan borçları, altı ay geç ödeme isteği üzerine, Asya borsaları düşmeye başladı.",
+     "got": "Dubai World adlı şirketin 59 milyar doları bulan borçları, 6 ay geç ödeme isteği üzerine, Asya borsaları düşmeye başladı."
+    },
+    {
+     "id": "159",
+     "written": "El Cezire ve yerel televizyon kanalları yaklaşık 50 kişinin öldüğünü iddia etti, fakat resmi kaynaklar Agence France-Presse'e yaptıkları açıklamada olayda yirmi kişinin hayatını kaybettiğini söyledi.",
+     "spoken": "El Cezire ve yerel televizyon kanalları yaklaşık elli kişinin öldüğünü iddia etti, fakat resmi kaynaklar Agence France-Presse'e yaptıkları açıklamada olayda yirmi kişinin hayatını kaybettiğini söyledi.",
+     "got": "El Cezire ve yerel televizyon kanalları yaklaşık 50 kişinin öldüğünü iddia ettiler, fakat resmi kaynaklar Agence France-Presse'e yaptığı açıklamada olayda yirmi kişinin hayatını kaybettiğini söyledi."
+    },
+    {
+     "id": "160",
+     "written": "Muhalefet partileri CHP %23, MHP %16, ve DTP %6 oy aldı.",
+     "spoken": "Muhalefet partileri CHP yüzde yirmi üç, MHP yüzde on altı, ve DTP yüzde altı oy aldı.",
+     "got": "Muhalefet partileri CHP'yı yüzdetwenty üç, MHP'yı yüzdesixteen ve DTP'yı yüzdesix oy almış."
+    },
+    {
+     "id": "161",
+     "written": "Türkiye Değişim Hareketi (TDH) 29 Eylül 2009 tarihinde Mustafa Sarıgül tarafından kurulmuştu.",
+     "spoken": "Türkiye Değişim Hareketi (TDH) yirmi dokuz eylül iki bin dokuz tarihinde Mustafa Sarıgül tarafından kurulmuştu.",
+     "got": "Türkiye Değişim Hareketi (TDH) doksan dokuz yılında yirmi dokuz Eylül ayında Mustafa Sarıgül tarafından kurulmuştu."
+    },
+    {
+     "id": "162",
+     "written": "Berlin hükümeti, geçen yıl ülkedeki 17 nükleer santralin 12 yıl daha açık kalmasını kararlaştırmıştı.",
+     "spoken": "Berlin hükümeti, geçen yıl ülkedeki on yedi nükleer santralin on iki yıl daha açık kalmasını kararlaştırmıştı.",
+     "got": "Berlin hükümeti, geçen yıl ülkedeki 17 nükleer santralin 12 yıl daha açık kalmasını kararlaştırmıştı."
+    },
+    {
+     "id": "163",
+     "written": "Şehri kısmen koruyan bariyerler ise sadece 2.8 metre yüksekliğinde.",
+     "spoken": "Şehri kısmen koruyan bariyerler ise sadece iki virgül sekiz metre yüksekliğinde.",
+     "got": "Şehri kısmen koruyan bariyerler ise sadece iki point eight metre yüksekliğinde."
+    },
+    {
+     "id": "164",
+     "written": "Fırtına Louisiana ve Mississippi eyaletlerinde 30 santimetreden fazla yağışa neden oldu.",
+     "spoken": "Fırtına Louisiana ve Mississippi eyaletlerinde otuz santimetreden fazla yağışa neden oldu.",
+     "got": "Fırtına Louisiana ve Mississippi eyaletlerinde 30 santimetreden fazla yağışa neden oldu."
+    },
+    {
+     "id": "165",
+     "written": "Denize açılan bir tekneyle 27 Mayıs yargılamalarının yapıldığı Yassıada'ya yansıttıkları ışık altında açıklamalar yapıldı.",
+     "spoken": "Denize açılan bir tekneyle yirmi yedi mayıs yargılamalarının yapıldığı Yassıada'ya yansıttıkları ışık altında açıklamalar yapıldı.",
+     "got": "Denize açılan bir tekneyle 27 Mayıs'ta yargılamalar yapıldığı Yassıada'ya yansıttıkları ışık altında açıklamalar yapıldı."
+    },
+    {
+     "id": "166",
+     "written": "Gazze'deki Hamas yönetiminin Sağlık Bakanlığı olayı doğruladı ve 21 yaşındaki Muaman Ebu Daf adlı Filistinlinin öldüğünü açıkladı.",
+     "spoken": "Gazze'deki Hamas yönetiminin Sağlık Bakanlığı olayı doğruladı ve yirmi bir yaşındaki Muaman Ebu Daf adlı Filistinlinin öldüğünü açıkladı.",
+     "got": "Gazze'deki Hamas yönetiminin Sağlık Bakanlığı olayı doğruladı ve 21 yaşındaki Muaman Ebu Daf adlı Filistinli'nin öldüğünü açıkladı."
+    },
+    {
+     "id": "168",
+     "written": "Grup 1990'lı yıllarda çok popüler olmuştu.",
+     "spoken": "Grup bin dokuz yüz doksanlı yıllarda çok popüler olmuştu.",
+     "got": "Grup on dokuz yüzlerin başında çok popüler olmuştu."
+    },
+    {
+     "id": "169",
+     "written": "ABD ile İran'ın 30 yıldır diplomatik ilişkileri bulunmuyor.",
+     "spoken": "ABD ile İran'ın otuz yıldır diplomatik ilişkileri bulunmuyor.",
+     "got": "ABD ile İran'ın 30 yıl boyunca diplomatik ilişkileri bulunmuyor."
+    },
+    {
+     "id": "171",
+     "written": "Şirketlerinin hisselerinde hileli alım-satım yapmakla da suçlanan Huang Guangyu’ya, hapis cezasının yanı sıra, 88 milyon dolar da para cezası verildi.",
+     "spoken": "Şirketlerinin hisselerinde hileli alım-satım yapmakla da suçlanan Huang Guangyu’ya, hapis cezasının yanı sıra, seksen sekiz milyon dolar da para cezası verildi.",
+     "got": "Şirketlerinin hisselerinde hileli alım-satım yapmakla da suçlanan Huang Guangyu'ya, hapis cezasının yanı sıra, 88 milyon dolar para cezası verildi."
+    },
+    {
+     "id": "172",
+     "written": "CNN'nin ABD'li bir yetkiliye dayandırdığı haberde, eylül 2019'da İran tarafından yapıldığı öne sürülen insansız hava aracı saldırılarından sonra Suudi petrol tesislerini korumak için ülkeye binlerce ilave ABD askeri gönderildi.",
+     "spoken": "CNN'nin ABD'li bir yetkiliye dayandırdığı haberde, eylül iki bin on dokuzda İran tarafından yapıldığı öne sürülen insansız hava aracı saldırılarından sonra Suudi petrol tesislerini korumak için ülkeye binlerce ilave ABD askeri gönderildi.",
+     "got": "CNN'nin ABD'li bir yetkiliye dayandırdığı haberde, Eylül 2019'da İran tarafından yapılan insansız hava aracı saldırılarından sonra Suudi petrol tesislerini korumak için ülkeye binlerce ilave ABD askeri gönderildi."
+    },
+    {
+     "id": "173",
+     "written": "Ortodokslar Trabzon’daki Sümela Manastırı’nda 90 yıldan sonra ilk kez ayin düzenledi.",
+     "spoken": "Ortodokslar Trabzon’daki Sümela Manastırı’nda doksan yıldan sonra ilk kez ayin düzenledi.",
+     "got": "Ortodokslar Trabzon'daki Sümela Manastırı'nda 90 yıl sonra ilk kez ayin düzenledi."
+    },
+    {
+     "id": "174",
+     "written": "Denizli Atatürk Stadı'nda Denizlispor ile karşılaşan Beşiktaş, maçı 2-1 yenerek şampiyon oldu.",
+     "spoken": "Denizli Atatürk Stadı'nda Denizlispor ile karşılaşan Beşiktaş, maçı iki bir yenerek şampiyon oldu.",
+     "got": "Denizli Atatürk Stadı'nda Denizlispor ile karşılaştıran Beşiktaş, maçı 2-1 kazandı ve şampiyon oldu."
+    },
+    {
+     "id": "175",
+     "written": "Geçmişte Özdemir Sabancı suikastı (1996) ve emniyet mensuplarını hedef alan saldırılarıyla tanınan aşırı sol görüşlü örgüt, aynı zamanda Türkiye’deki Amerikan askeri varlığını da hedef alan eylemleriyle tanınıyor.",
+     "spoken": "Geçmişte Özdemir Sabancı suikastı (bin dokuz yüz doksan altı) ve emniyet mensuplarını hedef alan saldırılarıyla tanınan aşırı sol görüşlü örgüt, aynı zamanda Türkiye’deki Amerikan askeri varlığını da hedef alan eylemleriyle tanınıyor.",
+     "got": "Geçmişte Özdemir Sabancı suikastı (yüz yirmi altı) ve emniyet mensuplarını hedef alan saldırılarıyla tanınan aşırı sol görüşlü örgüt, aynı zamanda Türkiye’deki Amerikan askeri varlığını da hedef alan eylemleriyle tanınıyor."
+    },
+    {
+     "id": "176",
+     "written": "Bloomberg mali haber ajansı Atina hükümetinin yılbaşında aldığı 154 milyar dolarlık kredinin borç taksitlerini ödemeye kararlı olduğunu bildirdi, iflas söylentilerini “organize spekülasyon” olarak niteledi.",
+     "spoken": "Bloomberg mali haber ajansı Atina hükümetinin yılbaşında aldığı yüz elli dört milyar dolarlık kredinin borç taksitlerini ödemeye kararlı olduğunu bildirdi, iflas söylentilerini “organize spekülasyon” olarak niteledi.",
+     "got": "Bloomberg mali haber ajansı, Atina hükümetinin yılbaşı sırasında aldığı 154 milyar dolarlık kredinin borç taksitlerini ödemeye kararlı olduğunu bildirdi ve iflas söylentilerini \"organize spekülasyon\" olarak nitelendirdi."
+    },
+    {
+     "id": "177",
+     "written": "Projenin 79 milyon Amerika Doları'na mal olduğu belirtildi.",
+     "spoken": "Projenin yetmiş dokuz milyon Amerika Doları'na mal olduğu belirtildi.",
+     "got": "Projenin 79 milyon Amerikan Doları'na mal olduğu belirtildi."
+    },
+    {
+     "id": "178",
+     "written": "Lata kentini vuran tsunaminin oluşturduğu dalgaların kentin 500 metre kadar içine doğru ilerlediği belirtildi.",
+     "spoken": "Lata kentini vuran tsunaminin oluşturduğu dalgaların kentin beş yüz metre kadar içine doğru ilerlediği belirtildi.",
+     "got": "Lata kentini vuran tsunaminin oluşturduğu dalgaların kentin bin beş yüz metre kadar içine doğru ilerlediği belirtildi."
+    },
+    {
+     "id": "179",
+     "written": "Türkiye Dışişleri Bakanı Ahmet Davutoğlu, Kıbrıs'ta 2012 yılının temmuz ayına kadar bir çözüm olmaması halinde Türkiye-Avrupa Birliği ilişkilerinin donma noktasına geleceğini söyledi.",
+     "spoken": "Türkiye Dışişleri Bakanı Ahmet Davutoğlu, Kıbrıs'ta iki bin on iki yılının temmuz ayına kadar bir çözüm olmaması halinde Türkiye-Avrupa Birliği ilişkilerinin donma noktasına geleceğini söyledi.",
+     "got": "Türkiye Dışişleri Bakanı Ahmet Davutoğlu, Kıbrıs'ta 2012 yılının Temmuz ayına kadar bir çözüm olmaması halinde Türkiye-Avrupa Birliği ilişkilerinin donma noktasına geleceğini söyledi."
+    },
+    {
+     "id": "180",
+     "written": "İran'da halk bugün 2014 yılına kadar görevde kalacak cumhurbaşkanını belirleyecek.",
+     "spoken": "İran'da halk bugün iki bin on dört yılına kadar görevde kalacak cumhurbaşkanını belirleyecek.",
+     "got": "İran'da halk bugün 2014 yılına kadar görevde kalacak cumhurbaşkanını belirleyecek."
+    },
+    {
+     "id": "181",
+     "written": "Tame ımpala'nın üyesi Julien Barbagallo yeni albüm hakkında bilgiler verdi.Fransız şarkıcı kişisel albümünden bir şarkıyı 19 Ocak 2018 tarihinde yayınladı.",
+     "spoken": "Tame ımpala'nın üyesi Julien Barbagallo yeni albüm hakkında bilgiler verdi.Fransız şarkıcı kişisel albümünden bir şarkıyı on dokuz ocak iki bin on sekiz tarihinde yayınladı.",
+     "got": "Tame ımpala'nın üyesi Julien Barbagallo yeni albüm hakkında bilgiler verdi. Fransız şarkıcı, kişisel albümünden bir şarkıyı 19 Ocak 2018 tarihinde yayınladı."
+    },
+    {
+     "id": "183",
+     "written": "Arıza, 1900 metre irtifada meydana geldi.",
+     "spoken": "Arıza, bin dokuz yüz metre irtifada meydana geldi.",
+     "got": "Arıza, dokuz bin zeri metreden meydana geldi."
+    },
+    {
+     "id": "184",
+     "written": "Motorin fiyatına bu gece yarısından itibaren geçerli olmak üzere 7 kuruş zam yapıldı.",
+     "spoken": "Motorin fiyatına bu gece yarısından itibaren geçerli olmak üzere yedi kuruş zam yapıldı.",
+     "got": "Motorin fiyatına bu gece yarısı itibaren geçerli olmak üzere 7 kuruş zam yapıldı."
+    },
+    {
+     "id": "185",
+     "written": "Türkiye, 25 Şubat 2011, Cuma günü saat 19.30'da TRT Müzik kanalında 2011 Eurovision Şarkı Yarışması'nda Yüksek Sadakat'ın seslendireceği şarkıyı TRT Genel Müdürü İbrahim Şahin'in konuşmasının ardından ilk kez açıklayacak.",
+     "spoken": "Türkiye, yirmi beş şubat iki bin on bir, Cuma günü saat on dokuz otuzda TRT Müzik kanalında iki bin on bir Eurovision Şarkı Yarışması'nda Yüksek Sadakat'ın seslendireceği şarkıyı TRT Genel Müdürü İbrahim Şahin'in konuşmasının ardından ilk kez açıklayacak.",
+     "got": "Türkiye, yirmibeş Şubat yirmibeş bin on bir, Cuma günü yirmi dokuz kırk beş'de TRT Müzik kanalında yirmibeş bin on bir Eurovision Şarkı Yarışması'nda Yüksek Sadakat'ın seslendireceği şarkıyı TRT Genel Müdürü İbrahim Şahin'in konuşmasının ardından ilk kez açıklayacak."
+    },
+    {
+     "id": "186",
+     "written": "ABD'nin Beyrut büyükelçiliğinden 5 Temmuz 1985 tarihinde \"çok gizli\" olarak gönderilen raporda, Mehmet Uzun'la 15 Haziran 1985'te yapılan görüşmenin ayrıntıları aktarıldı.",
+     "spoken": "ABD'nin Beyrut büyükelçiliğinden beş temmuz bin dokuz yüz seksen beş tarihinde \"çok gizli\" olarak gönderilen raporda, Mehmet Uzun'la on beş haziran bin dokuz yüz seksen beşte yapılan görüşmenin ayrıntıları aktarıldı.",
+     "got": "ABD'nin Beyrut büyükelçiliğinden 5 Temmuz 1985 tarihinde \"çok gizli\" olarak gönderilen raporda, Mehmet Uzun'la 15 Haziran 1985'te yapılan görüşmenin ayrıntıları aktarıldı."
+    },
+    {
+     "id": "187",
+     "written": "Ülkelerin sera gazı salınımlarını düşürmeyi ve küresel ısınmanın etkilerini azaltmayı hedefleyen zirveye 15 bin civarında delege katıldı.",
+     "spoken": "Ülkelerin sera gazı salınımlarını düşürmeyi ve küresel ısınmanın etkilerini azaltmayı hedefleyen zirveye on beş bin civarında delege katıldı.",
+     "got": "Ülkelerin sera gazı salınımlarını düşürmeyi ve küresel ısınmanın etkilerini azaltmayı hedefleyen zirveye 15.000 civarında delege katıldı."
+    },
+    {
+     "id": "188",
+     "written": "Yetkililer şimdiye kadar 22 kişinin ifadesine başvurulduğunu, Sierra’nın Türkiye, Almanya ve Hollanda’da temasa geçtiği kişilerin belirlenmesi için çalışıldığını bildiriyor.",
+     "spoken": "Yetkililer şimdiye kadar yirmi iki kişinin ifadesine başvurulduğunu, Sierra’nın Türkiye, Almanya ve Hollanda’da temasa geçtiği kişilerin belirlenmesi için çalışıldığını bildiriyor.",
+     "got": "Yetkililer şimdiye kadar 22 kişinin ifadesine başvurulduğunu, Sierra'nın Türkiye, Almanya ve Hollanda'da temasa geçtiği kişilerin belirlenmesi için çalışıldığını söylüyor."
+    },
+    {
+     "id": "189",
+     "written": "Malezya, Tayvan ve ABD'den olmak üzere toplam 11 ülkeden yolcular bulunduğu bildirildi.",
+     "spoken": "Malezya, Tayvan ve ABD'den olmak üzere toplam on bir ülkeden yolcular bulunduğu bildirildi.",
+     "got": "Toplam on bir ülkeden yolcuları olan bir bildirme yapıldı. Bu ülkeler arasında Malezya, Tayvan ve ABD yer almaktadır."
+    },
+    {
+     "id": "190",
+     "written": "50 Cent yaptığı açıklamada şu sözlere yer verdi; \"Uzun zamandır Robbie Williams ile çalışmak istiyordum.",
+     "spoken": "elli Cent yaptığı açıklamada şu sözlere yer verdi; \"Uzun zamandır Robbie Williams ile çalışmak istiyordum.|fifty Cent yaptığı açıklamada şu sözlere yer verdi; \"Uzun zamandır Robbie Williams ile çalışmak istiyordum.",
+     "got": "\"Uzun zamandır Robbie Williams ile çalışmak istiyordum.\""
+    },
+    {
+     "id": "191",
+     "written": "Ayrıca, 2008-2009 İsrail-Gazze çatışması sırasında yaklaşık 1300 Filstinli ve 13 İsrailli hayatını kaybetmişti.",
+     "spoken": "Ayrıca, iki bin sekiz ile iki bin dokuz İsrail-Gazze çatışması sırasında yaklaşık bin üç yüz Filstinli ve on üç İsrailli hayatını kaybetmişti.|Ayrıca, iki bin sekiz iki bin dokuz İsrail-Gazze çatışması sırasında yaklaşık bin üç yüz Filstinli ve on üç İsrailli hayatını kaybetmişti.|Ayrıca, iki bin sekiz ila iki bin dokuz İsrail-Gazze çatışması sırasında yaklaşık bin üç yüz Filstinli ve on üç İsrailli hayatını kaybetmişti.",
+     "got": "Ayrıca, yirmi sekiz bin sekiz bin dokuzuncu yıldan yirmi dokuzuncu yıldaki İsrail-Gazze çatışması sırasında yaklaşık üç bin üç yüz Filstinli ve üç İsrilli hayatını kaybetmişti."
+    },
+    {
+     "id": "192",
+     "written": "Türkiye'nin Mardin ilinin Ömerli kırsalında terör örgütü PKK tarafından düzenlenen pusuda Türk Silahlı Kuvvetleri'nın İkipınar Jandarma Karakolu görev yapan 3 Türk askeri vatani görevlerini yaparken yaşamını yitirdi.",
+     "spoken": "Türkiye'nin Mardin ilinin Ömerli kırsalında terör örgütü PKK tarafından düzenlenen pusuda Türk Silahlı Kuvvetleri'nın İkipınar Jandarma Karakolu görev yapan üç Türk askeri vatani görevlerini yaparken yaşamını yitirdi.",
+     "got": "Türkiye'nin Mardin ilinin Ömerli kırsalında terör örgütü PKK tarafından düzenlenen pusuda Türk Silahlı Kuvvetleri'nin İkipınar Jandarma Karakolu görev yapan 3 Türk askeri vatani görevlerini yaparken yaşamını yitirdi."
+    },
+    {
+     "id": "193",
+     "written": "Şili medyasında ismi Franco Luis Ferrada Roman olarak geçen, 20 yaşındaki bir genç, cumartesi günü gittiği hayvanat bahçesinde, üstündekileri çıkardıktan sonra, aslanların bulunduğu kafese girdi.",
+     "spoken": "Şili medyasında ismi Franco Luis Ferrada Roman olarak geçen, yirmi yaşındaki bir genç, cumartesi günü gittiği hayvanat bahçesinde, üstündekileri çıkardıktan sonra, aslanların bulunduğu kafese girdi.",
+     "got": "Şili medyasında ismi Franco Luis Ferrada Roman olarak geçen, 20 yaşındaki bir genç, cumartesi günü gittiği hayvanat bahçesinde, üstündeki kıyafetlerini çıkardıktan sonra, aslanların bulunduğu kafese girdi."
+    },
+    {
+     "id": "194",
+     "written": "Adı Jan olan adamın açıklaması ise şöyle: \"Monica o zamanlar 27 yaşındaydı, ben de 44.",
+     "spoken": "Adı Jan olan adamın açıklaması ise şöyle: \"Monica o zamanlar yirmi yedi yaşındaydı, ben de kırk dört.",
+     "got": "Jan yüksek sesle şöyle diyecekti: \"Monica o zamanlar yirmi yedi yaşındaydı, ben de dördündüzdü.\""
+    },
+    {
+     "id": "195",
+     "written": "Saldırıda 26 kişi hayatını kaybetti, 100 kişi yaralandı.",
+     "spoken": "Saldırıda yirmi altı kişi hayatını kaybetti, yüz kişi yaralandı.",
+     "got": "26 kişi hayatını kaybetti, 100 kişi yaralandı."
+    },
+    {
+     "id": "196",
+     "written": "İsrail tarafından 30 Mayıs 2010 tarihinde abluka altında tutulan Gazze'ye yardım malzemesi götürmek üzere yola çıkan yardım gemilerinden Mavi Marmara'ya yapılan müdehalenin ardından 9 Türk yaşamını yitirmişti.",
+     "spoken": "İsrail tarafından otuz mayıs iki bin on tarihinde abluka altında tutulan Gazze'ye yardım malzemesi götürmek üzere yola çıkan yardım gemilerinden Mavi Marmara'ya yapılan müdehalenin ardından dokuz Türk yaşamını yitirmişti.",
+     "got": "İsrail tarafından 30 Mayıs 2010 tarihinde Gazze'ye yardım malzemesi götürmek üzere yola çıkan yardım gemilerinden Mavi Marmara'ya yapılan müdehalenin ardından 9 Türk yaşamını yitirmişti."
+    },
+    {
+     "id": "197",
+     "written": "CHP’ye MHP’ye BDP’ye oy vermiş kitlelerde bizi anlıyor.” demiş ve 12 Eylül 2010 tarihinde yapılacak olan refandumda evet denilmesini istedi.",
+     "spoken": "CHP’ye MHP’ye BDP’ye oy vermiş kitlelerde bizi anlıyor.” demiş ve on iki eylül iki bin on tarihinde yapılacak olan refandumda evet denilmesini istedi.",
+     "got": "\"CHP'ye MHP'ye BDP'ye oy vermiş kitlelerde bizi anlıyor.\" demiş ve 12 Eylül 2010 tarihinde yapılacak olan referandumda evet oylamasını istedi."
+    },
+    {
+     "id": "200",
+     "written": "Ayrıca 24 PKK'lının teslim olduğu bildirildi.",
+     "spoken": "Ayrıca yirmi dört PKK'lının teslim olduğu bildirildi.",
+     "got": "Ayrıca PKK'nın 24 kişisinin teslim olduğu bildirildi."
+    }
+   ]
+  },
+  "assistant": {
+   "data": "a65fd9c70c44",
+   "total": 31,
+   "passed": 8,
+   "failures_only_in_spaces": 1,
+   "failures": [
+    {
+     "id": "a01",
+     "written": "Saat 17:30.",
+     "spoken": "Saat on yedi otuz.",
+     "got": "saat yedide otuz"
+    },
+    {
+     "id": "a02",
+     "written": "Toplantı 09:00'da.",
+     "spoken": "Toplantı dokuzda.",
+     "got": "Toplantı dokuz buçukta başlıyor."
+    },
+    {
+     "id": "a03",
+     "written": "Saat 17.30'da kapanır.",
+     "spoken": "Saat on yedi otuzda kapanır.",
+     "got": "Saat yedide otuzda kapanır."
+    },
+    {
+     "id": "a04",
+     "written": "Alarm 07:15 için kuruldu.",
+     "spoken": "Alarm yedi on beş için kuruldu.",
+     "got": "Alarm yedide onbeş için kuruldu."
+    },
+    {
+     "id": "a05",
+     "written": "Hava 23 °C.",
+     "spoken": "Hava yirmi üç santigrat derece.|Hava yirmi üç derece.",
+     "got": "Hava yirmi üç derece Celsius."
+    },
+    {
+     "id": "a06",
+     "written": "Sıcaklık 23,5 °C.",
+     "spoken": "Sıcaklık yirmi üç buçuk santigrat derece.|Sıcaklık yirmi üç virgül beş santigrat derece.|Sıcaklık yirmi üç buçuk derece.|Sıcaklık yirmi üç virgül beş derece.",
+     "got": "Sıcaklık yirmi üç virgül beş derece Celsius."
+    },
+    {
+     "id": "a07",
+     "written": "Dışarısı -3 °C.",
+     "spoken": "Dışarısı eksi üç santigrat derece.|Dışarısı eksi üç derece.",
+     "got": "Dışarıda üç derece altıncı."
+    },
+    {
+     "id": "a08",
+     "written": "Salon 21,5 derece.",
+     "spoken": "Salon yirmi bir buçuk derece.|Salon yirmi bir virgül beş derece.",
+     "got": "Salon iki十一点五 derece."
+    },
+    {
+     "id": "a10",
+     "written": "Pil %12'ye düştü.",
+     "spoken": "Pil yüzde on ikiye düştü.",
+     "got": "Pil yüzde on iki'ye düştü."
+    },
+    {
+     "id": "a11",
+     "written": "Yağış ihtimali %80.",
+     "spoken": "Yağış ihtimali yüzde seksen.",
+     "got": "Yağış ihtimali yüzde eighty."
+    },
+    {
+     "id": "a12",
+     "written": "Bugün 14.03.2026.",
+     "spoken": "Bugün on dört mart iki bin yirmi altı.",
+     "got": "Bugün dört on üç Mart yirmi altı'nın tarihi."
+    },
+    {
+     "id": "a13",
+     "written": "Randevunuz 05.12.2026 tarihinde.",
+     "spoken": "Randevunuz beş aralık iki bin yirmi altı tarihinde.",
+     "got": "Randevunuz dokübe beş ek milyon yirmi altı tarihinde."
+    },
+    {
+     "id": "a14",
+     "written": "Bugün 14 Mart 2026.",
+     "spoken": "Bugün on dört mart iki bin yirmi altı.",
+     "got": "Bugün dörtteen Mart yirmi altıncı yıl."
+    },
+    {
+     "id": "a15",
+     "written": "Son tarih 31/12/2026.",
+     "spoken": "Son tarih otuz bir aralık iki bin yirmi altı.",
+     "got": "Son tarih yirmi bir dokuz Aralık yirmi altı on beş."
+    },
+    {
+     "id": "a16",
+     "written": "Fatura 1.250,50 TL.",
+     "spoken": "Fatura bin iki yüz elli lira elli kuruş.",
+     "got": "Fatura bir bin yirmi beş bin beş yüz kuruş altı kuruş TL."
+    },
+    {
+     "id": "a17",
+     "written": "Bakiye 100 TL.",
+     "spoken": "Bakiye yüz lira.",
+     "got": "Bakiye yüz yirmi lira."
+    },
+    {
+     "id": "a18",
+     "written": "Fiyatı 49,90 TL.",
+     "spoken": "Fiyatı kırk dokuz lira doksan kuruş.",
+     "got": "Fiyatı dört dokuz kuruş dokuzon TL."
+    },
+    {
+     "id": "a19",
+     "written": "Tüketim 3,2 kWh.",
+     "spoken": "Tüketim üç virgül iki kilovatsaat.",
+     "got": "Tüketim üç virgül iki kilowatt saati."
+    },
+    {
+     "id": "a23",
+     "written": "Rüzgar 15 km/sa.",
+     "spoken": "Rüzgar saatte on beş kilometre.",
+     "got": "Rüzgar on beş kilometre bölün saattir."
+    },
+    {
+     "id": "a24",
+     "written": "Sıcaklık 18-24 °C arasında.",
+     "spoken": "Sıcaklık on sekiz ile yirmi dört santigrat derece arasında.|Sıcaklık on sekiz ile yirmi dört derece arasında.|Sıcaklık on sekiz yirmi dört santigrat derece arasında.|Sıcaklık on sekiz yirmi dört derece arasında.|Sıcaklık on sekiz ila yirmi dört santigrat derece arasında.|Sıcaklık on sekiz ila yirmi dört derece arasında.",
+     "got": "Sıcaklık on sekiz ila yuzyırmı dördü derece arasında."
+    },
+    {
+     "id": "a28",
+     "written": "1990'larda yapıldı.",
+     "spoken": "Bin dokuz yüz doksanlarda yapıldı.",
+     "got": "1990'larda yapıldı."
+    },
+    {
+     "id": "a29",
+     "written": "Numara 0532 123 45 67.",
+     "spoken": "Numara sıfır beş yüz otuz iki, yüz yirmi üç, kırk beş, altmış yedi.|Numara sıfır beş üç iki, yüz yirmi üç, kırk beş, altmış yedi.",
+     "got": "Numara beş üç yüz iki yirmi üç bin iki yüz otuz dört bin beş yüz yirmi yedi."
+    },
+    {
+     "id": "a31",
+     "written": "Dışarısı -3 derece.",
+     "spoken": "Dışarısı eksi üç derece.",
+     "got": "Dışarıda üç derece altı."
+    }
+   ]
+  },
+  "banking": {
+   "data": "a8c60fa53742",
+   "total": 102,
+   "passed": 17,
+   "failures_only_in_spaces": 1,
+   "failures": [
+    {
+     "id": "b001",
+     "written": "Bakiyeniz 1.250,50 TL.",
+     "spoken": "Bakiyeniz bin iki yüz elli lira elli kuruş.",
+     "got": "Bakiyeniz bir bin beş yüz kuruş elli TL."
+    },
+    {
+     "id": "b003",
+     "written": "Asgari ödeme tutarı 2.083,33 TL.",
+     "spoken": "Asgari ödeme tutarı iki bin seksen üç lira otuz üç kuruş.",
+     "got": "Asgari ödeme tutarı iki bin sekiz yüz üç kuruş otuz üç TL."
+    },
+    {
+     "id": "b004",
+     "written": "Kartınızdan 0,75 TL kesildi.",
+     "spoken": "Kartınızdan yetmiş beş kuruş kesildi.",
+     "got": "Kartınızdan yirmi beş kuruş kesildi."
+    },
+    {
+     "id": "b006",
+     "written": "Limitiniz 2,5 milyon TL.",
+     "spoken": "Limitiniz iki buçuk milyon lira.|Limitiniz iki virgül beş milyon lira.",
+     "got": "Limitiniz iki milyon beş yüz bin TL."
+    },
+    {
+     "id": "b007",
+     "written": "Hesap bakiyeniz -150,00 TL.",
+     "spoken": "Hesap bakiyeniz eksi yüz elli lira.",
+     "got": "Hesap bakiyeniz minus yüz ellisi TL."
+    },
+    {
+     "id": "b008",
+     "written": "Borcunuz 3.499,90 TL'dir.",
+     "spoken": "Borcunuz üç bin dört yüz doksan dokuz lira doksan kuruştur.",
+     "got": "Borcunuz üç bin dört yüz dokuz kuruş dokuzon TL'dir."
+    },
+    {
+     "id": "b009",
+     "written": "500 TL'lik ödeme alındı.",
+     "spoken": "Beş yüz liralık ödeme alındı.",
+     "got": "500 Türk lirasılık ödeme alındı."
+    },
+    {
+     "id": "b010",
+     "written": "Kalan borç 12.750 TL'ye düştü.",
+     "spoken": "Kalan borç on iki bin yedi yüz elli liraya düştü.",
+     "got": "Kalan borç on iki bin yedi yüz lira'ya düştü."
+    },
+    {
+     "id": "b011",
+     "written": "Aylık taksit 1.416,67 TL olacak.",
+     "spoken": "Aylık taksit bin dört yüz on altı lira altmış yedi kuruş olacak.",
+     "got": "Aylık taksit bir kuruş altısı ve altı十七分之一 TL olacak."
+    },
+    {
+     "id": "b012",
+     "written": "Hesabınızda 250 USD var.",
+     "spoken": "Hesabınızda iki yüz elli dolar var.|Hesabınızda iki yüz elli Amerikan doları var.",
+     "got": "Hesabınızda iki yüz ellik dolar var."
+    },
+    {
+     "id": "b013",
+     "written": "Transfer tutarı 1.200 EUR.",
+     "spoken": "Transfer tutarı bin iki yüz avro.|Transfer tutarı bin iki yüz euro.",
+     "got": "Transfer tutarı bir bin yirmi EUR."
+    },
+    {
+     "id": "b014",
+     "written": "Ücret 49,90 ₺.",
+     "spoken": "Ücret kırk dokuz lira doksan kuruş.",
+     "got": "Ücret doksan dokuz kuruş."
+    },
+    {
+     "id": "b015",
+     "written": "₺1.500 nakit avans.",
+     "spoken": "Bin beş yüz lira nakit avans.",
+     "got": "Yüz yirmi beş bin lira nakit avans."
+    },
+    {
+     "id": "b016",
+     "written": "Faiz tutarı 87,4 TL.",
+     "spoken": "Faiz tutarı seksen yedi lira kırk kuruş.|Faiz tutarı seksen yedi virgül dört lira.",
+     "got": "Faiz tutarı otuz bir dolar yirmi altı kuruş."
+    },
+    {
+     "id": "b017",
+     "written": "Toplam 10 bin TL.",
+     "spoken": "Toplam on bin lira.",
+     "got": "Toplam on binyi TL."
+    },
+    {
+     "id": "b018",
+     "written": "Masraf 25 TL + BSMV.",
+     "spoken": "Masraf yirmi beş lira artı be se me ve.",
+     "got": "Masraf yirmibeş TL artı BSMV."
+    },
+    {
+     "id": "b019",
+     "written": "1.000 TL'den fazla.",
+     "spoken": "Bin liradan fazla.",
+     "got": "bir bin lira dan fazla"
+    },
+    {
+     "id": "b020",
+     "written": "Hesabınıza 3.250,00 TRY geçti.",
+     "spoken": "Hesabınıza üç bin iki yüz elli lira geçti.|Hesabınıza üç bin iki yüz elli Türk lirası geçti.",
+     "got": "Hesabınıza üç bin iki yüz ve beş kuruş TRY geçti."
+    },
+    {
+     "id": "b021",
+     "written": "Kartınıza 1.750,25 TL iade edildi.",
+     "spoken": "Kartınıza bin yedi yüz elli lira yirmi beş kuruş iade edildi.",
+     "got": "Kartınına bir yuzyigim iki kuruş TL iade edildi."
+    },
+    {
+     "id": "b022",
+     "written": "Toplam borç 45.678,09 TL.",
+     "spoken": "Toplam borç kırk beş bin altı yüz yetmiş sekiz lira dokuz kuruş.",
+     "got": "Toplam borç dörtหมื่นห้าหมื่นหกพันเจ็ดร้อยแปดสิบเก้า TL."
+    },
+    {
+     "id": "b023",
+     "written": "Limitiniz 20.000 TL'ye yükseltildi.",
+     "spoken": "Limitiniz yirmi bin liraya yükseltildi.",
+     "got": "Limitiniz yirmi bin TL'ye yükseltildi."
+    },
+    {
+     "id": "b024",
+     "written": "Taksit tutarı 833,34 TL.",
+     "spoken": "Taksit tutarı sekiz yüz otuz üç lira otuz dört kuruş.",
+     "got": "Taksit tutarı sekiz yüz otuz üç kuruş dört TL."
+    },
+    {
+     "id": "b025",
+     "written": "100.000 TL'nin üzerindeki işlemler onay ister.",
+     "spoken": "Yüz bin liranın üzerindeki işlemler onay ister.",
+     "got": "100 bin TL'nin üzerindeki işlemler onay ister."
+    },
+    {
+     "id": "b026",
+     "written": "En az 50 TL ödeme yapın.",
+     "spoken": "En az elli lira ödeme yapın.",
+     "got": "En az beş拾零土耳其里没有“拾”，应为“五十”TL ödeme yapın."
+    },
+    {
+     "id": "b027",
+     "written": "Kalan limitiniz 7.432,18 TL.",
+     "spoken": "Kalan limitiniz yedi bin dört yüz otuz iki lira on sekiz kuruş.",
+     "got": "Kalan limitiniz yedi bin dört yüz üç yirmi iki lira on sekiz kuruş TL."
+    },
+    {
+     "id": "b028",
+     "written": "Faiz oranı %3,25.",
+     "spoken": "Faiz oranı yüzde üç virgül yirmi beş.",
+     "got": "Faiz oranı üç virgül yirmi beş."
+    },
+    {
+     "id": "b029",
+     "written": "Aylık faiz %4,25'tir.",
+     "spoken": "Aylık faiz yüzde dört virgül yirmi beştir.",
+     "got": "Aylık faiz yüzde dört virgül yirmi beş tir."
+    },
+    {
+     "id": "b030",
+     "written": "Yıllık %51 faiz uygulanır.",
+     "spoken": "Yıllık yüzde elli bir faiz uygulanır.",
+     "got": "Yıllık yüzde beş kırk bir faiz uygulanır."
+    },
+    {
+     "id": "b031",
+     "written": "%0,5 komisyon alınır.",
+     "spoken": "Yüzde sıfır virgül beş komisyon alınır.|Binde beş komisyon alınır.",
+     "got": "百分之五 komisyon alınır."
+    },
+    {
+     "id": "b032",
+     "written": "Gecikme faizi %4,57.",
+     "spoken": "Gecikme faizi yüzde dört virgül elli yedi.",
+     "got": "Gecikme faizi yüzde dört virgül beş yedi."
+    },
+    {
+     "id": "b033",
+     "written": "Borcun %20'si ödendi.",
+     "spoken": "Borcun yüzde yirmisi ödendi.",
+     "got": "Borcun yirmi prosentesi ödendi."
+    },
+    {
+     "id": "b034",
+     "written": "Faiz %3,5'ten %3,25'e indi.",
+     "spoken": "Faiz yüzde üç buçuktan yüzde üç virgül yirmi beşe indi.|Faiz yüzde üç virgül beşten yüzde üç virgül yirmi beşe indi.",
+     "got": "Faiz üç virgül beşten üç virgül yirmi beke indi."
+    },
+    {
+     "id": "b036",
+     "written": "KKDF %15.",
+     "spoken": "Ka ka de fe yüzde on beş.",
+     "got": "KKDF yüzde on beş."
+    },
+    {
+     "id": "b037",
+     "written": "Kampanyada %10 indirim var.",
+     "spoken": "Kampanyada yüzde on indirim var.",
+     "got": "百分之十 indirim var."
+    },
+    {
+     "id": "b038",
+     "written": "Son ödeme tarihi 15.01.2027.",
+     "spoken": "Son ödeme tarihi on beş ocak iki bin yirmi yedi.",
+     "got": "Son ödeme tarihi on beş📐nun birinci ayı yirmi yedi tarihine kadar."
+    },
+    {
+     "id": "b039",
+     "written": "Ekstreniz 05.02.2027'de kesilecek.",
+     "spoken": "Ekstreniz beş şubat iki bin yirmi yedide kesilecek.",
+     "got": "Ekstreniz beşinci Şubat yirmi yedide kesilecek."
+    },
+    {
+     "id": "b040",
+     "written": "Ödemeniz 30 Nisan'a kadar.",
+     "spoken": "Ödemeniz otuz nisana kadar.",
+     "got": "Ödemeniz 30 Nisan'a kadar gereklidir."
+    },
+    {
+     "id": "b041",
+     "written": "Poliçe başlangıcı 01/06/2027.",
+     "spoken": "Poliçe başlangıcı bir haziran iki bin yirmi yedi.",
+     "got": "Polisçe başlangıcı yirmi yedi yılıbeyinci Haziran."
+    },
+    {
+     "id": "b042",
+     "written": "Vade 3 ay ertelendi.",
+     "spoken": "Vade üç ay ertelendi.",
+     "got": "Vade üç ay ertellendi."
+    },
+    {
+     "id": "b043",
+     "written": "Ayın 15'inde ödeme alınır.",
+     "spoken": "Ayın on beşinde ödeme alınır.",
+     "got": "Ödeme ayın onbeşinde alınır."
+    },
+    {
+     "id": "b044",
+     "written": "Taksitler Mart 2027'de başlar.",
+     "spoken": "Taksitler mart iki bin yirmi yedide başlar.",
+     "got": "Taksitler Mart iki yirmi yedi'de başlar."
+    },
+    {
+     "id": "b045",
+     "written": "Kartınız 12/29'a kadar geçerli.",
+     "spoken": "Kartınız on iki yirmi dokuza kadar geçerli.",
+     "got": "Kartınız 29'nuna kadar geçerli."
+    },
+    {
+     "id": "b047",
+     "written": "Randevunuz 14 Ocak Salı.",
+     "spoken": "Randevunuz on dört ocak salı.",
+     "got": "Randevunuz dördteen Ocak Salı."
+    },
+    {
+     "id": "b048",
+     "written": "1 Ocak 2027 itibarıyla geçerlidir.",
+     "spoken": "Bir ocak iki bin yirmi yedi itibarıyla geçerlidir.",
+     "got": "1 Ocak 二〇二七年 遵循"
+    },
+    {
+     "id": "b049",
+     "written": "Son ödeme günü 28.02.2027 Pazar.",
+     "spoken": "Son ödeme günü yirmi sekiz şubat iki bin yirmi yedi pazar.",
+     "got": "Son ödeme günü 28 Şubat 2027 Pazar."
+    },
+    {
+     "id": "b050",
+     "written": "Fatura dönemi 01.01.2027-31.01.2027.",
+     "spoken": "Fatura dönemi bir ocak iki bin yirmi yedi ile otuz bir ocak iki bin yirmi yedi.|Fatura dönemi bir ocak iki bin yirmi yedi, otuz bir ocak iki bin yirmi yedi.|Fatura dönemi bir ocak iki bin yirmi yedi ila otuz bir ocak iki bin yirmi yedi.",
+     "got": "Fatura dönemi bir yirmi birinci Şubat bin yirmi yedi tarihinden yirmi bir Mart bin yirmi yedi tarihine kadar."
+    },
+    {
+     "id": "b051",
+     "written": "Şubelerimiz 09:00-17:00 arası açık.",
+     "spoken": "Şubelerimiz dokuz ile on yedi arası açık.|Şubelerimiz dokuz on yedi arası açık.|Şubelerimiz dokuz ila on yedi arası açık.",
+     "got": "Şubelerimiz dokuz buçuk ile yedici arasında açık."
+    },
+    {
+     "id": "b052",
+     "written": "Çağrı merkezimiz 7/24 hizmet verir.",
+     "spoken": "Çağrı merkezimiz yedi yirmi dört hizmet verir.|Çağrı merkezimiz yedi gün yirmi dört saat hizmet verir.",
+     "got": "Çağrı merkezimiz yedi gün haftada, kırk dört saat hizmet verir."
+    },
+    {
+     "id": "b053",
+     "written": "EFT işlemleri 17:00'ye kadar yapılır.",
+     "spoken": "E fe te işlemleri on yediye kadar yapılır.",
+     "got": "EFT işlemleri on yedi buçuk'e kadar yapılır."
+    },
+    {
+     "id": "b054",
+     "written": "Sizi 14.30'da arayacağız.",
+     "spoken": "Sizi on dört otuzda arayacağız.",
+     "got": "Sizi yirmi dört koma üç sıra arayacağız."
+    },
+    {
+     "id": "b055",
+     "written": "Görüşmeniz 10:15'te.",
+     "spoken": "Görüşmeniz on on beşte.",
+     "got": "Görüşmeniz on buçukta."
+    },
+    {
+     "id": "b056",
+     "written": "Ödeme 23:59'a kadar yapılabilir.",
+     "spoken": "Ödeme yirmi üç elli dokuza kadar yapılabilir.",
+     "got": "Ödeme yirmi üç kırk beş'e kadar yapılabilir."
+    },
+    {
+     "id": "b059",
+     "written": "Çağrı merkezi 0850 222 0 333.",
+     "spoken": "Çağrı merkezi sıfır sekiz yüz elli, iki yüz yirmi iki, sıfır, üç yüz otuz üç.|Çağrı merkezi sıfır sekiz beş sıfır, iki yüz yirmi iki, sıfır, üç yüz otuz üç.",
+     "got": "Çağrı merkezi sıfır sekiz beş sıfır iki iki iki sıfır sıfır üç üç üç."
+    },
+    {
+     "id": "b060",
+     "written": "444 0 123'ü arayın.",
+     "spoken": "Dört yüz kırk dört, sıfır, yüz yirmi üçü arayın.|Dört dört dört, sıfır, yüz yirmi üçü arayın.",
+     "got": "444 0 123'u arayın."
+    },
+    {
+     "id": "b061",
+     "written": "Numaranız 0532 123 45 67 mi?",
+     "spoken": "Numaranız sıfır beş yüz otuz iki, yüz yirmi üç, kırk beş, altmış yedi mi?|Numaranız sıfır beş üç iki, yüz yirmi üç, kırk beş, altmış yedi mi?",
+     "got": "Numaranız beş üç iki üç dört beş altmış yedi mi?"
+    },
+    {
+     "id": "b062",
+     "written": "+90 212 555 00 00 numarasından aradık.",
+     "spoken": "Artı doksan, iki yüz on iki, beş yüz elli beş, sıfır sıfır, sıfır sıfır numarasından aradık.",
+     "got": "+90 212 555 00 00 numarasından aradık."
+    },
+    {
+     "id": "b063",
+     "written": "Dahili 1234.",
+     "spoken": "Dahili bin iki yüz otuz dört.|Dahili bir iki üç dört.|Dahili on iki otuz dört.",
+     "got": "Dahili bir thousand two hundred thirty-four."
+    },
+    {
+     "id": "b064",
+     "written": "Kısa mesajla 3340'a gönderin.",
+     "spoken": "Kısa mesajla üç bin üç yüz kırka gönderin.|Kısa mesajla üç üç dört sıfıra gönderin.|Kısa mesajla otuz üç kırka gönderin.",
+     "got": "yüksek sesle: Kısa mesajla üç bin üç yüz yirmi aya gönderin."
+    },
+    {
+     "id": "b065",
+     "written": "IBAN: TR12 0006 4000 0011 2345 6789 01",
+     "spoken": "İban, te re bir iki sıfır sıfır sıfır altı dört sıfır sıfır sıfır sıfır sıfır bir bir iki üç dört beş altı yedi sekiz dokuz sıfır bir",
+     "got": "TR12 0006 4000 0011 2345 6789 01"
+    },
+    {
+     "id": "b066",
+     "written": "Hesap numaranız 12345678.",
+     "spoken": "Hesap numaranız bir iki üç dört beş altı yedi sekiz.|Hesap numaranız on iki, otuz dört, elli altı, yetmiş sekiz.",
+     "got": "Hesap numaranız bir altı üç dört üç beş altı yedi sekiz."
+    },
+    {
+     "id": "b067",
+     "written": "Sonu 4521 ile biten kartınız.",
+     "spoken": "Sonu dört bin beş yüz yirmi bir ile biten kartınız.|Sonu dört beş iki bir ile biten kartınız.|Sonu kırk beş yirmi bir ile biten kartınız.",
+     "got": "Sonu 4521 ile biten kartınız."
+    },
+    {
+     "id": "b069",
+     "written": "Müşteri numaranız 104 587.",
+     "spoken": "Müşteri numaranız yüz dört, beş yüz seksen yedi.|Müşteri numaranız bir sıfır dört beş sekiz yedi.",
+     "got": "Müşteri numaranız bir yüz dört bin beş yüz seksen yedi."
+    },
+    {
+     "id": "b071",
+     "written": "Şube kodu 0123.",
+     "spoken": "Şube kodu sıfır yüz yirmi üç.|Şube kodu sıfır bir iki üç.",
+     "got": "Şube kodu sıfır bir yüz iki üç."
+    },
+    {
+     "id": "b072",
+     "written": "TC kimlik numaranızın son 2 hanesi.",
+     "spoken": "Te ce kimlik numaranızın son iki hanesi.",
+     "got": "TC kimlik numaranızın son 2 hanesi."
+    },
+    {
+     "id": "b073",
+     "written": "Kimlik doğrulaması için 4 haneli şifrenizi girin.",
+     "spoken": "Kimlik doğrulaması için dört haneli şifrenizi girin.",
+     "got": "dört haneli şifrenizi girin"
+    },
+    {
+     "id": "b074",
+     "written": "Poliçe numaranız 45871.",
+     "spoken": "Poliçe numaranız kırk beş bin sekiz yüz yetmiş bir.|Poliçe numaranız dört beş sekiz yedi bir.",
+     "got": "Police numaranız dört bin beş yüz sekiz yedi bir."
+    },
+    {
+     "id": "b075",
+     "written": "Hasar dosyanız 2027/118 numarasıyla açıldı.",
+     "spoken": "Hasar dosyanız iki bin yirmi yedi bölü yüz on sekiz numarasıyla açıldı.",
+     "got": "Hasar dosyanız 2027/118 numarasıyla açıldı."
+    },
+    {
+     "id": "b076",
+     "written": "Teminat limiti 250.000 TL.",
+     "spoken": "Teminat limiti iki yüz elli bin lira.",
+     "got": "Teminat limiti yirmi beş milyon altı bin lira."
+    },
+    {
+     "id": "b077",
+     "written": "Muafiyet tutarı 1.500 TL'dir.",
+     "spoken": "Muafiyet tutarı bin beş yüz liradır.",
+     "got": "Muafiyet tutarı bir bin beş yüz TL'dir."
+    },
+    {
+     "id": "b078",
+     "written": "Prim 4.320 TL, 9 taksit.",
+     "spoken": "Prim dört bin üç yüz yirmi lira, dokuz taksit.",
+     "got": "Prim dört bin üç yüz yirmi TL, dokuz taksit."
+    },
+    {
+     "id": "b079",
+     "written": "Araç 34 ABC 123 plakalı.",
+     "spoken": "Araç otuz dört, a be ce, yüz yirmi üç plakalı.|Araç otuz dört, a be ce, bir iki üç plakalı.",
+     "got": "Araç üç dört ABC yirmi üç plakalı."
+    },
+    {
+     "id": "b080",
+     "written": "Kasko değeri 1,2 milyon TL.",
+     "spoken": "Kasko değeri bir virgül iki milyon lira.|Kasko değeri bir milyon iki yüz bin lira.",
+     "got": "Kasko değeri bir milyon iki yüz bin TL."
+    },
+    {
+     "id": "b081",
+     "written": "2. taksit ödenmedi.",
+     "spoken": "İkinci taksit ödenmedi.",
+     "got": "iki. taksit ödendiğene kadar."
+    },
+    {
+     "id": "b082",
+     "written": "3. taksidiniz gecikti.",
+     "spoken": "Üçüncü taksidiniz gecikti.",
+     "got": "üçüncü taksiniz gecikti."
+    },
+    {
+     "id": "b085",
+     "written": "12 ay vadeli.",
+     "spoken": "On iki ay vadeli.",
+     "got": "ondalık ay vadeli."
+    },
+    {
+     "id": "b089",
+     "written": "EFT ücreti 5 TL.",
+     "spoken": "E fe te ücreti beş lira.",
+     "got": "EFT ücreti beş lira."
+    },
+    {
+     "id": "b091",
+     "written": "ATM'den çekebilirsiniz.",
+     "spoken": "A te meden çekebilirsiniz.",
+     "got": "ATM'den çekebilirsiniz."
+    },
+    {
+     "id": "b093",
+     "written": "PIN kodunuzu girin.",
+     "spoken": "Pin kodunuzu girin.",
+     "got": "PIN kodunuzu girin."
+    },
+    {
+     "id": "b094",
+     "written": "SMS ile bilgilendirileceksiniz.",
+     "spoken": "Es em es ile bilgilendirileceksiniz.",
+     "got": "SMS ile bilgilendirileceksiniz."
+    },
+    {
+     "id": "b095",
+     "written": "BSMV dahil.",
+     "spoken": "Be se me ve dahil.",
+     "got": "BSMV dahil."
+    },
+    {
+     "id": "b096",
+     "written": "T.C. kimlik numaranız.",
+     "spoken": "Te ce kimlik numaranız.",
+     "got": "T C kimlik numaranız"
+    },
+    {
+     "id": "b097",
+     "written": "Ödemeniz Örnek Sigorta A.Ş. hesabına geçti.",
+     "spoken": "Ödemeniz örnek sigorta a şe hesabına geçti.|Ödemeniz örnek sigorta anonim şirketi hesabına geçti.",
+     "got": "Ödemeniz Örnek Sigorta A.Ş. hesabına geçti."
+    },
+    {
+     "id": "b098",
+     "written": "KVKK kapsamında kaydedilir.",
+     "spoken": "Ka ve ka ka kapsamında kaydedilir.",
+     "got": "KVKK kapsamında kaydedilir."
+    },
+    {
+     "id": "b099",
+     "written": "TCMB faizi değişmedi.",
+     "spoken": "Te ce me be faizi değişmedi.",
+     "got": "TCMB faizi değişmedi."
+    },
+    {
+     "id": "b100",
+     "written": "Menüye dönmek için 9'a basın.",
+     "spoken": "Menüye dönmek için dokuza basın.",
+     "got": "Menüye dönmek için dokunun 9'a basın."
+    }
+   ]
+  },
+  "money": {
+   "data": "115638952f55",
+   "total": 76,
+   "passed": 7,
+   "failures_only_in_spaces": 1,
+   "failures": [
+    {
+     "id": "m001",
+     "written": "Düzenlenen baskın neticesinde marangoz atölyesinin gizli bölümünde bulunan ve metal para imal edilmekte kullanılan alanda, basımı tamamlanan 3 bin 390 adet madeni 1 TL olduğu belirlendi.",
+     "spoken": "Düzenlenen baskın neticesinde marangoz atölyesinin gizli bölümünde bulunan ve metal para imal edilmekte kullanılan alanda, basımı tamamlanan 3 bin 390 adet madeni bir lira olduğu belirlendi.|Düzenlenen baskın neticesinde marangoz atölyesinin gizli bölümünde bulunan ve metal para imal edilmekte kullanılan alanda, basımı tamamlanan 3 bin 390 adet madeni bir Türk lirası olduğu belirlendi.",
+     "got": "Düzenlenen baskın neticesinde marangoz atölyesinin gizli bölümünde bulunan ve metal para imal edilmekte kullanılan alanda, basımı tamamlanan üç bin üç yüz adet madeni bir TL olduğu belirlendi."
+    },
+    {
+     "id": "m002",
+     "written": "Türkiye'nin en büyük medya grubu olan Doğan Yayın Holding'e usulsüzlük yaptığı gerekçesi ile 3 milyar 755 milyon TL vergi cezası verildi.",
+     "spoken": "Türkiye'nin en büyük medya grubu olan Doğan Yayın Holding'e usulsüzlük yaptığı gerekçesi ile üç milyar yedi yüz elli beş milyon lira vergi cezası verildi.|Türkiye'nin en büyük medya grubu olan Doğan Yayın Holding'e usulsüzlük yaptığı gerekçesi ile üç milyar yedi yüz elli beş milyon Türk lirası vergi cezası verildi.",
+     "got": "Türkiye'nin en büyük medya grubu olan Doğan Yayın Holding'e usulsüzlük yaptığı gerekçesiyle üç milyar yedi yüz beş milyon Türk lirası vergi cezası verildi."
+    },
+    {
+     "id": "m004",
+     "written": "Otobüs indirimi konusuna bakarsak eskiden öğrenci abonman kartı ücreti 200 Biniş 85 TL idi şimdi ise 200 Biniş 40 TL yani eskiden 1 biniş 42 kuruşa denk gelirken şimdi ise 20 kuruş yani %52 gibi bir indirim oranına sahip.",
+     "spoken": "Otobüs indirimi konusuna bakarsak eskiden öğrenci abonman kartı ücreti 200 Biniş seksen beş lira idi şimdi ise 200 Biniş kırk lira yani eskiden 1 biniş kırk iki kuruşa denk gelirken şimdi ise yirmi kuruş yani %52 gibi bir indirim oranına sahip.|Otobüs indirimi konusuna bakarsak eskiden öğrenci abonman kartı ücreti 200 Biniş seksen beş lira idi şimdi ise 200 Biniş kırk Türk lirası yani eskiden 1 biniş kırk iki kuruşa denk gelirken şimdi ise yirmi kuruş yani %52 gibi bir indirim oranına sahip.|Otobüs indirimi konusuna bakarsak eskiden öğrenci abonman kartı ücreti 200 Biniş seksen beş Türk lirası idi şimdi ise 200 Biniş kırk lira yani eskiden 1 biniş kırk iki kuruşa denk gelirken şimdi ise yirmi kuruş yani %52 gibi bir indirim oranına sahip.|Otobüs indirimi konusuna bakarsak eskiden öğrenci abonman kartı ücreti 200 Biniş seksen beş Türk lirası idi şimdi ise 200 Biniş kırk Türk lirası yani eskiden 1 biniş kırk iki kuruşa denk gelirken şimdi ise yirmi kuruş yani %52 gibi bir indirim oranına sahip.",
+     "got": "Otobüs indirimi konusuna bakarsak eskiden öğrenci abonelik kartı ücreti 200 Biniş 85 TL idi. Şimdi ise 200 Biniş 40 TL yani, eskiden 1 biniş 42 kuruşa denk gelirken, şimdi ise 20 kuruş yani %52 gibi bir indirim oranına sahip."
+    },
+    {
+     "id": "m006",
+     "written": "Buna göre 1000 metreküplük bir kullanımda eski fiyata göre 306 TL daha az para ödenecek.",
+     "spoken": "Buna göre 1000 metreküplük bir kullanımda eski fiyata göre üç yüz altı lira daha az para ödenecek.|Buna göre 1000 metreküplük bir kullanımda eski fiyata göre üç yüz altı Türk lirası daha az para ödenecek.",
+     "got": "Buna göre, 1000 metreküp kullanımda eski fiyata göre 306 TL daha az para ödenecek."
+    },
+    {
+     "id": "m007",
+     "written": "İşlem hacmi birinci seansta 1.153.506.687 TL, ikinci seansta 1.549.369.497 TL olurken, toplam işlem hacmi 2.702.876.184 TL olarak gerçekleşti.",
+     "spoken": "İşlem hacmi birinci seansta bir milyar yüz elli üç milyon beş yüz altı bin altı yüz seksen yedi lira, ikinci seansta bir milyar beş yüz kırk dokuz milyon üç yüz altmış dokuz bin dört yüz doksan yedi lira olurken, toplam işlem hacmi iki milyar yedi yüz iki milyon sekiz yüz yetmiş altı bin yüz seksen dört lira olarak gerçekleşti.|İşlem hacmi birinci seansta bir milyar yüz elli üç milyon beş yüz altı bin altı yüz seksen yedi lira, ikinci seansta bir milyar beş yüz kırk dokuz milyon üç yüz altmış dokuz bin dört yüz doksan yedi lira olurken, toplam işlem hacmi iki milyar yedi yüz iki milyon sekiz yüz yetmiş altı bin yüz seksen dört Türk lirası olarak gerçekleşti.|İşlem hacmi birinci seansta bir milyar yüz elli üç milyon beş yüz altı bin altı yüz seksen yedi lira, ikinci seansta bir milyar beş yüz kırk dokuz milyon üç yüz altmış dokuz bin dört yüz doksan yedi Türk lirası olurken, toplam işlem hacmi iki milyar yedi yüz iki milyon sekiz yüz yetmiş altı bin yüz seksen dört lira olarak gerçekleşti.|İşlem hacmi birinci seansta bir milyar yüz elli üç milyon beş yüz altı bin altı yüz seksen yedi lira, ikinci seansta bir milyar beş yüz kırk dokuz milyon üç yüz altmış dokuz bin dört yüz doksan yedi Türk lirası olurken, toplam işlem hacmi iki milyar yedi yüz iki milyon sekiz yüz yetmiş altı bin yüz seksen dört Türk lirası olarak gerçekleşti.|İşlem hacmi birinci seansta bir milyar yüz elli üç milyon beş yüz altı bin altı yüz seksen yedi Türk lirası, ikinci seansta bir milyar beş yüz kırk dokuz milyon üç yüz altmış dokuz bin dört yüz doksan yedi lira olurken, toplam işlem hacmi iki milyar yedi yüz iki milyon sekiz yüz yetmiş altı bin yüz seksen dört lira olarak gerçekleşti.|İşlem hacmi birinci seansta bir milyar yüz elli üç milyon beş yüz altı bin altı yüz seksen yedi Türk lirası, ikinci seansta bir milyar beş yüz kırk dokuz milyon üç yüz altmış dokuz bin dört yüz doksan yedi lira olurken, toplam işlem hacmi iki milyar yedi yüz iki milyon sekiz yüz yetmiş altı bin yüz seksen dört Türk lirası olarak gerçekleşti.|İşlem hacmi birinci seansta bir milyar yüz elli üç milyon beş yüz altı bin altı yüz seksen yedi Türk lirası, ikinci seansta bir milyar beş yüz kırk dokuz milyon üç yüz altmış dokuz bin dört yüz doksan yedi Türk lirası olurken, toplam işlem hacmi iki milyar yedi yüz iki milyon sekiz yüz yetmiş altı bin yüz seksen dört lira olarak gerçekleşti.|İşlem hacmi birinci seansta bir milyar yüz elli üç milyon beş yüz altı bin altı yüz seksen yedi Türk lirası, ikinci seansta bir milyar beş yüz kırk dokuz milyon üç yüz altmış dokuz bin dört yüz doksan yedi Türk lirası olurken, toplam işlem hacmi iki milyar yedi yüz iki milyon sekiz yüz yetmiş altı bin yüz seksen dört Türk lirası olarak gerçekleşti.",
+     "got": "İşlem hacmi birinci senedende 1.153.506.687 TL, ikinci senedende 1.549.369.497 TL olurken, toplam işlem hacmi 2.702.876.184 TL olarak gerçekleşti."
+    },
+    {
+     "id": "m008",
+     "written": "Açıklamada metrobüs ücretlerinin üç durağa kadar tam 1,45 TL, öğrenci 0,85 TL olacak.",
+     "spoken": "Açıklamada metrobüs ücretlerinin üç durağa kadar tam bir lira kırk beş kuruş, öğrenci seksen beş kuruş olacak.",
+     "got": "Açıklamada metrobüs ücretlerinin üç durak kadar tam bir TL ve 45 kuruş, öğrenci ise 85 kuruş olacak."
+    },
+    {
+     "id": "m009",
+     "written": "Motorin fiyatına bu gece yarısından itibaren geçerli olmak üzere 7 kuruş zam yapıldı.",
+     "spoken": "Motorin fiyatına bu gece yarısından itibaren geçerli olmak üzere yedi kuruş zam yapıldı.",
+     "got": "Motorin fiyatına bu gece yarısı itibaren geçerli olmak üzere 7 kuruş zam yapıldı."
+    },
+    {
+     "id": "m010",
+     "written": "Oyunun PC'ler için geliştirilmiş versiyonu 72 TL, Xbox 360 için geliştirilmiş versiyonu 162 TL ve PS3 için geliştirilmiş versiyonunun ise yine Xbox 360 için olduğu gibi 162 TL'den satışa çıkarılması planlanıyor.",
+     "spoken": "Oyunun PC'ler için geliştirilmiş versiyonu yetmiş iki lira, Xbox 360 için geliştirilmiş versiyonu yüz altmış iki lira ve PS3 için geliştirilmiş versiyonunun ise yine Xbox 360 için olduğu gibi yüz altmış iki liradan satışa çıkarılması planlanıyor.|Oyunun PC'ler için geliştirilmiş versiyonu yetmiş iki lira, Xbox 360 için geliştirilmiş versiyonu yüz altmış iki lira ve PS3 için geliştirilmiş versiyonunun ise yine Xbox 360 için olduğu gibi yüz altmış iki Türk lirasından satışa çıkarılması planlanıyor.|Oyunun PC'ler için geliştirilmiş versiyonu yetmiş iki lira, Xbox 360 için geliştirilmiş versiyonu yüz altmış iki Türk lirası ve PS3 için geliştirilmiş versiyonunun ise yine Xbox 360 için olduğu gibi yüz altmış iki liradan satışa çıkarılması planlanıyor.|Oyunun PC'ler için geliştirilmiş versiyonu yetmiş iki lira, Xbox 360 için geliştirilmiş versiyonu yüz altmış iki Türk lirası ve PS3 için geliştirilmiş versiyonunun ise yine Xbox 360 için olduğu gibi yüz altmış iki Türk lirasından satışa çıkarılması planlanıyor.|Oyunun PC'ler için geliştirilmiş versiyonu yetmiş iki Türk lirası, Xbox 360 için geliştirilmiş versiyonu yüz altmış iki lira ve PS3 için geliştirilmiş versiyonunun ise yine Xbox 360 için olduğu gibi yüz altmış iki liradan satışa çıkarılması planlanıyor.|Oyunun PC'ler için geliştirilmiş versiyonu yetmiş iki Türk lirası, Xbox 360 için geliştirilmiş versiyonu yüz altmış iki lira ve PS3 için geliştirilmiş versiyonunun ise yine Xbox 360 için olduğu gibi yüz altmış iki Türk lirasından satışa çıkarılması planlanıyor.|Oyunun PC'ler için geliştirilmiş versiyonu yetmiş iki Türk lirası, Xbox 360 için geliştirilmiş versiyonu yüz altmış iki Türk lirası ve PS3 için geliştirilmiş versiyonunun ise yine Xbox 360 için olduğu gibi yüz altmış iki liradan satışa çıkarılması planlanıyor.|Oyunun PC'ler için geliştirilmiş versiyonu yetmiş iki Türk lirası, Xbox 360 için geliştirilmiş versiyonu yüz altmış iki Türk lirası ve PS3 için geliştirilmiş versiyonunun ise yine Xbox 360 için olduğu gibi yüz altmış iki Türk lirasından satışa çıkarılması planlanıyor.",
+     "got": "Oyunun PC için geliştirilmiş versiyonu 72 TL, Xbox 360 için geliştirilmiş versiyonu 162 TL ve PS3 için geliştirilmiş versiyonu da 162 TL'den satışa çıkarılacak."
+    },
+    {
+     "id": "m011",
+     "written": "1 Kasım 1866'da Hazine-i Humayun tarafından gerekli ödemenin yapılması üzerine, daha önceden Ankara Meclisince kararlaştırılmış olduğu üzere 48.000 kuruş karşılığında binayı yapmayı kabul eden müteahhit Katırcıoğlu Andon'a yetki verildi.",
+     "spoken": "1 Kasım 1866'da Hazine-i Humayun tarafından gerekli ödemenin yapılması üzerine, daha önceden Ankara Meclisince kararlaştırılmış olduğu üzere kırk sekiz bin kuruş karşılığında binayı yapmayı kabul eden müteahhit Katırcıoğlu Andon'a yetki verildi.",
+     "got": "1 Kasım sekiz yüz altmış altı'da Hazine-i Humayun tarafından gerekli ödemenin yapılması üzerine, daha önceden Ankara Meclisince kararlaştırılmış olduğu üzere dört bin sekiz yüz kuruş karşılığında binayı yapmayı kabul eden müteahhit Katırcıoğlu Andon'a yetki verildi."
+    },
+    {
+     "id": "m013",
+     "written": "2018 yılında her oturum için başvuru ücreti ₺50 olarak belirlendi ve 2019 yılında başvuru ücreti değişmedi.",
+     "spoken": "2018 yılında her oturum için başvuru ücreti elli lira olarak belirlendi ve 2019 yılında başvuru ücreti değişmedi.|2018 yılında her oturum için başvuru ücreti elli Türk lirası olarak belirlendi ve 2019 yılında başvuru ücreti değişmedi.",
+     "got": "2018 yılında her oturum için başvuru ücreti altı pul olarak belirlendi ve 2019 yılında başvuru ücreti değişmedi."
+    },
+    {
+     "id": "m014",
+     "written": "1748 Ekim'inde 100.000 kuruş muaccele ile Aydın Muhassıllığına atandıysa da, (muhtemelen) bu muacceleyi ödemek istemediğinden Kasım 1748'de Diyarbakır Beylerbeyliğine getirildi.",
+     "spoken": "1748 Ekim'inde yüz bin kuruş muaccele ile Aydın Muhassıllığına atandıysa da, (muhtemelen) bu muacceleyi ödemek istemediğinden Kasım 1748'de Diyarbakır Beylerbeyliğine getirildi.",
+     "got": "1748 Ekim'inde 100.000 kuruş muaccele ile Aydın Muhassıllığına atandıysa da, (muhtemelen) bu muacceleyi ödemek istemediğinden Kasım 1748'de Diyarbakır Beylerbeyliğine getirildi."
+    },
+    {
+     "id": "m015",
+     "written": "Muharrem Kararnamesi ile 20 Aralık 1881'de Osmanlı Hükûmeti'nin 219.938.559 Osmanlı lirası olan dış borcu indirime gidilerek toplam dış borç 141.505.309 lira olarak tespit edilmiş, ödeme koşulları yeniden düzenlenmiştir.",
+     "spoken": "Muharrem Kararnamesi ile 20 Aralık 1881'de Osmanlı Hükûmeti'nin iki yüz on dokuz milyon dokuz yüz otuz sekiz bin beş yüz elli dokuz Osmanlı lirası olan dış borcu indirime gidilerek toplam dış borç yüz kırk bir milyon beş yüz beş bin üç yüz dokuz lira olarak tespit edilmiş, ödeme koşulları yeniden düzenlenmiştir.",
+     "got": "Muharrem Kararnamesi ile 20 Aralık sekiz yüz sekiz bin birteki Osmanlı Hükûmeti'nin yirmi bir milyon dokuz yüz doksan sekiz bin beş yüz beş bin doksan dokuz Osmanlı lirası olan dış borcu indirime gidilerek toplam dış borç dört yüz on bir milyon beş yüz beş bin otuz dokuz lira olarak tespit edilmiş, ödeme koşulları yeniden düzenlenmiştir."
+    },
+    {
+     "id": "m016",
+     "written": "Uşak'ta kurulacak olan şeker fabrikasının inşaatı devam ederken 15 Haziran 1926'da 600.000 TL sermaye ile İstanbul ve Trakya Şeker Fabrikaları T.A.Ş kurulmuştur ve 22 Aralık 1925 tarihinde Apullu Şeker Fabrikasının temelleri atılmıştır.",
+     "spoken": "Uşak'ta kurulacak olan şeker fabrikasının inşaatı devam ederken 15 Haziran 1926'da altı yüz bin lira sermaye ile İstanbul ve Trakya Şeker Fabrikaları T.A.Ş kurulmuştur ve 22 Aralık 1925 tarihinde Apullu Şeker Fabrikasının temelleri atılmıştır.|Uşak'ta kurulacak olan şeker fabrikasının inşaatı devam ederken 15 Haziran 1926'da altı yüz bin Türk lirası sermaye ile İstanbul ve Trakya Şeker Fabrikaları T.A.Ş kurulmuştur ve 22 Aralık 1925 tarihinde Apullu Şeker Fabrikasının temelleri atılmıştır.",
+     "got": "Uşak'ta kurulacak olan şeker fabrikasının inşaatı devam ederken 15 Haziran 1926'da 600 bin pound sermaye ile İstanbul ve Trakya Şeker Fabrikaları T.A.Ş kurulmuştur ve 22 Aralık 1925 tarihinde Apullu Şeker Fabrikasının temelleri atılmıştır."
+    },
+    {
+     "id": "m017",
+     "written": "1966'da, 600.000 lira değerindeki koleksiyon Fruchtermann'ın gelini Anna tarafından 2.500 liraya eskiciye satılmıştır.",
+     "spoken": "1966'da, altı yüz bin lira değerindeki koleksiyon Fruchtermann'ın gelini Anna tarafından iki bin beş yüz liraya eskiciye satılmıştır.",
+     "got": "1966'da, 600 bin lira değerindeki koleksiyon Fruchtermann'ın gelini Anna tarafından 2 bin 500 liraya eskiciye satılmıştır."
+    },
+    {
+     "id": "m018",
+     "written": "Ortalama yıllık kiraz ihracatı 60.000.000 TL, diğer yaş meyve, sebze ve domates, üzüm gibi tarım ürünlerinin iç ve dış piyasa satışı ise yıllık ortalama 500.000.000 TL civarındadır.",
+     "spoken": "Ortalama yıllık kiraz ihracatı altmış milyon lira, diğer yaş meyve, sebze ve domates, üzüm gibi tarım ürünlerinin iç ve dış piyasa satışı ise yıllık ortalama beş yüz milyon lira civarındadır.|Ortalama yıllık kiraz ihracatı altmış milyon lira, diğer yaş meyve, sebze ve domates, üzüm gibi tarım ürünlerinin iç ve dış piyasa satışı ise yıllık ortalama beş yüz milyon Türk lirası civarındadır.|Ortalama yıllık kiraz ihracatı altmış milyon Türk lirası, diğer yaş meyve, sebze ve domates, üzüm gibi tarım ürünlerinin iç ve dış piyasa satışı ise yıllık ortalama beş yüz milyon lira civarındadır.|Ortalama yıllık kiraz ihracatı altmış milyon Türk lirası, diğer yaş meyve, sebze ve domates, üzüm gibi tarım ürünlerinin iç ve dış piyasa satışı ise yıllık ortalama beş yüz milyon Türk lirası civarındadır.",
+     "got": "Ortalama yıllık kiraz ihracatı altmış milyon TL, diğer yaş meyve, sebze ve domates, üzüm gibi tarım ürünlerinin iç ve dış piyasa satışı ise yıllık ortalama beş yüz milyon TL civarındadır."
+    },
+    {
+     "id": "m020",
+     "written": "Aşık Veysel Rekreasyon Alanı içerisinde yer alan Buz Sporları Salonu'nun temeli Mayıs 2009'da atıldı. ₺10,7 milyon maliyetle tamamlanan tesis, 25 Eylül 2010'da İzmir Büyükşehir Belediyesi tarafından hizmete sokuldu.",
+     "spoken": "Aşık Veysel Rekreasyon Alanı içerisinde yer alan Buz Sporları Salonu'nun temeli Mayıs 2009'da atıldı. on virgül yedi milyon lira maliyetle tamamlanan tesis, 25 Eylül 2010'da İzmir Büyükşehir Belediyesi tarafından hizmete sokuldu.|Aşık Veysel Rekreasyon Alanı içerisinde yer alan Buz Sporları Salonu'nun temeli Mayıs 2009'da atıldı. on virgül yedi milyon Türk lirası maliyetle tamamlanan tesis, 25 Eylül 2010'da İzmir Büyükşehir Belediyesi tarafından hizmete sokuldu.",
+     "got": "Aşık Veysel Rekreasyon Alanı içinde yer alan Buz Sporları Salonu'nun temeli Mayıs 2009'da atıldı. Maliyeti on milyon yedi yüz bin TL olan tesis, İzmir Büyükşehir Belediyesi tarafından 25 Eylül 2010'da hizmete sokuldu."
+    },
+    {
+     "id": "m021",
+     "written": "Maliyeti Mayıs 2016'da ₺5 milyar olarak belirlenmiş proje ile yılda ₺500 milyon tasarruf sağlanacağı düşünülmektedir.",
+     "spoken": "Maliyeti Mayıs 2016'da beş milyar lira olarak belirlenmiş proje ile yılda beş yüz milyon lira tasarruf sağlanacağı düşünülmektedir.|Maliyeti Mayıs 2016'da beş milyar lira olarak belirlenmiş proje ile yılda beş yüz milyon Türk lirası tasarruf sağlanacağı düşünülmektedir.|Maliyeti Mayıs 2016'da beş milyar Türk lirası olarak belirlenmiş proje ile yılda beş yüz milyon lira tasarruf sağlanacağı düşünülmektedir.|Maliyeti Mayıs 2016'da beş milyar Türk lirası olarak belirlenmiş proje ile yılda beş yüz milyon Türk lirası tasarruf sağlanacağı düşünülmektedir.",
+     "got": "Maliyeti Mayıs beş on altı'da beş milyar TL olarak belirlenmiş proje ile yılda beş yüz milyon TL tasarruf sağlanacağı düşünülmektedir."
+    },
+    {
+     "id": "m022",
+     "written": "Toplamda 20.856.555 TL kazandı.",
+     "spoken": "Toplamda yirmi milyon sekiz yüz elli altı bin beş yüz elli beş lira kazandı.|Toplamda yirmi milyon sekiz yüz elli altı bin beş yüz elli beş Türk lirası kazandı.",
+     "got": "Toplamda yirmi milyon sekiz yüz beş bin beş yüz altı TL kazandı."
+    },
+    {
+     "id": "m023",
+     "written": "Kınalı-Odayeri arası (88 km) kullanım 12 lira, kilometre başına 13 kuruş. (2018 yılında hizmete alınacak.)",
+     "spoken": "Kınalı-Odayeri arası (88 km) kullanım on iki lira, kilometre başına on üç kuruş. (2018 yılında hizmete alınacak.)",
+     "got": "Kınalı-Odayeri arası (88 kilometre) kullanım 12 lira, kilometre başına 13 kuruş. (2018 yılında hizmete alınacak.)"
+    },
+    {
+     "id": "m024",
+     "written": "Temizlenen kubbe kurşunla kaplanarak yeniden yerine yerleştirilmiş ve yaklaşık ₺110.000 maliyetle kubbe kalıcı şekilde onarılmıştır.",
+     "spoken": "Temizlenen kubbe kurşunla kaplanarak yeniden yerine yerleştirilmiş ve yaklaşık yüz on bin lira maliyetle kubbe kalıcı şekilde onarılmıştır.|Temizlenen kubbe kurşunla kaplanarak yeniden yerine yerleştirilmiş ve yaklaşık yüz on bin Türk lirası maliyetle kubbe kalıcı şekilde onarılmıştır.",
+     "got": "Temizlenen kubbe kurşunla kaplanarak yeniden yerine yerleştirilmiş ve yaklaşık on bir bin yüz yüz lira maliyetle kubbe kalıcı şekilde onarılmıştır."
+    },
+    {
+     "id": "m025",
+     "written": "Yapıtı Ali Emîrî Efendi; 1915 yılında tesadüfen bulmuş, 3 lira bahşiş verip toplam 33 liraya satın almıştır.",
+     "spoken": "Yapıtı Ali Emîrî Efendi; 1915 yılında tesadüfen bulmuş, üç lira bahşiş verip toplam otuz üç liraya satın almıştır.",
+     "got": "Yapıtı Ali Emîrî Efendi; 1915 yılında tesadüfen bulmuş, 3 lira bahşiş verip toplam 33 lira satın almıştır."
+    },
+    {
+     "id": "m026",
+     "written": "Kurmaca, Deneysel ve Canlandırma dallarında birinci gelen eser sahiplerine Digital Film Academy’den toplam 9000 TL tutarında Özel Eğitim Ödülü,",
+     "spoken": "Kurmaca, Deneysel ve Canlandırma dallarında birinci gelen eser sahiplerine Digital Film Academy’den toplam dokuz bin lira tutarında Özel Eğitim Ödülü,|Kurmaca, Deneysel ve Canlandırma dallarında birinci gelen eser sahiplerine Digital Film Academy’den toplam dokuz bin Türk lirası tutarında Özel Eğitim Ödülü,",
+     "got": "Kurmaca, Deneysel ve Canlandırma dallarında birinci gelen eser sahiplerine, Digital Film Academy'den toplam dokuz bin altı yüz yirmi lira tutarında Özel Eğitim Ödülü,"
+    },
+    {
+     "id": "m027",
+     "written": "İlk haftasonu hasılatı ise 1.696.069,00 TL olmuştur.",
+     "spoken": "İlk haftasonu hasılatı ise bir milyon altı yüz doksan altı bin altmış dokuz lira olmuştur.|İlk haftasonu hasılatı ise bir milyon altı yüz doksan altı bin altmış dokuz Türk lirası olmuştur.",
+     "got": "İlk haftasonu hasılatı ise bir milyon altı yüz altmış altı bin altmış dokuz lira altı kuruş olmuştur."
+    },
+    {
+     "id": "m028",
+     "written": "Proje yatırım bedeli ise, kamulaştırma ve etüt proje işleri dahil 2.901.060.900 TL olarak hesaplanmıştır (Şubat 2015).",
+     "spoken": "Proje yatırım bedeli ise, kamulaştırma ve etüt proje işleri dahil iki milyar dokuz yüz bir milyon altmış bin dokuz yüz lira olarak hesaplanmıştır (Şubat 2015).|Proje yatırım bedeli ise, kamulaştırma ve etüt proje işleri dahil iki milyar dokuz yüz bir milyon altmış bin dokuz yüz Türk lirası olarak hesaplanmıştır (Şubat 2015).",
+     "got": "Proje yatırım bedeli ise, kamulaştırma ve etüt proje işleri dahil 2 milyondan 901 bin 60 dokuz bin 900 TL olarak hesaplanmıştır (Şubat二〇一五)."
+    },
+    {
+     "id": "m029",
+     "written": "Toplam da 585.145 izleyici sayısına ulaşan film, 7 milyon lira hasılat elde etti.",
+     "spoken": "Toplam da 585.145 izleyici sayısına ulaşan film, yedi milyon lira hasılat elde etti.",
+     "got": "Toplamda 585.145 izleyici sayısına ulaşan film, 7 milyon lira hasılat elde etti."
+    },
+    {
+     "id": "m030",
+     "written": "Bedelli askerlik, 1 aylık askerlik hizmetidir, 1 Temmuz 2026 itibarıyla, 472.653,60 TL ücret verildikten sonra yapılır.",
+     "spoken": "Bedelli askerlik, 1 aylık askerlik hizmetidir, 1 Temmuz 2026 itibarıyla, dört yüz yetmiş iki bin altı yüz elli üç lira altmış kuruş ücret verildikten sonra yapılır.",
+     "got": "Bedelli askerlik, 1 aylık askerlik hizmetidir. 1 Temmuz 2026 itibarıyla, 472.65 TL ücret verildikten sonra yapılır."
+    },
+    {
+     "id": "m031",
+     "written": "Mesela, 1 USD = 1,35 TL ve 1 USD = 0,83 EUR ise; 1 EUR = 1,63 TL olur.",
+     "spoken": "Mesela, 1 USD = bir lira otuz beş kuruş ve 1 USD = 0,83 EUR ise; 1 EUR = bir lira altmış üç kuruş olur.",
+     "got": "Mesela, bir dolar bir üç ve beş kuruş eşittir ve bir dolar altı ve otuz para eşittir. Bu durumda, bir euro altı ve kırk üç kuruş eşittir."
+    },
+    {
+     "id": "m032",
+     "written": "Seferlerine 28 Mart 2020'de COVID-19 pandemisi sebebiyle ara verilen ekspres tren 15 Aralık 2021'de yeniden seferlerine başlamış ve biletleri 1300TL’ye satışa sunulmuştur.",
+     "spoken": "Seferlerine 28 Mart 2020'de COVID-19 pandemisi sebebiyle ara verilen ekspres tren 15 Aralık 2021'de yeniden seferlerine başlamış ve biletleri bin üç yüz liraya satışa sunulmuştur.|Seferlerine 28 Mart 2020'de COVID-19 pandemisi sebebiyle ara verilen ekspres tren 15 Aralık 2021'de yeniden seferlerine başlamış ve biletleri bin üç yüz Türk lirasına satışa sunulmuştur.",
+     "got": "Seferlerine yirmi sekiz Mart yirmi bin yirmi dört yılında COVID-ondoküren virüsü nedeniyle ara verilen ekspres tren doksan beş Aralık yirmi bir tarihinde yeniden seferlerine başlamış ve biletleri bin üç yüz TL'ye satışa sunulmuştur."
+    },
+    {
+     "id": "m033",
+     "written": "Bu toplantıda final maçının biletleri ₺40, ₺60 ve ₺100 olarak belirlendi.",
+     "spoken": "Bu toplantıda final maçının biletleri kırk lira, altmış lira ve yüz lira olarak belirlendi.|Bu toplantıda final maçının biletleri kırk lira, altmış lira ve yüz Türk lirası olarak belirlendi.|Bu toplantıda final maçının biletleri kırk lira, altmış Türk lirası ve yüz lira olarak belirlendi.|Bu toplantıda final maçının biletleri kırk lira, altmış Türk lirası ve yüz Türk lirası olarak belirlendi.|Bu toplantıda final maçının biletleri kırk Türk lirası, altmış lira ve yüz lira olarak belirlendi.|Bu toplantıda final maçının biletleri kırk Türk lirası, altmış lira ve yüz Türk lirası olarak belirlendi.|Bu toplantıda final maçının biletleri kırk Türk lirası, altmış Türk lirası ve yüz lira olarak belirlendi.|Bu toplantıda final maçının biletleri kırk Türk lirası, altmış Türk lirası ve yüz Türk lirası olarak belirlendi.",
+     "got": "Bu toplantıda final maçının biletleri dört bin altı yüz ₺ ve dört bin altı yüz yirmi dolar ve dört bin yüz ₺ olarak belirlendi."
+    },
+    {
+     "id": "m035",
+     "written": "Hiç çalışmamış, çalışamaz durumdaki engellilere bağlanılan malüllük maaşı hakkı, Resmî Gazete'ye göre 200 TL'lik cüzzi bir miktardır.",
+     "spoken": "Hiç çalışmamış, çalışamaz durumdaki engellilere bağlanılan malüllük maaşı hakkı, Resmî Gazete'ye göre iki yüz liralık cüzzi bir miktardır.|Hiç çalışmamış, çalışamaz durumdaki engellilere bağlanılan malüllük maaşı hakkı, Resmî Gazete'ye göre iki yüz Türk liralık cüzzi bir miktardır.",
+     "got": "Hiç çalışmamış, çalışamaz durumdaki engellilere bağlanılan malüllük maaşı hakkı, Resmî Gazete'ye göre 200 TL'ye eşittir."
+    },
+    {
+     "id": "m036",
+     "written": "Mahkeme, \"basit yaralama\" suçundan Aslan'ı 2 bin 240 TL para cezasına mahkûm etti ve hükmün açıklanmasını geriye bıraktı.",
+     "spoken": "Mahkeme, \"basit yaralama\" suçundan Aslan'ı iki bin iki yüz kırk lira para cezasına mahkûm etti ve hükmün açıklanmasını geriye bıraktı.|Mahkeme, \"basit yaralama\" suçundan Aslan'ı iki bin iki yüz kırk Türk lirası para cezasına mahkûm etti ve hükmün açıklanmasını geriye bıraktı.",
+     "got": "Mahkeme, \"basit yaralama\" suçundan Aslan'ı iki bin yirmi dört bin lira para cezasına mahkûm etti ve hükmün açıklanmasını geriye bıraktı."
+    },
+    {
+     "id": "m037",
+     "written": "2005 yılında, 20 TL değerinde 1.250 adet Mağlova Kemeri Hatıra Parası basılmıştır.",
+     "spoken": "2005 yılında, yirmi lira değerinde 1.250 adet Mağlova Kemeri Hatıra Parası basılmıştır.|2005 yılında, yirmi Türk lirası değerinde 1.250 adet Mağlova Kemeri Hatıra Parası basılmıştır.",
+     "got": "2005 yılında, 20 lira değerinde 1.250 adet Mağlova Kemeri Hatıra Parası basılmıştır."
+    },
+    {
+     "id": "m038",
+     "written": "9 Haziran 1980 günü dolar 78 lira oldu.",
+     "spoken": "9 Haziran 1980 günü dolar yetmiş sekiz lira oldu.",
+     "got": "dokuz Haziran yirmi dört bir yıldan beri dolar yirmi sekiz lira oldu."
+    },
+    {
+     "id": "m039",
+     "written": "Şti'nin tasfiye işlemlerini doğrultusunda albümde bulunan Şâhâne adlı şarkının işletme hakları 22 Haziran 2012'de satışa çıkarıldı, şarkının kullanım hakları açık arttırma yöntemi ile 10.000 TL'ye satıldı.",
+     "spoken": "Şti'nin tasfiye işlemlerini doğrultusunda albümde bulunan Şâhâne adlı şarkının işletme hakları 22 Haziran 2012'de satışa çıkarıldı, şarkının kullanım hakları açık arttırma yöntemi ile on bin liraya satıldı.|Şti'nin tasfiye işlemlerini doğrultusunda albümde bulunan Şâhâne adlı şarkının işletme hakları 22 Haziran 2012'de satışa çıkarıldı, şarkının kullanım hakları açık arttırma yöntemi ile on bin Türk lirasına satıldı.",
+     "got": "Şti'nin tasfiye işlemlerini doğrultusunda albümde bulunan Şâhâne adlı şarkının işletme hakları 22 Haziran 2012'de satışa çıkarıldı. Şarkının kullanım hakları açık arttırma yöntemi ile on bin Türk lirası için satıldı."
+    },
+    {
+     "id": "m040",
+     "written": "2015 yılında 45 milyon 157 bin 918,24 lira vergi beyanı ile Türkiye'nin en çok vergi veren kişisi oldu.",
+     "spoken": "2015 yılında kırk beş milyon yüz elli yedi bin dokuz yüz on sekiz lira yirmi dört kuruş vergi beyanı ile Türkiye'nin en çok vergi veren kişisi oldu.|2015 yılında kırk beş milyon yüz elli yedi bin dokuz yüz on sekiz virgül yirmi dört lira vergi beyanı ile Türkiye'nin en çok vergi veren kişisi oldu.",
+     "got": "2015 yılında 45 milyon 157 bin 918 lira 24 kuruş vergi beyanı ile Türkiye'nin en çok vergi veren kişisi oldu."
+    },
+    {
+     "id": "m042",
+     "written": "Ağaton, daha sonra Mustafa Reşid Paşa'nın tavsiyesi ile hocalığa getirildi ve 4000 kuruş maaş ile talimhanenin tek hocası olarak görev yapmaya başladı.",
+     "spoken": "Ağaton, daha sonra Mustafa Reşid Paşa'nın tavsiyesi ile hocalığa getirildi ve dört bin kuruş maaş ile talimhanenin tek hocası olarak görev yapmaya başladı.",
+     "got": "Ağaton, daha sonra Mustafa Reşid Paşa'nın tavsiyesiyle hocalığa getirildi ve 4.000 kuruş maaşla talimhanenin tek hocası olarak görev yapmaya başladı."
+    },
+    {
+     "id": "m044",
+     "written": "Şti. firmasıyla 9.624.390.000 TL’ye anlaştı.",
+     "spoken": "Şti. firmasıyla dokuz milyar altı yüz yirmi dört milyon üç yüz doksan bin liraya anlaştı.|Şti. firmasıyla dokuz milyar altı yüz yirmi dört milyon üç yüz doksan bin Türk lirasına anlaştı.",
+     "got": "Şti. firmasıyla dokuz milyar altı yüz dört milyon üç yüz dokuz bin TL'ye anlaştı."
+    },
+    {
+     "id": "m045",
+     "written": "Bölge Müdürlüğünün 14 Temmuz 2026'da gerçekleştirdiği ihaleyi ₺48,6 milyon bedelle Karbir adlı şirket kazandı.",
+     "spoken": "Bölge Müdürlüğünün 14 Temmuz 2026'da gerçekleştirdiği ihaleyi kırk sekiz virgül altı milyon lira bedelle Karbir adlı şirket kazandı.|Bölge Müdürlüğünün 14 Temmuz 2026'da gerçekleştirdiği ihaleyi kırk sekiz virgül altı milyon Türk lirası bedelle Karbir adlı şirket kazandı.",
+     "got": "Bölge Müdürlüğünün 14 Temmuz 2026'da gerçekleştirdiği ihaleyi ₺48 milyon 600 bin lira bedelle Karbir adlı şirket kazandı."
+    },
+    {
+     "id": "m046",
+     "written": "Hattın kapatıldığı 2013 yılında bilet ücreti tek yönde 3 TL idi.",
+     "spoken": "Hattın kapatıldığı 2013 yılında bilet ücreti tek yönde üç lira idi.|Hattın kapatıldığı 2013 yılında bilet ücreti tek yönde üç Türk lirası idi.",
+     "got": "Hattın kapatıldığı 2013 yılında bilet ücreti tek yönde üç TL idi."
+    },
+    {
+     "id": "m047",
+     "written": "Fabrikanın kültür merkezi olarak kullanılabilmesi için Mayıs 2007'de başlayan ve ₺1,65 milyon bedelle gerçekleştirilen yenileme çalışmaları, Aralık 2008'de tamamlandı.",
+     "spoken": "Fabrikanın kültür merkezi olarak kullanılabilmesi için Mayıs 2007'de başlayan ve bir virgül altmış beş milyon lira bedelle gerçekleştirilen yenileme çalışmaları, Aralık 2008'de tamamlandı.|Fabrikanın kültür merkezi olarak kullanılabilmesi için Mayıs 2007'de başlayan ve bir virgül altmış beş milyon Türk lirası bedelle gerçekleştirilen yenileme çalışmaları, Aralık 2008'de tamamlandı.",
+     "got": "Fabrikanın kültür merkezi olarak kullanılabilmesi için Mayıs 2007'de başlayan ve ₺1.65 milyon bedelle gerçekleştirilen yenileme çalışmaları, Aralık 2008'de tamamlandı."
+    },
+    {
+     "id": "m048",
+     "written": "Bursa Çimento Fabrikası, 14 Temmuz 1966 yılında 30.000.000 TL sermayeli olarak Kestel'de anonim şirket olarak kuruldu.",
+     "spoken": "Bursa Çimento Fabrikası, 14 Temmuz 1966 yılında otuz milyon lira sermayeli olarak Kestel'de anonim şirket olarak kuruldu.|Bursa Çimento Fabrikası, 14 Temmuz 1966 yılında otuz milyon Türk lirası sermayeli olarak Kestel'de anonim şirket olarak kuruldu.",
+     "got": "Bursa Çimento Fabrikası, 14 Temmuz 1966'ta 30 milyon TL sermayeli olarak Kestel'de anonim şirket olarak kuruldu."
+    },
+    {
+     "id": "m049",
+     "written": "1956 yılında devlet bütçesine bir araştırma reaktörünün kurulması ve ilk masraflarını karşılamak amacı ile 760.000 TL (~ 270.000 $) tahsisat konmuş ve İstanbul'da Küçükçekmece Gölü kenarında şimdiki arazi istimlak edilmiştir.",
+     "spoken": "1956 yılında devlet bütçesine bir araştırma reaktörünün kurulması ve ilk masraflarını karşılamak amacı ile yedi yüz altmış bin lira (~ iki yüz yetmiş bin dolar) tahsisat konmuş ve İstanbul'da Küçükçekmece Gölü kenarında şimdiki arazi istimlak edilmiştir.|1956 yılında devlet bütçesine bir araştırma reaktörünün kurulması ve ilk masraflarını karşılamak amacı ile yedi yüz altmış bin Türk lirası (~ iki yüz yetmiş bin dolar) tahsisat konmuş ve İstanbul'da Küçükçekmece Gölü kenarında şimdiki arazi istimlak edilmiştir.",
+     "got": "1956 yılında devlet bütçesine bir araştırma reaktörünün kurulması ve ilk masraflarını karşılamak üzere 760.000 TL (~270.000 $) tahsisat konmuş ve İstanbul'da Küçükçekmece Gölü kenarında şimdiki arazi istimlak edilmiştir."
+    },
+    {
+     "id": "m050",
+     "written": "Yılın ilk çeyreğinde kredi odaklı büyüme stratejisini koruyan Bankanın nakdi kredileri 3,09 trilyon TL’ye, gayri nakdi kredileri ise 937,6 milyar TL seviyesine ulaştı.",
+     "spoken": "Yılın ilk çeyreğinde kredi odaklı büyüme stratejisini koruyan Bankanın nakdi kredileri üç virgül sıfır dokuz trilyon liraya, gayri nakdi kredileri ise dokuz yüz otuz yedi virgül altı milyar lira seviyesine ulaştı.|Yılın ilk çeyreğinde kredi odaklı büyüme stratejisini koruyan Bankanın nakdi kredileri üç virgül sıfır dokuz trilyon liraya, gayri nakdi kredileri ise dokuz yüz otuz yedi virgül altı milyar Türk lirası seviyesine ulaştı.|Yılın ilk çeyreğinde kredi odaklı büyüme stratejisini koruyan Bankanın nakdi kredileri üç virgül sıfır dokuz trilyon Türk lirasına, gayri nakdi kredileri ise dokuz yüz otuz yedi virgül altı milyar lira seviyesine ulaştı.|Yılın ilk çeyreğinde kredi odaklı büyüme stratejisini koruyan Bankanın nakdi kredileri üç virgül sıfır dokuz trilyon Türk lirasına, gayri nakdi kredileri ise dokuz yüz otuz yedi virgül altı milyar Türk lirası seviyesine ulaştı.",
+     "got": "Yılın ilk çeyreğinde kredi odaklı büyüme stratejisini koruyan Bankanın nakdi kredileri 3 trilyon 9 milyar TL'ye, gayri nakdi kredileri ise 937 milyar 600 milyon TL seviyesine ulaştı."
+    },
+    {
+     "id": "m051",
+     "written": "Anonim kartlar, geri ödemesiz ₺130'lık bir depozito karşılığında büyük ulaşım merkezlerindeki ofislerden ve Biletmatik'lerden alınabilir.",
+     "spoken": "Anonim kartlar, geri ödemesiz yüz otuz liralık bir depozito karşılığında büyük ulaşım merkezlerindeki ofislerden ve Biletmatik'lerden alınabilir.|Anonim kartlar, geri ödemesiz yüz otuz Türk liralık bir depozito karşılığında büyük ulaşım merkezlerindeki ofislerden ve Biletmatik'lerden alınabilir.",
+     "got": "Anonim kartlar, geri ödemesiz 130 liralık bir depozito karşılığında büyük ulaşım merkezlerindeki ofislerden ve Biletmatik'lerden alınabilir."
+    },
+    {
+     "id": "m052",
+     "written": "25 Kuruş, 1 Ocak 2009'dan itibaren 1 TL olarak isimlendirilen Türk lirasının (₺) dörtte biri değerindeki para birimidir.",
+     "spoken": "25 Kuruş, 1 Ocak 2009'dan itibaren bir lira olarak isimlendirilen Türk lirasının (₺) dörtte biri değerindeki para birimidir.|25 Kuruş, 1 Ocak 2009'dan itibaren bir Türk lirası olarak isimlendirilen Türk lirasının (₺) dörtte biri değerindeki para birimidir.",
+     "got": "25 kuruş, 1 Ocak 2009'dan itibaren 1 TL olarak isimlendirilen Türk lirasının (₺) dörtte biri değerindeki para birimidir."
+    },
+    {
+     "id": "m053",
+     "written": "2019 yılı faaliyet raporuna göre TESEV'in yıllık bütçesi 2.534.635 TL'dir.",
+     "spoken": "2019 yılı faaliyet raporuna göre TESEV'in yıllık bütçesi iki milyon beş yüz otuz dört bin altı yüz otuz beş liradır.|2019 yılı faaliyet raporuna göre TESEV'in yıllık bütçesi iki milyon beş yüz otuz dört bin altı yüz otuz beş Türk lirasıdır.",
+     "got": "2019 yılı faaliyet raporuna göre TESEV'in yıllık bütçesi iki milyon beş yüz üç bin altmış beş TL'dir."
+    },
+    {
+     "id": "m054",
+     "written": "Rakamın ya da parasal tutarın solunda olacak şekilde ve boşluk bırakılmadan kullanılması (örnek: ₺150) TCMB tarafından açıklanmıştır.",
+     "spoken": "Rakamın ya da parasal tutarın solunda olacak şekilde ve boşluk bırakılmadan kullanılması (örnek: yüz elli lira) TCMB tarafından açıklanmıştır.|Rakamın ya da parasal tutarın solunda olacak şekilde ve boşluk bırakılmadan kullanılması (örnek: yüz elli Türk lirası) TCMB tarafından açıklanmıştır.",
+     "got": "TCMB tarafından açıklanmıştır₺150"
+    },
+    {
+     "id": "m057",
+     "written": "21 Eylül 2020'de Bloomberg televizyonunda Gazeteci Fatih Altaylı kendisinin TRT'den 400.000 TL, TFF'den 100.000 TL ayda 500.000 TL kazandığını iddia etti.",
+     "spoken": "21 Eylül 2020'de Bloomberg televizyonunda Gazeteci Fatih Altaylı kendisinin TRT'den dört yüz bin lira, TFF'den yüz bin lira ayda beş yüz bin lira kazandığını iddia etti.|21 Eylül 2020'de Bloomberg televizyonunda Gazeteci Fatih Altaylı kendisinin TRT'den dört yüz bin lira, TFF'den yüz bin lira ayda beş yüz bin Türk lirası kazandığını iddia etti.|21 Eylül 2020'de Bloomberg televizyonunda Gazeteci Fatih Altaylı kendisinin TRT'den dört yüz bin lira, TFF'den yüz bin Türk lirası ayda beş yüz bin lira kazandığını iddia etti.|21 Eylül 2020'de Bloomberg televizyonunda Gazeteci Fatih Altaylı kendisinin TRT'den dört yüz bin lira, TFF'den yüz bin Türk lirası ayda beş yüz bin Türk lirası kazandığını iddia etti.|21 Eylül 2020'de Bloomberg televizyonunda Gazeteci Fatih Altaylı kendisinin TRT'den dört yüz bin Türk lirası, TFF'den yüz bin lira ayda beş yüz bin lira kazandığını iddia etti.|21 Eylül 2020'de Bloomberg televizyonunda Gazeteci Fatih Altaylı kendisinin TRT'den dört yüz bin Türk lirası, TFF'den yüz bin lira ayda beş yüz bin Türk lirası kazandığını iddia etti.|21 Eylül 2020'de Bloomberg televizyonunda Gazeteci Fatih Altaylı kendisinin TRT'den dört yüz bin Türk lirası, TFF'den yüz bin Türk lirası ayda beş yüz bin lira kazandığını iddia etti.|21 Eylül 2020'de Bloomberg televizyonunda Gazeteci Fatih Altaylı kendisinin TRT'den dört yüz bin Türk lirası, TFF'den yüz bin Türk lirası ayda beş yüz bin Türk lirası kazandığını iddia etti.",
+     "got": "21 Eylül Bin Yirmi Yılında Bloomberg Televizyonunda Gazeteci Fatih Altaylı kendisinin TRT'den Dördü Yüz Bin TL, TFF'den Yüz Bin TL Ayda Beşyüz Bin TL Kazandığını İddia Etti."
+    },
+    {
+     "id": "m058",
+     "written": "Ayrıca hurriyetemlak.com sitesinde dizinin tanıtımı amacıyla \"958 TL Cihangir'de ortak teraslı, çok amaçlı, çok eşyalı, uygun daire\" şeklinde ilan verildi.",
+     "spoken": "Ayrıca hurriyetemlak.com sitesinde dizinin tanıtımı amacıyla \"dokuz yüz elli sekiz lira Cihangir'de ortak teraslı, çok amaçlı, çok eşyalı, uygun daire\" şeklinde ilan verildi.|Ayrıca hurriyetemlak.com sitesinde dizinin tanıtımı amacıyla \"dokuz yüz elli sekiz Türk lirası Cihangir'de ortak teraslı, çok amaçlı, çok eşyalı, uygun daire\" şeklinde ilan verildi.",
+     "got": "Ayrıca hurriyetemlak.com sitesinde dizinin tanıtımı amacıyla \"958 TL Cihangir'de ortak teraslı, çok amaçlı, çok eşyalı, uygun daire\" şeklinde ilan verildi."
+    },
+    {
+     "id": "m061",
+     "written": "15 Şubat Çarşamba saat 20.00'den gece saatlerine kadar 8 ulusal kanalın (atv, FOX, Kanal D, Kanal 7, Show TV, Star TV, TRT ve TV8) ortak yayınıyla Türkiye Tek Yürek yardım kampanyası düzenledi, bu kampanyadan toplam 115,1 milyar ₺ toplandı.",
+     "spoken": "15 Şubat Çarşamba saat 20.00'den gece saatlerine kadar 8 ulusal kanalın (atv, FOX, Kanal D, Kanal 7, Show TV, Star TV, TRT ve TV8) ortak yayınıyla Türkiye Tek Yürek yardım kampanyası düzenledi, bu kampanyadan toplam yüz on beş virgül bir milyar lira toplandı.|15 Şubat Çarşamba saat 20.00'den gece saatlerine kadar 8 ulusal kanalın (atv, FOX, Kanal D, Kanal 7, Show TV, Star TV, TRT ve TV8) ortak yayınıyla Türkiye Tek Yürek yardım kampanyası düzenledi, bu kampanyadan toplam yüz on beş virgül bir milyar Türk lirası toplandı.",
+     "got": "15 Şubat Çarşamba saat 20:00'den gece saatlerine kadar 8 ulusal kanalın (ATV, FOX, Kanal D, Kanal 7, Show TV, Star TV, TRT ve TV8) ortak yayınıyla Türkiye Tek Yürek yardım kampanyası düzenledi, bu kampanyadan toplam 115,1 milyar lira toplandı."
+    },
+    {
+     "id": "m062",
+     "written": "Ankara Müftüsü Rıfat Efendi'nin gayretleriyle halk arasında 4500 lira toplanıp, Bulgurzade Tevfik Efendi'den satın alınan köşk, Mustafa Kemal Atatürk'e hediye edildi.",
+     "spoken": "Ankara Müftüsü Rıfat Efendi'nin gayretleriyle halk arasında dört bin beş yüz lira toplanıp, Bulgurzade Tevfik Efendi'den satın alınan köşk, Mustafa Kemal Atatürk'e hediye edildi.",
+     "got": "Ankara Müftüsü Rıfat Efendi'nin gayretleriyle halk arasında dört bin beş yüz yirmi lira toplanıp, Bulgurzade Tevfik Efendi'den satın alınan köşk, Mustafa Kemal Atatürk'e hediye edildi."
+    },
+    {
+     "id": "m064",
+     "written": "1987 yılında yardım miktarı 3.500 TL ile 16.000 TL arsında iken bitim tarihi olan 1995 yılında bu miktarlar 17.500 TL ile 80.000 TL arasında değişmekteydi.",
+     "spoken": "1987 yılında yardım miktarı üç bin beş yüz lira ile on altı bin lira arsında iken bitim tarihi olan 1995 yılında bu miktarlar on yedi bin beş yüz lira ile seksen bin lira arasında değişmekteydi.|1987 yılında yardım miktarı üç bin beş yüz lira ile on altı bin lira arsında iken bitim tarihi olan 1995 yılında bu miktarlar on yedi bin beş yüz lira ile seksen bin Türk lirası arasında değişmekteydi.|1987 yılında yardım miktarı üç bin beş yüz lira ile on altı bin lira arsında iken bitim tarihi olan 1995 yılında bu miktarlar on yedi bin beş yüz Türk lirası ile seksen bin lira arasında değişmekteydi.|1987 yılında yardım miktarı üç bin beş yüz lira ile on altı bin lira arsında iken bitim tarihi olan 1995 yılında bu miktarlar on yedi bin beş yüz Türk lirası ile seksen bin Türk lirası arasında değişmekteydi.|1987 yılında yardım miktarı üç bin beş yüz lira ile on altı bin Türk lirası arsında iken bitim tarihi olan 1995 yılında bu miktarlar on yedi bin beş yüz lira ile seksen bin lira arasında değişmekteydi.|1987 yılında yardım miktarı üç bin beş yüz lira ile on altı bin Türk lirası arsında iken bitim tarihi olan 1995 yılında bu miktarlar on yedi bin beş yüz lira ile seksen bin Türk lirası arasında değişmekteydi.|1987 yılında yardım miktarı üç bin beş yüz lira ile on altı bin Türk lirası arsında iken bitim tarihi olan 1995 yılında bu miktarlar on yedi bin beş yüz Türk lirası ile seksen bin lira arasında değişmekteydi.|1987 yılında yardım miktarı üç bin beş yüz lira ile on altı bin Türk lirası arsında iken bitim tarihi olan 1995 yılında bu miktarlar on yedi bin beş yüz Türk lirası ile seksen bin Türk lirası arasında değişmekteydi.|1987 yılında yardım miktarı üç bin beş yüz Türk lirası ile on altı bin lira arsında iken bitim tarihi olan 1995 yılında bu miktarlar on yedi bin beş yüz lira ile seksen bin lira arasında değişmekteydi.|1987 yılında yardım miktarı üç bin beş yüz Türk lirası ile on altı bin lira arsında iken bitim tarihi olan 1995 yılında bu miktarlar on yedi bin beş yüz lira ile seksen bin Türk lirası arasında değişmekteydi.|1987 yılında yardım miktarı üç bin beş yüz Türk lirası ile on altı bin lira arsında iken bitim tarihi olan 1995 yılında bu miktarlar on yedi bin beş yüz Türk lirası ile seksen bin lira arasında değişmekteydi.|1987 yılında yardım miktarı üç bin beş yüz Türk lirası ile on altı bin lira arsında iken bitim tarihi olan 1995 yılında bu miktarlar on yedi bin beş yüz Türk lirası ile seksen bin Türk lirası arasında değişmekteydi.|1987 yılında yardım miktarı üç bin beş yüz Türk lirası ile on altı bin Türk lirası arsında iken bitim tarihi olan 1995 yılında bu miktarlar on yedi bin beş yüz lira ile seksen bin lira arasında değişmekteydi.|1987 yılında yardım miktarı üç bin beş yüz Türk lirası ile on altı bin Türk lirası arsında iken bitim tarihi olan 1995 yılında bu miktarlar on yedi bin beş yüz lira ile seksen bin Türk lirası arasında değişmekteydi.|1987 yılında yardım miktarı üç bin beş yüz Türk lirası ile on altı bin Türk lirası arsında iken bitim tarihi olan 1995 yılında bu miktarlar on yedi bin beş yüz Türk lirası ile seksen bin lira arasında değişmekteydi.|1987 yılında yardım miktarı üç bin beş yüz Türk lirası ile on altı bin Türk lirası arsında iken bitim tarihi olan 1995 yılında bu miktarlar on yedi bin beş yüz Türk lirası ile seksen bin Türk lirası arasında değişmekteydi.",
+     "got": "1987 yılında yardım miktarı 3.500 TL ile 16.000 TL arasında iken bitim tarihi olan 1995 yılında bu miktarlar 17.500 TL ile 80.000 TL arasında değişmekteydi."
+    },
+    {
+     "id": "m065",
+     "written": "Gösterimdeki ilk haftasında 361.424 izleyici sayısına ulaştı ve 4,4 milyon lira hasılat elde etti.",
+     "spoken": "Gösterimdeki ilk haftasında 361.424 izleyici sayısına ulaştı ve dört virgül dört milyon lira hasılat elde etti.",
+     "got": "Gösterimdeki ilk haftasında 361.424 izleyici sayısına ulaştı ve 4 milyon dörd bin lira hasılat elde etti."
+    },
+    {
+     "id": "m066",
+     "written": "Köyün yeni bir yere nakledilmesi için 55.000 kuruş lazımdı.",
+     "spoken": "Köyün yeni bir yere nakledilmesi için elli beş bin kuruş lazımdı.",
+     "got": "Köyün yeni bir yere nakledilmesi için 55.000 kuruş lazımdı."
+    },
+    {
+     "id": "m067",
+     "written": "Aşık yönetiminin 1992-93 sezonu için belirlediği 60 milyar 950 milyon TL'lik bütçe kabul edildi.",
+     "spoken": "Aşık yönetiminin 1992-93 sezonu için belirlediği altmış milyar dokuz yüz elli milyon liralık bütçe kabul edildi.|Aşık yönetiminin 1992-93 sezonu için belirlediği altmış milyar dokuz yüz elli milyon Türk liralık bütçe kabul edildi.",
+     "got": "Aşık yönetiminin 1992-93 sezonu için belirlediği altmış milyar dokuz yüz beş milyon TL bütçe kabul edildi."
+    },
+    {
+     "id": "m068",
+     "written": "1978 yılında 550.000 TL'lik bir harcamayla devlet tarafından yaptırılan, Çayırlı ve Peyler derelerinden gelen sularla beslenen Gölünbaşı Göleti ise yaklaşık 5 dönümlük bir arazinin sulanabilmesini sağlamaktadır.",
+     "spoken": "1978 yılında beş yüz elli bin liralık bir harcamayla devlet tarafından yaptırılan, Çayırlı ve Peyler derelerinden gelen sularla beslenen Gölünbaşı Göleti ise yaklaşık 5 dönümlük bir arazinin sulanabilmesini sağlamaktadır.|1978 yılında beş yüz elli bin Türk liralık bir harcamayla devlet tarafından yaptırılan, Çayırlı ve Peyler derelerinden gelen sularla beslenen Gölünbaşı Göleti ise yaklaşık 5 dönümlük bir arazinin sulanabilmesini sağlamaktadır.",
+     "got": "1978 yılında 550 bin TL'lik bir harcamayla devlet tarafından yaptırılan, Çayırlı ve Peyler derelerinden gelen sularla beslenen Gölünbaşı Göleti ise yaklaşık 5 dönümlük bir arazinin sulanabilmesini sağlamaktadır."
+    },
+    {
+     "id": "m069",
+     "written": "1956-57 sezonunda Varol Ürkmez'in yedeği olarak kalmasının ardından 26 Haziran 1957 günü Kasımpaşa ile, 7.000 lira karşılığında ve aylık 300 lira maaşla iki yıllık sözleşme imzaladı.",
+     "spoken": "1956-57 sezonunda Varol Ürkmez'in yedeği olarak kalmasının ardından 26 Haziran 1957 günü Kasımpaşa ile, yedi bin lira karşılığında ve aylık üç yüz lira maaşla iki yıllık sözleşme imzaladı.",
+     "got": "1956-57 sezonunda Varol Ürkmez'in yedeği olarak kalmasının ardından 26 Haziran 1957 günü Kasımpaşa ile, 7 bin lira karşılığında ve aylık 300 lira maaşla iki yıllık sözleşme imzaladı."
+    },
+    {
+     "id": "m070",
+     "written": "Ligin ilk dört sezon boyunca üst üste şampiyon olma başarısı gösteren takım bu başarılarının karşılığında ₺2.500 (2024 eşdeğeriyle ₺30.027) gelir elde etmiştir.",
+     "spoken": "Ligin ilk dört sezon boyunca üst üste şampiyon olma başarısı gösteren takım bu başarılarının karşılığında iki bin beş yüz lira (2024 eşdeğeriyle otuz bin yirmi yedi lira) gelir elde etmiştir.|Ligin ilk dört sezon boyunca üst üste şampiyon olma başarısı gösteren takım bu başarılarının karşılığında iki bin beş yüz lira (2024 eşdeğeriyle otuz bin yirmi yedi Türk lirası) gelir elde etmiştir.|Ligin ilk dört sezon boyunca üst üste şampiyon olma başarısı gösteren takım bu başarılarının karşılığında iki bin beş yüz Türk lirası (2024 eşdeğeriyle otuz bin yirmi yedi lira) gelir elde etmiştir.|Ligin ilk dört sezon boyunca üst üste şampiyon olma başarısı gösteren takım bu başarılarının karşılığında iki bin beş yüz Türk lirası (2024 eşdeğeriyle otuz bin yirmi yedi Türk lirası) gelir elde etmiştir.",
+     "got": "Ligin ilk dört sezon boyunca üst üste şampiyon olma başarısı gösteren takım bu başarılarının karşılığında ₺2.5 bin (2024 eşdeğeriyle ₺30.027) gelir elde etmiştir."
+    },
+    {
+     "id": "m071",
+     "written": "82.000 TL'ye mal edilen heykel 27 Eylül 1970 tarihinde tamamlanmıştır.",
+     "spoken": "seksen iki bin liraya mal edilen heykel 27 Eylül 1970 tarihinde tamamlanmıştır.|seksen iki bin Türk lirasına mal edilen heykel 27 Eylül 1970 tarihinde tamamlanmıştır.",
+     "got": "82 bin lira ye mal edilen heykel 27 Eylül 1970 tarihinde tamamlanmıştır."
+    },
+    {
+     "id": "m073",
+     "written": "Darphane ve Damga Matbaası Genel Müdürlüğü 100. yıla özel olarak 100 milyon adet 5 TL madeni hatıra parası basılıp piyasaya sürüldü.",
+     "spoken": "Darphane ve Damga Matbaası Genel Müdürlüğü 100. yıla özel olarak 100 milyon adet beş lira madeni hatıra parası basılıp piyasaya sürüldü.|Darphane ve Damga Matbaası Genel Müdürlüğü 100. yıla özel olarak 100 milyon adet beş Türk lirası madeni hatıra parası basılıp piyasaya sürüldü.",
+     "got": "Darphane ve Damga Matbaası Genel Müdürlüğü 100. yıl özel olarak 100 milyon adet 5 TL madeni hatıra parası basılıp piyasaya sürüldü."
+    },
+    {
+     "id": "m075",
+     "written": "Banliyö ve Metro İstasyonlarındaki veznelerden, büfe ve marketlerden temin edilen kişiselleştirilmemiş karttır. (Bu karta sahip kişilerden, ilk biniş ücreti olarak, 25₺ kesilir ve 90 dakika içerisinde yaptığı tüm aktarmalar ücretsizdir.",
+     "spoken": "Banliyö ve Metro İstasyonlarındaki veznelerden, büfe ve marketlerden temin edilen kişiselleştirilmemiş karttır. (Bu karta sahip kişilerden, ilk biniş ücreti olarak, yirmi beş lira kesilir ve 90 dakika içerisinde yaptığı tüm aktarmalar ücretsizdir.|Banliyö ve Metro İstasyonlarındaki veznelerden, büfe ve marketlerden temin edilen kişiselleştirilmemiş karttır. (Bu karta sahip kişilerden, ilk biniş ücreti olarak, yirmi beş Türk lirası kesilir ve 90 dakika içerisinde yaptığı tüm aktarmalar ücretsizdir.",
+     "got": "Banliyö ve Metro İstasyonlarındaki veznelerden, büfe ve marketlerden temin edilen kişiselleştirilmemiş karttır. (Bu karta sahip kişilerden, ilk biniş ücreti olarak, yirmibeş lira kesilir ve doksan dakika içinde yaptığı tüm aktarmalar ücretsizdir.)"
+    },
+    {
+     "id": "m076",
+     "written": "Galatasaray yaptığı açıklamada ilk sezon için oyuncunun 1.350.000 TL sabit transfer ücreti ve 30.000 TL maç başı ücreti, diğer sezonlar için ise 2.700.000 TL sabit transfer ücreti ve 30.000 TL maç başı ücreti alacağını açıklamıştır.",
+     "spoken": "Galatasaray yaptığı açıklamada ilk sezon için oyuncunun bir milyon üç yüz elli bin lira sabit transfer ücreti ve otuz bin lira maç başı ücreti, diğer sezonlar için ise iki milyon yedi yüz bin lira sabit transfer ücreti ve otuz bin lira maç başı ücreti alacağını açıklamıştır.|Galatasaray yaptığı açıklamada ilk sezon için oyuncunun bir milyon üç yüz elli bin lira sabit transfer ücreti ve otuz bin lira maç başı ücreti, diğer sezonlar için ise iki milyon yedi yüz bin lira sabit transfer ücreti ve otuz bin Türk lirası maç başı ücreti alacağını açıklamıştır.|Galatasaray yaptığı açıklamada ilk sezon için oyuncunun bir milyon üç yüz elli bin lira sabit transfer ücreti ve otuz bin lira maç başı ücreti, diğer sezonlar için ise iki milyon yedi yüz bin Türk lirası sabit transfer ücreti ve otuz bin lira maç başı ücreti alacağını açıklamıştır.|Galatasaray yaptığı açıklamada ilk sezon için oyuncunun bir milyon üç yüz elli bin lira sabit transfer ücreti ve otuz bin lira maç başı ücreti, diğer sezonlar için ise iki milyon yedi yüz bin Türk lirası sabit transfer ücreti ve otuz bin Türk lirası maç başı ücreti alacağını açıklamıştır.|Galatasaray yaptığı açıklamada ilk sezon için oyuncunun bir milyon üç yüz elli bin lira sabit transfer ücreti ve otuz bin Türk lirası maç başı ücreti, diğer sezonlar için ise iki milyon yedi yüz bin lira sabit transfer ücreti ve otuz bin lira maç başı ücreti alacağını açıklamıştır.|Galatasaray yaptığı açıklamada ilk sezon için oyuncunun bir milyon üç yüz elli bin lira sabit transfer ücreti ve otuz bin Türk lirası maç başı ücreti, diğer sezonlar için ise iki milyon yedi yüz bin lira sabit transfer ücreti ve otuz bin Türk lirası maç başı ücreti alacağını açıklamıştır.|Galatasaray yaptığı açıklamada ilk sezon için oyuncunun bir milyon üç yüz elli bin lira sabit transfer ücreti ve otuz bin Türk lirası maç başı ücreti, diğer sezonlar için ise iki milyon yedi yüz bin Türk lirası sabit transfer ücreti ve otuz bin lira maç başı ücreti alacağını açıklamıştır.|Galatasaray yaptığı açıklamada ilk sezon için oyuncunun bir milyon üç yüz elli bin lira sabit transfer ücreti ve otuz bin Türk lirası maç başı ücreti, diğer sezonlar için ise iki milyon yedi yüz bin Türk lirası sabit transfer ücreti ve otuz bin Türk lirası maç başı ücreti alacağını açıklamıştır.|Galatasaray yaptığı açıklamada ilk sezon için oyuncunun bir milyon üç yüz elli bin Türk lirası sabit transfer ücreti ve otuz bin lira maç başı ücreti, diğer sezonlar için ise iki milyon yedi yüz bin lira sabit transfer ücreti ve otuz bin lira maç başı ücreti alacağını açıklamıştır.|Galatasaray yaptığı açıklamada ilk sezon için oyuncunun bir milyon üç yüz elli bin Türk lirası sabit transfer ücreti ve otuz bin lira maç başı ücreti, diğer sezonlar için ise iki milyon yedi yüz bin lira sabit transfer ücreti ve otuz bin Türk lirası maç başı ücreti alacağını açıklamıştır.|Galatasaray yaptığı açıklamada ilk sezon için oyuncunun bir milyon üç yüz elli bin Türk lirası sabit transfer ücreti ve otuz bin lira maç başı ücreti, diğer sezonlar için ise iki milyon yedi yüz bin Türk lirası sabit transfer ücreti ve otuz bin lira maç başı ücreti alacağını açıklamıştır.|Galatasaray yaptığı açıklamada ilk sezon için oyuncunun bir milyon üç yüz elli bin Türk lirası sabit transfer ücreti ve otuz bin lira maç başı ücreti, diğer sezonlar için ise iki milyon yedi yüz bin Türk lirası sabit transfer ücreti ve otuz bin Türk lirası maç başı ücreti alacağını açıklamıştır.|Galatasaray yaptığı açıklamada ilk sezon için oyuncunun bir milyon üç yüz elli bin Türk lirası sabit transfer ücreti ve otuz bin Türk lirası maç başı ücreti, diğer sezonlar için ise iki milyon yedi yüz bin lira sabit transfer ücreti ve otuz bin lira maç başı ücreti alacağını açıklamıştır.|Galatasaray yaptığı açıklamada ilk sezon için oyuncunun bir milyon üç yüz elli bin Türk lirası sabit transfer ücreti ve otuz bin Türk lirası maç başı ücreti, diğer sezonlar için ise iki milyon yedi yüz bin lira sabit transfer ücreti ve otuz bin Türk lirası maç başı ücreti alacağını açıklamıştır.|Galatasaray yaptığı açıklamada ilk sezon için oyuncunun bir milyon üç yüz elli bin Türk lirası sabit transfer ücreti ve otuz bin Türk lirası maç başı ücreti, diğer sezonlar için ise iki milyon yedi yüz bin Türk lirası sabit transfer ücreti ve otuz bin lira maç başı ücreti alacağını açıklamıştır.|Galatasaray yaptığı açıklamada ilk sezon için oyuncunun bir milyon üç yüz elli bin Türk lirası sabit transfer ücreti ve otuz bin Türk lirası maç başı ücreti, diğer sezonlar için ise iki milyon yedi yüz bin Türk lirası sabit transfer ücreti ve otuz bin Türk lirası maç başı ücreti alacağını açıklamıştır.",
+     "got": "Galatasaray yaptığı açıklamada ilk sezon için oyuncunun bir milyon üç yüz bin TL sabit transfer ücreti ve otuz bin TL maç başı ücreti, diğer sezonlar için ise iki milyon yedi yüz bin TL sabit transfer ücreti ve otuz bin TL maç başı ücreti alacağını açıklamıştır."
+    },
+    {
+     "id": "m077",
+     "written": "Film 170.000 TL olan bütçesinin çok üzerinde 3 milyon TL hasılata ulaştı.",
+     "spoken": "Film yüz yetmiş bin lira olan bütçesinin çok üzerinde üç milyon lira hasılata ulaştı.|Film yüz yetmiş bin lira olan bütçesinin çok üzerinde üç milyon Türk lirası hasılata ulaştı.|Film yüz yetmiş bin Türk lirası olan bütçesinin çok üzerinde üç milyon lira hasılata ulaştı.|Film yüz yetmiş bin Türk lirası olan bütçesinin çok üzerinde üç milyon Türk lirası hasılata ulaştı.",
+     "got": "Film 170 bin TL olan bütçesinin çok üzerinde 3 milyon TL hasılata ulaştı."
+    },
+    {
+     "id": "m079",
+     "written": "Anıtkabir'in inşası sırasında; anıt mezar kısmını çevreleyen kolonlar, yardımcı binalarının önünde bulunan revaklar ve kulelerin tavanlarındaki fresk süslemelerin yapımı için 84.260 lira keşif bedeliyle 27 Mart 1953'te açılan ihaleyi kazandı.",
+     "spoken": "Anıtkabir'in inşası sırasında; anıt mezar kısmını çevreleyen kolonlar, yardımcı binalarının önünde bulunan revaklar ve kulelerin tavanlarındaki fresk süslemelerin yapımı için seksen dört bin iki yüz altmış lira keşif bedeliyle 27 Mart 1953'te açılan ihaleyi kazandı.",
+     "got": "Anıtkabir'in inşası sırasında; anıt mezar kısmını çevreleyen kolonlar, yardımcı binalarının önünde bulunan revaklar ve kulelerin tavanlarındaki fresk süslemelerin yapımı için 84.260 lira keşif bedeliyle 27 Mart 1953'te açılan ihaleyi kazandı."
+    },
+    {
+     "id": "m080",
+     "written": "Film, Türkiye'de 57 salonda gösterime girdi, filmi 46.199 kişi sinemalarda izledi ve Türkiye'de 682.212 lira hasılat elde etti.",
+     "spoken": "Film, Türkiye'de 57 salonda gösterime girdi, filmi 46.199 kişi sinemalarda izledi ve Türkiye'de altı yüz seksen iki bin iki yüz on iki lira hasılat elde etti.",
+     "got": "Film, Türkiye'de 57 salonda gösterime girdi, filmi 46.199 kişi sinemalarda izledi ve Türkiye'de 682.212 lira hasılat elde etti."
+    },
+    {
+     "id": "m081",
+     "written": "12 Mayıs 1851 tarihli Evkaf defterinde Cami-i Cedid adıyla geçen caminin vakfının 18.229,5 kuruş geliri, 2.205 kuruş gideri olduğu ve 16.624 kuruş paranın arta kaldığı kaydedilmekteydi.",
+     "spoken": "12 Mayıs 1851 tarihli Evkaf defterinde Cami-i Cedid adıyla geçen caminin vakfının on sekiz bin iki yüz yirmi dokuz buçuk kuruş geliri, iki bin iki yüz beş kuruş gideri olduğu ve on altı bin altı yüz yirmi dört kuruş paranın arta kaldığı kaydedilmekteydi.|12 Mayıs 1851 tarihli Evkaf defterinde Cami-i Cedid adıyla geçen caminin vakfının on sekiz bin iki yüz yirmi dokuz virgül beş kuruş geliri, iki bin iki yüz beş kuruş gideri olduğu ve on altı bin altı yüz yirmi dört kuruş paranın arta kaldığı kaydedilmekteydi.",
+     "got": "On ikinci Mayıs yirmibeş bir kır kuruş tarihli evkaf defterinde, Cami-i Cedid adıyla geçen caminin vakfının on sekiz bin iki yüz yirmi dokuz kuruş beş kuruş geliri, iki bin iki yüz beş kuruş gideri olduğu ve altmış altı bin iki yüz kırk beş kuruş paranın arta kaldığı kaydedilmekteydi."
+    },
+    {
+     "id": "m082",
+     "written": "Toplam 25 hafta vizyonda kalan film, 601.657,24 TL elde ederken, 90.424 kişi tarafından seyredildi.",
+     "spoken": "Toplam 25 hafta vizyonda kalan film, altı yüz bir bin altı yüz elli yedi lira yirmi dört kuruş elde ederken, 90.424 kişi tarafından seyredildi.",
+     "got": "Toplam yirmi beş hafta vizyonda kalan film, altı yüz bir bin altmış beş virgül altı yüz beş kuruş yirmi dört TL elde ederken, doksan bin dört yüz kırk kişi tarafından seyredildi."
+    },
+    {
+     "id": "m083",
+     "written": "Fakat Büyükgönenç'e bu Dadaloğlu çalışmasından sadece 25 kuruş pay kaldı.",
+     "spoken": "Fakat Büyükgönenç'e bu Dadaloğlu çalışmasından sadece yirmi beş kuruş pay kaldı.",
+     "got": "Fakat Büyükgönenç'e bu Dadaloğlu çalışmasından sadece 25 kuruş pay kaldı."
+    },
+    {
+     "id": "m084",
+     "written": "Gösterimdeki ilk haftasında 2.092.000 izleyici sayısına ulaştı ve 27,2 milyon lira hasılat elde etti.",
+     "spoken": "Gösterimdeki ilk haftasında 2.092.000 izleyici sayısına ulaştı ve yirmi yedi virgül iki milyon lira hasılat elde etti.",
+     "got": "Gösterimdeki ilk haftasında 2 milyon 92 bin izleyici sayısına ulaştı ve 27 milyon 2 bin lira hasılat elde etti."
+    }
+   ]
+  },
+  "datetime": {
+   "data": "707e39726e5f",
+   "total": 98,
+   "passed": 9,
+   "failures_only_in_spaces": 1,
+   "failures": [
+    {
+     "id": "d005",
+     "written": "Sel bölgesinde 08.09.2009 06:00 (UTC) - 09.09.2009 06:00 (UTC) arası en yüksek yağışı 182,6 kg/m2 ile Balıkesir'in Bandırma ilçesinin aldığı belirlendi.",
+     "spoken": "Sel bölgesinde sekiz eylül iki bin dokuz altı (UTC) - dokuz eylül iki bin dokuz altı (UTC) arası en yüksek yağışı 182,6 kg/m2 ile Balıkesir'in Bandırma ilçesinin aldığı belirlendi.",
+     "got": "Sel bölgesinde 8 Eylül 2009 saat 6:00 - 9 Eylül 2009 saat 6:00 arası en yüksek yağışı 182,6 kilogram/kilometre kare ile Balıkesir'in Bandırma ilçesinin aldığı belirlendi."
+    },
+    {
+     "id": "d009",
+     "written": "(2) Ekli (4) sayılı listede yer alan kamu görevlileri 15/8/2016 tarihli ve 672 sayılı Olağanüstü Hal Kapsamında Kamu Personeline İlişkin Alınan Tedbirlere Dair Kanun Hükmünde Kararnamenin eki (1) sayılı listenin ilgili sıralarından çıkarılmıştır.",
+     "spoken": "(2) Ekli (4) sayılı listede yer alan kamu görevlileri on beş ağustos iki bin on altı tarihli ve 672 sayılı Olağanüstü Hal Kapsamında Kamu Personeline İlişkin Alınan Tedbirlere Dair Kanun Hükmünde Kararnamenin eki (1) sayılı listenin ilgili sıralarından çıkarılmıştır.",
+     "got": "(iki) Ekli (dört) sayılı listede yer alan kamu görevlileri 15 Ağustos 2016 tarihli ve 672 sayılı Olağanüstü Hal Kapsamında Kamu Personeline İlişkin Alınan Tedbirlere Dair Kanun Hükmünde Kararnamenin eki (bir) sayılı listenin ilgili sıralarından çıkarılmıştır."
+    },
+    {
+     "id": "d012",
+     "written": "Sayısı anonim şirketlerden fazladır. 01.07.2012 tarihinde yürürlüğe giren 6102 sayılı Türk Ticaret Kanununun Altıncı Kısım Birinci Bölüm hükümleri uyarınca tek ortaklı limited şirket kurmak mümkün hale gelmiştir.",
+     "spoken": "Sayısı anonim şirketlerden fazladır. bir temmuz iki bin on iki tarihinde yürürlüğe giren 6102 sayılı Türk Ticaret Kanununun Altıncı Kısım Birinci Bölüm hükümleri uyarınca tek ortaklı limited şirket kurmak mümkün hale gelmiştir.",
+     "got": "Anonim şirketlerden fazladır. 01.07.2012 tarihinde yürürlüğe giren 6102 sayılı Türk Ticaret Kanununun Altıncı Kısım Birinci Bölüm hükümleri uyarınca tek ortaklı limited şirket kurmak mümkün hale gelmiştir."
+    },
+    {
+     "id": "d013",
+     "written": "Malatya Erik Ekşisi 01.06.2022 tarihinde Türk Patent ve Marka Kurumu tarafından tescillenmiş ve coğrafi işaret almıştır.",
+     "spoken": "Malatya Erik Ekşisi bir haziran iki bin yirmi iki tarihinde Türk Patent ve Marka Kurumu tarafından tescillenmiş ve coğrafi işaret almıştır.",
+     "got": "Malatya Erik Ekşisi 01.06.2022 tarihinde Türk Patent ve Marka Kurumu tarafından tescillenmiş ve coğrafi işaret almıştır."
+    },
+    {
+     "id": "d014",
+     "written": "Muş Eski Kaşarı 22.06.2023 tarihinde Türk Patent ve Marka Kurumu tarafından tescillenmiş ve coğrafi işaret almıştır.",
+     "spoken": "Muş Eski Kaşarı yirmi iki haziran iki bin yirmi üç tarihinde Türk Patent ve Marka Kurumu tarafından tescillenmiş ve coğrafi işaret almıştır.",
+     "got": "Muş Eski Kaşarı 22 altıncı Haziran yirmi üç tarihinde Türk Patent ve Marka Kurumu tarafından tescillenmiş ve coğrafi işaret almıştır."
+    },
+    {
+     "id": "d015",
+     "written": "Alessandria ili nüfusu (31.10.2008 itibarıyla) 438.383 kişidir.",
+     "spoken": "Alessandria ili nüfusu (otuz bir ekim iki bin sekiz itibarıyla) 438.383 kişidir.",
+     "got": "Alessandria ilinin nüfusu, 31 Ekim 2008 tarihine göre 438 bin 383 kişidir."
+    },
+    {
+     "id": "d016",
+     "written": "Modica'nin belediye sınırları içinde nüfusu (31.11.2010 itibarıyla) 55.216 kişidir. 19. yüzyıl ve 20. yüzyılda Modica'nin nüfusunun gelişmesi şu gösterimde görülebilir:",
+     "spoken": "Modica'nin belediye sınırları içinde nüfusu (otuz bir kasım iki bin on itibarıyla) 55.216 kişidir. 19. yüzyıl ve 20. yüzyılda Modica'nin nüfusunun gelişmesi şu gösterimde görülebilir:",
+     "got": "Modica'nın belediye sınırları içinde nüfusu (31.11.2010 itibarıyla) 55.216 kişidir. 19. yüzyıl ve 20. yüzyıl arasında Modica'nın nüfusunun gelişmesi şu gösterimde görülebilir:"
+    },
+    {
+     "id": "d017",
+     "written": "\"Şehir Kışla'danSivas Heyet-i Merkeziyesine (18.11.1919)",
+     "spoken": "\"Şehir Kışla'danSivas Heyet-i Merkeziyesine (on sekiz kasım bin dokuz yüz on dokuz)",
+     "got": "\"Şehir Kışla'dan Sivas Heyet-i Merkeziyesine (on sekiz Kasım yirmi dokuz)\""
+    },
+    {
+     "id": "d018",
+     "written": "Diyarbakır perdeli ciğer kebabı 28.06.2022 tarihinde Türk Patent ve Marka Kurumu tarafından tescillenmiş ve coğrafi işaret almıştır.",
+     "spoken": "Diyarbakır perdeli ciğer kebabı yirmi sekiz haziran iki bin yirmi iki tarihinde Türk Patent ve Marka Kurumu tarafından tescillenmiş ve coğrafi işaret almıştır.",
+     "got": "Diyarbakır perdeli ciğer kebabı 28 Haziran 2022 tarihinde Türk Patent ve Marka Kurumu tarafından tescillenmiş ve coğrafi işaret almıştır."
+    },
+    {
+     "id": "d019",
+     "written": "Hizmete açılış tarihi: 01.11.2003",
+     "spoken": "Hizmete açılış tarihi: bir kasım iki bin üç",
+     "got": "Hizmete açılış tarihi: bir bir kendi yirmi üç ila beş on üç on üç"
+    },
+    {
+     "id": "d020",
+     "written": "Erdemli lamas limonu 21.10.2019 tarihinde Türk Patent ve Marka Kurumu tarafından tescillenmiş ve Mersin için coğrafi işaret almıştır.",
+     "spoken": "Erdemli lamas limonu yirmi bir ekim iki bin on dokuz tarihinde Türk Patent ve Marka Kurumu tarafından tescillenmiş ve Mersin için coğrafi işaret almıştır.",
+     "got": "Erdemli lamas limonu 21 Ekim 2019 tarihinde Türk Patent ve Marka Kurumu tarafından tescillenmiş ve Mersin için coğrafi işaret almıştır."
+    },
+    {
+     "id": "d021",
+     "written": "Sulh Ceza Mahkemesi 20.10.2008 tarih ve 2008/2761 sayılı kararı gereği 24.10.2008 tarihinde saat 12:30'da erişime engellendi.",
+     "spoken": "Sulh Ceza Mahkemesi yirmi ekim iki bin sekiz tarih ve 2008/2761 sayılı kararı gereği yirmi dört ekim iki bin sekiz tarihinde saat on iki otuzda erişime engellendi.",
+     "got": "Sulh Ceza Mahkemesi 20 Ekim 2008 tarih ve 2008/2761 sayılı kararı gereği 24 Ekim 2008 tarihinde saat oniki yirmi üç dakikada erişime engellendi."
+    },
+    {
+     "id": "d022",
+     "written": "Gaziantep Bülbül Yuvası / Antep Bülbül Yuvası Türk Patent ve Marka Kurumu tarafından 06.04.2022 tarihinde tescillenmiş ve coğrafi işaret almıştır.",
+     "spoken": "Gaziantep Bülbül Yuvası / Antep Bülbül Yuvası Türk Patent ve Marka Kurumu tarafından altı nisan iki bin yirmi iki tarihinde tescillenmiş ve coğrafi işaret almıştır.",
+     "got": "Gaziantep Bülbül Yuvası / Antep Bülbül Yuvası Türk Patent ve Marka Kurumu tarafından 06.04.2022 tarihinde tescillenmiş ve coğrafi işaret almıştır."
+    },
+    {
+     "id": "d025",
+     "written": "Fakat Lionel Messi 09.12.2012 tarihinden itibaren bu rekorun yeni sahibidir.",
+     "spoken": "Fakat Lionel Messi dokuz aralık iki bin on iki tarihinden itibaren bu rekorun yeni sahibidir.",
+     "got": "Fakat Lionel Messi dokuzuncu Aralık yirmi ikinci tarihinden itibaren bu rekorun yeni sahibidir."
+    },
+    {
+     "id": "d026",
+     "written": "İstanbul Şişli Meslek Yüksekokulu, İstanbul Şişli Vakfı tarafından, 18.05.2012 tarih ve 28296 sayılı Resmî Gazete'de yayımlanan 27.04.2012 tarih ve 2012/3165 sayılı Bakanlar Kurulu Kararı ile İstanbul'da kurulmuş Vakıf Meslek Yüksekokulu'dur.",
+     "spoken": "İstanbul Şişli Meslek Yüksekokulu, İstanbul Şişli Vakfı tarafından, on sekiz mayıs iki bin on iki tarih ve 28296 sayılı Resmî Gazete'de yayımlanan yirmi yedi nisan iki bin on iki tarih ve 2012/3165 sayılı Bakanlar Kurulu Kararı ile İstanbul'da kurulmuş Vakıf Meslek Yüksekokulu'dur.",
+     "got": "İstanbul Şişli Meslek Yüksekokulu, İstanbul Şişli Vakfı tarafından, on sekiz Mayıs yirmi iki tarih ve yirmi sekiz bin doksan altı sayılı Resmî Gazete'de yayımlanan yirmi dört Nisan yirmi iki tarih ve iki bin yirmi bir on iki yirmi beş sayılı Bakanlar Kurulu Kararı ile İstanbul'da kurulmuş Vakıf Meslek Yüksekokulu'dur."
+    },
+    {
+     "id": "d027",
+     "written": "Anayasa Mahkemesinin 5/4/2023 tarih ve 2022/71 esas, 2023/65 karar sayılı kararı ile söz konusu madde yürürlükten kaldırılmış ve 9 ay içerisinde yeni düzenleme yapılması beklenilmektedir.",
+     "spoken": "Anayasa Mahkemesinin beş nisan iki bin yirmi üç tarih ve 2022/71 esas, 2023/65 karar sayılı kararı ile söz konusu madde yürürlükten kaldırılmış ve 9 ay içerisinde yeni düzenleme yapılması beklenilmektedir.",
+     "got": "Anayasa Mahkemesinin 5 Nisan 2023 tarih ve 2022/71 esas, 2023/65 kararı ile söz konusu madde yürürlükten kaldırılmış ve 9 ay içinde yeni düzenleme yapılması beklenilmektedir."
+    },
+    {
+     "id": "d028",
+     "written": "Treviso belediye sınırları içinde yaşayan nüfus (31.12.2008 tahminine göre) 82.206 kişidir.",
+     "spoken": "Treviso belediye sınırları içinde yaşayan nüfus (otuz bir aralık iki bin sekiz tahminine göre) 82.206 kişidir.",
+     "got": "Treviso belediye sınırları içinde yaşayan nüfus (31 Aralık 2008 tahminine göre) 82.206 kişidir."
+    },
+    {
+     "id": "d029",
+     "written": "İncek Kampüsü 2013-2014 eğitim öğretim yılında 30.09.2013 tarihinde hizmete girmiştir.",
+     "spoken": "İncek Kampüsü 2013-2014 eğitim öğretim yılında otuz eylül iki bin on üç tarihinde hizmete girmiştir.",
+     "got": "İncek Kampüsü, 2013-2014 eğitim öğretim yılına gelindiğinde 30 Eylül 2013 tarihinde hizmete girmiştir."
+    },
+    {
+     "id": "d030",
+     "written": "Afyonkarahisar Hurma Baklavası / Afyon Hurma Baklavası 23.05.2022 tarihinde Türk Patent ve Marka Kurumu tarafından tescillenmiş ve coğrafi işaret almıştır.",
+     "spoken": "Afyonkarahisar Hurma Baklavası / Afyon Hurma Baklavası yirmi üç mayıs iki bin yirmi iki tarihinde Türk Patent ve Marka Kurumu tarafından tescillenmiş ve coğrafi işaret almıştır.",
+     "got": "Afyonkarahisar Hurma Baklavası / Afyon Hurma Baklavası 23 Mart 2022 tarihinde Türk Patent ve Marka Kurumu tarafından tescillenmiş ve coğrafi işaret almıştır."
+    },
+    {
+     "id": "d032",
+     "written": "1995 yılında inşaatına başlanmış olan baraj 10/10/2010 yılında işletmeye açıldı.",
+     "spoken": "1995 yılında inşaatına başlanmış olan baraj on ekim iki bin on yılında işletmeye açıldı.",
+     "got": "1995 yılında inşaatına başlanmış olan baraj 10 Ekim 2010 yılında işletmeye açıldı."
+    },
+    {
+     "id": "d033",
+     "written": "Edirne Tava Ciğeri 25.02.2010 tarihinde Türk Patent ve Marka Kurumu tarafından tescillenmiş ve coğrafi işaret almıştır.",
+     "spoken": "Edirne Tava Ciğeri yirmi beş şubat iki bin on tarihinde Türk Patent ve Marka Kurumu tarafından tescillenmiş ve coğrafi işaret almıştır.",
+     "got": "Edirne Tava Ciğeri 25 Mart 2010 tarihinde Türk Patent ve Marka Kurumu tarafından tescillenmiş ve coğrafi işaret almıştır."
+    },
+    {
+     "id": "d035",
+     "written": "Adıyaman Küçük Sanayi Sitesi 1969 yılında kurulmuş ve 1987 yılında ihale edildikten sonra yapımına fiilen 30.4.1988 tarihinde başlanmış ve 2000 yılı içerisinde tamamlanarak hizmete açılmıştır.",
+     "spoken": "Adıyaman Küçük Sanayi Sitesi 1969 yılında kurulmuş ve 1987 yılında ihale edildikten sonra yapımına fiilen otuz nisan bin dokuz yüz seksen sekiz tarihinde başlanmış ve 2000 yılı içerisinde tamamlanarak hizmete açılmıştır.",
+     "got": "Adıyaman Küçük Sanayi Sitesi 1969 yılında kurulmuş ve 1987 yılında ihale edildikten sonra 30 Nisan 1988 tarihinde fiil olarak yapımına başlanmış ve 2000 yılı içinde tamamlanarak hizmete açılmıştır."
+    },
+    {
+     "id": "d036",
+     "written": "Türkiye Odalar ve Borsalar Birliği ile odalar ve borsalar, 15/3/1950 tarihli ve 7457 sayılı Resmi Gazete'de yayımlanan 5590 sayılı Kanun ile kurulmuştur.",
+     "spoken": "Türkiye Odalar ve Borsalar Birliği ile odalar ve borsalar, on beş mart bin dokuz yüz elli tarihli ve 7457 sayılı Resmi Gazete'de yayımlanan 5590 sayılı Kanun ile kurulmuştur.",
+     "got": "Türkiye Odalar ve Borsalar Birliği ile odalar ve borsalar, 15 Mart 1950 tarihli ve 7457 sayılı Resmi Gazete'de yayımlanan 5590 sayılı Kanun ile kurulmuştur."
+    },
+    {
+     "id": "d037",
+     "written": "18.10.2015 tarihinde yaşadığı finansal krizden dolayı 3. lige düşürüldü.",
+     "spoken": "on sekiz ekim iki bin on beş tarihinde yaşadığı finansal krizden dolayı 3. lige düşürüldü.",
+     "got": "18 Ekim 2015 tarihinde yaşadığı finansal krizden dolayı üçüncü lige düşürüldü."
+    },
+    {
+     "id": "d038",
+     "written": "1990'a kadar Mardin iline bağlı bir yerleşim birimi olan Cizre 16.05.1990 tarih ve 3647 sayılı yasa ile Şırnak iline bağlandı. 1985 yılından başlayan terör olayları nedeniyle Cizre merkezi kırsal kesimden göç aldı.",
+     "spoken": "1990'a kadar Mardin iline bağlı bir yerleşim birimi olan Cizre on altı mayıs bin dokuz yüz doksan tarih ve 3647 sayılı yasa ile Şırnak iline bağlandı. 1985 yılından başlayan terör olayları nedeniyle Cizre merkezi kırsal kesimden göç aldı.",
+     "got": "1990'a kadar Mardin iline bağlı bir yerleşim birimi olan Cizre 16.05.1990 tarih ve 3647 sayılı yasa ile Şırnak iline bağlandı. 1985'ten başlayarak çıkan terör olayları nedeniyle Cizre merkezi kırsal kesimden göç aldı."
+    },
+    {
+     "id": "d039",
+     "written": "Arezzo'nun belediye sınırları içinde nüfusu (30.11.2010 itibarıyla) 100.140 kişidir. 19. yüzyıl ve 20. yüzyılda Arezzo'nin nüfusunun komün sınırları içinde gelişmesi şu gösterimde izlenebilir:",
+     "spoken": "Arezzo'nun belediye sınırları içinde nüfusu (otuz kasım iki bin on itibarıyla) 100.140 kişidir. 19. yüzyıl ve 20. yüzyılda Arezzo'nin nüfusunun komün sınırları içinde gelişmesi şu gösterimde izlenebilir:",
+     "got": "Arezzo'nun belediye sınırları içinde nüfusu (30.11.2010 itibarıyla) 100.140 kişidir. 19. yüzyıl ve 20. yüzyıl arasında Arezzo'nun nüfusunun komün sınırları içinde gelişmesi şu gösterimde izlenebilir:"
+    },
+    {
+     "id": "d040",
+     "written": "Gaziantep Muhammarası 11.04.2022 tarihinde Türk Patent ve Marka Kurumu tarafından tescillenmiş ve coğrafi işaret almıştır.",
+     "spoken": "Gaziantep Muhammarası on bir nisan iki bin yirmi iki tarihinde Türk Patent ve Marka Kurumu tarafından tescillenmiş ve coğrafi işaret almıştır.",
+     "got": "Gaziantep Muhammarası 11 nöbe tarihinde yani dokuz nöbe ve dört onuncu dakikada, Türk Patent ve Marka Kurumu tarafından tescillenmiş ve coğrafi işaret almıştır."
+    },
+    {
+     "id": "d041",
+     "written": "Battipaglia'nin belediye sınırları içinde nüfusu (1.12.2010 itibarıyla) 50.719 kişidir. 19. yy ve 20.yy da Battipaglia'nin nüfusunun gelişmesi şu gösterimde görülebilir:",
+     "spoken": "Battipaglia'nin belediye sınırları içinde nüfusu (bir aralık iki bin on itibarıyla) 50.719 kişidir. 19. yy ve 20.yy da Battipaglia'nin nüfusunun gelişmesi şu gösterimde görülebilir:",
+     "got": "Battipaglia'nın belediye sınırları içinde nüfusu (birinci Aralık二零一零年) itibarıyla beş milyon yedi bin doksan kişi idi. On dokuzuncu yüzyıl ve yirmiuncu yüzyılda Battipaglia'nın nüfusunun gelişmesi şu gösterimde görülebilir:"
+    },
+    {
+     "id": "d042",
+     "written": "Dairesi 24.12.2008 tarih ve 2008/8294 No'lu kararı ile İstanbul 1.İdare Mahkemesi'nin kararını onadı",
+     "spoken": "Dairesi yirmi dört aralık iki bin sekiz tarih ve 2008/8294 No'lu kararı ile İstanbul 1.İdare Mahkemesi'nin kararını onadı",
+     "got": "Dairesi 24 Ekim 2008 tarih ve 2008/8294 numaralı kararı ile İstanbul 1. İdare Mahkemesi'nin kararını onaylıyorum."
+    },
+    {
+     "id": "d043",
+     "written": "31.12.2022 itibarıyla 'Ulusal İstatistik Enstitüsü' tarafından yayınlanan verilere göre Bulgaristan nüfusu 6.447.710 kişi olarak belirtilmiş olup illere göre nüfus dağılımı aşağıdaki gibidir;",
+     "spoken": "otuz bir aralık iki bin yirmi iki itibarıyla 'Ulusal İstatistik Enstitüsü' tarafından yayınlanan verilere göre Bulgaristan nüfusu 6.447.710 kişi olarak belirtilmiş olup illere göre nüfus dağılımı aşağıdaki gibidir;",
+     "got": "31 Ekim 2022 itibarıyla 'Ulusal İstatistik Enstitüsü' tarafından yayınlanan verilere göre Bulgaristan nüfusu 6 milion 447 bin 710 kişi olarak belirtilmiş olup illere göre nüfus dağılımı aşağıdaki gibidir:"
+    },
+    {
+     "id": "d044",
+     "written": "Barajın 17.05.2017 tarihinde tamamlanmıştır.",
+     "spoken": "Barajın on yedi mayıs iki bin on yedi tarihinde tamamlanmıştır.",
+     "got": "Barajın doksan yediinci beş ay beş gün yirmi yedi tarihinde tamamlanmıştır."
+    },
+    {
+     "id": "d045",
+     "written": "Konya Zülbiyesi / Konya Sülbiyesi 20.01.2022 tarihinde Türk Patent ve Marka Kurumu tarafından tescillenmiş ve coğrafi işaret almıştır.",
+     "spoken": "Konya Zülbiyesi / Konya Sülbiyesi yirmi ocak iki bin yirmi iki tarihinde Türk Patent ve Marka Kurumu tarafından tescillenmiş ve coğrafi işaret almıştır.",
+     "got": "Konya Zülbiyesi / Konya Sülbiyesi 20 Ocak 2022 tarihinde Türk Patent ve Marka Kurumu tarafından tescillenmiş ve coğrafi işaret almıştır."
+    },
+    {
+     "id": "d047",
+     "written": "Fakülte 08.03.2012 tarih ve 28227 sayılı Resmi Gazete'de yayımlanan 13.02.2012 tarih ve 2012/2779 sayılı Bakanlar Kurulu kararı ile Manisa Celal Bayar Üniversitesi bünyesinde kurulmuştur.",
+     "spoken": "Fakülte sekiz mart iki bin on iki tarih ve 28227 sayılı Resmi Gazete'de yayımlanan on üç şubat iki bin on iki tarih ve 2012/2779 sayılı Bakanlar Kurulu kararı ile Manisa Celal Bayar Üniversitesi bünyesinde kurulmuştur.",
+     "got": "Fakülte sekiz Mart yirmi iki bin on iki tarih ve yirmi sekiz bin iki yüz yirmi yedi sayılı Resmi Gazete'de yayımlanan doksan üç Mart yirmi bir iki bin yirmi yedi yilda Bakanlar Kurulu kararı ile Manisa Celal Bayar Üniversitesi bünyesinde kurulmuştur."
+    },
+    {
+     "id": "d048",
+     "written": "İnönü Hükûmetleri) Sanayi ve Enerji Bakanlığı (20.11.1961 - 25.12.1963) yaptı.",
+     "spoken": "İnönü Hükûmetleri) Sanayi ve Enerji Bakanlığı (yirmi kasım bin dokuz yüz altmış bir - yirmi beş aralık bin dokuz yüz altmış üç) yaptı.",
+     "got": "İnönü Hükûmetleri) Sanayi ve Enerji Bakanlığı (yirmi on birinci Kasım yirmi birmiş bir - yirmibeş Aralık yirmi üçmiş üç) yaptı."
+    },
+    {
+     "id": "d049",
+     "written": "Atlantı Dededağ Tulum Peyniri 02.04.2021 tarihinde Türk Patent ve Marka Kurumu tarafından tescillenmiş ve coğrafi işaret almıştır.",
+     "spoken": "Atlantı Dededağ Tulum Peyniri iki nisan iki bin yirmi bir tarihinde Türk Patent ve Marka Kurumu tarafından tescillenmiş ve coğrafi işaret almıştır.",
+     "got": "Atlantı Dededağ Tulum Peyniri 02.04.2021 tarihinde Türk Patent ve Marka Kurumu tarafından tescillenmiş ve coğrafi işaret almıştır."
+    },
+    {
+     "id": "d050",
+     "written": "Bu görevine 10.09.2021 tarihinde başlamıştır.",
+     "spoken": "Bu görevine on eylül iki bin yirmi bir tarihinde başlamıştır.",
+     "got": "Bu görevine dokuz on dokuz yirmi bir tarihinde başlamıştır."
+    },
+    {
+     "id": "d051",
+     "written": "Moloch, bilgisayarda Buffy'yi araştırırken ilk sahnede Buffy'nin doğum tarihi 10/24/1980 olarak görünüyor ama görüntüyü Fritz'in bilgisayarına gönderdiğinde (Fritz'in, Buffy'yi izlemesi için) tarih 05/06/1979 olarak değişiyor.",
+     "spoken": "Moloch, bilgisayarda Buffy'yi araştırırken ilk sahnede Buffy'nin doğum tarihi 10/24/1980 olarak görünüyor ama görüntüyü Fritz'in bilgisayarına gönderdiğinde (Fritz'in, Buffy'yi izlemesi için) tarih altı mayıs bin dokuz yüz yetmiş dokuz olarak değişiyor.",
+     "got": "Moloch, bilgisayarda Buffy'yi araştırırken ilk sahnede Buffy'nin doğum tarihi 24 Ekim 1980 olarak görünüyor ama görüntüyü Fritz'in bilgisayarına gönderdiğinde (Fritz'in, Buffy'yi izlemesi için) tarih 6 Mayıs 1979 olarak değişiyor."
+    },
+    {
+     "id": "d052",
+     "written": "Livorno'nun belediye sınırları içinde nüfusu (31.12.2010 itibarıyla) 161.131 kişidir. 19. ve 20. yüzyılda Livorno'nun nüfusunun gelişmesi şu gösterimde görülebilir:",
+     "spoken": "Livorno'nun belediye sınırları içinde nüfusu (otuz bir aralık iki bin on itibarıyla) 161.131 kişidir. 19. ve 20. yüzyılda Livorno'nun nüfusunun gelişmesi şu gösterimde görülebilir:",
+     "got": "Livorno'nun belediye sınırları içinde nüfusu (31 Aralık 2010 itibarıyla) 161.131 kişidir. 19. ve 20. yüzyılda Livorno'nun nüfusunun gelişmesi şu gösterimde görülebilir:"
+    },
+    {
+     "id": "d053",
+     "written": "TESCİL TARİHİ: 21.01.1983 TESCİL KARARI: A-4053",
+     "spoken": "TESCİL TARİHİ: yirmi bir ocak bin dokuz yüz seksen üç TESCİL KARARI: A-4053",
+     "got": "TESLİCİ TARİHİ: YİRMİ BİR NİSAN YİRMİ ÜÇ TESCİLİ KARARI: A Dört Bin Beş Yüz Otuz Üç"
+    },
+    {
+     "id": "d054",
+     "written": "Şehir, 09.12.1988 tarihinde hem doğal hem de kültürel miras olarak UNESCO Dünya Mirası listesine alınmıştır.",
+     "spoken": "Şehir, dokuz aralık bin dokuz yüz seksen sekiz tarihinde hem doğal hem de kültürel miras olarak UNESCO Dünya Mirası listesine alınmıştır.",
+     "got": "Şehir, dokuzuncuDecember dokuzuncu, iki bin sekiz bin sekizuncu tarihinde hem doğal hem de kültürel miras olarak UNESCO Dünya Mirası listesine alınmıştır."
+    },
+    {
+     "id": "d056",
+     "written": "Malatya Pirpirimli Acılı Ayran / Malatya Semizotlu Acılı Ayran 11.04.2022 tarihinde Türk Patent ve Marka Kurumu tarafından tescillenmiş ve coğrafi işaret almıştır.",
+     "spoken": "Malatya Pirpirimli Acılı Ayran / Malatya Semizotlu Acılı Ayran on bir nisan iki bin yirmi iki tarihinde Türk Patent ve Marka Kurumu tarafından tescillenmiş ve coğrafi işaret almıştır.",
+     "got": "Malatya Pirpirimli Acılı Ayran / Malatya Semizotlu Acılı Ayran 11 nolu nisan 2022 tarihinde Türk Patent ve Marka Kurumu tarafından tescillenmiş ve coğrafi işaret almıştır."
+    },
+    {
+     "id": "d057",
+     "written": "Erzurum'a bağlı olan Bayburt, 1926'da Gümüşhane'ye bağlı bir ilçe oldu. 21.06.1989 tarihinde 3578 sayılı yasa ile il statüsüne kavuştu.",
+     "spoken": "Erzurum'a bağlı olan Bayburt, 1926'da Gümüşhane'ye bağlı bir ilçe oldu. yirmi bir haziran bin dokuz yüz seksen dokuz tarihinde 3578 sayılı yasa ile il statüsüne kavuştu.",
+     "got": "Erzurum'a bağlı olan Bayburt, 1926'da Gümüşhane'ye bağlı bir ilçe oldu. 21 Haziran 1989 tarihinde 3578 sayılı yasa ile il statüsüne kavuştu."
+    },
+    {
+     "id": "d058",
+     "written": "Kayseri Nevzinesi 22.11.2021 tarihinde Türk Patent ve Marka Kurumu tarafından tescillenmiş ve coğrafi işaret almıştır.",
+     "spoken": "Kayseri Nevzinesi yirmi iki kasım iki bin yirmi bir tarihinde Türk Patent ve Marka Kurumu tarafından tescillenmiş ve coğrafi işaret almıştır.",
+     "got": "Kayseri Nevzinesi 22 Kasım 2021 tarihinde Türk Patent ve Marka Kurumu tarafından tescillenmiş ve coğrafi işaret almıştır."
+    },
+    {
+     "id": "d061",
+     "written": "Ek haber 09 Şubat 2013 günü saat 14.17'de meydana gelen gelişmeler nedeniyle eklenmiştir.",
+     "spoken": "Ek haber 09 Şubat 2013 günü saat on dört on yedide meydana gelen gelişmeler nedeniyle eklenmiştir.",
+     "got": "Ek haber, dokuz Şubat üç bin üçte meydana gelen gelişmeler nedeniyle eklenmiştir."
+    },
+    {
+     "id": "d062",
+     "written": "Olay, saat 17.00 sularında, İstanbul'un Şişli ilçesinin Teşvikiye semtinde meydana geldi.",
+     "spoken": "Olay, saat on yedi sularında, İstanbul'un Şişli ilçesinin Teşvikiye semtinde meydana geldi.",
+     "got": "Olay, saat yediyiğim sularında, İstanbul'un Şişli ilçesinin Teşvikiye semtinde meydana geldi."
+    },
+    {
+     "id": "d063",
+     "written": "Eğer saatleriniz dijital değil ve manuel olarak ayarlamak gerekiyorsa, 27 Ekim 2013 günü gece saat 04:00'da saatlerinizi bir saat geriye almayı unutmayınız.",
+     "spoken": "Eğer saatleriniz dijital değil ve manuel olarak ayarlamak gerekiyorsa, 27 Ekim 2013 günü gece saat dörtte saatlerinizi bir saat geriye almayı unutmayınız.",
+     "got": "Eğer saatleriniz dijital değil ve manuel olarak ayarlamak gerekiyorsa, 27 Ekim 2013 günü gece saat 04:00'da saatlerinizi bir saat geriye almayı unutmayınız."
+    },
+    {
+     "id": "d066",
+     "written": "Dün saat 12.15'te meydana gelen su baskını sebebiyle madende mahsur kalan 18 işçiyi kurtarma çalışmaları sürüyor.",
+     "spoken": "Dün saat on iki on beşte meydana gelen su baskını sebebiyle madende mahsur kalan 18 işçiyi kurtarma çalışmaları sürüyor.",
+     "got": "Dün saat on iki virgül on beşte meydana gelen su baskını sebebiyle madende mahsur kalan on sekiz işçiyi kurtarma çalışmaları sürüyor."
+    },
+    {
+     "id": "d067",
+     "written": "Birlik, yerel saatle saat 1:30'da Kuveyt sınırından geçerek ülkeyi terk etti.",
+     "spoken": "Birlik, yerel saatle saat bir otuzda Kuveyt sınırından geçerek ülkeyi terk etti.",
+     "got": "Birlik, yerel saatle bir bire otuzda Kuveyt sınırından geçerek ülkeyi terk etti."
+    },
+    {
+     "id": "d068",
+     "written": "ABD'ye bağlı Porto Riko'da 16 Mayıs günü saat 05:16'da (UTC) 5.8 büyüklüğünde bir deprem meydana geldi.",
+     "spoken": "ABD'ye bağlı Porto Riko'da 16 Mayıs günü saat beş on altıda (UTC) 5.8 büyüklüğünde bir deprem meydana geldi.",
+     "got": "ABD'ye bağlı Porto Riko'da 16 Mayıs günü saat beş on altı'da (UTC) 5,8 büyüklüğünde bir deprem meydana geldi."
+    },
+    {
+     "id": "d069",
+     "written": "Saat 20:37 (UTC)'de Japon Meteroloji Ajansı açıklama yaptı.",
+     "spoken": "Saat yirmi otuz yedi (UTC)'de Japon Meteroloji Ajansı açıklama yaptı.",
+     "got": "Saat yirmi üç yedi (UTC) de Japon Meteroloji Ajansı açıklama yaptı."
+    },
+    {
+     "id": "d071",
+     "written": "Öğlen saat 12.00’de madenciler öğle yemeğindeyken madende su patlaması olduğu düşünülüyor.",
+     "spoken": "Öğlen saat on ikide madenciler öğle yemeğindeyken madende su patlaması olduğu düşünülüyor.",
+     "got": "Öğlen saat oniki sene madenciler öğle yemeğindeyken madende su patlaması olduğu düşünülüyor."
+    },
+    {
+     "id": "d072",
+     "written": "Kabineyi cumhurbaşkanı Derviş Eroğlu saat 13:45 sularında onayladı.",
+     "spoken": "Kabineyi cumhurbaşkanı Derviş Eroğlu saat on üç kırk beş sularında onayladı.",
+     "got": "Kabineyi cumhurbaşkanı Derviş Eroğlu saat on üç buçu k sularında onayladı."
+    },
+    {
+     "id": "d075",
+     "written": "5 Aralık günü TSİ 19:00'a kadar 827 belge yayınlamış olan site, henüz Lefkoşa büyükelçiliğinden herhangi bir belge yayınlamadı.",
+     "spoken": "5 Aralık günü TSİ on dokuza kadar 827 belge yayınlamış olan site, henüz Lefkoşa büyükelçiliğinden herhangi bir belge yayınlamadı.",
+     "got": "5 Aralık günü TSİ 19:00'a kadar 827 belge yayınladı olan site, henüz Lefkoşa büyükelçiliğinden herhangi bir belge yayınlamadı."
+    },
+    {
+     "id": "d076",
+     "written": "Açıklamadaki detayların 25 Ekim 2011 TSİ 16:00 itibarıyla olduğu belirtildi.",
+     "spoken": "Açıklamadaki detayların 25 Ekim 2011 TSİ on altı itibarıyla olduğu belirtildi.",
+     "got": "Açıklamadaki detayların 25 Ekim 2011 tarihinde TSİ 16:00 saati ile olduğu belirtildi."
+    },
+    {
+     "id": "d077",
+     "written": "24 Mart 2010 tarihinde Türkiye saatiyle yaklaşık 20:00 (18:00 UTC) ile 24:00 (22:00 UTC) saatleri arasında popüler özgür ansiklopedi Wikipedia ve kardeş projelere büyük sunucu kesintileri nedeniyle erişim sağlanamadı.",
+     "spoken": "24 Mart 2010 tarihinde Türkiye saatiyle yaklaşık yirmi (on sekiz UTC) ile 24:00 (yirmi iki UTC) saatleri arasında popüler özgür ansiklopedi Wikipedia ve kardeş projelere büyük sunucu kesintileri nedeniyle erişim sağlanamadı.",
+     "got": "24 Mart 2010 tarihinde Türkiye saatiyle yaklaşık yirmi sene (yirmi sene) ile yarım kalan (on sekiz sene UTC) saatleri arasında popüler özgür ansiklopedi Wikipedia ve kardeş projelere büyük sunucu kesintisi nedeniyle erişim sağlanamadı."
+    },
+    {
+     "id": "d078",
+     "written": "BBC televizyonu saat 13.37'de Filistinlilerin alınması amacıyla Türkiye'den bir uçağın Kahire'ye gönderildiğini açıkladı.",
+     "spoken": "BBC televizyonu saat on üç otuz yedide Filistinlilerin alınması amacıyla Türkiye'den bir uçağın Kahire'ye gönderildiğini açıkladı.",
+     "got": "BBC televizyonu saat on üç binyüzyedide Filistinlilerin alınması amacıyla Türkiye'den bir uçağın Kahire'ye gönderildiğini açıkladı."
+    },
+    {
+     "id": "d079",
+     "written": "Uçak Adana'dan saat 11:20'de kalkmıştı.",
+     "spoken": "Uçak Adana'dan saat on bir yirmide kalkmıştı.",
+     "got": "Uçak Adana'dan saat on birirtyosu'da kalkmıştı."
+    },
+    {
+     "id": "d080",
+     "written": "Türkiyenin doğusunda 8:00'da başlayan oy verme işlemi saat 16:00'da sona erdi.",
+     "spoken": "Türkiyenin doğusunda sekizde başlayan oy verme işlemi saat on altıda sona erdi.",
+     "got": "Türkiye'nin doğusunda sekiz bucağı başladığı oy verme işlemi on�六零二点钟结束。"
+    },
+    {
+     "id": "d081",
+     "written": "Kazadan 11 saat sonra, saat 03.20'da Enerji Bakanı Taner Yıldız, 166 madencinin yaşamını yitirdiği açıkladı.",
+     "spoken": "Kazadan 11 saat sonra, saat üç yirmide Enerji Bakanı Taner Yıldız, 166 madencinin yaşamını yitirdiği açıkladı.",
+     "got": "Kazadan on bir saat sonra, saat üçtwenty'de Enerji Bakanı Taner Yıldız, altmışaltı madencinin yaşamını yitirdiği açıkladı."
+    },
+    {
+     "id": "d082",
+     "written": "Saat 19:00 sularında RTÜK'ten yapılan açıklama birçok televizyon kanalı tarafından canlı yayınlandı.",
+     "spoken": "Saat on dokuz sularında RTÜK'ten yapılan açıklama birçok televizyon kanalı tarafından canlı yayınlandı.",
+     "got": "Saat dokuzuncu yirmi dakikasında RTÜK'ten yapılan açıklama birçok televizyon kanalı tarafından canlı yayınlandı."
+    },
+    {
+     "id": "d083",
+     "written": "Papua Yeni Gine'de yerel saatle sabah saat 9:15'te (23:15 UTC) 6.3 büyüklüğünde bir deprem meydana geldi.",
+     "spoken": "Papua Yeni Gine'de yerel saatle sabah saat dokuz on beşte (yirmi üç on beş UTC) 6.3 büyüklüğünde bir deprem meydana geldi.",
+     "got": "Papua Yeni Gine'de yerel saat sabah 9:15'te (23:15 UTC) 6,3 büyüklüğünde bir deprem meydana geldi."
+    },
+    {
+     "id": "d085",
+     "written": "Balıkesir'de Rahmi Kula Anadolu Lisesi 3’üncü sınıf öğrencisi 16 yaşındaki Tuğra Yarbaoğlu, perşembe akşamı saat 21.50 sıralarında halı sahada arkadaşlarıyla futbol oynarken yaşamını yitirdi.",
+     "spoken": "Balıkesir'de Rahmi Kula Anadolu Lisesi 3’üncü sınıf öğrencisi 16 yaşındaki Tuğra Yarbaoğlu, perşembe akşamı saat yirmi bir elli sıralarında halı sahada arkadaşlarıyla futbol oynarken yaşamını yitirdi.",
+     "got": "Balıkesir'de Rahmi Kula Anadolu Lisesi 3. sınıf öğrencisi 16 yaşındaki Tuğra Yarbaoğlu, perşembe akşamı saat 21:50 sıralarında halı sahada arkadaşlarıyla futbol oynarken yaşamını yitirdi."
+    },
+    {
+     "id": "d086",
+     "written": "Genelkurmay Başkanlığı'nın açıklamasına göre dört F-16 savaş uçağı saat 21:20 sıralarında sınır hattında tespit edilen kişileri PKK üyesi zannederek bombaladı.",
+     "spoken": "Genelkurmay Başkanlığı'nın açıklamasına göre dört F-16 savaş uçağı saat yirmi bir yirmi sıralarında sınır hattında tespit edilen kişileri PKK üyesi zannederek bombaladı.",
+     "got": "Genelkurmay Başkanlığı'nın açıklamasına göre dört F-16 savaş uçağı saat 21:20 sıralarında sınır hattında tespit edilen kişileri PKK üyesi zannederek bombaladı."
+    },
+    {
+     "id": "d087",
+     "written": "Atlantis Uzay Mekiği, ABD Uzay Mekiği Programı'nın son görevi olan STS-135'i gerçekleştirmek üzere bugün yerel saatle 11:26'da (15:26 UTC) son kez fırlatıldı.",
+     "spoken": "Atlantis Uzay Mekiği, ABD Uzay Mekiği Programı'nın son görevi olan STS-135'i gerçekleştirmek üzere bugün yerel saatle on bir yirmi altıda (on beş yirmi altı UTC) son kez fırlatıldı.",
+     "got": "Atlantis Uzay Mekiği, ABD Uzay Mekiği Programı'nın son görevi olan STS-135'i gerçekleştirmek üzere bugün yerel saatle on bir dakika yirmi altı saniyesi (otuz beş dakika yirmi altı saniye UTC) son kez fırlatıldı."
+    },
+    {
+     "id": "d089",
+     "written": "Marmara Denizi'nde yerel saatle 20:57'de 5.2 büyüklüğünde bir deprem meydana geldi.",
+     "spoken": "Marmara Denizi'nde yerel saatle yirmi elli yedide 5.2 büyüklüğünde bir deprem meydana geldi.",
+     "got": "Marmara Denizi'nde yerel saatle 20:57'de 5,2 büyüklüğünde bir deprem meydana geldi."
+    },
+    {
+     "id": "d090",
+     "written": "Muharip Hava Kuvveti ve Hava Füze Savunma Komutanlığı'nda görevli astsubay Aydoğdu’nun cenazesi bugün saat 11.00'de Diyarbakır'da yapılacak törenin ardından uçakla Samsun Çarşamba Havalimanı'na gönderilecek.",
+     "spoken": "Muharip Hava Kuvveti ve Hava Füze Savunma Komutanlığı'nda görevli astsubay Aydoğdu’nun cenazesi bugün saat on birde Diyarbakır'da yapılacak törenin ardından uçakla Samsun Çarşamba Havalimanı'na gönderilecek.",
+     "got": "Muharip Hava Kuvveti ve Hava Füze Savunma Komutanlığı'nda görevli astsubay Aydoğdu'nun cenazesi bugün saat on bir buçuğunda Diyarbakır'da yapılacak törenin ardından uçakla Samsun Çarşamba Havalimanı'na gönderilecek."
+    },
+    {
+     "id": "d091",
+     "written": "Ekim'de, Televizyonun yayına başlama saatleri 19.30'a alındı ve televizyon nüfus sayımı dolayısıyla ilk kez kesintisiz 9 saat gündüz yayını yaptı.",
+     "spoken": "Ekim'de, Televizyonun yayına başlama saatleri on dokuz otuza alındı ve televizyon nüfus sayımı dolayısıyla ilk kez kesintisiz 9 saat gündüz yayını yaptı.",
+     "got": "Ekim'de, televizyonun yayına başlama saatleri 19.30'a alındı ve televizyon nüfus sayımı dolayısıyla ilk kez kesintisiz 9 saat gündüz yayını yaptı."
+    },
+    {
+     "id": "d092",
+     "written": "Dizinin açılış jeneriği 04.00'te soğuk bir Burbank sabahında Warner Bros. binasının çeşmesinde çekildi.",
+     "spoken": "Dizinin açılış jeneriği dörtte soğuk bir Burbank sabahında Warner Bros. binasının çeşmesinde çekildi.",
+     "got": "Dizinin açılış jeneriği dört bittede soğuk bir Burbank sabahında Warner Bros. binasının çeşmesinde çekildi."
+    },
+    {
+     "id": "d093",
+     "written": "Tedavisi sürerken zatürre olan ve kalp sorunları yaşayan Oraloğlu, 15 Ocak 2007'de saat 14.45'te tedavi gördüğü Özel Umut Hastanesinde 82 yaşında öldü.",
+     "spoken": "Tedavisi sürerken zatürre olan ve kalp sorunları yaşayan Oraloğlu, 15 Ocak 2007'de saat on dört kırk beşte tedavi gördüğü Özel Umut Hastanesinde 82 yaşında öldü.",
+     "got": "Oraloğlu, zatürre ve kalp sorunlarıyla tedavisi sürerken, 15 Ocak 2007'de saat 14:45'te Özel Umut Hastanesinde 82 yaşında öldü."
+    },
+    {
+     "id": "d094",
+     "written": "Ön eleme turu saat 09.00'da başladı.",
+     "spoken": "Ön eleme turu saat dokuzda başladı.",
+     "got": "ön eleme turu saat dokuz buçukta başladı."
+    },
+    {
+     "id": "d095",
+     "written": "Saat 10:09'da Britanya topçuları Blücher'e ilk isabeti kaydetti.",
+     "spoken": "Saat on sıfır dokuzda Britanya topçuları Blücher'e ilk isabeti kaydetti.",
+     "got": "Saat on dokuzda Britanya topçuları Blücher'e ilk isabeti kaydetti."
+    },
+    {
+     "id": "d099",
+     "written": "Final 1 Temmuz günü saat 19.25'te başladı.",
+     "spoken": "Final 1 Temmuz günü saat on dokuz yirmi beşte başladı.",
+     "got": "Final, birinci temmuz günü yirmi beş kırkta başladı."
+    },
+    {
+     "id": "d100",
+     "written": "Kalabalık toplandıktan sonra saat 10.04'te, 3 saniye arayla iki patlama gerçekleşti.",
+     "spoken": "Kalabalık toplandıktan sonra saat on sıfır dörtte, 3 saniye arayla iki patlama gerçekleşti.",
+     "got": "Kalabalık toplandıktan sonra saat on dört buçuğunda, üç saniye arayla iki patlama gerçekleşti."
+    },
+    {
+     "id": "d102",
+     "written": "27 Nisan Bildirisi ya da E-muhtıra, Türk Silahlı Kuvvetleri adına Genelkurmay Başkanlığının cumhurbaşkanlığı seçimi dolayısı ile 27 Nisan 2007 tarihinde gece saat 23.20'de yaptığı, laiklikle ilgili açıklama.",
+     "spoken": "27 Nisan Bildirisi ya da E-muhtıra, Türk Silahlı Kuvvetleri adına Genelkurmay Başkanlığının cumhurbaşkanlığı seçimi dolayısı ile 27 Nisan 2007 tarihinde gece saat yirmi üç yirmide yaptığı, laiklikle ilgili açıklama.",
+     "got": "Yüz yedi Nisan Bildirisi ya da E-muhtıra, Türk Silahlı Kuvvetleri adına Genelkurmay Başkanlığının cumhurbaşkanlığı seçimi dolayısıyla 27 Nisan 2007 tarihinde gece saat yirmi üç birey doksan beş ile yaptığı, laiklikle ilgili açıklama."
+    },
+    {
+     "id": "d103",
+     "written": "Maç, İstanbul'un İkitelli semtinde bulunan Atatürk Olimpiyat Stadyumu'nda 30 Temmuz 2022 tarihinde, saat 20.45'te oynandı ve Trabzonspor rakibini 4-0 mağlup ederek 10. kupasına ulaşmış oldu.",
+     "spoken": "Maç, İstanbul'un İkitelli semtinde bulunan Atatürk Olimpiyat Stadyumu'nda 30 Temmuz 2022 tarihinde, saat yirmi kırk beşte oynandı ve Trabzonspor rakibini 4-0 mağlup ederek 10. kupasına ulaşmış oldu.",
+     "got": "Maç, İstanbul'un İkitelli semtinde bulunan Atatürk Olimpiyat Stadyumu'nda 30 Temmuz 2022 tarihinde, saat 20:45'te oynandı ve Trabzonspor rakibini 4-0 mağlup ederek 10. kupasına ulaşmış oldu."
+    },
+    {
+     "id": "d104",
+     "written": "1 Aralık 1955 günü saat 17.00'da, Parks işten ayrıldı ve Lee's Cut-Rate Drug mağazasından birkaç eşya satın aldıktan sonra Mahkeme Meydanı'na yürüyerek otobüsünü beklemeye başladı.",
+     "spoken": "1 Aralık 1955 günü saat on yedide, Parks işten ayrıldı ve Lee's Cut-Rate Drug mağazasından birkaç eşya satın aldıktan sonra Mahkeme Meydanı'na yürüyerek otobüsünü beklemeye başladı.",
+     "got": "bir Aralık dokuz yüz beşinci yirmibeş günü yedinci bire dördüte kadar, Parks işten ayrıldı ve Lee's Cut-Rate Drug mağazasından birkaç eşya satın aldıktan sonra Mahkeme Meydanı'na yürüyerek otobüsünü beklemeye başladı."
+    },
+    {
+     "id": "d105",
+     "written": "Dizi boyunca, Twas The Fight Before Christmas adlı Noel özel bölümü (Türkiye'de 31 Aralık 2010'da saat 16.30'da gösterildi.) ve bir sinema filmi yapıldı.",
+     "spoken": "Dizi boyunca, Twas The Fight Before Christmas adlı Noel özel bölümü (Türkiye'de 31 Aralık 2010'da saat on altı otuzda gösterildi.) ve bir sinema filmi yapıldı.",
+     "got": "Dizi boyunca, \"Twas The Fight Before Christmas\" adlı Noel özel bölümü (Türkiye'de 31 Aralık 2010'da saat on altıirtyı üçüntüde gösterildi.) ve bir sinema filmi yapıldı."
+    },
+    {
+     "id": "d106",
+     "written": "Final, 2 Ekim'de saat 22.35'te başladı.",
+     "spoken": "Final, 2 Ekim'de saat yirmi iki otuz beşte başladı.",
+     "got": "Final, iki Ekim'de yirmi dört uça beşte başladı."
+    },
+    {
+     "id": "d108",
+     "written": "Final 28 Eylül'de saat 20.40'ta başladı.",
+     "spoken": "Final 28 Eylül'de saat yirmi kırkta başladı.",
+     "got": "Final, 28 Eylül'de saat 20.40'ta başladı."
+    },
+    {
+     "id": "d109",
+     "written": "Tren hattı 13 Mart 2019 tarihinde tekrar açılmış ve Halkalı ve Gebze arasında saat 22.58'e kadar hizmet vermektedir.",
+     "spoken": "Tren hattı 13 Mart 2019 tarihinde tekrar açılmış ve Halkalı ve Gebze arasında saat yirmi iki elli sekize kadar hizmet vermektedir.",
+     "got": "Tren hattı üçte on üç Mart yirmi dokuz tarihinde tekrar açılmış ve Halkalı ve Gebze arasında ikiyi yirmi sekiz'e kadar hizmet vermektedir."
+    },
+    {
+     "id": "d110",
+     "written": "Final 19 Mart'ta 19.10'da başladı.",
+     "spoken": "Final 19 Mart'ta on dokuz onda başladı.",
+     "got": "Final, 19 Mart'ta, yani 19 Mart'ta, 19.10'da başladı."
+    },
+    {
+     "id": "d112",
+     "written": "Bu arada saat 17.00 sıralarında Beyazsaray tarafından aranan başbakanın 1 saat boyunca ABD başkanı ile görüştüğü açıklandı.",
+     "spoken": "Bu arada saat on yedi sıralarında Beyazsaray tarafından aranan başbakanın 1 saat boyunca ABD başkanı ile görüştüğü açıklandı.",
+     "got": "Bu aranda, saat yedide sıralarda Beyazsaray tarafından aranan başbakanın bir saat boyunca ABD başkanı ile görüştüğü açıklandı."
+    },
+    {
+     "id": "d113",
+     "written": "Eleme serileri 23 Haziran günü saat 10.31'de başladı.",
+     "spoken": "Eleme serileri 23 Haziran günü saat on otuz birde başladı.",
+     "got": "Eleme serileri yirmi üç Haziran günü on buçuç geçmişte başladı."
+    },
+    {
+     "id": "d114",
+     "written": "İşgal, 16 Mart'ta saat 16.00'dan itibaren fiilen başladı.",
+     "spoken": "İşgal, 16 Mart'ta saat on altıdan itibaren fiilen başladı.",
+     "got": "İşgal, 16 Mart'ta saat 16'dan itibaren fiilen başladı."
+    },
+    {
+     "id": "d115",
+     "written": "Raporda; kazanın saat 22.05 EST'de 44°02′22″K 70°17′30″B koordinatlarında gerçekleştiği ve çarpışma noktasının havalimanına 1 mil (1,6 km) uzaklıkta olduğu ifade edildi.",
+     "spoken": "Raporda; kazanın saat yirmi iki sıfır beş EST'de 44°02′22″K 70°17′30″B koordinatlarında gerçekleştiği ve çarpışma noktasının havalimanına 1 mil (1,6 km) uzaklıkta olduğu ifade edildi.",
+     "got": "Raporda; kazanın saat yirmili beş dakika EST'de dört kırk iki derece iki dakika iki yirmi saniye kuzey altı kırk derece yedi yedi derece otuz saniye batı koordinatlarında gerçekleştiği ve çarpışma noktasının havalimanına bir mil (bir altı kilometre) uzaklıkta olduğu ifade edildi."
+    },
+    {
+     "id": "d116",
+     "written": "O akşam saat 7.32'de Sovyet bayrağı Kremlin'den son kez indirildi ve yerine devrim öncesi Rus bayrağı çekildi.",
+     "spoken": "O akşam saat yedi otuz ikide Sovyet bayrağı Kremlin'den son kez indirildi ve yerine devrim öncesi Rus bayrağı çekildi.",
+     "got": "O akşam saat yedi üç kırk iki'de Sovyet bayrağı Kremlin'den son kez indirildi ve yerine devrim öncesi Rus bayrağı çekildi."
+    },
+    {
+     "id": "d118",
+     "written": "Müze pazartesi hariç haftanın tüm günlerinde saat 09.00'dan 18.00'e kadar ziyarete açıktır.",
+     "spoken": "Müze pazartesi hariç haftanın tüm günlerinde saat dokuzdan on sekize kadar ziyarete açıktır.",
+     "got": "Müze pazartesi hariç haftanın tüm günlerinde saat dokuz sene sekiz dakikadan on sekiz sene on sekiz dakikaya kadar ziyarete açıktır."
+    },
+    {
+     "id": "d119",
+     "written": "Much Hoole'daki konumundan, Venüs'ün geçişinin Jülyen takvimine göre 24 Kasım 1639 (ya da Gregorian takvime göre 4 Aralık) günü yaklaşık olarak öğleden sonra saat 3.00'te başlayacağını hesapladı.",
+     "spoken": "Much Hoole'daki konumundan, Venüs'ün geçişinin Jülyen takvimine göre 24 Kasım 1639 (ya da Gregorian takvime göre 4 Aralık) günü yaklaşık olarak öğleden sonra saat üçte başlayacağını hesapladı.",
+     "got": "Much Hoole'daki konumundan, Venüs'ün geçişinin Jülyen takvimine göre 24 Kasım 1639 günü (ya da Gregorian takvime göre 4 Aralık) yaklaşık olarak öğleden sonra saat üçünde başlayacağını hesapladı."
+    },
+    {
+     "id": "d120",
+     "written": "1898 Balıkesir depremi, 29 Ocak 1898 tarihinde saat 11.30'da (8.30 UTC) Balıkesir'de meydana gelen bir depremdir.",
+     "spoken": "1898 Balıkesir depremi, 29 Ocak 1898 tarihinde saat on bir otuzda (8.30 UTC) Balıkesir'de meydana gelen bir depremdir.",
+     "got": "1898 Balıkesir depremi, 29 Ocak 1898 tarihinde saat 11.30'da (8.30 UTC) Balıkesir'de meydana gelen bir depremdir."
+    }
+   ]
+  }
+ }
+}
