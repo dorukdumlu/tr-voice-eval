@@ -45,6 +45,8 @@ READINGS = {
     # found only when espeak-ng was scored on the suite: the two sentences it failed had these references
     ("d115", "22.05"): "yirmi iki sıfır beş",
     ("d117", "20.10"): "yirmi on",
+    # the same sentence has "10/24/1980", so the date is written month first: 6 May
+    ("d051", "05/06/1979"): "altı mayıs bin dokuz yüz yetmiş dokuz",
 }
 
 

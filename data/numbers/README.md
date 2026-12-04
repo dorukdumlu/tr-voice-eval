@@ -29,6 +29,11 @@ The 15 sentences that are not scored are in the file with `status = excluded` an
 dört eylül"); in speech the "ile" is often left out ("on yedi yirmi dört eylül"), so for the seven sentences with a
 range or a season ("2014-15") the reading without it is accepted too. Scores ("2-1 yendi") have no "ile" in either.
 
+After a language model was scored on this suite (`results/RESULTS.md`), its answers showed readings the suite
+should accept: "ila" in a range ("sıfır virgül beş ila beş"), as in the assistant and banking suites; "fifty Cent"
+for the rapper (`190`); "and" for the "&" of "Levi Strauss & Co." (`048`); and "üçüncü" for the "3." that ends
+a cut-off sentence (`147`). They were added and every system was scored again.
+
 Because the references come from NeMo, this suite measures other systems against NeMo's checked output; it does not
 score NeMo itself.
 

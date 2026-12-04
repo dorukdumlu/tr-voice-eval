@@ -48,9 +48,9 @@ b046	date	Başvurunuz 2 iş günü içinde sonuçlanır.	Başvurunuz iki iş gü
 b047	date	Randevunuz 14 Ocak Salı.	Randevunuz on dört ocak salı.	
 b048	date	1 Ocak 2027 itibarıyla geçerlidir.	Bir ocak iki bin yirmi yedi itibarıyla geçerlidir.	
 b049	date	Son ödeme günü 28.02.2027 Pazar.	Son ödeme günü yirmi sekiz şubat iki bin yirmi yedi pazar.	
-b050	date	Fatura dönemi 01.01.2027-31.01.2027.	Fatura dönemi bir ocak iki bin yirmi yedi ile otuz bir ocak iki bin yirmi yedi.|Fatura dönemi bir ocak iki bin yirmi yedi, otuz bir ocak iki bin yirmi yedi.	
-b051	time	Şubelerimiz 09:00-17:00 arası açık.	Şubelerimiz dokuz ile on yedi arası açık.|Şubelerimiz dokuz on yedi arası açık.	
-b052	time	Çağrı merkezimiz 7/24 hizmet verir.	Çağrı merkezimiz yedi yirmi dört hizmet verir.	
+b050	date	Fatura dönemi 01.01.2027-31.01.2027.	Fatura dönemi bir ocak iki bin yirmi yedi ile otuz bir ocak iki bin yirmi yedi.|Fatura dönemi bir ocak iki bin yirmi yedi, otuz bir ocak iki bin yirmi yedi.|Fatura dönemi bir ocak iki bin yirmi yedi ila otuz bir ocak iki bin yirmi yedi.	
+b051	time	Şubelerimiz 09:00-17:00 arası açık.	Şubelerimiz dokuz ile on yedi arası açık.|Şubelerimiz dokuz on yedi arası açık.|Şubelerimiz dokuz ila on yedi arası açık.	
+b052	time	Çağrı merkezimiz 7/24 hizmet verir.	Çağrı merkezimiz yedi yirmi dört hizmet verir.|Çağrı merkezimiz yedi gün yirmi dört saat hizmet verir.	
 b053	time	EFT işlemleri 17:00'ye kadar yapılır.	E fe te işlemleri on yediye kadar yapılır.	
 b054	time	Sizi 14.30'da arayacağız.	Sizi on dört otuzda arayacağız.	
 b055	time	Görüşmeniz 10:15'te.	Görüşmeniz on on beşte.	
