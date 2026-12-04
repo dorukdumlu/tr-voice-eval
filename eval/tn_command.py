@@ -14,11 +14,21 @@ leave them out.
 """
 
 import argparse
+import re
 import subprocess
 from pathlib import Path
 
 from common import write_run
 from tn import SUITES, score
+
+# the record is published: home directories are left out, Linux, Windows and WSL ones
+HOME = re.compile(
+    re.escape(str(Path.home())) + r"|(?i:[a-z]:\\users\\[^\\]+|\\\\wsl\.localhost\\[^\\]+\\home\\[^\\]+)"
+)
+
+
+def without_home(arg: str) -> str:
+    return HOME.sub("~", arg)
 
 
 def main() -> None:
@@ -44,8 +54,7 @@ def main() -> None:
     for name in args.suites:
         suites[name] = score(name, run)
         print(f"{args.label} {name}: {suites[name]['passed']}/{suites[name]['total']}")
-    home = str(Path.home())
-    shown = [c.replace(home, "~") for c in command]  # the record is published; keep the home directory out
+    shown = [without_home(c) for c in command]
     write_run("tn", args.label, {"name": args.name or shown[0], "command": shown}, suites)
 
 

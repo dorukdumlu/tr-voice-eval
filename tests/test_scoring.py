@@ -1,4 +1,5 @@
 import pytest
+from pathlib import Path
 from common import paired, wilson
 from frontend import key
 from suffix_check import labelled_from_end, stressed_from_end
@@ -91,3 +92,13 @@ def test_tn_scores_a_reference_as_passed_and_the_written_text_as_failed(name):
     assert len(as_written) <= 2
     with pytest.raises(ValueError):
         score(name, lambda texts: texts[:-1])
+
+
+def test_a_published_command_has_no_home_directory():
+    from tn_command import without_home
+
+    home = str(Path.home())
+    assert without_home(home + "/venvs/tn/bin/python") == "~/venvs/tn/bin/python"
+    assert without_home(r"C:\Users\someone\AppData\t.json") == r"~\AppData\t.json"
+    assert without_home(r"\\wsl.localhost\Ubuntu\home\someone\a.py") == r"~\a.py"
+    assert without_home("--model") == "--model"
