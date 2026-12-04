@@ -184,7 +184,7 @@ TN_NOTE = (
     "is a lower bound, not what a bank would run on its own servers. Qwen 2.5 72B Instruct, the same family at "
     "the size a bank could host, 4-bit on one A100 80 GB, with the same instruction: median 1.97 s per sentence "
     "and 3.69 s at the 90th percentile, including the network round trip to the server. It fails less, the same "
-    "way: in 20 of the 102 banking formats it says a different amount, rate, date, time or number (\"1.250,50 "
+    'way: in 20 of the 102 banking formats it says a different amount, rate, date, time or number ("1.250,50 '
     'TL" as "bir bin iki yüz elli kuruş", a 2027 date with "bin yirmi yedi", "10:15" as "on bir beş"), and it '
     'expands acronyms into names that do not exist ("BSMV" as "Birleşik Şirketler Madencilik ve '
     "Taşınmazlar\"). Claude's latency and cost were not measured."
