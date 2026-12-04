@@ -9,9 +9,18 @@ Matching is done on whole paragraphs, not sentences: splitting at ". " followed 
 
 | next word | cases | what it is |
 |---|---|---|
-| lower case | 6,156 | an ordinal in every case checked ("19. yüzyıl", "3. oldu") |
+| lower case | 6,156 | an ordinal ("19. yüzyıl", "3. oldu"), except 23 listed in `lower_case_labels.tsv` |
 | capitalised | 3,718 | mostly an ordinal ("3. Lig", "9. Ordu"); some end a sentence |
 | other | 246 | digits, brackets, punctuation |
+
+## Lower-case cases that are not ordinals
+
+`lower_case_labels.tsv` lists the lower-case cases that are not ordinals, by number and word (punctuation after the
+word removed): 23 occurrences of a page number, page range or year that ends a reference before a lower-case word
+("21–49. internet üzerinden", "1990. s. 110", "2015. doi:..."), and two that can be read either way, which are not
+scored. They were found by searching the lower-case cases for reference words (`internet`, `doi`, `http`,
+`download`, `pages`, `arXiv`, `s.`), years and numbers after a dash; a case outside those patterns could still be
+missed.
 
 ## Capitalised samples
 

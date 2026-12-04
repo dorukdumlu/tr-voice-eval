@@ -2,9 +2,12 @@
 
 Three scores:
 
-- lower case: every "<number>. <word>" before a lower-case word in the corpus. In edited Turkish text that is an
-  ordinal ("19. yüzyıl", "3. oldu"), so the target is the ordinal reading. Weighted by occurrences. Each case is
-  read on its own ("3. kat").
+- lower case: every "<number>. <word>" before a lower-case word in the corpus. In edited Turkish text that is
+  nearly always an ordinal ("19. yüzyıl", "3. oldu"), so the target is the ordinal reading, except for the cases
+  listed in data/ordinals/lower_case_labels.tsv: a page number, page range or year that ends a reference before a
+  lower-case word ("21–49. internet üzerinden", "1990. s. 110", "2015. doi:..."), which must stay a cardinal, and two
+  that can be read either way, which are not scored. Weighted by occurrences. Each case is read on its own
+  ("3. kat").
 - capitalised: a labelled random sample of the cases before a capitalised word. Most are ordinals ("3. Lig"), the
   rest are mostly a year or page number that ends a reference ("Academic Press, 2003. ISBN"), which must stay a
   cardinal. A reader that turns every capitalised case into an ordinal gets the second group wrong, so both groups
@@ -28,6 +31,7 @@ from common import ROOT, data_hash, write_run
 from espeak import Espeak
 
 CORPUS = "data/ordinals/occurrences.tsv"
+LOWER_CASE_LABELS = "data/ordinals/lower_case_labels.tsv"
 SAMPLES = {
     "capitalised": "data/ordinals/capitalised_sample.tsv",
     "capitalised_test": "data/ordinals/capitalised_test.tsv",
@@ -78,17 +82,26 @@ def main() -> None:
         word = bare(r["next_word"])
         if word[:1].islower():
             lower[(r["number"], word)] = lower.get((r["number"], word), 0) + 1
-    lower_failures = [
-        {"id": f"{n}. {w}", "count": c}
-        for (n, w), c in sorted(lower.items())
-        if not is_ordinal_reading(engine.mnemonics(f"{n}. {w}"), engine.mnemonics(w))
-    ]
-    total = sum(lower.values())
+    labels = {(r["number"], r["word"]): r["label"] for r in read_tsv(LOWER_CASE_LABELS)}
+    lower_failures, lower_by_label = [], {}
+    for (n, w), c in sorted(lower.items()):
+        label = labels.get((n, w), "ordinal")
+        if label == "either":
+            continue
+        got = is_ordinal_reading(engine.mnemonics(f"{n}. {w}"), engine.mnemonics(w))
+        stats = lower_by_label.setdefault(label, {"total": 0, "passed": 0})
+        stats["total"] += c
+        if got == (label == "ordinal"):
+            stats["passed"] += c
+        else:
+            lower_failures.append({"id": f"{n}. {w}", "count": c, "label": label})
+    total = sum(s["total"] for s in lower_by_label.values())
     suites = {
         "lower_case": {
-            "data": data_hash(CORPUS),
+            "data": data_hash(CORPUS) + "+" + data_hash(LOWER_CASE_LABELS),
             "total": total,
             "passed": total - sum(f["count"] for f in lower_failures),
+            "by_label": dict(sorted(lower_by_label.items(), key=lambda kv: kv[0] != "ordinal")),
             "failures": lower_failures,
         }
     }

@@ -1,0 +1,25 @@
+number	word	label	note
+2015	doi:10.1038/nphys3343	cardinal	year that ends a reference, before a DOI
+249	doi	cardinal	end of a page range ("24–249."), before a DOI
+22	doi	cardinal	end of a page range ("1-22."), before a DOI
+968	arXiv:quant-ph/0610241v1	cardinal	end of a page range ("966–968."), before an arXiv id
+25	https://www.jstor.org/stable/41926952	cardinal	end of a page range ("206–25."), before a URL
+178	http://gallica.bnf.fr	cardinal	end of a page range ("161-178."), before a URL
+97	https://doi.org/10.33415/daad.1037608	cardinal	end of a page range ("67-97."), before a URL
+76	internet	cardinal	end of a page range ("57–76.", "55–76."), before "internet üzerinden"
+49	internet	cardinal	end of a page range ("21–49."), before "internet üzerinden"
+197	internet	cardinal	end of a page range ("149–197."), before "internet üzerinden"
+73	internet	cardinal	end of a page range ("62–73."), before "internet üzerinden"
+94	internet	cardinal	end of a page range ("72–94."), before "internet üzerinden"
+74	internet	cardinal	end of a page range ("55–74."), before "internet üzerinden"
+148	internet	cardinal	end of a page range ("133–148."), before "internet üzerinden"
+1932	download	cardinal	year that ends a reference, before a link label
+1939	download	cardinal	year that ends a reference, before a link label
+1967	s	cardinal	year that ends a reference, before "s. 32" (page)
+1990	s	cardinal	year that ends a reference, before "s. 110" (page)
+1993	s	cardinal	year that ends a reference, before "s. 117" (page)
+264	s	cardinal	page count ("264 s.")
+5	pages:460-462	cardinal	volume number in a reference, before "pages:"
+1980	yılının	cardinal	a year written with a stray dot ("1980. yılının TV dizisinde")
+2	https://www.haberler.com/esra-icoz-kimdir-nereli-kac-yasinda-meslegi-ne-14013007-haberi	either	list item number before a URL
+3	c	either	"14 Geo. 3 c. 83", a British act: the reign of George III, then the chapter

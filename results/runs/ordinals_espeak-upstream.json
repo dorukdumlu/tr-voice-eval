@@ -6,7384 +6,9117 @@
   "version": "eSpeak NG text-to-speech: 1.53.0",
   "commit": "ee9fa7cc4704d683020526f47a9655f14c8d5f4c"
  },
- "date": "2026-12-03",
+ "date": "2026-12-04",
  "suites": {
   "lower_case": {
-   "data": "0ef9c5ed2f48",
-   "total": 6156,
-   "passed": 0,
+   "data": "0ef9c5ed2f48+b4d0822ea78c",
+   "total": 6154,
+   "passed": 23,
+   "by_label": {
+    "ordinal": {
+     "total": 6131,
+     "passed": 0
+    },
+    "cardinal": {
+     "total": 23,
+     "passed": 23
+    }
+   },
    "failures": [
     {
      "id": "0. satıra",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "0. şekil",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "1. anıtsal",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "1. baskı",
-     "count": 2
+     "count": 2,
+     "label": "ordinal"
     },
     {
      "id": "1. binyılda",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "1. bitirerek",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "1. bölgede",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "1. bölüm",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "1. bölümünün",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "1. c",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "1. cilt",
-     "count": 2
+     "count": 2,
+     "label": "ordinal"
     },
     {
      "id": "1. cümlede",
-     "count": 2
+     "count": 2,
+     "label": "ordinal"
     },
     {
      "id": "1. cümledeki",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "1. d4",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "1. daire",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "1. dakikada",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "1. derecede",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "1. divisjon",
-     "count": 2
+     "count": 2,
+     "label": "ordinal"
     },
     {
      "id": "1. dönem",
-     "count": 19
+     "count": 19,
+     "label": "ordinal"
     },
     {
      "id": "1. döneminden",
-     "count": 3
+     "count": 3,
+     "label": "ordinal"
     },
     {
      "id": "1. geldi",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "1. haftasında",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "1. kafa",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "1. kattan",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "1. kaç",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "1. kez",
-     "count": 2
+     "count": 2,
+     "label": "ordinal"
     },
     {
      "id": "1. klibi",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "1. klip",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "1. kontu",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "1. lig",
-     "count": 2
+     "count": 2,
+     "label": "ordinal"
     },
     {
      "id": "1. lig'e",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "1. liga",
-     "count": 6
+     "count": 6,
+     "label": "ordinal"
     },
     {
      "id": "1. lige",
-     "count": 6
+     "count": 6,
+     "label": "ordinal"
     },
     {
      "id": "1. maddedeki",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "1. maddesi",
-     "count": 2
+     "count": 2,
+     "label": "ordinal"
     },
     {
      "id": "1. maddesinde",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "1. masada",
-     "count": 2
+     "count": 2,
+     "label": "ordinal"
     },
     {
      "id": "1. maç",
-     "count": 6
+     "count": 6,
+     "label": "ordinal"
     },
     {
      "id": "1. maçlar",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "1. maçta",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "1. mektubunun",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "1. nesil",
-     "count": 3
+     "count": 3,
+     "label": "ordinal"
     },
     {
      "id": "1. olarak",
-     "count": 4
+     "count": 4,
+     "label": "ordinal"
     },
     {
      "id": "1. oldu",
-     "count": 4
+     "count": 4,
+     "label": "ordinal"
     },
     {
      "id": "1. olmasından",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "1. olur",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "1. oturumunda",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "1. parti",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "1. puan;2",
-     "count": 5
+     "count": 5,
+     "label": "ordinal"
     },
     {
      "id": "1. raund",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "1. raundda",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "1. rauntun",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "1. sekreter",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "1. sekreteri",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "1. seri",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "1. seride",
-     "count": 3
+     "count": 3,
+     "label": "ordinal"
     },
     {
      "id": "1. seviyeden",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "1. seviyeye",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "1. sezon",
-     "count": 28
+     "count": 28,
+     "label": "ordinal"
     },
     {
      "id": "1. sezonunun",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "1. seçim",
-     "count": 12
+     "count": 12,
+     "label": "ordinal"
     },
     {
      "id": "1. sınıf",
-     "count": 4
+     "count": 4,
+     "label": "ordinal"
     },
     {
      "id": "1. sınıfa",
-     "count": 2
+     "count": 2,
+     "label": "ordinal"
     },
     {
      "id": "1. sınıflar",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "1. sıra",
-     "count": 2
+     "count": 2,
+     "label": "ordinal"
     },
     {
      "id": "1. sırada",
-     "count": 7
+     "count": 7,
+     "label": "ordinal"
     },
     {
      "id": "1. sıradan",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "1. sıraya",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "1. sırayı",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "1. takımın",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "1. torbada",
-     "count": 2
+     "count": 2,
+     "label": "ordinal"
     },
     {
      "id": "1. torbadaki",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "1. torbadan",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "1. torbayı",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "1. tur",
-     "count": 2
+     "count": 2,
+     "label": "ordinal"
     },
     {
      "id": "1. turda",
-     "count": 2
+     "count": 2,
+     "label": "ordinal"
     },
     {
      "id": "1. ve",
-     "count": 23
+     "count": 23,
+     "label": "ordinal"
     },
     {
      "id": "1. yardımcısı",
-     "count": 6
+     "count": 6,
+     "label": "ordinal"
     },
     {
      "id": "1. yarı",
-     "count": 4
+     "count": 4,
+     "label": "ordinal"
     },
     {
      "id": "1. yarışmacının",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "1. yy",
-     "count": 2
+     "count": 2,
+     "label": "ordinal"
     },
     {
      "id": "1. yüzyıl",
-     "count": 18
+     "count": 18,
+     "label": "ordinal"
     },
     {
      "id": "1. yüzyıla",
-     "count": 2
+     "count": 2,
+     "label": "ordinal"
     },
     {
      "id": "1. yüzyılda",
-     "count": 22
+     "count": 22,
+     "label": "ordinal"
     },
     {
      "id": "1. yüzyıldan",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "1. yüzyılın",
-     "count": 3
+     "count": 3,
+     "label": "ordinal"
     },
     {
      "id": "1. yılından",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "1. çeyrek",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "1. ön",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "1. ünitesi",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "10. baskı",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "10. binyıldan",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "10. bölümde",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "10. bölümü",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "10. bölümünde",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "10. büyük",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "10. cilt",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "10. dakikada",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "10. dönem",
-     "count": 17
+     "count": 17,
+     "label": "ordinal"
     },
     {
      "id": "10. etabı",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "10. gününden",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "10. haftada",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "10. haftasında",
-     "count": 3
+     "count": 3,
+     "label": "ordinal"
     },
     {
      "id": "10. kadın",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "10. kez",
-     "count": 2
+     "count": 2,
+     "label": "ordinal"
     },
     {
      "id": "10. kilometresinde",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "10. kralı",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "10. maddesinde",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "10. maddesini",
-     "count": 2
+     "count": 2,
+     "label": "ordinal"
     },
     {
      "id": "10. olarak",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "10. oldu",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "10. olmuştur",
-     "count": 2
+     "count": 2,
+     "label": "ordinal"
     },
     {
      "id": "10. oturumda",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "10. oturumunda",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "10. rauntta",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "10. satranç",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "10. sayısı",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "10. sezon",
-     "count": 2
+     "count": 2,
+     "label": "ordinal"
     },
     {
      "id": "10. sezonudur",
-     "count": 2
+     "count": 2,
+     "label": "ordinal"
     },
     {
      "id": "10. sezonuna",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "10. seçim",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "10. sırada",
-     "count": 5
+     "count": 5,
+     "label": "ordinal"
     },
     {
      "id": "10. sıradaydı",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "10. turda",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "10. ve",
-     "count": 2
+     "count": 2,
+     "label": "ordinal"
     },
     {
      "id": "10. ya",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "10. yüzyıl",
-     "count": 29
+     "count": 29,
+     "label": "ordinal"
     },
     {
      "id": "10. yüzyıla",
-     "count": 6
+     "count": 6,
+     "label": "ordinal"
     },
     {
      "id": "10. yüzyılda",
-     "count": 35
+     "count": 35,
+     "label": "ordinal"
     },
     {
      "id": "10. yüzyıldan",
-     "count": 2
+     "count": 2,
+     "label": "ordinal"
     },
     {
      "id": "10. yüzyılla",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "10. yüzyıllar",
-     "count": 2
+     "count": 2,
+     "label": "ordinal"
     },
     {
      "id": "10. yüzyıllarda",
-     "count": 2
+     "count": 2,
+     "label": "ordinal"
     },
     {
      "id": "10. yüzyılın",
-     "count": 10
+     "count": 10,
+     "label": "ordinal"
     },
     {
      "id": "10. yıl",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "10. yıldönümü",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "10. yıldönümüne",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "10. yılı",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "100. yaş",
-     "count": 3
+     "count": 3,
+     "label": "ordinal"
     },
     {
      "id": "100. yaşına",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "100. yıl",
-     "count": 2
+     "count": 2,
+     "label": "ordinal"
     },
     {
      "id": "100. yıldönümü",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "100. yıldönümünü",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "100. yılı",
-     "count": 4
+     "count": 4,
+     "label": "ordinal"
     },
     {
      "id": "100. yılına",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "100. yılında",
-     "count": 2
+     "count": 2,
+     "label": "ordinal"
     },
     {
      "id": "1000. yıldönümü",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "101. ve",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "103. maddesinin",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "104. maddesini",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "104. sırada",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "104. ve",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "106. dakikada",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "106. sezonudur",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "109. belediye",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "11. baskı",
-     "count": 2
+     "count": 2,
+     "label": "ordinal"
     },
     {
      "id": "11. bölüm",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "11. bölüme",
-     "count": 2
+     "count": 2,
+     "label": "ordinal"
     },
     {
      "id": "11. cilde",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "11. cumhurbaşkanı",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "11. dakikada",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "11. duruşması",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "11. dxe5",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "11. dönem",
-     "count": 13
+     "count": 13,
+     "label": "ordinal"
     },
     {
      "id": "11. gelerek",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "11. hafta",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "11. haftasında",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "11. harfi",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "11. harfidir",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "11. hükûmetidir",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "11. ila",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "11. kapatma",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "11. kart",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "11. kez",
-     "count": 2
+     "count": 2,
+     "label": "ordinal"
     },
     {
      "id": "11. metro",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "11. olarak",
-     "count": 2
+     "count": 2,
+     "label": "ordinal"
     },
     {
      "id": "11. oldu",
-     "count": 4
+     "count": 4,
+     "label": "ordinal"
     },
     {
      "id": "11. olmuştur",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "11. olup",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "11. organizasyonudur",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "11. sınıfa",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "11. sırada",
-     "count": 12
+     "count": 12,
+     "label": "ordinal"
     },
     {
      "id": "11. sıraya",
-     "count": 2
+     "count": 2,
+     "label": "ordinal"
     },
     {
      "id": "11. ve",
-     "count": 3
+     "count": 3,
+     "label": "ordinal"
     },
     {
      "id": "11. yarışıdır",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "11. yyüyılın",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "11. yüzyıl",
-     "count": 16
+     "count": 16,
+     "label": "ordinal"
     },
     {
      "id": "11. yüzyıl'da",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "11. yüzyılda",
-     "count": 34
+     "count": 34,
+     "label": "ordinal"
     },
     {
      "id": "11. yüzyıldan",
-     "count": 5
+     "count": 5,
+     "label": "ordinal"
     },
     {
      "id": "11. yüzyıllar",
-     "count": 2
+     "count": 2,
+     "label": "ordinal"
     },
     {
      "id": "11. yüzyıllarda",
-     "count": 3
+     "count": 3,
+     "label": "ordinal"
     },
     {
      "id": "11. yüzyıllardan",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "11. yüzyılın",
-     "count": 12
+     "count": 12,
+     "label": "ordinal"
     },
     {
      "id": "11. üyesi",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "11. şampiyonluk",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "11. şampiyonluğunu",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "11. şarkı",
-     "count": 3
+     "count": 3,
+     "label": "ordinal"
     },
     {
      "id": "11. şarkısı",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "11. şarkısını",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "110. olarak",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "110. sırada",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "110. yaş",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "114. asal",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "114. sırada",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "115. maddesinde",
-     "count": 2
+     "count": 2,
+     "label": "ordinal"
     },
     {
      "id": "117. doğum",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "117. sırada",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "118. dakikada",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "118. doğum",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "119. bölüm",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "119. dakikada",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "119. yaşını",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "119. yılıdır",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "12. asırdan",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "12. bölümden",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "12. bölümüdür",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "12. dakikada",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "12. dönem",
-     "count": 19
+     "count": 19,
+     "label": "ordinal"
     },
     {
      "id": "12. h3",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "12. haftada",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "12. haftaları",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "12. haftasında",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "12. kitabında",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "12. olabilmiştir",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "12. olan",
-     "count": 3
+     "count": 3,
+     "label": "ordinal"
     },
     {
      "id": "12. olarak",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "12. oldu",
-     "count": 4
+     "count": 4,
+     "label": "ordinal"
     },
     {
      "id": "12. olmuştur",
-     "count": 4
+     "count": 4,
+     "label": "ordinal"
     },
     {
      "id": "12. oyunu",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "12. raund",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "12. sayısının",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "12. sezon",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "12. sınıfa",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "12. sıra",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "12. sırada",
-     "count": 11
+     "count": 11,
+     "label": "ordinal"
     },
     {
      "id": "12. sıradan",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "12. turda",
-     "count": 2
+     "count": 2,
+     "label": "ordinal"
     },
     {
      "id": "12. ve",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "12. veya",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "12. ya",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "12. yarışı",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "12. yy",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "12. yüzyıl",
-     "count": 16
+     "count": 16,
+     "label": "ordinal"
     },
     {
      "id": "12. yüzyıl-15",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "12. yüzyıla",
-     "count": 3
+     "count": 3,
+     "label": "ordinal"
     },
     {
      "id": "12. yüzyılda",
-     "count": 35
+     "count": 35,
+     "label": "ordinal"
     },
     {
      "id": "12. yüzyıldan",
-     "count": 2
+     "count": 2,
+     "label": "ordinal"
     },
     {
      "id": "12. yüzyıllarda",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "12. yüzyılın",
-     "count": 4
+     "count": 4,
+     "label": "ordinal"
     },
     {
      "id": "12. ülke",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "12. şarkı",
-     "count": 2
+     "count": 2,
+     "label": "ordinal"
     },
     {
      "id": "12. şarkılar",
-     "count": 2
+     "count": 2,
+     "label": "ordinal"
     },
     {
      "id": "120. dakikada",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "120. yıl",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "120. yıldönümü",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "121. madde",
-     "count": 2
+     "count": 2,
+     "label": "ordinal"
     },
     {
      "id": "121. maddenin",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "121. maddeye",
-     "count": 2
+     "count": 2,
+     "label": "ordinal"
     },
     {
      "id": "124. kanuna",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "124. maddesinde",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "125. maddesinde",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "125. sayısının",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "125. yıldönümü",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "125. yıldönümünde",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "127. maddenin",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "127. turda",
-     "count": 2
+     "count": 2,
+     "label": "ordinal"
     },
     {
      "id": "128. maddesinde",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "129. maddesinde",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "13. albümüdür",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "13. basamağında",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "13. birimde",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "13. bölüm",
-     "count": 2
+     "count": 2,
+     "label": "ordinal"
     },
     {
      "id": "13. bölümde",
-     "count": 2
+     "count": 2,
+     "label": "ordinal"
     },
     {
      "id": "13. bölümü",
-     "count": 2
+     "count": 2,
+     "label": "ordinal"
     },
     {
      "id": "13. büyük",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "13. dönem",
-     "count": 22
+     "count": 22,
+     "label": "ordinal"
     },
     {
      "id": "13. haftada",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "13. ila",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "13. kez",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "13. kitaplar",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "13. oldu",
-     "count": 2
+     "count": 2,
+     "label": "ordinal"
     },
     {
      "id": "13. olmuştur",
-     "count": 6
+     "count": 6,
+     "label": "ordinal"
     },
     {
      "id": "13. seviyede",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "13. sınıfa",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "13. sırada",
-     "count": 6
+     "count": 6,
+     "label": "ordinal"
     },
     {
      "id": "13. sıradan",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "13. ve",
-     "count": 9
+     "count": 9,
+     "label": "ordinal"
     },
     {
      "id": "13. video",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "13. yy’ın",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "13. yüzyıl",
-     "count": 21
+     "count": 21,
+     "label": "ordinal"
     },
     {
      "id": "13. yüzyıla",
-     "count": 3
+     "count": 3,
+     "label": "ordinal"
     },
     {
      "id": "13. yüzyılda",
-     "count": 36
+     "count": 36,
+     "label": "ordinal"
     },
     {
      "id": "13. yüzyıldan",
-     "count": 10
+     "count": 10,
+     "label": "ordinal"
     },
     {
      "id": "13. yüzyıllar",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "13. yüzyıllarda",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "13. yüzyılın",
-     "count": 17
+     "count": 17,
+     "label": "ordinal"
     },
     {
      "id": "13. yılından",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "13. üye",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "13. şampiyonluğuna",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "13. şarkılar",
-     "count": 5
+     "count": 5,
+     "label": "ordinal"
     },
     {
      "id": "130. sıradan",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "135. bölüme",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "136. yıldönümü",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "1373. yılı",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "139. bölümünde",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "139. cildinde",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "14. alan",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "14. arrondissement",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "14. asıra",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "14. bölümde",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "14. bölüme",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "14. bölümlerinde",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "14. bölümüyle",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "14. dakikada",
-     "count": 3
+     "count": 3,
+     "label": "ordinal"
     },
     {
      "id": "14. dakikasında",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "14. dönem",
-     "count": 26
+     "count": 26,
+     "label": "ordinal"
     },
     {
      "id": "14. filmidir",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "14. hafta",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "14. haftada",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "14. hükûmetler",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "14. idol",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "14. karakteri",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "14. maddesi",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "14. olarak",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "14. olmuştur",
-     "count": 3
+     "count": 3,
+     "label": "ordinal"
     },
     {
      "id": "14. seviye",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "14. seviyeye",
-     "count": 4
+     "count": 4,
+     "label": "ordinal"
     },
     {
      "id": "14. sezon",
-     "count": 2
+     "count": 2,
+     "label": "ordinal"
     },
     {
      "id": "14. sure",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "14. sınıfa",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "14. sırada",
-     "count": 8
+     "count": 8,
+     "label": "ordinal"
     },
     {
      "id": "14. sıradan",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "14. sırasında",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "14. sıraya",
-     "count": 3
+     "count": 3,
+     "label": "ordinal"
     },
     {
      "id": "14. ve",
-     "count": 3
+     "count": 3,
+     "label": "ordinal"
     },
     {
      "id": "14. yy",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "14. yy.'a",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "14. yüzyıl",
-     "count": 33
+     "count": 33,
+     "label": "ordinal"
     },
     {
      "id": "14. yüzyıla",
-     "count": 10
+     "count": 10,
+     "label": "ordinal"
     },
     {
      "id": "14. yüzyılda",
-     "count": 40
+     "count": 40,
+     "label": "ordinal"
     },
     {
      "id": "14. yüzyıldaki",
-     "count": 2
+     "count": 2,
+     "label": "ordinal"
     },
     {
      "id": "14. yüzyıldan",
-     "count": 8
+     "count": 8,
+     "label": "ordinal"
     },
     {
      "id": "14. yüzyıllar",
-     "count": 2
+     "count": 2,
+     "label": "ordinal"
     },
     {
      "id": "14. yüzyıllarda",
-     "count": 3
+     "count": 3,
+     "label": "ordinal"
     },
     {
      "id": "14. yüzyılları",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "14. yüzyılın",
-     "count": 13
+     "count": 13,
+     "label": "ordinal"
     },
     {
      "id": "140. sırada",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "140. yılı",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "140. yılıydı",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "141. sırada",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "142. kez",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "144. maddesi",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "145. maddesi",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "146. maddesi",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "147. maddesi",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "1470. sokağın",
-     "count": 1
-    },
-    {
-     "id": "148. internet",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "148. maddesi",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "149. maddesi",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "15. beytinde",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "15. bölümde",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "15. bölümü",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "15. dakikada",
-     "count": 3
+     "count": 3,
+     "label": "ordinal"
     },
     {
      "id": "15. dakikasında",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "15. dönem",
-     "count": 21
+     "count": 21,
+     "label": "ordinal"
     },
     {
      "id": "15. etapta",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "15. günü",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "15. gününde",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "15. hafta",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "15. haftasına",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "15. kitabı",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "15. kitabın",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "15. madde",
-     "count": 2
+     "count": 2,
+     "label": "ordinal"
     },
     {
      "id": "15. maddesi",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "15. maddesinde",
-     "count": 2
+     "count": 2,
+     "label": "ordinal"
     },
     {
      "id": "15. maddesinin",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "15. olarak",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "15. olmuştur",
-     "count": 2
+     "count": 2,
+     "label": "ordinal"
     },
     {
      "id": "15. roundun",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "15. sezonun",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "15. stüdyo",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "15. sırada",
-     "count": 10
+     "count": 10,
+     "label": "ordinal"
     },
     {
      "id": "15. sıraya",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "15. turunda",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "15. ve",
-     "count": 9
+     "count": 9,
+     "label": "ordinal"
     },
     {
      "id": "15. ve16",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "15. yarışı",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "15. yüzyıl",
-     "count": 30
+     "count": 30,
+     "label": "ordinal"
     },
     {
      "id": "15. yüzyıl'da",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "15. yüzyıla",
-     "count": 6
+     "count": 6,
+     "label": "ordinal"
     },
     {
      "id": "15. yüzyılda",
-     "count": 47
+     "count": 47,
+     "label": "ordinal"
     },
     {
      "id": "15. yüzyıldaki",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "15. yüzyıldan",
-     "count": 11
+     "count": 11,
+     "label": "ordinal"
     },
     {
      "id": "15. yüzyıllar",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "15. yüzyıllara",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "15. yüzyıllarda",
-     "count": 2
+     "count": 2,
+     "label": "ordinal"
     },
     {
      "id": "15. yüzyılın",
-     "count": 17
+     "count": 17,
+     "label": "ordinal"
     },
     {
      "id": "15. yıl",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "15. şampiyonluğuna",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "15. şampiyonluğunu",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "15. şarkısı",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "150. doğum",
-     "count": 2
+     "count": 2,
+     "label": "ordinal"
     },
     {
      "id": "150. sırada",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "150. yılı",
-     "count": 3
+     "count": 3,
+     "label": "ordinal"
     },
     {
      "id": "1523. sokağın",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "154. sırada",
-     "count": 2
+     "count": 2,
+     "label": "ordinal"
     },
     {
      "id": "156. maddesinin",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "157. maddesinin",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "158. sırada",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "159. maddesi",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "16. arrondissement",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "16. asır",
-     "count": 2
+     "count": 2,
+     "label": "ordinal"
     },
     {
      "id": "16. bitirince",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "16. cildine",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "16. doğum",
-     "count": 2
+     "count": 2,
+     "label": "ordinal"
     },
     {
      "id": "16. dönem",
-     "count": 21
+     "count": 21,
+     "label": "ordinal"
     },
     {
      "id": "16. hafta",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "16. haftada",
-     "count": 2
+     "count": 2,
+     "label": "ordinal"
     },
     {
      "id": "16. ila",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "16. kez",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "16. kralıdır",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "16. mm",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "16. olarak",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "16. oldu",
-     "count": 3
+     "count": 3,
+     "label": "ordinal"
     },
     {
      "id": "16. olmuştur",
-     "count": 3
+     "count": 3,
+     "label": "ordinal"
     },
     {
      "id": "16. sezonudur",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "16. seçim",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "16. sıra",
-     "count": 10
+     "count": 10,
+     "label": "ordinal"
     },
     {
      "id": "16. sırada",
-     "count": 9
+     "count": 9,
+     "label": "ordinal"
     },
     {
      "id": "16. sıradadır",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "16. sıradan",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "16. sıraya",
-     "count": 2
+     "count": 2,
+     "label": "ordinal"
     },
     {
      "id": "16. sırayı",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "16. teklisidir",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "16. ve",
-     "count": 6
+     "count": 6,
+     "label": "ordinal"
     },
     {
      "id": "16. yarışıdır",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "16. yaş",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "16. yönetim",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "16. yüzyıl",
-     "count": 25
+     "count": 25,
+     "label": "ordinal"
     },
     {
      "id": "16. yüzyıla",
-     "count": 5
+     "count": 5,
+     "label": "ordinal"
     },
     {
      "id": "16. yüzyılda",
-     "count": 59
+     "count": 59,
+     "label": "ordinal"
     },
     {
      "id": "16. yüzyıldaki",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "16. yüzyıldan",
-     "count": 17
+     "count": 17,
+     "label": "ordinal"
     },
     {
      "id": "16. yüzyıllar",
-     "count": 4
+     "count": 4,
+     "label": "ordinal"
     },
     {
      "id": "16. yüzyıllara",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "16. yüzyıllarda",
-     "count": 3
+     "count": 3,
+     "label": "ordinal"
     },
     {
      "id": "16. yüzyıllardaki",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "16. yüzyılların",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "16. yüzyılın",
-     "count": 25
+     "count": 25,
+     "label": "ordinal"
     },
     {
      "id": "16. şahı",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "16. şampiyonluğuna",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "164. hava",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "165. bölümü",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "166. maddesine",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "168. sırada",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "17. albümü",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "17. albümüdür",
-     "count": 2
+     "count": 2,
+     "label": "ordinal"
     },
     {
      "id": "17. arrondissement",
-     "count": 2
+     "count": 2,
+     "label": "ordinal"
     },
     {
      "id": "17. büyük",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "17. cildine",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "17. dakikada",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "17. dönem",
-     "count": 6
+     "count": 6,
+     "label": "ordinal"
     },
     {
      "id": "17. f4",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "17. hafta",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "17. haftada",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "17. haftasında",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "17. kantoda",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "17. kralıdır",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "17. olan",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "17. olarak",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "17. olmuştur",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "17. sırada",
-     "count": 4
+     "count": 4,
+     "label": "ordinal"
     },
     {
      "id": "17. sıradan",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "17. sırasında",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "17. sıraya",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "17. tur",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "17. ve",
-     "count": 9
+     "count": 9,
+     "label": "ordinal"
     },
     {
      "id": "17. veya",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "17. yüzyıl",
-     "count": 36
+     "count": 36,
+     "label": "ordinal"
     },
     {
      "id": "17. yüzyıla",
-     "count": 5
+     "count": 5,
+     "label": "ordinal"
     },
     {
      "id": "17. yüzyılda",
-     "count": 54
+     "count": 54,
+     "label": "ordinal"
     },
     {
      "id": "17. yüzyıldaki",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "17. yüzyıldan",
-     "count": 9
+     "count": 9,
+     "label": "ordinal"
     },
     {
      "id": "17. yüzyıllar",
-     "count": 4
+     "count": 4,
+     "label": "ordinal"
     },
     {
      "id": "17. yüzyıllarda",
-     "count": 6
+     "count": 6,
+     "label": "ordinal"
     },
     {
      "id": "17. yüzyıllardan",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "17. yüzyılları",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "17. yüzyılın",
-     "count": 15
+     "count": 15,
+     "label": "ordinal"
     },
     {
      "id": "17. üyesi",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "17. şehri",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "175. yılı",
-     "count": 1
-    },
-    {
-     "id": "178. http://gallica.bnf.fr",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "18. arrondissement",
-     "count": 3
+     "count": 3,
+     "label": "ordinal"
     },
     {
      "id": "18. arrondissementında",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "18. basamakta",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "18. defa",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "18. dönem",
-     "count": 13
+     "count": 13,
+     "label": "ordinal"
     },
     {
      "id": "18. etaba",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "18. etapbın",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "18. hafta",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "18. hava",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "18. kez",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "18. madde",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "18. oldu",
-     "count": 2
+     "count": 2,
+     "label": "ordinal"
     },
     {
      "id": "18. olmuştur",
-     "count": 4
+     "count": 4,
+     "label": "ordinal"
     },
     {
      "id": "18. radyo",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "18. sayısı",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "18. sülale",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "18. sırada",
-     "count": 3
+     "count": 3,
+     "label": "ordinal"
     },
     {
      "id": "18. sıraya",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "18. ve",
-     "count": 6
+     "count": 6,
+     "label": "ordinal"
     },
     {
      "id": "18. yüzyıl",
-     "count": 38
+     "count": 38,
+     "label": "ordinal"
     },
     {
      "id": "18. yüzyıl'da",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "18. yüzyıl'ın",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "18. yüzyıl-İğdecik",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "18. yüzyıla",
-     "count": 7
+     "count": 7,
+     "label": "ordinal"
     },
     {
      "id": "18. yüzyılda",
-     "count": 62
+     "count": 62,
+     "label": "ordinal"
     },
     {
      "id": "18. yüzyıldaki",
-     "count": 2
+     "count": 2,
+     "label": "ordinal"
     },
     {
      "id": "18. yüzyıldan",
-     "count": 8
+     "count": 8,
+     "label": "ordinal"
     },
     {
      "id": "18. yüzyıllar",
-     "count": 4
+     "count": 4,
+     "label": "ordinal"
     },
     {
      "id": "18. yüzyıllarda",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "18. yüzyıllardaki",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "18. yüzyıllardan",
-     "count": 2
+     "count": 2,
+     "label": "ordinal"
     },
     {
      "id": "18. yüzyılın",
-     "count": 29
+     "count": 29,
+     "label": "ordinal"
     },
     {
      "id": "18. yüzyılının",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "187. sıradaydı",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "19. arrondissement",
-     "count": 2
+     "count": 2,
+     "label": "ordinal"
     },
     {
      "id": "19. asır",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "19. ayetinde",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "19. baskısında",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "19. bölümü",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "19. dakikada",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "19. dakikasında",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "19. dönem",
-     "count": 7
+     "count": 7,
+     "label": "ordinal"
     },
     {
      "id": "19. madde",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "19. maddesinde",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "19. okulu",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "19. olan",
-     "count": 4
+     "count": 4,
+     "label": "ordinal"
     },
     {
      "id": "19. olarak",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "19. sembolizm",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "19. sure",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "19. sırada",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "19. sıraya",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "19. ve",
-     "count": 11
+     "count": 11,
+     "label": "ordinal"
     },
     {
      "id": "19. yy",
-     "count": 4
+     "count": 4,
+     "label": "ordinal"
     },
     {
      "id": "19. yy'ın",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "19. yüzyıl",
-     "count": 111
+     "count": 111,
+     "label": "ordinal"
     },
     {
      "id": "19. yüzyıl-Kümbet",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "19. yüzyıl-Sivralan",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "19. yüzyıla",
-     "count": 13
+     "count": 13,
+     "label": "ordinal"
     },
     {
      "id": "19. yüzyılda",
-     "count": 88
+     "count": 88,
+     "label": "ordinal"
     },
     {
      "id": "19. yüzyıldaki",
-     "count": 4
+     "count": 4,
+     "label": "ordinal"
     },
     {
      "id": "19. yüzyıldan",
-     "count": 12
+     "count": 12,
+     "label": "ordinal"
     },
     {
      "id": "19. yüzyıllar",
-     "count": 3
+     "count": 3,
+     "label": "ordinal"
     },
     {
      "id": "19. yüzyıllarda",
-     "count": 5
+     "count": 5,
+     "label": "ordinal"
     },
     {
      "id": "19. yüzyılın",
-     "count": 80
+     "count": 80,
+     "label": "ordinal"
     },
     {
      "id": "19. yıllarda",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "19. yılı",
-     "count": 1
-    },
-    {
-     "id": "1932. download",
-     "count": 1
-    },
-    {
-     "id": "1939. download",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "196. bölümünden",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "196. şirket",
-     "count": 1
-    },
-    {
-     "id": "1967. s",
-     "count": 1
-    },
-    {
-     "id": "197. internet",
-     "count": 1
-    },
-    {
-     "id": "1980. yılının",
-     "count": 1
-    },
-    {
-     "id": "1990. s",
-     "count": 1
-    },
-    {
-     "id": "1993. s",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "2. albümü",
-     "count": 2
+     "count": 2,
+     "label": "ordinal"
     },
     {
      "id": "2. albümüdür",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "2. antrenmanına",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "2. arrondissement",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "2. ayak",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "2. açıklamada",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "2. aşamasında",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "2. b",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "2. bas",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "2. baskı",
-     "count": 4
+     "count": 4,
+     "label": "ordinal"
     },
     {
      "id": "2. bin",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "2. binyıl",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "2. binyılda",
-     "count": 5
+     "count": 5,
+     "label": "ordinal"
     },
     {
      "id": "2. binyıldan",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "2. bitiren",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "2. bitirerek",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "2. bitirmesine",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "2. bitirmiştir",
-     "count": 2
+     "count": 2,
+     "label": "ordinal"
     },
     {
      "id": "2. boyuttan",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "2. bölge",
-     "count": 3
+     "count": 3,
+     "label": "ordinal"
     },
     {
      "id": "2. bölgesini",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "2. bölümde",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "2. bölümden",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "2. c",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "2. c4",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "2. cilt",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "2. cümeldeki",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "2. cümledeki",
-     "count": 2
+     "count": 2,
+     "label": "ordinal"
     },
     {
      "id": "2. dakika",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "2. dakikada",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "2. dakikalarda",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "2. defa",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "2. derece",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "2. devrede",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "2. durumda",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "2. dönem",
-     "count": 12
+     "count": 12,
+     "label": "ordinal"
     },
     {
      "id": "2. dünya",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "2. ed",
-     "count": 2
+     "count": 2,
+     "label": "ordinal"
     },
     {
      "id": "2. eleme",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "2. en",
-     "count": 2
+     "count": 2,
+     "label": "ordinal"
     },
     {
      "id": "2. erweiterte",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "2. faringeal",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "2. film",
-     "count": 3
+     "count": 3,
+     "label": "ordinal"
     },
     {
      "id": "2. filmde",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "2. fıkrası",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "2. galibiyetine",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "2. gecesi",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "2. genel",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "2. golü",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "2. grupta",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "2. haftada",
-     "count": 2
+     "count": 2,
+     "label": "ordinal"
     },
     {
      "id": "2. haftası",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "2. haftasında",
-     "count": 4
-    },
-    {
-     "id": "2. https://www.haberler.com/esra-icoz-kimdir-nereli-kac-yasinda-meslegi-ne-14013007-haberi",
-     "count": 1
+     "count": 4,
+     "label": "ordinal"
     },
     {
      "id": "2. hükümdarıdır",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "2. isabetten",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "2. kadroda",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "2. kalecisi",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "2. kanal",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "2. kanalı",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "2. kaptan",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "2. kat",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "2. kategori",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "2. kategoride",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "2. katta",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "2. kazadan",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "2. kez",
-     "count": 7
+     "count": 7,
+     "label": "ordinal"
     },
     {
      "id": "2. kitabının",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "2. klibini",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "2. klip",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "2. kuvvettir",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "2. küçük",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "2. lig",
-     "count": 2
+     "count": 2,
+     "label": "ordinal"
     },
     {
      "id": "2. ligde",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "2. lige",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "2. maddede",
-     "count": 2
+     "count": 2,
+     "label": "ordinal"
     },
     {
      "id": "2. maddesinde",
-     "count": 2
+     "count": 2,
+     "label": "ordinal"
     },
     {
      "id": "2. maddesine",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "2. maç",
-     "count": 6
+     "count": 6,
+     "label": "ordinal"
     },
     {
      "id": "2. maçlar",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "2. maçı",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "2. mini",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "2. mühendis",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "2. nesil",
-     "count": 2
+     "count": 2,
+     "label": "ordinal"
     },
     {
      "id": "2. neubearbeitete",
-     "count": 5
+     "count": 5,
+     "label": "ordinal"
     },
     {
      "id": "2. olarak",
-     "count": 3
+     "count": 3,
+     "label": "ordinal"
     },
     {
      "id": "2. oldu",
-     "count": 5
+     "count": 5,
+     "label": "ordinal"
     },
     {
      "id": "2. olmak",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "2. pozisyona",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "2. raunddan",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "2. raundun",
-     "count": 2
+     "count": 2,
+     "label": "ordinal"
     },
     {
      "id": "2. rauntta",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "2. seri",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "2. seride",
-     "count": 2
+     "count": 2,
+     "label": "ordinal"
     },
     {
      "id": "2. seviye",
-     "count": 2
+     "count": 2,
+     "label": "ordinal"
     },
     {
      "id": "2. seviyeye",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "2. sezon",
-     "count": 23
+     "count": 23,
+     "label": "ordinal"
     },
     {
      "id": "2. sezonda",
-     "count": 2
+     "count": 2,
+     "label": "ordinal"
     },
     {
      "id": "2. sezonu",
-     "count": 2
+     "count": 2,
+     "label": "ordinal"
     },
     {
      "id": "2. sezonudur",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "2. sezonun",
-     "count": 2
+     "count": 2,
+     "label": "ordinal"
     },
     {
      "id": "2. sezonunda",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "2. sezonunun",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "2. seçim",
-     "count": 11
+     "count": 11,
+     "label": "ordinal"
     },
     {
      "id": "2. seçimdeki",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "2. sinema",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "2. sınıf",
-     "count": 7
+     "count": 7,
+     "label": "ordinal"
     },
     {
      "id": "2. sınıfta",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "2. sınıftan",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "2. sıra",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "2. sırada",
-     "count": 28
+     "count": 28,
+     "label": "ordinal"
     },
     {
      "id": "2. sıradadır",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "2. sıraya",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "2. sırayı",
-     "count": 3
+     "count": 3,
+     "label": "ordinal"
     },
     {
      "id": "2. takımdır",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "2. takımın",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "2. tamamladı",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "2. tamamlamış",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "2. tamamlayarak",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "2. to",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "2. torbada",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "2. torbadaki",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "2. torbadan",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "2. tur",
-     "count": 6
+     "count": 6,
+     "label": "ordinal"
     },
     {
      "id": "2. tura",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "2. turda",
-     "count": 8
+     "count": 8,
+     "label": "ordinal"
     },
     {
      "id": "2. turun",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "2. uzun",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "2. uğruna",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "2. ve",
-     "count": 16
+     "count": 16,
+     "label": "ordinal"
     },
     {
      "id": "2. versiyonda",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "2. yabancı",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "2. yarı",
-     "count": 4
+     "count": 4,
+     "label": "ordinal"
     },
     {
      "id": "2. yarıda",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "2. yarısı",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "2. yarısında",
-     "count": 7
+     "count": 7,
+     "label": "ordinal"
     },
     {
      "id": "2. yarısından",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "2. yarış",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "2. yarışmacının",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "2. yarışmada",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "2. yy",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "2. yüzyıl",
-     "count": 4
+     "count": 4,
+     "label": "ordinal"
     },
     {
      "id": "2. yüzyıla",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "2. yüzyılda",
-     "count": 9
+     "count": 9,
+     "label": "ordinal"
     },
     {
      "id": "2. yüzyıldaHan",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "2. yüzyıldan",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "2. yüzyılın",
-     "count": 2
+     "count": 2,
+     "label": "ordinal"
     },
     {
      "id": "2. yılının",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "2. zaferini",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "2. çeyrekte",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "2. çeyreğinde",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "2. ön",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "2. önermesinde",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "2. ülkesidir",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "2. ünitesi",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "2. şarkısı",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "2. şıkkı",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "20. asır",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "20. baskısının",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "20. başkanı",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "20. başlarına",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "20. bölgede",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "20. bölüm",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "20. bölümü",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "20. dakikada",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "20. dönem",
-     "count": 5
+     "count": 5,
+     "label": "ordinal"
     },
     {
      "id": "20. geleneksel",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "20. gününde",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "20. haftadan",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "20. haftanın",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "20. hamlede",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "20. hükûmetidir",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "20. kez",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "20. kongresi",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "20. maddelerinde",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "20. maddesi",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "20. maddesinde",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "20. maddesine",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "20. olarak",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "20. oldu",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "20. olduğu",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "20. olmuştur",
-     "count": 5
+     "count": 5,
+     "label": "ordinal"
     },
     {
      "id": "20. onaylama",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "20. piyade",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "20. seçim",
-     "count": 2
+     "count": 2,
+     "label": "ordinal"
     },
     {
      "id": "20. teklisi",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "20. ve",
-     "count": 2
+     "count": 2,
+     "label": "ordinal"
     },
     {
      "id": "20. yy",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "20. yüz",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "20. yüzyıl",
-     "count": 439
+     "count": 439,
+     "label": "ordinal"
     },
     {
      "id": "20. yüzyıl'da",
-     "count": 3
+     "count": 3,
+     "label": "ordinal"
     },
     {
      "id": "20. yüzyıl'ın",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "20. yüzyıl-Saraç",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "20. yüzyıla",
-     "count": 9
+     "count": 9,
+     "label": "ordinal"
     },
     {
      "id": "20. yüzyılda",
-     "count": 168
+     "count": 168,
+     "label": "ordinal"
     },
     {
      "id": "20. yüzyıldaki",
-     "count": 5
+     "count": 5,
+     "label": "ordinal"
     },
     {
      "id": "20. yüzyıldan",
-     "count": 3
+     "count": 3,
+     "label": "ordinal"
     },
     {
      "id": "20. yüzyıllar",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "20. yüzyıllarda",
-     "count": 6
+     "count": 6,
+     "label": "ordinal"
     },
     {
      "id": "20. yüzyılların",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "20. yüzyılın",
-     "count": 90
+     "count": 90,
+     "label": "ordinal"
     },
     {
      "id": "20. yıl",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "20. yıldönümü",
-     "count": 2
+     "count": 2,
+     "label": "ordinal"
     },
     {
      "id": "20. şehri",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "200. doğumgünü",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "200. yıldönümü",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "200. yıldönümünde",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "200. yılı",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "2000. bölümü",
-     "count": 1
-    },
-    {
-     "id": "2015. doi:10.1038/nphys3343",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "21. asırda",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "21. ayetlerinde",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "21. başkanıdır",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "21. dakikasında",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "21. doğum",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "21. dönem",
-     "count": 9
+     "count": 9,
+     "label": "ordinal"
     },
     {
      "id": "21. dönemde",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "21. ekonomisi",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "21. gününe",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "21. hafta",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "21. haftadan",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "21. haftasında",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "21. hamlede",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "21. konferansının",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "21. kongresi",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "21. mekanize",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "21. olarak",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "21. oldu",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "21. olmuştur",
-     "count": 2
+     "count": 2,
+     "label": "ordinal"
     },
     {
      "id": "21. sezonu",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "21. sezonudur",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "21. sırada",
-     "count": 2
+     "count": 2,
+     "label": "ordinal"
     },
     {
      "id": "21. ve",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "21. yaş",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "21. yüzyıl",
-     "count": 306
+     "count": 306,
+     "label": "ordinal"
     },
     {
      "id": "21. yüzyıla",
-     "count": 3
+     "count": 3,
+     "label": "ordinal"
     },
     {
      "id": "21. yüzyılda",
-     "count": 224
+     "count": 224,
+     "label": "ordinal"
     },
     {
      "id": "21. yüzyıllarda",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "21. yüzyılın",
-     "count": 11
+     "count": 11,
+     "label": "ordinal"
     },
     {
      "id": "22. albümüdür",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "22. bölüm",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "22. bölümü",
-     "count": 2
+     "count": 2,
+     "label": "ordinal"
     },
     {
      "id": "22. dakikadaki",
-     "count": 1
-    },
-    {
-     "id": "22. doi",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "22. dönem",
-     "count": 21
+     "count": 21,
+     "label": "ordinal"
     },
     {
      "id": "22. haftasına",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "22. hamlede",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "22. olan",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "22. sezon",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "22. sezonudur",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "22. sırada",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "22. ve",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "22. yüzyıldan",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "22. yüzyılın",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "22. yıldönümü",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "228. maddesi",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "23. bölgesinde",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "23. bölümde",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "23. dakikada",
-     "count": 3
+     "count": 3,
+     "label": "ordinal"
     },
     {
      "id": "23. dakikalarda",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "23. duruşmada",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "23. duruşmayla",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "23. dönem",
-     "count": 67
+     "count": 67,
+     "label": "ordinal"
     },
     {
      "id": "23. hamlede",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "23. hükümeti",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "23. maddesi",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "23. olarak",
-     "count": 2
+     "count": 2,
+     "label": "ordinal"
     },
     {
      "id": "23. oldu",
-     "count": 3
+     "count": 3,
+     "label": "ordinal"
     },
     {
      "id": "23. organizasyonudur",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "23. sırada",
-     "count": 3
+     "count": 3,
+     "label": "ordinal"
     },
     {
      "id": "23. sıraya",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "23. ve",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "23. yüzyılda",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "23. şampiyonluğunu",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "230. bölümünde",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "238. ilaç",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "24. baskı",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "24. bölümüdür",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "24. dakikada",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "24. dönem",
-     "count": 11
+     "count": 11,
+     "label": "ordinal"
     },
     {
      "id": "24. gününde",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "24. haftasında",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "24. kabine",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "24. sıradan",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "240. bölümü",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "241. sayısı",
-     "count": 1
-    },
-    {
-     "id": "249. doi",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "25. dakikada",
-     "count": 3
+     "count": 3,
+     "label": "ordinal"
     },
     {
      "id": "25. defa",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "25. dönem",
-     "count": 4
+     "count": 4,
+     "label": "ordinal"
     },
     {
      "id": "25. hafta",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "25. haftada",
-     "count": 1
-    },
-    {
-     "id": "25. https://www.jstor.org/stable/41926952",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "25. hükûmetidir",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "25. km.den",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "25. oldu",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "25. sezonunda",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "25. sıraya",
-     "count": 2
+     "count": 2,
+     "label": "ordinal"
     },
     {
      "id": "25. ve",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "25. yıl",
-     "count": 4
+     "count": 4,
+     "label": "ordinal"
     },
     {
      "id": "25. yıldönümü",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "25. yılı",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "26. baskı",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "26. dakikada",
-     "count": 3
+     "count": 3,
+     "label": "ordinal"
     },
     {
      "id": "26. dönem",
-     "count": 6
+     "count": 6,
+     "label": "ordinal"
     },
     {
      "id": "26. hafta",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "26. haftada",
-     "count": 2
+     "count": 2,
+     "label": "ordinal"
     },
     {
      "id": "26. hükûmetidir",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "26. konumda",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "26. lideridir",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "26. maddesince",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "26. sezondaki",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "26. single",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "26. sırada",
-     "count": 2
+     "count": 2,
+     "label": "ordinal"
     },
     {
      "id": "262. kişisi",
-     "count": 1
-    },
-    {
-     "id": "264. s",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "27. albümü",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "27. baskısının",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "27. bölümde",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "27. dakikada",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "27. dönem",
-     "count": 7
+     "count": 7,
+     "label": "ordinal"
     },
     {
      "id": "27. franchise",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "27. hafta",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "27. kralıdır",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "27. maddesinde",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "27. oldu",
-     "count": 2
+     "count": 2,
+     "label": "ordinal"
     },
     {
      "id": "27. sayısında",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "27. sure",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "27. surede",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "27. sırada",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "28. başbakanıydı",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "28. başkanı",
-     "count": 2
+     "count": 2,
+     "label": "ordinal"
     },
     {
      "id": "28. dakikada",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "28. dönem",
-     "count": 23
+     "count": 23,
+     "label": "ordinal"
     },
     {
      "id": "28. döneminde",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "28. e4",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "28. haftanın",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "28. hükûmetidir",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "28. oldu",
-     "count": 2
+     "count": 2,
+     "label": "ordinal"
     },
     {
      "id": "28. sezonudur",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "28. sıra",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "28. sırada",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "28. sırayı",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "28. web",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "28. üyesi",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "283. ilaç",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "29. bölümle",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "29. dakikada",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "29. doğum",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "29. haftasında",
-     "count": 2
+     "count": 2,
+     "label": "ordinal"
     },
     {
      "id": "29. madde",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "29. maddesine",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "29. oldu",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "29. organizasyonudur",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "29. sırada",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "29. sırayı",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "29. ve",
-     "count": 2
+     "count": 2,
+     "label": "ordinal"
     },
     {
      "id": "29. çizgi",
-     "count": 3
+     "count": 3,
+     "label": "ordinal"
     },
     {
      "id": "3. albümünü",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "3. aydan",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "3. azı",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "3. baskı",
-     "count": 2
+     "count": 2,
+     "label": "ordinal"
     },
     {
      "id": "3. baskısı",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "3. basım",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "3. basımında",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "3. bin",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "3. binyıl",
-     "count": 3
+     "count": 3,
+     "label": "ordinal"
     },
     {
      "id": "3. binyılda",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "3. binyıldan",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "3. bitirerek",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "3. boyut",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "3. boyuta",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "3. bölge",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "3. bölümde",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "3. bölüme",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "3. bölümünde",
-     "count": 1
-    },
-    {
-     "id": "3. c",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "3. cümlede",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "3. dakikasında",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "3. defa",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "3. derece",
-     "count": 2
+     "count": 2,
+     "label": "ordinal"
     },
     {
      "id": "3. derecesi",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "3. dönem",
-     "count": 20
+     "count": 20,
+     "label": "ordinal"
     },
     {
      "id": "3. eleme",
-     "count": 3
+     "count": 3,
+     "label": "ordinal"
     },
     {
      "id": "3. etabı",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "3. etabın",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "3. film",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "3. filmi",
-     "count": 2
+     "count": 2,
+     "label": "ordinal"
     },
     {
      "id": "3. filmin",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "3. genel",
-     "count": 5
+     "count": 5,
+     "label": "ordinal"
     },
     {
      "id": "3. golü",
-     "count": 2
+     "count": 2,
+     "label": "ordinal"
     },
     {
      "id": "3. haftasında",
-     "count": 2
+     "count": 2,
+     "label": "ordinal"
     },
     {
      "id": "3. ila",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "3. iniş",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "3. kadroda",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "3. karar",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "3. kategori",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "3. katman",
-     "count": 2
+     "count": 2,
+     "label": "ordinal"
     },
     {
      "id": "3. kez",
-     "count": 2
+     "count": 2,
+     "label": "ordinal"
     },
     {
      "id": "3. kilometresinde",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "3. kitabında",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "3. lig",
-     "count": 2
+     "count": 2,
+     "label": "ordinal"
     },
     {
      "id": "3. ligde",
-     "count": 2
+     "count": 2,
+     "label": "ordinal"
     },
     {
      "id": "3. lige",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "3. maddesi",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "3. maddesinde",
-     "count": 2
+     "count": 2,
+     "label": "ordinal"
     },
     {
      "id": "3. olarak",
-     "count": 7
+     "count": 7,
+     "label": "ordinal"
     },
     {
      "id": "3. oldu",
-     "count": 4
+     "count": 4,
+     "label": "ordinal"
     },
     {
      "id": "3. olduğu",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "3. olmuştur",
-     "count": 7
+     "count": 7,
+     "label": "ordinal"
     },
     {
      "id": "3. ordu",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "3. partisi",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "3. piyade",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "3. prensibi",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "3. prensibince",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "3. raundda",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "3. saniyesinde",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "3. sayısında",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "3. seride",
-     "count": 4
+     "count": 4,
+     "label": "ordinal"
     },
     {
      "id": "3. serisi",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "3. seviye",
-     "count": 2
+     "count": 2,
+     "label": "ordinal"
     },
     {
      "id": "3. seviyeden",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "3. sezon",
-     "count": 18
+     "count": 18,
+     "label": "ordinal"
     },
     {
      "id": "3. sezonda",
-     "count": 2
+     "count": 2,
+     "label": "ordinal"
     },
     {
      "id": "3. sezondaki",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "3. sezonu",
-     "count": 2
+     "count": 2,
+     "label": "ordinal"
     },
     {
      "id": "3. sezonudur",
-     "count": 2
+     "count": 2,
+     "label": "ordinal"
     },
     {
      "id": "3. sezonunda",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "3. seçim",
-     "count": 7
+     "count": 7,
+     "label": "ordinal"
     },
     {
      "id": "3. sinema",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "3. stüdyo",
-     "count": 3
+     "count": 3,
+     "label": "ordinal"
     },
     {
      "id": "3. sınıf",
-     "count": 7
+     "count": 7,
+     "label": "ordinal"
     },
     {
      "id": "3. sınıfa",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "3. sınıfta",
-     "count": 2
+     "count": 2,
+     "label": "ordinal"
     },
     {
      "id": "3. sıra",
-     "count": 2
+     "count": 2,
+     "label": "ordinal"
     },
     {
      "id": "3. sırada",
-     "count": 22
+     "count": 22,
+     "label": "ordinal"
     },
     {
      "id": "3. sıradan",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "3. sıraya",
-     "count": 3
+     "count": 3,
+     "label": "ordinal"
     },
     {
      "id": "3. takımları",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "3. tamamlayabildi",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "3. tanıtım",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "3. tekli",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "3. torbada",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "3. torbadaki",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "3. tur",
-     "count": 3
+     "count": 3,
+     "label": "ordinal"
     },
     {
      "id": "3. tura",
-     "count": 5
+     "count": 5,
+     "label": "ordinal"
     },
     {
      "id": "3. turda",
-     "count": 7
+     "count": 7,
+     "label": "ordinal"
     },
     {
      "id": "3. turdan",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "3. turun",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "3. turunda",
-     "count": 2
+     "count": 2,
+     "label": "ordinal"
     },
     {
      "id": "3. tıp",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "3. ve",
-     "count": 7
+     "count": 7,
+     "label": "ordinal"
     },
     {
      "id": "3. yarı",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "3. yarışmacının",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "3. yarışı",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "3. yenilgisini",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "3. yy",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "3. yüksek",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "3. yüzyıl",
-     "count": 16
+     "count": 16,
+     "label": "ordinal"
     },
     {
      "id": "3. yüzyıla",
-     "count": 5
+     "count": 5,
+     "label": "ordinal"
     },
     {
      "id": "3. yüzyılda",
-     "count": 14
+     "count": 14,
+     "label": "ordinal"
     },
     {
      "id": "3. yüzyıldan",
-     "count": 3
+     "count": 3,
+     "label": "ordinal"
     },
     {
      "id": "3. yüzyıllar",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "3. yüzyıllardan",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "3. yüzyılın",
-     "count": 3
+     "count": 3,
+     "label": "ordinal"
     },
     {
      "id": "3. zaferi",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "3. çağında",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "3. çeyreğinde",
-     "count": 3
+     "count": 3,
+     "label": "ordinal"
     },
     {
      "id": "3. çeyreğine",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "3. ön",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "3. ünitesi",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "3. üzüm",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "3. şarkı",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "3. şarkısıdır",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "30. ayeti",
-     "count": 2
+     "count": 2,
+     "label": "ordinal"
     },
     {
      "id": "30. ayetinde",
-     "count": 2
+     "count": 2,
+     "label": "ordinal"
     },
     {
      "id": "30. bölümlerde",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "30. dakikada",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "30. gün",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "30. hafta",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "30. haftadaki",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "30. maddesine",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "30. saniyede",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "30. seviyeden",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "30. yaşı",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "30. yüzyılda",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "30. yıla",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "300. habere",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "300. vlogunu",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "3000. yılına",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "301. maddeden",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "301. maddesi",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "301. maddeyi",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "31. ayetinin",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "31. ayette",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "31. bölümü",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "31. dakikada",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "31. hafta",
-     "count": 2
+     "count": 2,
+     "label": "ordinal"
     },
     {
      "id": "31. haftasında",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "31. oturumunda",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "31. sırada",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "31. ve",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "31. yılı",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "315. sıralama",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "32. dakikada",
-     "count": 2
+     "count": 2,
+     "label": "ordinal"
     },
     {
      "id": "32. filmidir",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "32. haftada",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "32. haftadaki",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "32. haftasında",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "32. hükûmetidir",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "32. kadın",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "32. kralıdır",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "32. maddesine",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "32. oldu",
-     "count": 2
+     "count": 2,
+     "label": "ordinal"
     },
     {
      "id": "32. oturumunda",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "32. sezonudur",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "32. sırada",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "32. sıraya",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "32. ve",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "33. dakikada",
-     "count": 3
+     "count": 3,
+     "label": "ordinal"
     },
     {
      "id": "33. haftada",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "33. kralıdır",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "33. ve",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "33. yılında",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "333. kata",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "34. dakikada",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "34. hafta",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "34. haftada",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "34. oturumunda",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "34. sıra",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "34. sıradan",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "34. turda",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "34. ve",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "35. bölümde",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "35. bölümü",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "35. dakika",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "35. dakikada",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "35. doğum",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "35. h4",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "35. hükûmetidir",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "35. km",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "35. kralıdır",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "35. oldu",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "35. suresidir",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "35. ve",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "35. yıldönümünü",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "350. yıldönümü",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "353. maddesinde",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "36. dakikada",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "36. h5",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "36. haftada",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "36. kralıdır",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "36. maddede",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "36. oldu",
-     "count": 2
+     "count": 2,
+     "label": "ordinal"
     },
     {
      "id": "37. bölüme",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "37. bölümüyle",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "37. dakikada",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "37. haftasında",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "37. oldu",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "37. saniyesinde",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "37. yıldönümü",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "38. bölümden",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "38. dakikada",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "38. filminden",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "38. haftalarda",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "38. oldu",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "38. oldular",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "38. ve",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "39. maddelerinde",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "39. oldu.Takım",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "39. oturumda",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "4. albümünü",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "4. asıra",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "4. attıkları",
-     "count": 5
+     "count": 5,
+     "label": "ordinal"
     },
     {
      "id": "4. başbakanı",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "4. başkanıdır",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "4. bestesini",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "4. bin",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "4. binyıl",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "4. binyıla",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "4. binyılından",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "4. bitirerek",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "4. bitirmiş",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "4. büyük",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "4. c",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "4. cümlede",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "4. dairesinde",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "4. dakikada",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "4. derece",
-     "count": 3
+     "count": 3,
+     "label": "ordinal"
     },
     {
      "id": "4. dereceden",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "4. dönem",
-     "count": 22
+     "count": 22,
+     "label": "ordinal"
     },
     {
      "id": "4. forvet",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "4. golf",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "4. hafta",
-     "count": 3
+     "count": 3,
+     "label": "ordinal"
     },
     {
      "id": "4. haftada",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "4. haftanın",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "4. haftasında",
-     "count": 2
+     "count": 2,
+     "label": "ordinal"
     },
     {
      "id": "4. haftasındaki",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "4. haftayı",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "4. harfi",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "4. imparatoruydu",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "4. kademe",
-     "count": 2
+     "count": 2,
+     "label": "ordinal"
     },
     {
      "id": "4. kadın",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "4. kalecisi",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "4. kaptanıyla",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "4. kategori",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "4. kez",
-     "count": 4
+     "count": 4,
+     "label": "ordinal"
     },
     {
      "id": "4. kromozom",
-     "count": 2
+     "count": 2,
+     "label": "ordinal"
     },
     {
      "id": "4. ligi",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "4. liginde",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "4. madde",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "4. maçlar",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "4. maçı",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "4. maçına",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "4. maçında",
-     "count": 2
+     "count": 2,
+     "label": "ordinal"
     },
     {
      "id": "4. nesil",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "4. olarak",
-     "count": 2
+     "count": 2,
+     "label": "ordinal"
     },
     {
      "id": "4. oldu",
-     "count": 6
+     "count": 6,
+     "label": "ordinal"
     },
     {
      "id": "4. olmuş",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "4. olmuştur",
-     "count": 9
+     "count": 9,
+     "label": "ordinal"
     },
     {
      "id": "4. ordunun",
-     "count": 2
+     "count": 2,
+     "label": "ordinal"
     },
     {
      "id": "4. ordusu",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "4. oyuncunun",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "4. pozisyona",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "4. satırdaki",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "4. senesinde",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "4. seride",
-     "count": 4
+     "count": 4,
+     "label": "ordinal"
     },
     {
      "id": "4. seviye",
-     "count": 4
+     "count": 4,
+     "label": "ordinal"
     },
     {
      "id": "4. sezon",
-     "count": 9
+     "count": 9,
+     "label": "ordinal"
     },
     {
      "id": "4. sezondan",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "4. sezonudur",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "4. sezonun",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "4. sezonundan",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "4. sezonunun",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "4. seçim",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "4. sınıf",
-     "count": 2
+     "count": 2,
+     "label": "ordinal"
     },
     {
      "id": "4. sınıfta",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "4. sınıftan",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "4. sınıfı",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "4. sıra",
-     "count": 3
+     "count": 3,
+     "label": "ordinal"
     },
     {
      "id": "4. sırada",
-     "count": 22
+     "count": 22,
+     "label": "ordinal"
     },
     {
      "id": "4. sıradaki",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "4. sıradan",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "4. sıraya",
-     "count": 3
+     "count": 3,
+     "label": "ordinal"
     },
     {
      "id": "4. tamamladı",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "4. torbadaki",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "4. torbalara",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "4. tur",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "4. turda",
-     "count": 3
+     "count": 3,
+     "label": "ordinal"
     },
     {
      "id": "4. ve",
-     "count": 7
+     "count": 7,
+     "label": "ordinal"
     },
     {
      "id": "4. veya",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "4. yarı",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "4. yy",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "4. yy.da",
-     "count": 2
+     "count": 2,
+     "label": "ordinal"
     },
     {
      "id": "4. yüzyıl",
-     "count": 9
+     "count": 9,
+     "label": "ordinal"
     },
     {
      "id": "4. yüzyıla",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "4. yüzyılda",
-     "count": 23
+     "count": 23,
+     "label": "ordinal"
     },
     {
      "id": "4. yüzyıldan",
-     "count": 3
+     "count": 3,
+     "label": "ordinal"
     },
     {
      "id": "4. yüzyıllar",
-     "count": 4
+     "count": 4,
+     "label": "ordinal"
     },
     {
      "id": "4. yüzyıllara",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "4. yüzyıllarda",
-     "count": 2
+     "count": 2,
+     "label": "ordinal"
     },
     {
      "id": "4. yüzyıllardaki",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "4. yüzyılın",
-     "count": 6
+     "count": 6,
+     "label": "ordinal"
     },
     {
      "id": "4. yüzyıl’da",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "4. yıldönümünde",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "4. yılında",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "4. çocuk",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "4. çocukla",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "4. ünitesi",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "4. şampiyonluğunu",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "4. şarkı",
-     "count": 2
+     "count": 2,
+     "label": "ordinal"
     },
     {
      "id": "4. şehridir",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "40. gün",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "40. oldu",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "40. turda",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "40. yıldönümü",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "40. yıldönümünü",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "40. yılı",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "40. yılını",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "400. haberi",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "400. yıl",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "400. yılı",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "41. maddesine",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "41. ve",
-     "count": 2
+     "count": 2,
+     "label": "ordinal"
     },
     {
      "id": "414. sırada",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "42. dakikada",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "42. kilometresinde",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "42. oldu",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "42. sezonudur",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "43. en",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "43. oldu",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "43. sezonudur",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "43. sırada",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "43. sıraya",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "438. maddesinin",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "44. başkanı",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "44. dakikada",
-     "count": 3
+     "count": 3,
+     "label": "ordinal"
     },
     {
      "id": "44. oldu",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "44. sayısı",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "44. sezonudur",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "44. sırada",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "44. yılını",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "45. dakikada",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "45. dakikasında",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "45. oldu",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "45. sezonu",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "45. sürümü",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "45. sırada",
-     "count": 2
+     "count": 2,
+     "label": "ordinal"
     },
     {
      "id": "45. ve",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "45. yıldönümünde",
-     "count": 2
+     "count": 2,
+     "label": "ordinal"
     },
     {
      "id": "46. bölümü",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "46. dakikada",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "46. en",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "46. oldu",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "46. sıradan",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "46. ve",
-     "count": 2
+     "count": 2,
+     "label": "ordinal"
     },
     {
      "id": "463. paragrafta",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "47. ekonomisidir",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "47. kez",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "47. oldu",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "47. sezonudur",
-     "count": 3
+     "count": 3,
+     "label": "ordinal"
     },
     {
      "id": "47. sıradan",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "47. valisi",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "48. kuruluş",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "48. paralelin",
-     "count": 2
+     "count": 2,
+     "label": "ordinal"
     },
     {
      "id": "48. sırada",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "488. günde",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "49. dakikada",
-     "count": 2
-    },
-    {
-     "id": "49. internet",
-     "count": 1
+     "count": 2,
+     "label": "ordinal"
     },
     {
      "id": "49. sıraya",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "49. turda",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "49. yol",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "5. albümleri",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "5. albümü",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "5. albümünü",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "5. arrondissement",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "5. ayında",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "5. baskı",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "5. başkan",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "5. başkanı",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "5. binyılda",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "5. bitirdi",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "5. bölümünde",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "5. bölümünün",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "5. cinayetini",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "5. cumhurbaşkanı",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "5. dakikada",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "5. devlet",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "5. dönem",
-     "count": 25
+     "count": 25,
+     "label": "ordinal"
     },
     {
      "id": "5. döneminde",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "5. dönemlerinde",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "5. e3",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "5. eleman",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "5. en",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "5. gezegen",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "5. grup",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "5. haftada",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "5. haftasında",
-     "count": 2
+     "count": 2,
+     "label": "ordinal"
     },
     {
      "id": "5. haftayı",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "5. hava",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "5. jenerasyon",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "5. katman",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "5. kez",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "5. kitap",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "5. kromozomun",
-     "count": 4
+     "count": 4,
+     "label": "ordinal"
     },
     {
      "id": "5. kıtasında",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "5. madde",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "5. maddesi",
-     "count": 3
+     "count": 3,
+     "label": "ordinal"
     },
     {
      "id": "5. maddesinin",
-     "count": 2
+     "count": 2,
+     "label": "ordinal"
     },
     {
      "id": "5. maç",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "5. maça",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "5. maçlar",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "5. nesil",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "5. olarak",
-     "count": 4
+     "count": 4,
+     "label": "ordinal"
     },
     {
      "id": "5. oldu",
-     "count": 7
+     "count": 7,
+     "label": "ordinal"
     },
     {
      "id": "5. olup",
-     "count": 3
-    },
-    {
-     "id": "5. pages:460-462",
-     "count": 1
+     "count": 3,
+     "label": "ordinal"
     },
     {
      "id": "5. periyot",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "5. prensibince",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "5. seride",
-     "count": 2
+     "count": 2,
+     "label": "ordinal"
     },
     {
      "id": "5. seriilerde",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "5. seviye",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "5. sezon",
-     "count": 3
+     "count": 3,
+     "label": "ordinal"
     },
     {
      "id": "5. sezonda",
-     "count": 3
+     "count": 3,
+     "label": "ordinal"
     },
     {
      "id": "5. sezonu",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "5. sezonudur",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "5. sezonun",
-     "count": 2
+     "count": 2,
+     "label": "ordinal"
     },
     {
      "id": "5. seçim",
-     "count": 3
+     "count": 3,
+     "label": "ordinal"
     },
     {
      "id": "5. si",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "5. sinema",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "5. site",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "5. sonra",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "5. stüdyo",
-     "count": 2
+     "count": 2,
+     "label": "ordinal"
     },
     {
      "id": "5. sürümün",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "5. sınıf",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "5. sınıfa",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "5. sınıfı",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "5. sırada",
-     "count": 13
+     "count": 13,
+     "label": "ordinal"
     },
     {
      "id": "5. sıraya",
-     "count": 3
+     "count": 3,
+     "label": "ordinal"
     },
     {
      "id": "5. sırayı",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "5. tarihinde",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "5. teklisidir",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "5. turda",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "5. ve",
-     "count": 10
+     "count": 10,
+     "label": "ordinal"
     },
     {
      "id": "5. yarışı",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "5. yatay",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "5. yüzyıl",
-     "count": 14
+     "count": 14,
+     "label": "ordinal"
     },
     {
      "id": "5. yüzyıla",
-     "count": 4
+     "count": 4,
+     "label": "ordinal"
     },
     {
      "id": "5. yüzyılda",
-     "count": 43
+     "count": 43,
+     "label": "ordinal"
     },
     {
      "id": "5. yüzyıldan",
-     "count": 9
+     "count": 9,
+     "label": "ordinal"
     },
     {
      "id": "5. yüzyılın",
-     "count": 6
+     "count": 6,
+     "label": "ordinal"
     },
     {
      "id": "5. yıldönemi",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "5. yılları",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "5. yıllık",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "5. yılına",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "5. şarkısı",
-     "count": 2
+     "count": 2,
+     "label": "ordinal"
     },
     {
      "id": "5. şeklinde",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "50. bölümü",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "50. dakikada",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "50. golü",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "50. maddesi",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "50. oldu",
-     "count": 2
+     "count": 2,
+     "label": "ordinal"
     },
     {
      "id": "50. seviyede",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "50. yıldönümünde",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "50. yılı",
-     "count": 2
+     "count": 2,
+     "label": "ordinal"
     },
     {
      "id": "50. yılında",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "50. yılını",
-     "count": 2
+     "count": 2,
+     "label": "ordinal"
     },
     {
      "id": "500. yıldönümü",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "500. yıldönümünü",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "509. sıralama",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "51. maddesinde",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "51. sırada",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "51. sıradadır",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "51. yılı",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "51. yılıdır",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "52. dakikada",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "52. dakikalarda",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "52. kuruluş",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "52. sezonudur",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "52. sırada",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "53. animasyon",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "53. dakikada",
-     "count": 2
+     "count": 2,
+     "label": "ordinal"
     },
     {
      "id": "53. maddesinde",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "53. sayısında",
-     "count": 2
+     "count": 2,
+     "label": "ordinal"
     },
     {
      "id": "53. sayısının",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "53. sırada",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "54. dakikada",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "54. maddesinde",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "54. sırada",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "543. yılında",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "55. dakikada",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "55. sıradan",
-     "count": 2
+     "count": 2,
+     "label": "ordinal"
     },
     {
      "id": "55. ve",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "56. dakikada",
-     "count": 2
+     "count": 2,
+     "label": "ordinal"
     },
     {
      "id": "56. dakikalarda",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "56. kez",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "56. kilometrede",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "56. sıradadır",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "56. yaş",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "56. çizgi",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "567. yıl",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "57. dakikada",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "57. oymak",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "57. oymağın",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "57. sayısında",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "57. sırada",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "57. yol",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "573. sayısında",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "574. sayfasında",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "58. birleşimi",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "58. dakikada",
-     "count": 2
+     "count": 2,
+     "label": "ordinal"
     },
     {
      "id": "58. dakikalarda",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "58. sezonudur",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "59. ayetinde",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "59. oldu",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "593. maddesinin",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "6. ayları",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "6. ayının",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "6. baskı",
-     "count": 2
+     "count": 2,
+     "label": "ordinal"
     },
     {
      "id": "6. baskısının",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "6. binyıla",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "6. bitiren",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "6. bitirerek",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "6. bölüm",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "6. bölümde",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "6. bölümünde",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "6. cildi",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "6. dakikada",
-     "count": 3
+     "count": 3,
+     "label": "ordinal"
     },
     {
      "id": "6. dan",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "6. derece",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "6. duruşmayla",
-     "count": 2
+     "count": 2,
+     "label": "ordinal"
     },
     {
      "id": "6. dönem",
-     "count": 23
+     "count": 23,
+     "label": "ordinal"
     },
     {
      "id": "6. döneminden",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "6. en",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "6. etap'ı",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "6. görüşme",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "6. hafta",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "6. haftada",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "6. haftalar",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "6. haftasında",
-     "count": 4
+     "count": 4,
+     "label": "ordinal"
     },
     {
      "id": "6. haftayı",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "6. hava",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "6. idamı",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "6. ila",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "6. katmanın",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "6. kenti",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "6. kez",
-     "count": 3
+     "count": 3,
+     "label": "ordinal"
     },
     {
      "id": "6. kitapta",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "6. lig",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "6. ligi",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "6. maddesi",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "6. maddesinde",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "6. maddesine",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "6. maçında",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "6. nesil",
-     "count": 2
+     "count": 2,
+     "label": "ordinal"
     },
     {
      "id": "6. olarak",
-     "count": 2
+     "count": 2,
+     "label": "ordinal"
     },
     {
      "id": "6. oldu",
-     "count": 6
+     "count": 6,
+     "label": "ordinal"
     },
     {
      "id": "6. olmasında",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "6. olmuştur",
-     "count": 2
+     "count": 2,
+     "label": "ordinal"
     },
     {
      "id": "6. olup",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "6. ordu",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "6. oyunudur",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "6. seri",
-     "count": 2
+     "count": 2,
+     "label": "ordinal"
     },
     {
      "id": "6. seride",
-     "count": 3
+     "count": 3,
+     "label": "ordinal"
     },
     {
      "id": "6. seriden",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "6. seviye",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "6. seviyeden",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "6. seviyeye",
-     "count": 2
+     "count": 2,
+     "label": "ordinal"
     },
     {
      "id": "6. sezon",
-     "count": 4
+     "count": 4,
+     "label": "ordinal"
     },
     {
      "id": "6. sezonda",
-     "count": 3
+     "count": 3,
+     "label": "ordinal"
     },
     {
      "id": "6. sezonu",
-     "count": 2
+     "count": 2,
+     "label": "ordinal"
     },
     {
      "id": "6. sezonudur",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "6. sezonunu",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "6. sezonunun",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "6. seçim",
-     "count": 4
+     "count": 4,
+     "label": "ordinal"
     },
     {
      "id": "6. single'ı",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "6. stüdyo",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "6. sı",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "6. sınıf",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "6. sınıflarda",
-     "count": 2
+     "count": 2,
+     "label": "ordinal"
     },
     {
      "id": "6. sırada",
-     "count": 15
+     "count": 15,
+     "label": "ordinal"
     },
     {
      "id": "6. sıradan",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "6. sıraya",
-     "count": 3
+     "count": 3,
+     "label": "ordinal"
     },
     {
      "id": "6. takımlar",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "6. turda",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "6. turnuvası",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "6. ve",
-     "count": 7
+     "count": 7,
+     "label": "ordinal"
     },
     {
      "id": "6. ve7",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "6. yüzyıl",
-     "count": 15
+     "count": 15,
+     "label": "ordinal"
     },
     {
      "id": "6. yüzyıla",
-     "count": 3
+     "count": 3,
+     "label": "ordinal"
     },
     {
      "id": "6. yüzyılda",
-     "count": 29
+     "count": 29,
+     "label": "ordinal"
     },
     {
      "id": "6. yüzyıldaki",
-     "count": 2
+     "count": 2,
+     "label": "ordinal"
     },
     {
      "id": "6. yüzyıldan",
-     "count": 5
+     "count": 5,
+     "label": "ordinal"
     },
     {
      "id": "6. yüzyıllarda",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "6. yüzyılın",
-     "count": 5
+     "count": 5,
+     "label": "ordinal"
     },
     {
      "id": "6. yıldönümünde",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "6. çadır",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "6. şarkısı",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "60. dakikada",
-     "count": 2
+     "count": 2,
+     "label": "ordinal"
     },
     {
      "id": "60. dakikasında",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "60. oturumunda",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "60. paralel",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "60. sanat",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "60. sıradır",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "60. yaş",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "60. yıldönümünü",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "600. golü",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "6000. sayısına",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "61. dakikada",
-     "count": 2
+     "count": 2,
+     "label": "ordinal"
     },
     {
      "id": "61. dizesinde",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "62. bölümü",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "62. dakikada",
-     "count": 3
+     "count": 3,
+     "label": "ordinal"
     },
     {
      "id": "62. ordu",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "62. ve",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "63. dakikada",
-     "count": 3
+     "count": 3,
+     "label": "ordinal"
     },
     {
      "id": "63. sezonudur",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "63. suresidir",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "63. yıllık",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "64. dakikada",
-     "count": 2
+     "count": 2,
+     "label": "ordinal"
     },
     {
      "id": "64. yıllık",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "65. dakikalarda",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "65. kez",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "65. sırada",
-     "count": 2
+     "count": 2,
+     "label": "ordinal"
     },
     {
      "id": "65. yaş",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "653. sayfası",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "66. dakikada",
-     "count": 2
+     "count": 2,
+     "label": "ordinal"
     },
     {
      "id": "66. dışişleri",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "66. sezonu",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "66. yıldönümüne",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "665. kişisi",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "67. dakikada",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "67. maddesi",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "68. dakikada",
-     "count": 2
+     "count": 2,
+     "label": "ordinal"
     },
     {
      "id": "68. nci",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "68. sırada",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "68. sırasında",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "68. ve",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "69. dakikada",
-     "count": 4
+     "count": 4,
+     "label": "ordinal"
     },
     {
      "id": "69. dakikasında",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "69. maddesi",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "69. sırada",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "7. albümünü",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "7. arrondissement",
-     "count": 2
+     "count": 2,
+     "label": "ordinal"
     },
     {
      "id": "7. ayet",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "7. başkanı",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "7. bitirdi",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "7. bölümleri",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "7. bölümü",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "7. bölümüyle",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "7. büyük",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "7. büyüklüktedir",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "7. cildinde",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "7. ciltler",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "7. cumhurbaşkanı",
-     "count": 2
+     "count": 2,
+     "label": "ordinal"
     },
     {
      "id": "7. dakikada",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "7. dan",
-     "count": 2
+     "count": 2,
+     "label": "ordinal"
     },
     {
      "id": "7. denemenin",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "7. dönem",
-     "count": 21
+     "count": 21,
+     "label": "ordinal"
     },
     {
      "id": "7. en",
-     "count": 2
+     "count": 2,
+     "label": "ordinal"
     },
     {
      "id": "7. etabını",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "7. eşleşmesi",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "7. final",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "7. haftada",
-     "count": 4
+     "count": 4,
+     "label": "ordinal"
     },
     {
      "id": "7. haftadan",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "7. haftasında",
-     "count": 2
+     "count": 2,
+     "label": "ordinal"
     },
     {
      "id": "7. haftayı",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "7. jenerasyon",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "7. kalecisi",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "7. katman",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "7. katta",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "7. km'de",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "7. maddesini",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "7. nesil",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "7. olan",
-     "count": 3
+     "count": 3,
+     "label": "ordinal"
     },
     {
      "id": "7. olarak",
-     "count": 4
+     "count": 4,
+     "label": "ordinal"
     },
     {
      "id": "7. oldu",
-     "count": 14
+     "count": 14,
+     "label": "ordinal"
     },
     {
      "id": "7. olmuştur",
-     "count": 3
+     "count": 3,
+     "label": "ordinal"
     },
     {
      "id": "7. olurdu",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "7. ordunun",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "7. seride",
-     "count": 2
+     "count": 2,
+     "label": "ordinal"
     },
     {
      "id": "7. sezon",
-     "count": 2
+     "count": 2,
+     "label": "ordinal"
     },
     {
      "id": "7. sezonu",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "7. sezonun",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "7. seçim",
-     "count": 5
+     "count": 5,
+     "label": "ordinal"
     },
     {
      "id": "7. stüdyo",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "7. sınıfa",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "7. sırada",
-     "count": 7
+     "count": 7,
+     "label": "ordinal"
     },
     {
      "id": "7. sıradaki",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "7. sıradan",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "7. sıraya",
-     "count": 3
+     "count": 3,
+     "label": "ordinal"
     },
     {
      "id": "7. ve",
-     "count": 10
+     "count": 10,
+     "label": "ordinal"
     },
     {
      "id": "7. veya",
-     "count": 2
+     "count": 2,
+     "label": "ordinal"
     },
     {
      "id": "7. yapı",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "7. yüzyıl",
-     "count": 17
+     "count": 17,
+     "label": "ordinal"
     },
     {
      "id": "7. yüzyıla",
-     "count": 3
+     "count": 3,
+     "label": "ordinal"
     },
     {
      "id": "7. yüzyılda",
-     "count": 16
+     "count": 16,
+     "label": "ordinal"
     },
     {
      "id": "7. yüzyıldaki",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "7. yüzyıldan",
-     "count": 4
+     "count": 4,
+     "label": "ordinal"
     },
     {
      "id": "7. yüzyılın",
-     "count": 7
+     "count": 7,
+     "label": "ordinal"
     },
     {
      "id": "7. âyetinde",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "70. dakikada",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "70. dakikalarda",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "70. dogum",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "70. doğum",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "70. seviyeye",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "70. yüzyılda",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "70. yılı",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "700. yılında",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "71. dakikada",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "71. dakikasında",
-     "count": 2
+     "count": 2,
+     "label": "ordinal"
     },
     {
      "id": "71. yılında",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "72. dakikada",
-     "count": 2
+     "count": 2,
+     "label": "ordinal"
     },
     {
      "id": "72. dakikalarda",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "72. dakikasında",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "73. dakikada",
-     "count": 2
+     "count": 2,
+     "label": "ordinal"
     },
     {
      "id": "73. dakikalarda",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "73. dakikasında",
-     "count": 1
-    },
-    {
-     "id": "73. internet",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "73. madde",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "74. dakikada",
-     "count": 3
-    },
-    {
-     "id": "74. internet",
-     "count": 1
+     "count": 3,
+     "label": "ordinal"
     },
     {
      "id": "74. maddesine",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "74. surenin",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "74. suresi",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "75. dakikada",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "75. dakikalarda",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "75. dakikasında",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "75. sırada",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "75. yıldönümü",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "75. yıldönümünde",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "75. yılına",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "750. yılını",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "76. dakikada",
-     "count": 1
-    },
-    {
-     "id": "76. internet",
-     "count": 2
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "77. dakikada",
-     "count": 4
+     "count": 4,
+     "label": "ordinal"
     },
     {
      "id": "77. dakikasında",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "78. dakikada",
-     "count": 2
+     "count": 2,
+     "label": "ordinal"
     },
     {
      "id": "78. dakikasında",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "78. sırada",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "79. ayetinin",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "79. dakikada",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "79. doğumgününü",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "79. yıl",
-     "count": 3
+     "count": 3,
+     "label": "ordinal"
     },
     {
      "id": "8. albümleri",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "8. ayetin",
-     "count": 2
+     "count": 2,
+     "label": "ordinal"
     },
     {
      "id": "8. ayetleri",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "8. ayetten",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "8. b3",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "8. bit",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "8. büyük",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "8. dakikada",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "8. diş",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "8. dönem",
-     "count": 29
+     "count": 29,
+     "label": "ordinal"
     },
     {
      "id": "8. dönemi",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "8. dönemlerde",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "8. düzenlenen",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "8. en",
-     "count": 2
+     "count": 2,
+     "label": "ordinal"
     },
     {
      "id": "8. gezegen",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "8. haftada",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "8. haftalarda",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "8. haftasında",
-     "count": 2
+     "count": 2,
+     "label": "ordinal"
     },
     {
      "id": "8. haftayı",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "8. ila",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "8. kez",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "8. mezmur",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "8. muhafız",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "8. nesil",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "8. olarak",
-     "count": 3
+     "count": 3,
+     "label": "ordinal"
     },
     {
      "id": "8. oldu",
-     "count": 7
+     "count": 7,
+     "label": "ordinal"
     },
     {
      "id": "8. olmuştur",
-     "count": 3
+     "count": 3,
+     "label": "ordinal"
     },
     {
      "id": "8. ordunun",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "8. parça",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "8. rauntta",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "8. sayfasında",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "8. seride",
-     "count": 2
+     "count": 2,
+     "label": "ordinal"
     },
     {
      "id": "8. sezon",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "8. si",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "8. solo",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "8. sınıf",
-     "count": 2
+     "count": 2,
+     "label": "ordinal"
     },
     {
      "id": "8. sınıfa",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "8. sınıflarda",
-     "count": 4
+     "count": 4,
+     "label": "ordinal"
     },
     {
      "id": "8. sınıfta",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "8. sıra",
-     "count": 5
+     "count": 5,
+     "label": "ordinal"
     },
     {
      "id": "8. sırada",
-     "count": 10
+     "count": 10,
+     "label": "ordinal"
     },
     {
      "id": "8. sıradaki",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "8. sıradan",
-     "count": 2
+     "count": 2,
+     "label": "ordinal"
     },
     {
      "id": "8. sıraya",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "8. sırayı",
-     "count": 2
+     "count": 2,
+     "label": "ordinal"
     },
     {
      "id": "8. ve",
-     "count": 4
+     "count": 4,
+     "label": "ordinal"
     },
     {
      "id": "8. veya",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "8. ya",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "8. yy.'ın",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "8. yüzyıl",
-     "count": 6
+     "count": 6,
+     "label": "ordinal"
     },
     {
      "id": "8. yüzyıla",
-     "count": 3
+     "count": 3,
+     "label": "ordinal"
     },
     {
      "id": "8. yüzyılda",
-     "count": 19
+     "count": 19,
+     "label": "ordinal"
     },
     {
      "id": "8. yüzyıldan",
-     "count": 5
+     "count": 5,
+     "label": "ordinal"
     },
     {
      "id": "8. yüzyıllarda",
-     "count": 2
+     "count": 2,
+     "label": "ordinal"
     },
     {
      "id": "8. yüzyıllardan",
-     "count": 2
+     "count": 2,
+     "label": "ordinal"
     },
     {
      "id": "8. yüzyılın",
-     "count": 3
+     "count": 3,
+     "label": "ordinal"
     },
     {
      "id": "8. çocuk",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "8. çocuğu",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "8. çocuğun",
-     "count": 3
+     "count": 3,
+     "label": "ordinal"
     },
     {
      "id": "80. dakikada",
-     "count": 3
+     "count": 3,
+     "label": "ordinal"
     },
     {
      "id": "80. doğum",
-     "count": 2
+     "count": 2,
+     "label": "ordinal"
     },
     {
      "id": "80. organizasyonudur",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "80. paralel",
-     "count": 2
+     "count": 2,
+     "label": "ordinal"
     },
     {
      "id": "800. yılı",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "801. yasa",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "81. edisyonuydu",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "81. organizasyonudur",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "812. sıralama",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "82. dakikada",
-     "count": 2
+     "count": 2,
+     "label": "ordinal"
     },
     {
      "id": "82. dakikasında",
-     "count": 2
+     "count": 2,
+     "label": "ordinal"
     },
     {
      "id": "82. organizasyonudur",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "82. sırada",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "82. yaş",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "82. ülkesidir",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "83. dakikada",
-     "count": 2
+     "count": 2,
+     "label": "ordinal"
     },
     {
      "id": "83. dakikasında",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "83. doğum",
-     "count": 2
+     "count": 2,
+     "label": "ordinal"
     },
     {
      "id": "83. organizasyonudur",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "83. puanla",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "84. dakikada",
-     "count": 2
+     "count": 2,
+     "label": "ordinal"
     },
     {
      "id": "84. dakikasında",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "84. organizasyonudur",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "84. sırada",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "85. dakikada",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "85. doğumgününden",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "850. kuruluş",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "86. dakikada",
-     "count": 2
+     "count": 2,
+     "label": "ordinal"
     },
     {
      "id": "86. ilaç",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "86. sırada",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "87. dakikada",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "87. dakikasında",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "87. maddesine",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "87. sırada",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "88. dakikada",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "88. doğum",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "89. dakikada",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "89. dakikasında",
-     "count": 4
+     "count": 4,
+     "label": "ordinal"
     },
     {
      "id": "89. ve",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "9. arrondissement",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "9. babında",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "9. başkanı",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "9. bitirirken",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "9. bölüm",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "9. bölümünde",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "9. cxd5",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "9. dakikada",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "9. dönem",
-     "count": 17
+     "count": 17,
+     "label": "ordinal"
     },
     {
      "id": "9. eşleşmesi",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "9. gününde",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "9. hafta",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "9. haftada",
-     "count": 2
+     "count": 2,
+     "label": "ordinal"
     },
     {
      "id": "9. haftasında",
-     "count": 5
+     "count": 5,
+     "label": "ordinal"
     },
     {
      "id": "9. maddesi",
-     "count": 3
+     "count": 3,
+     "label": "ordinal"
     },
     {
      "id": "9. olabildi",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "9. olarak",
-     "count": 2
+     "count": 2,
+     "label": "ordinal"
     },
     {
      "id": "9. oldu",
-     "count": 2
+     "count": 2,
+     "label": "ordinal"
     },
     {
      "id": "9. olmuştur",
-     "count": 2
+     "count": 2,
+     "label": "ordinal"
     },
     {
      "id": "9. sayısı",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "9. senesinde",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "9. seviyeden",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "9. sezon",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "9. sezondur",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "9. sezonu",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "9. surenin",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "9. sınıfa",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "9. sınıflarda",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "9. sırada",
-     "count": 9
+     "count": 9,
+     "label": "ordinal"
     },
     {
      "id": "9. turda",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "9. turunda",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "9. ve",
-     "count": 5
+     "count": 5,
+     "label": "ordinal"
     },
     {
      "id": "9. veya",
-     "count": 2
+     "count": 2,
+     "label": "ordinal"
     },
     {
      "id": "9. yüzyıl",
-     "count": 16
+     "count": 16,
+     "label": "ordinal"
     },
     {
      "id": "9. yüzyıla",
-     "count": 5
+     "count": 5,
+     "label": "ordinal"
     },
     {
      "id": "9. yüzyılda",
-     "count": 21
+     "count": 21,
+     "label": "ordinal"
     },
     {
      "id": "9. yüzyıldaki",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "9. yüzyıldan",
-     "count": 6
+     "count": 6,
+     "label": "ordinal"
     },
     {
      "id": "9. yüzyıllarda",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "9. yüzyıllardaki",
-     "count": 2
+     "count": 2,
+     "label": "ordinal"
     },
     {
      "id": "9. yüzyılın",
-     "count": 7
+     "count": 7,
+     "label": "ordinal"
     },
     {
      "id": "9. zırhlı",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "9. şampiyonaya",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "9. şampiyonluğunu",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "9. şarkı",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "90. dakika",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "90. dakikada",
-     "count": 4
+     "count": 4,
+     "label": "ordinal"
     },
     {
      "id": "90. dakikasında",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "90. dakikaya",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "90. doğum",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "90. maddesinde",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "90. yıldönümünü",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "91. ayetinin",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "91. kuruluş",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "91. yıl",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "92. organizasyonudur",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "92. yapay",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "920. kişisi",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "93. organizasyonudur",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "94. dakikada",
-     "count": 1
-    },
-    {
-     "id": "94. internet",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "94. maddesinde",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "94. yılıdır",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "95. adasıdır",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "95. sırada",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "95. yaş",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "96. surenin",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "96. sırada",
-     "count": 1
-    },
-    {
-     "id": "968. arXiv:quant-ph/0610241v1",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "97. dakikada",
-     "count": 1
-    },
-    {
-     "id": "97. https://doi.org/10.33415/daad.1037608",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "97. sıraya",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "98. sırada",
-     "count": 2
+     "count": 2,
+     "label": "ordinal"
     },
     {
      "id": "99. en",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     }
    ]
   },

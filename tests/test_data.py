@@ -153,6 +153,17 @@ def test_ordinal_corpus():
     assert all(re.fullmatch(r"\d{1,4}", r["number"]) for r in rs)
 
 
+def test_lower_case_labels_point_into_the_corpus():
+    from ordinals import bare
+
+    corpus = {(r["number"], bare(r["next_word"])) for r in rows("ordinals/occurrences.tsv")}
+    for r in rows("ordinals/lower_case_labels.tsv"):
+        assert r["label"] in {"cardinal", "either"}, r
+        assert r["note"], r
+        assert r["word"][:1].islower(), r
+        assert (r["number"], r["word"]) in corpus, r
+
+
 @pytest.mark.parametrize("name", ["ordinals/capitalised_sample.tsv", "ordinals/capitalised_test.tsv"])
 def test_capitalised_samples_point_into_the_corpus(name):
     corpus = rows("ordinals/occurrences.tsv")

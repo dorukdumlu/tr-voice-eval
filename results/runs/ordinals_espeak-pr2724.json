@@ -6,20 +6,142 @@
   "version": "eSpeak NG text-to-speech: 1.53.0",
   "commit": "f31ad3fa7d40297c9fff1ded213ffdc153b03e76"
  },
- "date": "2026-12-03",
+ "date": "2026-12-04",
  "suites": {
   "lower_case": {
-   "data": "0ef9c5ed2f48",
-   "total": 6156,
-   "passed": 6154,
+   "data": "0ef9c5ed2f48+b4d0822ea78c",
+   "total": 6154,
+   "passed": 6129,
+   "by_label": {
+    "ordinal": {
+     "total": 6131,
+     "passed": 6129
+    },
+    "cardinal": {
+     "total": 23,
+     "passed": 0
+    }
+   },
    "failures": [
     {
      "id": "0. satıra",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
     },
     {
      "id": "0. şekil",
-     "count": 1
+     "count": 1,
+     "label": "ordinal"
+    },
+    {
+     "id": "148. internet",
+     "count": 1,
+     "label": "cardinal"
+    },
+    {
+     "id": "178. http://gallica.bnf.fr",
+     "count": 1,
+     "label": "cardinal"
+    },
+    {
+     "id": "1932. download",
+     "count": 1,
+     "label": "cardinal"
+    },
+    {
+     "id": "1939. download",
+     "count": 1,
+     "label": "cardinal"
+    },
+    {
+     "id": "1967. s",
+     "count": 1,
+     "label": "cardinal"
+    },
+    {
+     "id": "197. internet",
+     "count": 1,
+     "label": "cardinal"
+    },
+    {
+     "id": "1980. yılının",
+     "count": 1,
+     "label": "cardinal"
+    },
+    {
+     "id": "1990. s",
+     "count": 1,
+     "label": "cardinal"
+    },
+    {
+     "id": "1993. s",
+     "count": 1,
+     "label": "cardinal"
+    },
+    {
+     "id": "2015. doi:10.1038/nphys3343",
+     "count": 1,
+     "label": "cardinal"
+    },
+    {
+     "id": "22. doi",
+     "count": 1,
+     "label": "cardinal"
+    },
+    {
+     "id": "249. doi",
+     "count": 1,
+     "label": "cardinal"
+    },
+    {
+     "id": "25. https://www.jstor.org/stable/41926952",
+     "count": 1,
+     "label": "cardinal"
+    },
+    {
+     "id": "264. s",
+     "count": 1,
+     "label": "cardinal"
+    },
+    {
+     "id": "49. internet",
+     "count": 1,
+     "label": "cardinal"
+    },
+    {
+     "id": "5. pages:460-462",
+     "count": 1,
+     "label": "cardinal"
+    },
+    {
+     "id": "73. internet",
+     "count": 1,
+     "label": "cardinal"
+    },
+    {
+     "id": "74. internet",
+     "count": 1,
+     "label": "cardinal"
+    },
+    {
+     "id": "76. internet",
+     "count": 2,
+     "label": "cardinal"
+    },
+    {
+     "id": "94. internet",
+     "count": 1,
+     "label": "cardinal"
+    },
+    {
+     "id": "968. arXiv:quant-ph/0610241v1",
+     "count": 1,
+     "label": "cardinal"
+    },
+    {
+     "id": "97. https://doi.org/10.33415/daad.1037608",
+     "count": 1,
+     "label": "cardinal"
     }
    ]
   },

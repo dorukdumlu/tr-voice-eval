@@ -216,7 +216,7 @@ def load_runs() -> dict:
 
 
 def percent(passed: int, total: int) -> str:
-    """One decimal; 100.0 and 0.0 only when they are exact, so 6154/6156 shows as 99.9."""
+    """One decimal; 100.0 and 0.0 only when they are exact, so 6129/6131 shows as 99.9."""
     p = round(100 * passed / total, 1)
     if passed < total:
         p = min(p, 99.9)

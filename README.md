@@ -11,7 +11,7 @@ Shares with a 95% interval; *fixed* and *broken* count the same items in the two
 
 | | before | after | fixed / broken |
 |---|---|---|---|
-| espeak-ng (Piper's phonemizer): ordinals before a lower-case word, 6,156 occurrences | 0% | 99.9% with espeak-ng/espeak-ng#2724 | 6154 / 0 |
+| espeak-ng (Piper's phonemizer): a number with a dot before a lower-case word, 6,154 occurrences: 6,131 ordinals, and 23 page numbers or years that end a reference ("21–49. internet üzerinden") | 23 of 6,154 (only the 23 that are not ordinals) | 6,129 of 6,154 with espeak-ng/espeak-ng#2724: 6,129 of the ordinals, none of the 23 | 6129 / 23 |
 | espeak-ng: sentences with numbers, read like the checked reference | 150 of 185 (81.1%, 74.8–86.1) | 160 of 185 (86.5%, 80.8–90.7) | 10 / 0 |
 | espeak-ng: ordinals before a capitalised word, held-out sample | 0 of 272 | 270 of 272 with a local branch; 6 of the 19 numbers that are not ordinals now read as ordinals | 270 / 6 |
 | espeak-ng: a bank's voice-agent formats (amounts, dates, IBAN, rates) | 49 of 102 (48.0%, 38.6–57.6) | 81 of 102 with local branches for suffixes, units and money | 32 / 0 |
