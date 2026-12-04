@@ -56,9 +56,14 @@ into its values (numbers, lira and kuruş, percent and minus signs) and compares
 text, so an agent can fall back to a rule reading when they differ. Written against the references and committed
 before it saw any answer, it refuses all 20 of Qwen 2.5 72B's wrong values on the bank formats and none of the 43
 items it passed, and 632 of 649 references with one number word changed at random. The 17 it lets through leave
-out a "bin", "yüz" or "milyon" where the rest reads as the same digits ("üç iki yüz elli" for 3.250). On
-Claude's answers it refuses 3, none of them a value error ("fifty Cent", "kg/m2" without the 2, a month-first
-date). [results/VALUE_CHECK.md](results/VALUE_CHECK.md) has the tables.
+out a "bin", "yüz" or "milyon" where the rest reads as the same digits ("üç iki yüz elli" for 3.250). Version 2
+(`eval/value_check_v2.py`, written after those misses were seen and committed before it was rerun) requires an
+amount to be said as one number and allows other groupings only for a plain digit string, which may be a code. On
+a new random draw of changed references it refuses 647 of 654 (version 1: 633); of the 7 it lets through, 5 are a
+telephone number or code grouped another way, the same digits, and 2 are value errors with no amount marker
+("MS 735" as "yedi otuz beş", "250 USD" as "iki elli dolar"). It refuses no reference that version 1 accepts. On
+Claude's answers both versions refuse 3, none of them a value error ("fifty Cent", "kg/m2" without the 2, a
+month-first date). [results/VALUE_CHECK.md](results/VALUE_CHECK.md) has the tables.
 
 **A large model reads them well, and its failures are mostly conventions.** Of Claude's 55 failures on the first
 run, 6 were misreadings (a suffix written apart, "haziran da"; "ef" for the F of KKDF). Most of the rest were
