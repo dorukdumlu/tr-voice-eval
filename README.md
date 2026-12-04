@@ -13,11 +13,55 @@ Shares with a 95% interval; *fixed* and *broken* count the same items in the two
 |---|---|---|---|
 | espeak-ng (Piper's phonemizer): ordinals before a lower-case word, 6,156 occurrences | 0% | 99.9% with espeak-ng/espeak-ng#2724 | 6154 / 0 |
 | espeak-ng: sentences with numbers, read like the checked reference | 150 of 185 (81.1%, 74.8–86.1) | 160 of 185 (86.5%, 80.8–90.7) | 10 / 0 |
-| espeak-ng: ordinals before a capitalised word, labelled sample | 0 of 266 | 0 of 266 | open |
+| espeak-ng: ordinals before a capitalised word, held-out sample | 0 of 272 | 270 of 272 with a local branch; 6 of the 19 numbers that are not ordinals now read as ordinals | 270 / 6 |
+| espeak-ng: a bank's voice-agent formats (amounts, dates, IBAN, rates) | 49 of 102 (48.0%, 38.6–57.6) | 81 of 102 with local branches for suffixes, units and money | 32 / 0 |
+| espeak-ng: dates and times in Wikipedia and Wikinews sentences, held out | 10 of 98 | 97 of 98 with a local branch | 87 / 0 |
 | Home Assistant: Turkish time and date questions understood | 0 of 25 | 25 of 25 with OHF-Voice/intents#4378 and a date branch | 25 / 0 |
 | Home Assistant: answers right, with realistic devices | 5 of 10 | 8 of 10 with OHF-Voice/intents#4383 | 3 / 0 |
 
+The local espeak-ng branches are split into small changes, each measured on its own in RESULTS.md, and are not
+public yet.
+
+### Text normalizers on the same suites
+
+The text a speech synthesizer gets can be rewritten first by a normalizer. Five ways of doing that, scored on the
+same items (`eval/tn_command.py`):
+
+| suite | num2words | Qwen 2.5 7B, 4-bit, local | Claude Opus 5.5 | NeMo (NVIDIA/NeMo-text-processing#547) |
+|---|---|---|---|---|
+| sentences with numbers | 32 / 185 | 22 / 185 | 150 / 185 | not scored: the references are its output |
+| assistant formats | 3 / 31 | 8 / 31 | 30 / 31 | 31 / 31 |
+| banking formats | 10 / 102 | 17 / 102 | 98 / 102 | 85 / 102 |
+| amounts of money, held out | 3 / 76 | 7 / 76 | 72 / 76 | not scored |
+| dates and times, held out | 2 / 98 | 9 / 98 | 94 / 98 | not scored |
+
 ## What the suites found
+
+**A small local model reads amounts as other amounts.** Qwen 2.5 7B, the size that fits on an 8 GB GPU, given the
+same instruction as Claude, reads "1.250,50 TL" as "bir bin beş yüz kuruş elli TL", "0,75 TL" as "yirmi beş
+kuruş" and "1975'te" as "yüz yedi milyon yedi bin beşte", and adds words ("09:00'da" becomes "dokuz buçukta
+başlıyor"). For a bank's voice agent that is worse than leaving the digits: it says a wrong amount in a fluent
+sentence. It took 0.84 s per sentence (median) on that GPU. A model a bank would host on its own servers is larger;
+this is a lower bound.
+
+**A large model reads them well, and its failures are mostly conventions.** Of Claude's 55 failures on the first
+run, 6 were misreadings (a suffix written apart, "haziran da"; "ef" for the F of KKDF). Most of the rest were
+readings the suites did not accept: acronyms spelled out where the number suite leaves them as written, "Türk
+lirası" before kuruş. Seven were references that were too strict or wrong ("ila" in a range, a month-first date);
+those were changed, which raised Claude's score by seven items (`results/answers/tn/` has every answer). Latency
+and cost were not measured.
+
+**num2words is not a normalizer.** Replacing digits with words leaves "TL", "%", dates, times and suffixes as they
+are ("dört'e"), and num2words writes a Turkish number as one word ("binikiyüzelli"); with spaces ignored it passes
+149 of the 185 number sentences, and 31 of the 102 bank formats. num2words 0.5.14 also reads `Decimal("3.45")`
+as an empty string.
+
+**Upstream espeak-ng reads half of a bank's formats wrong.** "1.250,50 TL" is "bin iki yüz elli virgül elli te le",
+"05.02.2027" is "sıfır beş nokta sıfır iki nokta iki bin yirmi yedi", "17:00" is "on yedi sıfır sıfır", and a suffix
+after a number is read as a word of its own ("4'ü" as "dört ü"). Rules for suffixes, units, lira and kuruş, and
+dates and times, each written against the banking suite and scored once on sentences drawn afterwards, bring the
+held-out money sentences from 25 to 74 of 76 and the dates and times from 10 to 97 of 98, with nothing broken on
+any suite.
 
 **Home Assistant reads out the thermostat mode instead of the temperature.** Asked "Sıcaklık kaç derece?" by a
 voice satellite in a room with a heating thermostat at 21.5, Home Assistant 2026.10.4 answers "heat derece". The
@@ -113,8 +157,11 @@ docker run --rm -v ~/src/intents:/intents:ro -v "$PWD/eval/ha":/e2e:ro python:3.
 - The capitalised sample was labelled by one annotator; 15 cases that can be read either way (list markers, track
   and chess move numbers) are not scored.
 - The Home Assistant "after" run uses #4378 merged with a date branch that is not public yet.
-- Work was done with an AI coding assistant; the Turkish phrasing and every label decision were made by a native
-  speaker.
+- The money and date/time suites are scored on the amounts or dates and times alone for a normalizer, since their
+  references leave the other numbers as digits.
+- Claude ran as Claude Code subagents, one batch per suite, not through the bare API. The seven references changed
+  after reading its answers count in its favour; its scores before the change are in the commit history.
+- Work was done with an AI coding assistant; the Turkish phrasing and every label decision are mine.
 
 ## Related changes
 
@@ -122,3 +169,5 @@ docker run --rm -v ~/src/intents:/intents:ro -v "$PWD/eval/ha":/e2e:ro python:3.
 - espeak-ng/espeak-ng#2724: Turkish ordinal numbers
 - OHF-Voice/intents#4378: Turkish "saat kaç"
 - OHF-Voice/intents#4383: Turkish thermostat answer
+- huggingface/open_asr_leaderboard#279: Turkish in the multilingual speech-recognition benchmark, and how its
+  scoring treats Turkish text
