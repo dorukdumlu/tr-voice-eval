@@ -16,9 +16,9 @@
  "date": "2026-12-03",
  "suites": {
   "numbers": {
-   "data": "e1d84a84e302",
+   "data": "01df6c1f872a",
    "total": 185,
-   "passed": 146,
+   "passed": 150,
    "failures_only_in_spaces": 3,
    "failures": [
     {
@@ -44,18 +44,6 @@
      "written": "Ateni Sioni Kilisesi'ndeki MS 735 tarihli yazıtlarda Stepanoz'dan bahsedilmektedir.",
      "spoken": "Ateni Sioni Kilisesi'ndeki MS yedi yüz otuz beş tarihli yazıtlarda Stepanoz'dan bahsedilmektedir.",
      "got": "Ateni Sioni Kilisesi'ndeki milattan sonra yedi yüz otuz beş tarihli yazıtlarda Stepanoz'dan bahsedilmektedir."
-    },
-    {
-     "id": "037",
-     "written": "Larenjit belirtileri sarkoidozu olan kişilerin sadece %0,5-5'inde bulunur.",
-     "spoken": "Larenjit belirtileri sarkoidozu olan kişilerin sadece yüzde sıfır virgül beş ile beşinde bulunur.|Larenjit belirtileri sarkoidozu olan kişilerin sadece yüzde sıfır virgül beş beşinde bulunur.",
-     "got": "Larenjit belirtileri sarkoidozu olan kişilerin sadece yüzde sıfır virgül beş ila beşinde bulunur."
-    },
-    {
-     "id": "048",
-     "written": "Davis ve Levi Strauss & Co. ortaklığıyla icat edilmiş, patenti de 1873'te Davis ve Levi Strauss tarafından alınmıştır.",
-     "spoken": "Davis ve Levi Strauss & Co. ortaklığıyla icat edilmiş, patenti de bin sekiz yüz yetmiş üçte Davis ve Levi Strauss tarafından alınmıştır.",
-     "got": "Davis ve Levi Strauss and Co. ortaklığıyla icat edilmiş, patenti de bin sekiz yüz yetmiş üçte Davis ve Levi Strauss tarafından alınmıştır."
     },
     {
      "id": "050",
@@ -178,12 +166,6 @@
      "got": "Bir Aralık'ta yürürlüğe girecek olan Lizbon Antlaşmasına göre yapılan bu değişiklikle, Avrupa Birliği'nde her altı ayda bir değişen dönem başkanlığı görevinin de bir işlevi kalmıyacak."
     },
     {
-     "id": "147",
-     "written": "Carvalhal teknik direktörlük kariyerinde 2001-2002 senelerinde 3.",
-     "spoken": "Carvalhal teknik direktörlük kariyerinde iki bin bir ile iki bin iki senelerinde üç.|Carvalhal teknik direktörlük kariyerinde iki bin bir iki bin iki senelerinde üç.",
-     "got": "Carvalhal teknik direktörlük kariyerinde iki bin bir iki bin iki senelerinde üçüncü."
-    },
-    {
      "id": "155",
      "written": "31 Aralık’ta sona erecek Belçika Dönem Başkanlığı için de durum aynı.",
      "spoken": "otuz bir aralıkta sona erecek Belçika Dönem Başkanlığı için de durum aynı.",
@@ -232,12 +214,6 @@
      "got": "Malezya, Tayvan ve A Be De'den olmak üzere toplam on bir ülkeden yolcular bulunduğu bildirildi."
     },
     {
-     "id": "190",
-     "written": "50 Cent yaptığı açıklamada şu sözlere yer verdi; \"Uzun zamandır Robbie Williams ile çalışmak istiyordum.",
-     "spoken": "elli Cent yaptığı açıklamada şu sözlere yer verdi; \"Uzun zamandır Robbie Williams ile çalışmak istiyordum.",
-     "got": "Fifty Cent yaptığı açıklamada şu sözlere yer verdi; \"Uzun zamandır Robbie Williams ile çalışmak istiyordum."
-    },
-    {
      "id": "192",
      "written": "Türkiye'nin Mardin ilinin Ömerli kırsalında terör örgütü PKK tarafından düzenlenen pusuda Türk Silahlı Kuvvetleri'nın İkipınar Jandarma Karakolu görev yapan 3 Türk askeri vatani görevlerini yaparken yaşamını yitirdi.",
      "spoken": "Türkiye'nin Mardin ilinin Ömerli kırsalında terör örgütü PKK tarafından düzenlenen pusuda Türk Silahlı Kuvvetleri'nın İkipınar Jandarma Karakolu görev yapan üç Türk askeri vatani görevlerini yaparken yaşamını yitirdi.",
@@ -258,9 +234,9 @@
    ]
   },
   "assistant": {
-   "data": "1f5c73c291cf",
+   "data": "a65fd9c70c44",
    "total": 31,
-   "passed": 29,
+   "passed": 30,
    "failures_only_in_spaces": 0,
    "failures": [
     {
@@ -268,19 +244,13 @@
      "written": "Toplantı 09:00'da.",
      "spoken": "Toplantı dokuzda.",
      "got": "Toplantı saat dokuzda."
-    },
-    {
-     "id": "a25",
-     "written": "Teslimat 3-5 iş günü.",
-     "spoken": "Teslimat üç ile beş iş günü.|Teslimat üç beş iş günü.",
-     "got": "Teslimat üç ila beş iş günü."
     }
    ]
   },
   "banking": {
-   "data": "57a9c92cd6a0",
+   "data": "a8c60fa53742",
    "total": 102,
-   "passed": 97,
+   "passed": 98,
    "failures_only_in_spaces": 1,
    "failures": [
     {
@@ -298,14 +268,8 @@
     {
      "id": "b050",
      "written": "Fatura dönemi 01.01.2027-31.01.2027.",
-     "spoken": "Fatura dönemi bir ocak iki bin yirmi yedi ile otuz bir ocak iki bin yirmi yedi.|Fatura dönemi bir ocak iki bin yirmi yedi, otuz bir ocak iki bin yirmi yedi.",
+     "spoken": "Fatura dönemi bir ocak iki bin yirmi yedi ile otuz bir ocak iki bin yirmi yedi.|Fatura dönemi bir ocak iki bin yirmi yedi, otuz bir ocak iki bin yirmi yedi.|Fatura dönemi bir ocak iki bin yirmi yedi ila otuz bir ocak iki bin yirmi yedi.",
      "got": "Fatura dönemi bir Ocak iki bin yirmi yediden otuz bir Ocak iki bin yirmi yediye kadar."
-    },
-    {
-     "id": "b052",
-     "written": "Çağrı merkezimiz 7/24 hizmet verir.",
-     "spoken": "Çağrı merkezimiz yedi yirmi dört hizmet verir.",
-     "got": "Çağrı merkezimiz yedi gün yirmi dört saat hizmet verir."
     },
     {
      "id": "b065",
@@ -348,9 +312,9 @@
    ]
   },
   "datetime": {
-   "data": "ced67043571c",
+   "data": "707e39726e5f",
    "total": 98,
-   "passed": 93,
+   "passed": 94,
    "failures_only_in_spaces": 1,
    "failures": [
     {
@@ -358,12 +322,6 @@
      "written": "Sel bölgesinde 08.09.2009 06:00 (UTC) - 09.09.2009 06:00 (UTC) arası en yüksek yağışı 182,6 kg/m2 ile Balıkesir'in Bandırma ilçesinin aldığı belirlendi.",
      "spoken": "Sel bölgesinde sekiz eylül iki bin dokuz altı (UTC) - dokuz eylül iki bin dokuz altı (UTC) arası en yüksek yağışı 182,6 kg/m2 ile Balıkesir'in Bandırma ilçesinin aldığı belirlendi.",
      "got": "Sel bölgesinde sekiz Eylül iki bin dokuz saat altı (ü te ce) - dokuz Eylül iki bin dokuz saat altı (ü te ce) arası en yüksek yağışı yüz seksen iki virgül altı kilogram bölü metrekare ile Balıkesir'in Bandırma ilçesinin aldığı belirlendi."
-    },
-    {
-     "id": "d051",
-     "written": "Moloch, bilgisayarda Buffy'yi araştırırken ilk sahnede Buffy'nin doğum tarihi 10/24/1980 olarak görünüyor ama görüntüyü Fritz'in bilgisayarına gönderdiğinde (Fritz'in, Buffy'yi izlemesi için) tarih 05/06/1979 olarak değişiyor.",
-     "spoken": "Moloch, bilgisayarda Buffy'yi araştırırken ilk sahnede Buffy'nin doğum tarihi 10/24/1980 olarak görünüyor ama görüntüyü Fritz'in bilgisayarına gönderdiğinde (Fritz'in, Buffy'yi izlemesi için) tarih beş haziran bin dokuz yüz yetmiş dokuz olarak değişiyor.",
-     "got": "Moloch, bilgisayarda Buffy'yi araştırırken ilk sahnede Buffy'nin doğum tarihi yirmi dört Ekim bin dokuz yüz seksen olarak görünüyor ama görüntüyü Fritz'in bilgisayarına gönderdiğinde (Fritz'in, Buffy'yi izlemesi için) tarih altı Mayıs bin dokuz yüz yetmiş dokuz olarak değişiyor."
     },
     {
      "id": "d067",

@@ -175,7 +175,7 @@ Both builds have numberSuffixes and the units. An amount followed by its currenc
 | assistant formats (written here) | 14/31 (45.2%, 29.2–62.2) | 19/31 (61.3%, 43.8–76.3) | 5 | 0 |
 | banking and call-centre formats (written here, frozen before scoring) | 49/102 (48.0%, 38.6–57.6) | 57/102 (55.9%, 46.2–65.1) | 8 | 0 |
 | sentences with amounts of money (Wikipedia, Wikinews; held out) | 25/76 (32.9%, 23.4–44.1) | 25/76 (32.9%, 23.4–44.1) | 0 | 0 |
-| sentences with dates and times in digits (Wikipedia, Wikinews; held out) | 10/98 (10.2%, 5.6–17.8) | 98/98 (100.0%, 96.2–100.0) | 88 | 0 |
+| sentences with dates and times in digits (Wikipedia, Wikinews; held out) | 10/98 (10.2%, 5.6–17.8) | 97/98 (99.0%, 94.4–99.8) | 87 | 0 |
 | number + apostrophe + suffix, dev half | 192/192 (100.0%, 98.0–100.0) | 192/192 (100.0%, 98.0–100.0) | 0 | 0 |
 | &nbsp;&nbsp;of which the sounds are right | 192/192 (100.0%, 98.0–100.0) | 192/192 (100.0%, 98.0–100.0) |  |  |
 | &nbsp;&nbsp;of which the suffix is joined to the number | 192/192 (100.0%, 98.0–100.0) | 192/192 (100.0%, 98.0–100.0) |  |  |
@@ -186,7 +186,7 @@ Both builds have numberSuffixes and the units. An amount followed by its currenc
 | &nbsp;&nbsp;of which the sounds are right | 5/5 (100.0%, 56.6–100.0) | 5/5 (100.0%, 56.6–100.0) |  |  |
 | &nbsp;&nbsp;of which the suffix is joined to the number | 5/5 (100.0%, 56.6–100.0) | 5/5 (100.0%, 56.6–100.0) |  |  |
 
-"15.01.2027" is read "on beş ocak iki bin yirmi yedi", "17:00" "on yedi", "10:09'da" "on sıfır dokuzda"; "14.30" is a time only after "saat" or with a suffix. The rule was written against the banking suite and frozen before the date and time suite was drawn, and was run on it once, on top of the money changes (071ac93): 96/98. The two sentences it failed were errors in the references, not in the rule: "saat 22.05" and "saat 20.10" had been drafted with "virgül" and missed when they were checked. They are corrected, and the table is against the corrected suite. The branch is now on top of numberSuffixes alone, with the same code. It is not public yet.
+"15.01.2027" is read "on beş ocak iki bin yirmi yedi", "17:00" "on yedi", "10:09'da" "on sıfır dokuzda"; "14.30" is a time only after "saat" or with a suffix. The rule was written against the banking suite and frozen before the date and time suite was drawn, and was run on it once, on top of the money changes (071ac93): 96/98. The two sentences it failed were errors in the references, not in the rule: "saat 22.05" and "saat 20.10" had been drafted with "virgül" and missed when they were checked. They are corrected, and the table is against the corrected suite. Later, reading Claude's answers, the reference of "05/06/1979" was changed to "altı mayıs": the same sentence has "10/24/1980", so the date is written month first. The rule reads day first, which is the one sentence it fails now. The branch is now on top of numberSuffixes alone, with the same code. It is not public yet.
 
 ## Stress of the suffix: first version of numberSuffixes against the current one
 
@@ -238,3 +238,15 @@ Measured end to end in Home Assistant with a voice satellite in the room; the re
 | banking and call-centre formats (written here, frozen before scoring) | 85/102 (83.3%, 74.9–89.3) |
 
 NeMo is not scored on the number suite: those references are its own output, checked by hand. In that labelling 185 of 200 sentences were fully correct; see `data/numbers/README.md`. On the banking suite, 11 of the 17 failures are acronyms left as written (EFT, KKDF, SMS, the plate's "ABC"), which the speech front end may still read right. The other 6 are read wrong: "7/24" and the card expiry "12/29" as fractions ("yirmi dörtte yedi"), an account number as one number and an IBAN's groups as numbers, "-150,00" with "virgül sıfır", and "+" left as a symbol.
+
+## Text normalizers side by side
+
+| suite | num2words | Claude | NeMo |
+|---|---|---|---|
+| sentences with numbers (Wikipedia, Wikinews) | 32/185 (17.3%, 12.5–23.4) | 150/185 (81.1%, 74.8–86.1) | not scored |
+| assistant formats (written here) | 3/31 (9.7%, 3.3–24.9) | 30/31 (96.8%, 83.8–99.4) | 31/31 (100.0%, 89.0–100.0) |
+| banking and call-centre formats (written here, frozen before scoring) | 10/102 (9.8%, 5.4–17.1) | 98/102 (96.1%, 90.3–98.5) | 85/102 (83.3%, 74.9–89.3) |
+| sentences with amounts of money (Wikipedia, Wikinews; held out) | 3/76 (3.9%, 1.4–11.0) | 72/76 (94.7%, 87.2–97.9) | not scored |
+| sentences with dates and times in digits (Wikipedia, Wikinews; held out) | 2/98 (2.0%, 0.6–7.1) | 94/98 (95.9%, 90.0–98.4) | not scored |
+
+Each system gets the written text and must return what a speech synthesizer reads. The number, assistant and banking suites are compared whole; the money and date/time suites only on their amounts or dates and times, since their references leave the other numbers as digits (`eval/tn.py`). NeMo is not scored on the number, money and date/time suites, whose references were drafted with it, and the assistant and banking suites were written by the author of its Turkish grammar. num2words replaces numbers and nothing else, and writes a Turkish number as one word ("binikiyüzelli"); with spaces ignored it passes 149 of the 185 number sentences. Claude (Opus 5.5) ran as Claude Code subagents, one batch per suite, with one short instruction that does not give away the suites' conventions; its answers are in `results/answers/tn/`. Of its failures, 6 are misreadings (a suffix written apart, "haziran da"; "ef" for the F of KKDF), and most of the rest are conventions of the suites: the number suite leaves acronyms as written where Claude spells them out ("a be de"), and "Türk lirası" before kuruş is not accepted. Reading its answers also showed seven references that were too strict or wrong ("ila" in a range, "fifty Cent", a month-first date); they were changed and every system was scored again. Latency and cost are not measured here: a voice agent that calls a model on every sentence waits for it.

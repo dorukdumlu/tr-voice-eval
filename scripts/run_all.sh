@@ -5,6 +5,7 @@
 # need checkouts and a Python that can run them; each part runs only when its variables are set:
 #
 #   NEMO=~/src/NeMo-text-processing NEMO_PYTHON=~/venvs/ntp/bin/python \
+#   TN_PYTHON=~/venvs/tn/bin/python \
 #   INTENTS_UPSTREAM=~/src/intents-main INTENTS_CHANGED=~/src/intents-tr INTENTS_PYTHON=~/venvs/intents/bin/python \
 #   scripts/run_all.sh
 set -euo pipefail
@@ -54,6 +55,16 @@ done
 
 if [ -n "${NEMO:-}" ]; then
     "${NEMO_PYTHON:?set NEMO_PYTHON too}" eval/nemo_tn.py --nemo "$NEMO" --label nemo-pr547
+fi
+
+# Claude's answers were collected once (eval/adapters/claude_code_lines.py needs a sign-in, claude_lines.py an API
+# key) and are replayed; num2words runs when TN_PYTHON has it.
+(cd eval && $PY tn_command.py --label claude-code-subagents \
+    --name "Claude Opus 5.5 as Claude Code subagents, one batch per suite" \
+    -- $PY adapters/answers_lines.py ../results/answers/tn/claude-code-subagents/*.tsv)
+if [ -n "${TN_PYTHON:-}" ]; then
+    (cd eval && "$TN_PYTHON" tn_command.py --label num2words --name "num2words 0.5.14, numbers only" \
+        -- "$TN_PYTHON" adapters/num2words_lines.py)
 fi
 
 if [ -n "${INTENTS_UPSTREAM:-}" ]; then

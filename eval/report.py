@@ -117,8 +117,10 @@ COMPARISONS = [
         "frozen before the date and time suite was drawn, and was run on it once, on top of the money changes "
         '(071ac93): 96/98. The two sentences it failed were errors in the references, not in the rule: "saat '
         '22.05" and "saat 20.10" had been drafted with "virgül" and missed when they were checked. They are '
-        "corrected, and the table is against the corrected suite. The branch is now on top of numberSuffixes alone, "
-        "with the same code. It is not public yet.",
+        "corrected, and the table is against the corrected suite. Later, reading Claude's answers, the reference of "
+        '"05/06/1979" was changed to "altı mayıs": the same sentence has "10/24/1980", so the date is written '
+        "month first. The rule reads day first, which is the one sentence it fails now. The branch is now on top "
+        "of numberSuffixes alone, with the same code. It is not public yet.",
     ),
     (
         "Stress of the suffix: first version of numberSuffixes against the current one",
@@ -152,6 +154,46 @@ SINGLES = [
         'with "virgül sıfır", and "+" left as a symbol.',
     ),
 ]
+
+
+NORMALIZERS = [
+    ("tn", "num2words", "num2words"),
+    ("tn", "claude-code-subagents", "Claude"),
+    ("nemo", "nemo-pr547", "NeMo"),
+]
+TN_SUITES = ["numbers", "assistant", "banking", "money", "datetime"]
+TN_NOTE = (
+    "Each system gets the written text and must return what a speech synthesizer reads. The number, assistant "
+    "and banking suites are compared whole; the money and date/time suites only on their amounts or dates and "
+    "times, since their references leave the other numbers as digits (`eval/tn.py`). NeMo is not scored on the "
+    "number, money and date/time suites, whose references were drafted with it, and the assistant and banking "
+    "suites were written by the author of its Turkish grammar. num2words replaces numbers and nothing else, and "
+    'writes a Turkish number as one word ("binikiyüzelli"); with spaces ignored it passes 149 of the 185 number '
+    "sentences. Claude (Opus 5.5) ran as Claude Code subagents, one batch per suite, with one short instruction "
+    "that does not give away the suites' conventions; its answers are in `results/answers/tn/`. Of its failures, "
+    '6 are misreadings (a suffix written apart, "haziran da"; "ef" for the F of KKDF), and most of the rest '
+    "are conventions of the suites: the number suite leaves acronyms as written where Claude spells them out "
+    '("a be de"), and "Türk lirası" before kuruş is not accepted. Reading its answers also showed seven '
+    'references that were too strict or wrong ("ila" in a range, "fifty Cent", a month-first date); they '
+    "were changed and every system was scored again. Latency and cost are not measured here: a voice agent that "
+    "calls a model on every sentence waits for it."
+)
+
+
+def tn_rows(runs: dict) -> list[str]:
+    """One row per suite, one column per text normalizer."""
+    found = [(name, runs.get((kind, label))) for kind, label, name in NORMALIZERS]
+    found = [(name, r) for name, r in found if r]
+    if not found:
+        return []
+    rows = ["| suite | " + " | ".join(name for name, _ in found) + " |", "|---" * (len(found) + 1) + "|"]
+    for suite in TN_SUITES:
+        cells = []
+        for _, r in found:
+            s = r["suites"].get(suite)
+            cells.append(share(s["passed"], s["total"]) if s else "not scored")
+        rows.append(f"| {SUITE_NAMES.get(('frontend', suite), suite)} | " + " | ".join(cells) + " |")
+    return rows
 
 
 def load_runs() -> dict:
@@ -268,6 +310,9 @@ def main() -> None:
         for kind, r in found:
             lines += suite_rows(kind, r, None)
         lines += ["", note]
+    table = tn_rows(runs)
+    if table:
+        lines += ["", "## Text normalizers side by side", ""] + table + ["", TN_NOTE]
     text = "\n".join(lines) + "\n"
     (ROOT / "results/RESULTS.md").write_text(text, encoding="utf-8")
     print(text, end="")

@@ -11,7 +11,7 @@
  "date": "2026-12-03",
  "suites": {
   "numbers": {
-   "data": "e1d84a84e302",
+   "data": "01df6c1f872a",
    "total": 185,
    "passed": 32,
    "failures_only_in_spaces": 117,
@@ -31,7 +31,7 @@
     {
      "id": "003",
      "written": "2008 - 2009 döneminde Murat Hacıoğlu Kocaelispor'da top koşturmuştur.",
-     "spoken": "iki bin sekiz ile iki bin dokuz döneminde Murat Hacıoğlu Kocaelispor'da top koşturmuştur.|iki bin sekiz iki bin dokuz döneminde Murat Hacıoğlu Kocaelispor'da top koşturmuştur.",
+     "spoken": "iki bin sekiz ile iki bin dokuz döneminde Murat Hacıoğlu Kocaelispor'da top koşturmuştur.|iki bin sekiz iki bin dokuz döneminde Murat Hacıoğlu Kocaelispor'da top koşturmuştur.|iki bin sekiz ila iki bin dokuz döneminde Murat Hacıoğlu Kocaelispor'da top koşturmuştur.",
      "got": "ikibinsekiz - ikibindokuz döneminde Murat Hacıoğlu Kocaelispor'da top koşturmuştur."
     },
     {
@@ -193,7 +193,7 @@
     {
      "id": "037",
      "written": "Larenjit belirtileri sarkoidozu olan kişilerin sadece %0,5-5'inde bulunur.",
-     "spoken": "Larenjit belirtileri sarkoidozu olan kişilerin sadece yüzde sıfır virgül beş ile beşinde bulunur.|Larenjit belirtileri sarkoidozu olan kişilerin sadece yüzde sıfır virgül beş beşinde bulunur.",
+     "spoken": "Larenjit belirtileri sarkoidozu olan kişilerin sadece yüzde sıfır virgül beş ile beşinde bulunur.|Larenjit belirtileri sarkoidozu olan kişilerin sadece yüzde sıfır virgül beş beşinde bulunur.|Larenjit belirtileri sarkoidozu olan kişilerin sadece yüzde sıfır virgül beş ila beşinde bulunur.",
      "got": "Larenjit belirtileri sarkoidozu olan kişilerin sadece %sıfırvirgülelli-beş'inde bulunur."
     },
     {
@@ -241,13 +241,13 @@
     {
      "id": "047",
      "written": "Adana Altın Koza Film Festivali, 17-24 Eylül 2011 tarihleri arasında Adana Büyükşehir Belediyesi tarafından düzenlenen film festivali.",
-     "spoken": "Adana Altın Koza Film Festivali, on yedi ile yirmi dört eylül iki bin on bir tarihleri arasında Adana Büyükşehir Belediyesi tarafından düzenlenen film festivali.|Adana Altın Koza Film Festivali, on yedi yirmi dört eylül iki bin on bir tarihleri arasında Adana Büyükşehir Belediyesi tarafından düzenlenen film festivali.",
+     "spoken": "Adana Altın Koza Film Festivali, on yedi ile yirmi dört eylül iki bin on bir tarihleri arasında Adana Büyükşehir Belediyesi tarafından düzenlenen film festivali.|Adana Altın Koza Film Festivali, on yedi yirmi dört eylül iki bin on bir tarihleri arasında Adana Büyükşehir Belediyesi tarafından düzenlenen film festivali.|Adana Altın Koza Film Festivali, on yedi ila yirmi dört eylül iki bin on bir tarihleri arasında Adana Büyükşehir Belediyesi tarafından düzenlenen film festivali.",
      "got": "Adana Altın Koza Film Festivali, onyedi-yirmidört Eylül ikibinonbir tarihleri arasında Adana Büyükşehir Belediyesi tarafından düzenlenen film festivali."
     },
     {
      "id": "048",
      "written": "Davis ve Levi Strauss & Co. ortaklığıyla icat edilmiş, patenti de 1873'te Davis ve Levi Strauss tarafından alınmıştır.",
-     "spoken": "Davis ve Levi Strauss & Co. ortaklığıyla icat edilmiş, patenti de bin sekiz yüz yetmiş üçte Davis ve Levi Strauss tarafından alınmıştır.",
+     "spoken": "Davis ve Levi Strauss & Co. ortaklığıyla icat edilmiş, patenti de bin sekiz yüz yetmiş üçte Davis ve Levi Strauss tarafından alınmıştır.|Davis ve Levi Strauss and Co. ortaklığıyla icat edilmiş, patenti de bin sekiz yüz yetmiş üçte Davis ve Levi Strauss tarafından alınmıştır.",
      "got": "Davis ve Levi Strauss & Co. ortaklığıyla icat edilmiş, patenti de binsekizyüzyetmişüç'te Davis ve Levi Strauss tarafından alınmıştır."
     },
     {
@@ -259,7 +259,7 @@
     {
      "id": "051",
      "written": "Türkiye Kupasında ise Final'de Galatasaray'a ile 1 - 0 yenilerek turnuvayı finalist olarak bitirmiştir.Kupa Finalisti olduğundan bir sonraki sene 2014-15 UEFA Avrupa Ligi'ne ikinci öneleme turundan katılacaktır.",
-     "spoken": "Türkiye Kupasında ise Final'de Galatasaray'a ile bir sıfır yenilerek turnuvayı finalist olarak bitirmiştir.Kupa Finalisti olduğundan bir sonraki sene iki bin on dört ile on beş UEFA Avrupa Ligi'ne ikinci öneleme turundan katılacaktır.|Türkiye Kupasında ise Final'de Galatasaray'a ile bir sıfır yenilerek turnuvayı finalist olarak bitirmiştir.Kupa Finalisti olduğundan bir sonraki sene iki bin on dört on beş UEFA Avrupa Ligi'ne ikinci öneleme turundan katılacaktır.",
+     "spoken": "Türkiye Kupasında ise Final'de Galatasaray'a ile bir sıfır yenilerek turnuvayı finalist olarak bitirmiştir.Kupa Finalisti olduğundan bir sonraki sene iki bin on dört ile on beş UEFA Avrupa Ligi'ne ikinci öneleme turundan katılacaktır.|Türkiye Kupasında ise Final'de Galatasaray'a ile bir sıfır yenilerek turnuvayı finalist olarak bitirmiştir.Kupa Finalisti olduğundan bir sonraki sene iki bin on dört on beş UEFA Avrupa Ligi'ne ikinci öneleme turundan katılacaktır.|Türkiye Kupasında ise Final'de Galatasaray'a ile bir sıfır yenilerek turnuvayı finalist olarak bitirmiştir.Kupa Finalisti olduğundan bir sonraki sene iki bin on dört ila on beş UEFA Avrupa Ligi'ne ikinci öneleme turundan katılacaktır.",
      "got": "Türkiye Kupasında ise Final'de Galatasaray'a ile bir - sıfır yenilerek turnuvayı finalist olarak bitirmiştir.Kupa Finalisti olduğundan bir sonraki sene ikibinondört-onbeş UEFA Avrupa Ligi'ne ikinci öneleme turundan katılacaktır."
     },
     {
@@ -277,7 +277,7 @@
     {
      "id": "055",
      "written": "60–90 cm uzunluğunda bir sapa takılı, genellikle bronz veya çelikten bir kancadan oluşmaktadır.",
-     "spoken": "altmış ile doksan santimetre uzunluğunda bir sapa takılı, genellikle bronz veya çelikten bir kancadan oluşmaktadır.|altmış doksan santimetre uzunluğunda bir sapa takılı, genellikle bronz veya çelikten bir kancadan oluşmaktadır.",
+     "spoken": "altmış ile doksan santimetre uzunluğunda bir sapa takılı, genellikle bronz veya çelikten bir kancadan oluşmaktadır.|altmış doksan santimetre uzunluğunda bir sapa takılı, genellikle bronz veya çelikten bir kancadan oluşmaktadır.|altmış ila doksan santimetre uzunluğunda bir sapa takılı, genellikle bronz veya çelikten bir kancadan oluşmaktadır.",
      "got": "altmış–doksan cm uzunluğunda bir sapa takılı, genellikle bronz veya çelikten bir kancadan oluşmaktadır."
     },
     {
@@ -709,7 +709,7 @@
     {
      "id": "147",
      "written": "Carvalhal teknik direktörlük kariyerinde 2001-2002 senelerinde 3.",
-     "spoken": "Carvalhal teknik direktörlük kariyerinde iki bin bir ile iki bin iki senelerinde üç.|Carvalhal teknik direktörlük kariyerinde iki bin bir iki bin iki senelerinde üç.",
+     "spoken": "Carvalhal teknik direktörlük kariyerinde iki bin bir ile iki bin iki senelerinde üç.|Carvalhal teknik direktörlük kariyerinde iki bin bir iki bin iki senelerinde üç.|Carvalhal teknik direktörlük kariyerinde iki bin bir ile iki bin iki senelerinde üçüncü.|Carvalhal teknik direktörlük kariyerinde iki bin bir iki bin iki senelerinde üçüncü.|Carvalhal teknik direktörlük kariyerinde iki bin bir ila iki bin iki senelerinde üç.|Carvalhal teknik direktörlük kariyerinde iki bin bir ila iki bin iki senelerinde üçüncü.",
      "got": "Carvalhal teknik direktörlük kariyerinde ikibinbir-ikibiniki senelerinde üç."
     },
     {
@@ -895,7 +895,7 @@
     {
      "id": "191",
      "written": "Ayrıca, 2008-2009 İsrail-Gazze çatışması sırasında yaklaşık 1300 Filstinli ve 13 İsrailli hayatını kaybetmişti.",
-     "spoken": "Ayrıca, iki bin sekiz ile iki bin dokuz İsrail-Gazze çatışması sırasında yaklaşık bin üç yüz Filstinli ve on üç İsrailli hayatını kaybetmişti.|Ayrıca, iki bin sekiz iki bin dokuz İsrail-Gazze çatışması sırasında yaklaşık bin üç yüz Filstinli ve on üç İsrailli hayatını kaybetmişti.",
+     "spoken": "Ayrıca, iki bin sekiz ile iki bin dokuz İsrail-Gazze çatışması sırasında yaklaşık bin üç yüz Filstinli ve on üç İsrailli hayatını kaybetmişti.|Ayrıca, iki bin sekiz iki bin dokuz İsrail-Gazze çatışması sırasında yaklaşık bin üç yüz Filstinli ve on üç İsrailli hayatını kaybetmişti.|Ayrıca, iki bin sekiz ila iki bin dokuz İsrail-Gazze çatışması sırasında yaklaşık bin üç yüz Filstinli ve on üç İsrailli hayatını kaybetmişti.",
      "got": "Ayrıca, ikibinsekiz-ikibindokuz İsrail-Gazze çatışması sırasında yaklaşık binüçyüz Filstinli ve onüç İsrailli hayatını kaybetmişti."
     },
     {
@@ -937,7 +937,7 @@
    ]
   },
   "assistant": {
-   "data": "1f5c73c291cf",
+   "data": "a65fd9c70c44",
    "total": 31,
    "passed": 3,
    "failures_only_in_spaces": 6,
@@ -1083,7 +1083,7 @@
     {
      "id": "a24",
      "written": "Sıcaklık 18-24 °C arasında.",
-     "spoken": "Sıcaklık on sekiz ile yirmi dört santigrat derece arasında.|Sıcaklık on sekiz ile yirmi dört derece arasında.|Sıcaklık on sekiz yirmi dört santigrat derece arasında.|Sıcaklık on sekiz yirmi dört derece arasında.",
+     "spoken": "Sıcaklık on sekiz ile yirmi dört santigrat derece arasında.|Sıcaklık on sekiz ile yirmi dört derece arasında.|Sıcaklık on sekiz yirmi dört santigrat derece arasında.|Sıcaklık on sekiz yirmi dört derece arasında.|Sıcaklık on sekiz ila yirmi dört santigrat derece arasında.|Sıcaklık on sekiz ila yirmi dört derece arasında.",
      "got": "Sıcaklık onsekiz-yirmidört °C arasında."
     },
     {
@@ -1113,7 +1113,7 @@
    ]
   },
   "banking": {
-   "data": "57a9c92cd6a0",
+   "data": "a8c60fa53742",
    "total": 102,
    "passed": 10,
    "failures_only_in_spaces": 21,
@@ -1403,19 +1403,19 @@
     {
      "id": "b050",
      "written": "Fatura dönemi 01.01.2027-31.01.2027.",
-     "spoken": "Fatura dönemi bir ocak iki bin yirmi yedi ile otuz bir ocak iki bin yirmi yedi.|Fatura dönemi bir ocak iki bin yirmi yedi, otuz bir ocak iki bin yirmi yedi.",
+     "spoken": "Fatura dönemi bir ocak iki bin yirmi yedi ile otuz bir ocak iki bin yirmi yedi.|Fatura dönemi bir ocak iki bin yirmi yedi, otuz bir ocak iki bin yirmi yedi.|Fatura dönemi bir ocak iki bin yirmi yedi ila otuz bir ocak iki bin yirmi yedi.",
      "got": "Fatura dönemi bir.binikiyüzikiyedi-otuzbir.binikiyüzikiyedi."
     },
     {
      "id": "b051",
      "written": "Şubelerimiz 09:00-17:00 arası açık.",
-     "spoken": "Şubelerimiz dokuz ile on yedi arası açık.|Şubelerimiz dokuz on yedi arası açık.",
+     "spoken": "Şubelerimiz dokuz ile on yedi arası açık.|Şubelerimiz dokuz on yedi arası açık.|Şubelerimiz dokuz ila on yedi arası açık.",
      "got": "Şubelerimiz dokuz:sıfır-onyedi:sıfır arası açık."
     },
     {
      "id": "b052",
      "written": "Çağrı merkezimiz 7/24 hizmet verir.",
-     "spoken": "Çağrı merkezimiz yedi yirmi dört hizmet verir.",
+     "spoken": "Çağrı merkezimiz yedi yirmi dört hizmet verir.|Çağrı merkezimiz yedi gün yirmi dört saat hizmet verir.",
      "got": "Çağrı merkezimiz yedi/yirmidört hizmet verir."
     },
     {
@@ -2119,7 +2119,7 @@
    ]
   },
   "datetime": {
-   "data": "ced67043571c",
+   "data": "707e39726e5f",
    "total": 98,
    "passed": 2,
    "failures_only_in_spaces": 35,
@@ -2343,7 +2343,7 @@
     {
      "id": "d051",
      "written": "Moloch, bilgisayarda Buffy'yi araştırırken ilk sahnede Buffy'nin doğum tarihi 10/24/1980 olarak görünüyor ama görüntüyü Fritz'in bilgisayarına gönderdiğinde (Fritz'in, Buffy'yi izlemesi için) tarih 05/06/1979 olarak değişiyor.",
-     "spoken": "Moloch, bilgisayarda Buffy'yi araştırırken ilk sahnede Buffy'nin doğum tarihi 10/24/1980 olarak görünüyor ama görüntüyü Fritz'in bilgisayarına gönderdiğinde (Fritz'in, Buffy'yi izlemesi için) tarih beş haziran bin dokuz yüz yetmiş dokuz olarak değişiyor.",
+     "spoken": "Moloch, bilgisayarda Buffy'yi araştırırken ilk sahnede Buffy'nin doğum tarihi 10/24/1980 olarak görünüyor ama görüntüyü Fritz'in bilgisayarına gönderdiğinde (Fritz'in, Buffy'yi izlemesi için) tarih altı mayıs bin dokuz yüz yetmiş dokuz olarak değişiyor.",
      "got": "Moloch, bilgisayarda Buffy'yi araştırırken ilk sahnede Buffy'nin doğum tarihi on/yirmidört/bindokuzyüzseksen olarak görünüyor ama görüntüyü Fritz'in bilgisayarına gönderdiğinde (Fritz'in, Buffy'yi izlemesi için) tarih beş/altı/bindokuzyüzyetmişdokuz olarak değişiyor."
     },
     {
