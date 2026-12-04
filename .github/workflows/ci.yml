@@ -26,4 +26,4 @@ jobs:
         with:
           python-version: "3.12"
       - run: scripts/run_all.sh
-      - run: git diff --exit-code results/RESULTS.md
+      - run: git diff --exit-code results/RESULTS.md results/VALUE_CHECK.md

@@ -87,5 +87,6 @@ if [ -n "${INTENTS_UPSTREAM:-}" ]; then
     fi
 fi
 
+$PY eval/value_check_eval.py > /dev/null
 $PY eval/report.py > /dev/null
 echo "results/RESULTS.md updated"
