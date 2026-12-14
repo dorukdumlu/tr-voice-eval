@@ -1,0 +1,13 @@
+265
+  in:   anlaşmanın otuz bir ekim'de kesinleşmesi bekleniyor
+  itn:  anlaşmanın 31 ekim'de kesinleşmesi bekleniyor
+  back: anlaşmanın otuz bir ekimde kesinleşmesi bekleniyor
+277
+  in:   albüm otuz bir ocak'ta yayınlandı ve çok başarılı oldu
+  itn:  albüm 31 ocak'ta yayınlandı ve çok başarılı oldu
+  back: albüm otuz bir ocakta yayınlandı ve çok başarılı oldu
+366
+  in:   cenazesi yirmi dört aralık'ta zincirlikuyu mezarlığı'na defnedildi
+  itn:  cenazesi 24 aralık'ta zincirlikuyu mezarlığı'na defnedildi
+  back: cenazesi yirmi dört aralıkta zincirlikuyu mezarlığı'na defnedildi
+sentences with digits: 319

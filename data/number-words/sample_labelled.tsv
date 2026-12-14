@@ -1,0 +1,441 @@
+id	bucket	source	line	token	sentence	label	note
+s001	altmış bare	wiki.tr.txt	179158	altmış	Yolun il sınırları içerisindeki uzunluğu yaklaşık altmış kilometredir.	N	
+s002	altmış bare	wiki.tr.txt	225233	altmış	Lig on bir takım ve toplam altmış maçlık bir programla başlamıştır.	N	
+s003	altmış bare	wiki.tr.txt	180404	altmış	Paris'te öğrenci iken tanıştılar ve altmış yıldan uzun süredir evliler.	N	
+s004	altmış bare	wiki.tr.txt	314886	altmış	Şarkı ayrıca Kanada müzik listesine altmış sekizinci sıradan girerek bir numaraya kadar tırmandı.	N	
+s005	altmış bare	wiki.tr.txt	288714	altmış	Bu sırada Gökçehüyük köyüne iskan edilecek hane miktarı altmış kadardır.	N	
+s006	altmış bare	sentence-collector.txt	1396	altmış	Altmış yedi.	N	
+s007	altmış bare	wiki.tr.txt	285778	altmış	Bu süre zarfında otuz bir oturum düzenledi ve altmış kişiyi yargıladı.	N	
+s008	altmış bare	wiki.tr.txt	76163	altmış	Köyün etnik yapısını altmış hane Yörük oluşturur.	N	
+s009	altmış bare	wiki.tr.txt	14541	altmış	Yaprak on beş ila altmış santimetre uzunluğunda ve iki ila dört milimetre kalınlığındadır.	N	
+s010	altmış bare	wiki.tr.txt	220896	altmış	Ülkede maksimum altmış veya doksan gün kalmak için bir ücret ödenmesi gereklidir.	N	
+s011	altmış bare	wiki.tr.txt	134786	altmış	Çek Cumhuriyeti'nin başkenti Prag'ın altmış kilometre güneyindedir.	N	
+s012	altmış bare	wiki.tr.txt	202008	altmış	Mahallede altmış hane mevcuttur.	N	
+s013	altmış bare	wiki.tr.txt	71377	altmış	Türkiye ve yurt dışında toplam ilk hafta satışı altmış bini geçti.	N	
+s014	altmış bare	wiki.tr.txt	31183	altmış	Uygulamalar seçimi iki yılda altmış iki oyun ve uygulamalara genişletildi.	N	
+s015	altmış bare	wiki.tr.txt	4971	altmış	Musul'un altmış kilometre kadar batısında yer alır.	N	
+s016	altmış bare	wiki.tr.txt	35983	altmış	Resmi bilgilere göre Azerbaycan'da altmış Haydar Aliyev müzesi ve merkezi bulunuyor.	N	
+s017	altmış bare	wiki.tr.txt	68169	altmış	Albüm çıktığından beri altmış binin üzerinde kopyası satılmıştır.	N	
+s018	altmış bare	wiki.tr.txt	224201	altmış	İsminden de anlaşılacağı üzere küçük ölçekli bir tiyatro olup altmış koltuk kapasitesine sahiptir.	N	
+s019	altmış bare	wiki.tr.txt	308223	altmış	Bölge yaklaşık altmış yerleşimden oluşur ve geleneksel olarak Pomaklar ve Ortodoks Bulgar azınlığı yaşamaktaydı.	N	
+s020	altmış bare	wiki.tr.txt	24494	altmış	Stadyumun inşası üç yıl sürdü ve altmış milyon Avro'ya mal oldu.	N	
+s021	bin bare	wiki.tr.txt	149225	bin	Buna ek olarak bin sterlin de hediye edilmişti.	N	
+s022	bin bare	setimes.txt	1607	bin	Ülke iki bin dörtte altmış yedinci sıradaydı.	N	
+s023	bin bare	wiki.tr.txt	344825	bin	Haziran ayına gelindiğinde Bolşevik yayın organlarının günlük tirajı yüz bin civarındadır.	N	
+s024	bin bare	wiki.tr.txt	41989	bin	Azad edilmeden önce Cübeyr bin Mut'im'in kölesiydi.	W	patronym bin (son of)
+s025	bin bare	wiki.tr.txt	75611	bin	Üretim tesisleri yılda yirmi beş bin ton ürün üretmek üzere tasarlanmıştır.	N	
+s026	bin bare	wiki.tr.txt	8239	bin	On bin kadar güvenlik gücünün görev aldığı Salihli'deki cenaze törenine yüz bine yakın kişi katılmıştır.	N	
+s027	bin bare	wiki.tr.txt	310215	bin	Bu da bin yıllık meseledir.	I	idiom: bin yıllık mesele
+s028	bin bare	setimes.txt	2971	bin	Kıbrıs bin dokuz yüz elli dokuzda bağımsız bir cumhuriyet olmuştur.	N	
+s029	bin bare	wiki.tr.txt	323998	bin	Amcası Abbas bin Abdülmuttalib tarafından yetiştirilmiştir.	W	patronym bin
+s030	bin bare	setimes.txt	2316	bin	Blackard yaklaşık on bin kişiye de iş verecek.	N	
+s031	bin bare	setimes.txt	112	bin	Yaklaşık yüz bin etnik Sırp hâlâ duruyor.	N	
+s032	bin bare	wiki.tr.txt	227639	bin	İlk ve son bombalamalar arasında birkaç bin Yahudi hariç hemen hemen Yahudilerin hepsi ülkeyi terk etti.	I	birkaç bin: never written in digits
+s033	bin bare	wiki.tr.txt	45154	bin	İsmini asıl adı Mâlik bin Enes olan kurucusu İmam Malik'ten alır.	W	patronym bin
+s034	bin bare	wiki.tr.txt	187392	bin	Böylece Bizans ordusu yüz bin kişi civarında olmuştu.	N	
+s035	bin bare	wiki.tr.txt	67372	bin	Resmî açılış yapılmayan müzeyi ilk yetmiş gün içerisinde yirmi bin kişi ziyaret etmiştir.	N	
+s036	bin bare	wiki.tr.txt	126198	bin	Bu elçilik de Abdullah bin Zübeyr tarafından kabul edilmedi.	W	patronym bin
+s037	bin bare	wiki.tr.txt	71422	bin	Albüm elli bin üzerinde satış yapmıştır.	N	
+s038	bin bare	wiki.tr.txt	9652	bin	Hakim bin Hizam onu alarak halası Hatice'ye hediye etti.	W	patronym bin
+s039	bin bare	setimes.txt	79	bin	Her ikisi de bin dokuz yüz doksan altıdan beri saklanıyor.	N	
+s040	bin bare	wiki.tr.txt	103086	bin	"Sabah Bin Cabir on sekiz inci yüzyılın başlarında ""El-Utub"" olarak bilinen bir Arap kabilesinin lideriydi."	W	patronym Bin
+s041	bin bare	wiki.tr.txt	228894	bin	Kocasının evinde bin tür eziyete maruz kalır.	I	idiom: bin tür eziyet
+s042	bin bare	wiki.tr.txt	114289	bin	Bin Yayla'da ikili kategorilerle ve seçimlerle işleyen ağaç biçimli bir bilgi kavramına karşı çıktılar.	I	title: Bin Yayla
+s043	bin bare	wiki.tr.txt	298259	bin	Yüzey buluntularına dayanılarak dokuz bin öncesine tarihlenen bir yerleşme olduğu belirtilmektedir.	N	
+s044	bin bare	wiki.tr.txt	69419	bin	Müzede on bin kadar eser korunmaktadır.	N	
+s045	bin bare	sentence-collector.txt	7601	bin	Bin hadi.	W	verb bin (get on)
+s046	bin bare	wiki.tr.txt	277680	bin	Onun çıkmasından iki hafta önce yaklaşık yirmi yedi bin abone ona bağlandı.	N	
+s047	bin bare	wiki.tr.txt	10135	bin	Ebû Yahya bin Abdülhak döneminde Fes başkent yapıldı.	W	patronym bin
+s048	bin bare	setimes.txt	1904	bin	Mayıs iki bin altıda söz konusu rakam otuz dört bin yedi yüz seksen dokuz idi.	N	
+s049	bin bare	wiki.tr.txt	39141	bin	Okumayı ve kitap satın almayı çok seven Bayram Ali Öztürk'ün yirmi bin ciltlik kütüphanesi vardı.	N	
+s050	bin bare	wiki.tr.txt	212639	bin	Hicret zamanında evini Abdullah bin Mesud ve Cafer-i Tayyar ile paylaşmıştır.	W	patronym bin
+s051	bin suffixed	wiki.tr.txt	144931	bindir	Günlük tirajı altmış bindir.	N	
+s052	bin suffixed	sentence-collector.txt	32802	binin	Otobüse binin!	W	verb binin
+s053	bin suffixed	wiki.tr.txt	176656	binde	Türkiye'de yapılan bir araştırmada görülme sıklığı binde üç olarak bulunmuştur.	I	per mille: binde üç
+s054	bin suffixed	setimes.txt	4677	binden	Festivale on dört binden fazla seyirci geldi.	N	
+s055	bin suffixed	wiki.tr.txt	129697	binden	Şehrin Orman Bürosu yetmiş binden fazla ağaçtan oluşan veri tabanı vardır.	N	
+s056	bin suffixed	wiki.tr.txt	288317	biner	Büyük çoğunluğu okyanus üzerinden geçen dairenin özellikle doğu kısımlarında kıta toprakları dairenin üzerine biner.	W	verb biner
+s057	bin suffixed	wiki.tr.txt	305634	binden	Albüm dünya çapında on binden fazla sattı.	N	
+s058	bin suffixed	wiki.tr.txt	69903	biner	Bir fırtına bulutuna biner ve insanlara ve ağaçlara şimşekler fırlatır.	W	verb biner
+s059	bin suffixed	wiki.tr.txt	714	binden	Parkta iki bini ağaç olmak üzere beş binden fazla bitki türü bulunur.	N	
+s060	bin suffixed	wiki.tr.txt	49747	binin	Açık kiliselerin ve kilise kurumlarının sayısı on binin altına indi.	N	
+s061	bin suffixed	wiki.tr.txt	3571	binden	Nüfusu iki yüz binden az olan ülkelerin en büyük şehirleri Yeşil Avrupa Başkenti adaylığına başvurabilir.	N	
+s062	bin suffixed	wiki.tr.txt	259953	bindi	Daha sonra tüm oturma yerleri doldu ve otobüse beyaz bir erkek bindi.	W	verb bindi
+s063	bin suffixed	wiki.tr.txt	26653	binin	Proje yirmi beş binin üzerinde ağaca sahip bir ormanın oluşturulmasını sağlamıştır.	N	
+s064	bin suffixed	wiki.tr.txt	170815	binin	Gazze'de nüfusu yüz binin üzerinde olan bir semttir.	N	
+s065	bin suffixed	wiki.tr.txt	42046	binden	İki yüz binden fazla Deylemlinin Müslüman olmasını sağladı.	N	
+s066	bin suffixed	wiki.tr.txt	217703	binmiş	Bir ata binmiş ve bir kılıç taşıyor.	W	verb binmiş
+s067	bin suffixed	sentence-collector.txt	11147	binmiş	Bu yolda sırça köşk yükseldikçe yükselmiş, kat üstüne kat binmiş.	W	verb binmiş (piled up)
+s068	bin suffixed	wiki.tr.txt	37137	bine	Nüfusu on beş bine yakındır.	N	
+s069	bin suffixed	wiki.tr.txt	224926	binden	On binden fazla memuru ve üç binden fazla sivil personeli bulunmaktadır.	N	
+s070	bin suffixed	wiki.tr.txt	83304	bine	Öldüğünde üç bine yakın öğrencinin meşaleli yürüyüşüyle uğurlandı.	N	
+s071	bin suffixed	wiki.tr.txt	58137	binin	Cenaze törenine yüz binin üzerinde katılım olmuştur.	N	
+s072	bin suffixed	wiki.tr.txt	274640	biner	Polisler ise bu talebi onaylar ve Sonny ile Sal rehinelerle birlikte arabaya biner ama arabayı süren bir polistir.	W	verb biner
+s073	bin suffixed	wiki.tr.txt	234986	binden	Üç binden fazla böcek çiziminin yanı sıra kuş ve bitki çizimleri de yapmıştır.	N	
+s074	bin suffixed	wiki.tr.txt	17962	bine	Açık kiliselerin sayısı yirmi beş bine çıktı.	N	
+s075	bin suffixed	wiki.tr.txt	121835	binden	Giderek artan kayıtlı gözlemevleri listesinden gözlem yapan binden fazla farklı küçük gezegen kaşifi bulunmaktadır.	N	
+s076	bin suffixed	wiki.tr.txt	243154	biner	Ayrınca bu tasvirlerde çoğunlukla ya bir fareye biner ya da yanında bir fare vardır.	W	verb biner
+s077	bin suffixed	wiki.tr.txt	223365	binlerden	İlk göçün ardından Bağdat'taki Yahudi sayısı yüz binlerden beş binlere düştü.	N	
+s078	bin suffixed	wiki.tr.txt	338438	bini	Ayrıca bini aşkın ilahi ve diğer dinsel müzik bestesi olduğu bilinmektedir.	N	
+s079	bin suffixed	wiki.tr.txt	305086	bini	Türkiye'nin altmış bin üzerindeki Ermeni nüfusunun yaklaşık elli bini İstanbul'da yaşamaktadır.	N	
+s080	bin suffixed	wiki.tr.txt	112729	binde	Böyle bir problemde rasyonun kuru maddesinin binde beşi kadar sodyum bikarbonatın yeme ilavesi yararlı olur.	I	per mille: binde beşi
+s081	doksan bare	wiki.tr.txt	199947	doksan	Yarışma ilk tur sırasında yaklaşık doksan dakika durduruldu.	N	
+s082	doksan bare	wiki.tr.txt	348096	doksan	Kaza sonucunda uçaktaki doksan kişinin tamam öldü.	N	
+s083	doksan bare	wiki.tr.txt	188231	doksan	Yüzölçümü doksan hektar olan gölün suları tatlıdır.	N	
+s084	doksan bare	wiki.tr.txt	261209	doksan	Zırha tesir etkisi en çok doksan derecelik çarpma açısıyla elde edilir.	N	
+s085	doksan bare	wiki.tr.txt	275216	doksan	Ligdeki ilk doksan dakikalık mücadelesine onuncu haftada Malatyaspor'a karşı çıktı.	N	
+s086	doksan bare	wiki.tr.txt	316229	doksan	Boyları ortalama doksan santimetre aralığındadır.	N	
+s087	doksan bare	wiki.tr.txt	333359	doksan	Düzenli olarak doksan sayı çıktı.	N	
+s088	doksan bare	wiki.tr.txt	174002	doksan	Libya millî futbol takımı formasını doksan kez giyip kırk gol kaydetti.	N	
+s089	doksan bare	wiki.tr.txt	290098	doksan	Spor Toto Kupası maçında Orduspor karşısında mücadele eden futbolcu doksan dakika sahada kalmıştır.	N	
+s090	doksan bare	setimes.txt	1714	doksan	Makedonya bin dokuz yüz doksan yedi yılından beri bankaya üye.	N	
+s091	doksan bare	wiki.tr.txt	122274	doksan	Şişirilebilir protezlerin yüzde doksan doksan beşi cinsel ilişkiye uygun ereksiyonlar üretir.	N	
+s092	doksan bare	wiki.tr.txt	310045	doksan	Uçaktaki herkes doksan saniye içerisinde tahliye edildi.	N	
+s093	doksan bare	wiki.tr.txt	228212	doksan	Şafttan aldığı hareketi doksan derece döndürerek akslara iletir.	N	
+s094	doksan bare	sentence-collector.txt	14839	doksan	Doksan üç.	N	
+s095	doksan bare	wiki.tr.txt	177806	doksan	Yarımadanın en yüksek noktası ise doksan metredir.	N	
+s096	doksan bare	wiki.tr.txt	247867	doksan	Şarkıcının yirmi bir çocuğu ve doksan torunu vardı.	N	
+s097	doksan bare	setimes.txt	339	doksan	Çocuk, bin dokuz yüz doksan dokuz yılında satıldığında üç yaşındaydı.	N	
+s098	doksan bare	wiki.tr.txt	167767	doksan	Yine protestolarda Holokost'tan kurtulmuş doksan yaşındaki bir kadın da gözaltına alınmıştır.	N	
+s099	doksan bare	wiki.tr.txt	36471	doksan	Tek bir savaş başlığı yarım metre üzerinden geçmekte olan taşıtın doksan milimetreye kadar zırhını delebilir.	N	
+s100	doksan bare	wiki.tr.txt	41729	doksan	Müller bu maçta doksan dakika görev aldı ve bir gol kaydetti.	N	
+s101	elli bare	wiki.tr.txt	75915	elli	Elli savaşta savaşıp düşman tarafından hiç yaralanmamakla övünürdü.	N	
+s102	elli bare	setimes.txt	2668	elli	Rodos'a gidiş dönüş biletiyse adam başı iki yüz elli avro.	N	
+s103	elli bare	wiki.tr.txt	339828	elli	Kanal çalışır hale geldiğinde imtiyaz bir elli yıl daha uzatılabilecektir.	N	
+s104	elli bare	wiki.tr.txt	126420	elli	Denizden yüksekliği ortalama elli metredir.	N	
+s105	elli bare	wiki.tr.txt	343860	elli	Filmi Güney Kore'de yaklaşık elli bin kişi sinemalarda izledi.	N	
+s106	elli bare	wiki.tr.txt	157198	elli	Yaklaşık elli üyesi bulunur.	N	
+s107	elli bare	wiki.tr.txt	62434	elli	Gölün oturduğu kalderanın kırk ila elli bin yıl önce oluştuğu tahmin edilmektedir.	N	
+s108	elli bare	wiki.tr.txt	54260	elli	Portekiz'de elli yıldır ikamet etmekteydiler.	N	
+s109	elli bare	wiki.tr.txt	208284	elli	Gelişen tartışma yaklaşık elli yıllık bir çatışmaya yol açtı.	N	
+s110	elli bare	wiki.tr.txt	54018	elli	Hususi otomobillerde bu rakamlar yüzde elli daha yüksek olacaktı.	N	
+s111	elli bare	wiki.tr.txt	99192	elli	Türk milli takımında yaklaşık elli defa ülkesini temsil etmiştir.	N	
+s112	elli bare	wiki.tr.txt	126679	elli	Grup yaklaşık elli kişiyi anında öldürdü.	N	
+s113	elli bare	wiki.tr.txt	137404	elli	Her biri aylık elli duka maaş aldı.	N	
+s114	elli bare	wiki.tr.txt	253623	elli	Zararın elli Milyar dolara çıkacağı tahmin ediliyor.	N	
+s115	elli bare	wiki.tr.txt	69225	elli	Şarkının dünya çapında elli milyon kopyası satılmıştır.	N	
+s116	elli bare	wiki.tr.txt	45439	elli	Erkeğinin uzun boynuzu elli santimetre boyundadır.	N	
+s117	elli bare	wiki.tr.txt	75036	elli	Denizden yaklaşık elli mil gezilebilir.	N	
+s118	elli bare	wiki.tr.txt	337038	elli	İkinci bomba patlaması nedeniyle on kişi hayatını kaybetti ve biri polis olmak üzere yaklaşık elli kişi yaralandı.	N	
+s119	elli bare	wiki.tr.txt	315093	elli	Geyik Dağları Antalya-Gündoğmuş ve Konya-Hadim arasındadır ve Alanya'nın elli kilometre kuzeyinde bulunur.	N	
+s120	elli bare	wiki.tr.txt	61984	elli	Konya'ya yaklaşık elli kilometre mesafededir.	N	
+s121	kırk bare	sentence-collector.txt	26653	kırk	Kırk iki.	N	
+s122	kırk bare	wiki.tr.txt	4764	kırk	Yalnızca kırk yaşın altındaki araştırmacılara verilebilmektedir.	N	
+s123	kırk bare	wiki.tr.txt	278476	kırk	Ayrıca performansların tamamlanması kırk gün kadar civarındadır.	N	
+s124	kırk bare	wiki.tr.txt	82202	kırk	Uzunluk yirmi ila kırk yarda ve genişlik on beş ila otuz yarda arasında olmalıdır.	N	
+s125	kırk bare	setimes.txt	1480	kırk	Bandiç oyların yüzde kırk sekiz virgül elli dördünü topladı.	N	
+s126	kırk bare	wiki.tr.txt	307909	kırk	İlçe merkezine yirmi kilometre mesafede bulunan yayla kırk kilometre alana sahiptir.	N	
+s127	kırk bare	wiki.tr.txt	169096	kırk	Yangında yaralanma veya can kaybı olmadı ancak kırk yaşındaki bina iki milyon dolar yangın hasarı aldı.	N	
+s128	kırk bare	sentence-collector.txt	26652	kırk	Kırk iki lira ile ev idare olmaz.	N	
+s129	kırk bare	wiki.tr.txt	61089	kırk	Suriye millî futbol takımı formasını kırk maçta giyip iki gol kaydetti.	N	
+s130	kırk bare	wiki.tr.txt	125750	kırk	Vadinin en alçak noktası ile en yüksek noktasını yükseklik farkı kırk metredir.	N	
+s131	kırk bare	wiki.tr.txt	87748	kırk	Memduh Ünsal bir evlilik yapmış bir oğlu olmuş fakat oğlu kırk gün sonra vefat etmiştir.	N	
+s132	kırk bare	wiki.tr.txt	162442	kırk	Nüfusu kırk bin civarındadır.	N	
+s133	kırk bare	wiki.tr.txt	67425	kırk	Öldüğü sıralarda kırk ile elli yaş arasında olduğu bilinmektedir.	N	
+s134	kırk bare	wiki.tr.txt	320747	kırk	Kitapçı dükkanını kırk yıl boyunca işletti.	N	
+s135	kırk bare	wiki.tr.txt	332221	kırk	İşboşet kırk yaşında kral oldu ve iki yıl krallık yaptı.	N	
+s136	kırk bare	wiki.tr.txt	10213	kırk	Mevcut yirmi dört ulusal karasal yayının kırk dört ile elli beş arasında olması planlanmaktadır.	N	
+s137	kırk bare	wiki.tr.txt	223263	kırk	Bahsi geçen üç hâne Zeyneddin Ağaya toplam kırk akçe vergi ödemektedirler.	N	
+s138	kırk bare	wiki.tr.txt	314620	kırk	Çamlıhemşin'e yaklaşık kırk kilometre uzaklıktadır.	N	
+s139	kırk bare	wiki.tr.txt	307448	kırk	Vadide kayadan yapılmış kırk iki tane kilise vardır.	N	
+s140	kırk bare	wiki.tr.txt	66636	kırk	Afyonkarahisar Organize Sanayi Bölgesi içinde ise kırk adet mermer işleme tesisi bulunmaktadır.	N	
+s141	milyar	wiki.tr.txt	264500	milyar	Sahada bir milyar varil ham petrol bulunduğu tahmin edilmektedir.	N	
+s142	milyar	wiki.tr.txt	313577	milyarın	Yayımlandığı ilk on günde dünya çapında bir milyarın üzerinde hasılat elde ederek birçok gişe rekoru kırmıştır.	N	
+s143	milyar	wiki.tr.txt	185380	milyar	Siparişlerin toplam bedeli dokuz milyar avrodur.	N	
+s144	milyar	wiki.tr.txt	100296	milyar	Bu dönemde yüz milyar dolarla Arjantin'in dış borcu tarihin en yüksek seviyesine çıktı.	N	
+s145	milyar	wiki.tr.txt	253577	milyar	Dünya çapında canlı yayınlandı ve tahminen iki milyar insan izledi.	N	
+s146	milyar	wiki.tr.txt	22139	milyar	Şirketin altı milyar dolarlık suç geliri akladığı tahmin ediliyor.	N	
+s147	milyar	wiki.tr.txt	47096	milyar	Yaklaşık bir milyar dolar bu görev için harcandı.	N	
+s148	milyar	wiki.tr.txt	251074	milyar	Tüm dünya çapından depremzedelere yardım amacıyla on dört milyar Amerikan doları bağış toplandı.	N	
+s149	milyar	wiki.tr.txt	131765	milyardan	Aşının bir çeşidi yaklaşık yarım milyardan fazla insana uygulanmıştır.	I	yarım milyar: kept in words
+s150	milyar	wiki.tr.txt	167382	milyar	Treni inşasının toplam maliyeti yaklaşık üç milyar yendi.	N	
+s151	milyar	wiki.tr.txt	225460	milyar	Çölleşen alanın boyutu yıllık altı milyar hektardır.	N	
+s152	milyar	sentence-collector.txt	2503	milyar	Ardından, on dört milyar yıl önce genişlemeye başladı…	N	
+s153	milyar	wiki.tr.txt	262817	milyar	Bu da yaklaşık olarak kişi başına otuz milyar dolara denk gelir.	N	
+s154	milyar	wiki.tr.txt	42300	milyar	Yumurtadan yeni çıkmış bir kafadan bacaklının ağırlığı erişkin haline gelene kadar üç milyar kat artar.	N	
+s155	milyar	wiki.tr.txt	243071	milyara	Bin milyara karşılık gelmektedir.	N	
+s156	milyar	setimes.txt	3534	milyar	Ford projeye bir virgül iki milyar avro yatırım yapacak.	N	
+s157	milyar	setimes.txt	351	milyar	Projenin toplam bütçesi bir milyar avro.	N	
+s158	milyar	setimes.txt	1144	milyar	Projenin tahmini maliyeti dört virgül altı milyar avro.	N	
+s159	milyar	wiki.tr.txt	313116	milyar	Yaklaşık yirmi yedi milyar ton buzdan oluşur.	N	
+s160	milyar	wiki.tr.txt	106611	milyar	Boru hattının yedi milyar dolara mal olacağı ve yapımının yedi yıl süreceği tahmin edilmektedir.	N	
+s161	milyon bare	wiki.tr.txt	210955	milyon	Taliban bu dönemden sonra afyon üretiminden haraç keserek milyon dolarlar kazandı.	I	milyon dolarlar (millions of dollars)
+s162	milyon bare	wiki.tr.txt	124050	milyon	Sektördeki kaynaklar bu tutarın yaklaşık elli milyon dolar olduğunu iddia etti.	N	
+s163	milyon bare	wiki.tr.txt	166164	milyon	Bakanlık bu kategoride yer alan Oran için on milyon liraya kadar para ödülü verileceğini açıkladı.	N	
+s164	milyon bare	setimes.txt	4231	milyon	Toplam yatırım bedeli altı virgül beş milyon avroya ulaştı.	N	
+s165	milyon bare	setimes.txt	4073	milyon	Anlaşmanın değeri beş yüz milyon dolar.	N	
+s166	milyon bare	wiki.tr.txt	208791	milyon	Afrika genelindeki on milyon âmânın yarısı katarakt hastasıdır.	N	
+s167	milyon bare	setimes.txt	1434	milyon	Projeye elli sekiz milyon avro değer biçiliyor.	N	
+s168	milyon bare	wiki.tr.txt	153155	milyon	İnsan ile şempanzenin ortak atası yaklaşık altı milyon yıl önce yaşamıştır.	N	
+s169	milyon bare	wiki.tr.txt	322319	milyon	Tüm devegillerin son ortak atasının on bir ila yirmi beş milyon yıl önce yaşadığı düşünülüyor.	N	
+s170	milyon bare	wiki.tr.txt	122882	milyon	Dünyanın en büyük ham plastik değişim merkezi olan binanın yıllık işlem hacmi yirmi beş milyon avrodan fazladır.	N	
+s171	milyon bare	wiki.tr.txt	59973	milyon	Şu ana kadar dünyada on bir milyon kopya satmıştır ve halen satışa devam etmektedir.	N	
+s172	milyon bare	wiki.tr.txt	52419	milyon	Bu bölünme nedeniyle mezhepsel ayaklanmalar ve kitlesel zayiat ile on beş milyon kişiyi yerinden etti.	N	
+s173	milyon bare	wiki.tr.txt	270874	milyon	Karabükspor isterse bu oyuncunun bonservis haklarının yarısını üç milyon avroya alma hakkı vardır.	N	
+s174	milyon bare	wiki.tr.txt	331222	milyon	Yılda ortalama bir milyon insan tarafından ziyaret edilmektedir.	N	
+s175	milyon bare	wiki.tr.txt	216655	milyon	Yayınlandıktan on beş saat sonra şarkı altı milyon dinlenmeye ulaştı.	N	
+s176	milyon bare	wiki.tr.txt	77958	milyon	Böylece albümün dijital platformdan kazandığı ciro iki milyon doları bulmuştur.	N	
+s177	milyon bare	wiki.tr.txt	71088	milyon	Film eleştirmenlerden olumlu eleştiriler aldı ve yirmi üç milyon doların üzerinde hasılat elde etti.	N	
+s178	milyon bare	wiki.tr.txt	107131	milyon	Çin-Rus ortak Transport bankası yol yapımı için yirmi milyon Ruble harcamıştır.	N	
+s179	milyon bare	wiki.tr.txt	209403	milyon	İnternet sitesinin aylık trafiği yaklaşık olarak on milyon ziyaretçiyi bulmaktadır.	N	
+s180	milyon bare	wiki.tr.txt	155152	milyon	Bir milyon ile İngiltere'de ve altı milyon ile Amerika'da en çok kez indirilen şarkı unvanını kazandı.	N	
+s181	milyon suffixed	sentence-collector.txt	10667	milyonluk	Bu milyonluk şehrin birkaç ay içinde tükenivermesi bana adeta yeis veriyordu.	I	milyonluk şehir
+s182	milyon suffixed	wiki.tr.txt	210610	milyonu	Şarkı büyük ilgi gördü ve videosu bir haftada dört milyonu aşkın tıklama aldı.	N	
+s183	milyon suffixed	wiki.tr.txt	82390	milyonun	Birleşik Krallık'ta bir milyonun üzerinde kopya sattı.	N	
+s184	milyon suffixed	wiki.tr.txt	149809	milyonda	Uzak doğu ülkelerinde sıklıkla görülen bu hastalık diğer toplumlarda milyonda bire kadar düşük prevalansla görülür.	I	per million: milyonda bire
+s185	milyon suffixed	wiki.tr.txt	59438	milyona	Son yapılan ölçümlerde aktif oyuncu sayısının yirmi altı milyona kadar düşmüştür.	N	
+s186	milyon suffixed	wiki.tr.txt	205975	milyondan	Ajansın fotoğraf arşivi on milyondan fazla fotoğraf ve resim içermektedir.	N	
+s187	milyon suffixed	wiki.tr.txt	277423	milyondan	Yalnızca on dokuzuncu yüzyılda elli milyondan fazla insan Amerika'yı Avrupa'dan terk etti.	N	
+s188	milyon suffixed	wiki.tr.txt	63862	milyondan	Kitabın on bir milyondan fazla kopyası basılmıştır.	N	
+s189	milyon suffixed	wiki.tr.txt	109759	milyonun	Oyuna beş milyonun üzerinde ön kayıt yapıldı.	N	
+s190	milyon suffixed	wiki.tr.txt	312006	milyonun	Albümlerinin seksen milyonun üzerinde sattığı söylenmektedir.	N	
+s191	milyon suffixed	wiki.tr.txt	3322	milyonun	Bunlardan başka iki tekli ise iki milyonun üzerinde kopya satışına ulaşmıştır.	N	
+s192	milyon suffixed	wiki.tr.txt	294794	milyondan	Günümüzde dünya çapında yüz milyondan fazla evsiz yaşamaktadır.	N	
+s193	milyon suffixed	wiki.tr.txt	335898	milyondan	Üretildiği dönem boyunca Japonya'da bir milyonun üzerinde kopya satıldı ve dünya çapında yedi milyondan fazla satıldı.	N	
+s194	milyon suffixed	wiki.tr.txt	126017	milyondu	Etnik olarak Polonyalı kurbanların sayısı belki de iki milyondu.	N	
+s195	milyon suffixed	wiki.tr.txt	67758	milyondan	Bu kampta savaş sırasında bir milyondan fazla öldürülen insanın katili olduğu düşünülmektedir.	N	
+s196	milyon suffixed	wiki.tr.txt	292300	milyondan	Akarların elli binden fazla türü kayıt altına alınmıştır ve bir milyondan fazla akar türü olduğu düşünülmektedir.	N	
+s197	milyon suffixed	wiki.tr.txt	60388	milyondan	Çeşitli müzik türlerinde bir milyondan fazla kayıt sattı.	N	
+s198	milyon suffixed	wiki.tr.txt	176133	milyonu	Tirajı zaman zaman bir milyonu aştı.	N	
+s199	milyon suffixed	wiki.tr.txt	264978	milyondan	Açıldığı günden beri yirmi iki milyondan fazla kişi tarafından ziyaret edilmiştir.	N	
+s200	milyon suffixed	wiki.tr.txt	225899	milyondan	"Sadece ""Yaramaz Kızlar"" kitabı on bir milyondan fazla sattı."	N	
+s201	on bare	wiki.tr.txt	121936	on	Yedi jüri üyelerinin oyları sonucunda her yarı finalden on bir katılımcı finale yükselmiştir.	N	
+s202	on bare	wiki.tr.txt	274023	on	Psikoloji düşüncesi on dokuzuncu yüzyılın sonunda ortaya çıktı.	N	
+s203	on bare	wiki.tr.txt	285868	on	Kazakistan on dört bölge ve Astana ve Almatı olmak üzere iki belediye bölgesine ayrılmıştır.	N	
+s204	on bare	wiki.tr.txt	24345	on	Görev süresinin son on bir yılı boyunca Amerika Birleşik Devletleri Senatosunun Cumhuriyetçi Lideriydi.	N	
+s205	on bare	wiki.tr.txt	3637	on	Bu on dokuz esere ek olarak sekiz eseri daha bulunmaktadır ve bazılarının nüshası bugüne ulaşmamıştır.	N	
+s206	on bare	wiki.tr.txt	88606	on	Bir kerede en fazla on indirme kuyruğa alınabilir ve İndirme Yöneticisi uygulamasında durumları kontrol edilebilir.	N	
+s207	on bare	wiki.tr.txt	277684	on	Molla Hüseyin'le birlikte ilk olarak on sekiz kişi Bab'a inandı.	N	
+s208	on bare	wiki.tr.txt	139216	on	Kaç tane oldukları zamana göre değişim gösterse de günümüzde on üç tane oldukları kabul edilir.	N	
+s209	on bare	wiki.tr.txt	225133	on	İlde on dört baraj ve on adet gölet bulunmaktadır.	N	
+s210	on bare	wiki.tr.txt	5313	on	Aşağıdan yüksekliği yaklaşık on beş metredir.	N	
+s211	on bare	wiki.tr.txt	251361	on	Maneviyat hakkında on kitap yayınladı.	N	
+s212	on bare	wiki.tr.txt	43706	on	İlk defa on yedi yaşındayken antrenman seansına katılmıştır.	N	
+s213	on bare	wiki.tr.txt	196086	on	Kolejde en eskisi on beşinci yüzyıldan kitaplar ve el yazmaları bulunur.	N	
+s214	on bare	setimes.txt	3272	on	En ucuz bilet on dokuz avro civarındaydı.	N	
+s215	on bare	wiki.tr.txt	160411	on	Belçika sınırına on kilometre uzaklıktadır.	N	
+s216	on bare	wiki.tr.txt	100755	on	Bu onarımlar onuncu veya on birinci yüzyıla kadar sürmüştür.	N	
+s217	on bare	wiki.tr.txt	43225	on	On Dört Madde'nin metni şudur:	I	name: On Dört Madde
+s218	on bare	wiki.tr.txt	137820	on	Sadece on dört aylıkken ölen babası İskoçya Kilisesi bakanlığı yaptı.	N	
+s219	on bare	wiki.tr.txt	341846	on	Camiyi yaptıran Şeyh Bedrettin on altıncı yüzyılda yaşamış bir mutasavvıftır.	N	
+s220	on bare	wiki.tr.txt	76232	on	Bu merkezin faaliyetleri sonucunda bugüne kadar on iki bin milyar riyal sermaye toplanmıştır.	N	
+s221	on bare	wiki.tr.txt	163795	on	On ayaklılar takımının ekolojik olarak en kolay adapte olabilen türü olarak görülmektedir.	I	taxon: On ayaklılar
+s222	on bare	wiki.tr.txt	292098	on	Kuzey Afrika'dan sonra Doğu Cephesine on ikinci Panzer Kolordusu'nun komutanlığına getirildi.	N	
+s223	on bare	wiki.tr.txt	41354	on	Ankaraspor ve Türkiye on dokuz yaş altı millî futbol takımı forması giymiştir.	N	
+s224	on bare	wiki.tr.txt	51818	on	Miladi takvimde ocak ayına ya da şubat başlarına rastlayan on beş Şevat'ta kutlanır.	N	
+s225	on bare	wiki.tr.txt	42621	on	Kasabaya bağlı on dokuz yayla bulunmaktadır.	N	
+s226	on bare	wiki.tr.txt	71178	on	Yan'an şehri bir semt ile on iki ilçeye ayrılmaktadır.	N	
+s227	on bare	wiki.tr.txt	58853	on	İlk sezon on dört maçta forma giydi.	N	
+s228	on bare	wiki.tr.txt	144462	on	On ikinci yüzyıla dayanan freskleri hala görülebilir durumdadır.	N	
+s229	on bare	wiki.tr.txt	107987	on	Aynı yılın Eylül ayında yazarın editörden antoloji için değerlendirmesini istediği öykü sayısı on beşe çıkmıştı.	N	
+s230	on bare	wiki.tr.txt	266197	on	Yarışmada on sekiz şarkı arasından birinci olarak Monako'ya Eurovision tarihindeki ilk ve son birinciliğini getirmiştir.	N	
+s231	on suffixed	wiki.tr.txt	33001	onun	Onun düşüncelerini ölümsüzlük konusundan ayıracak diğer olaylar yaratmaya karar verir.	W	pronoun o
+s232	on suffixed	wiki.tr.txt	320279	onlar	Onlar arabadan çıkmadan önce bomba patlayıp binayı yok eder.	W	pronoun o
+s233	on suffixed	sentence-collector.txt	44439	ona	Ömer misafirlerini oturtarak kendi ayakta durmak istedi, fakat Bedri yerini ona verdi.	W	pronoun o
+s234	on suffixed	wiki.tr.txt	7696	onun	Siyahlar giymiş bir binici onun yanından geçti ve gece oldu.	W	pronoun o
+s235	on suffixed	wiki.tr.txt	100313	ona	Bundan sonra ise çocuk hangi sanata ya da ilgiye yetenekli ise ona yönlendirilmeli ve özendirilmelidir.	W	pronoun o
+s236	on suffixed	wiki.tr.txt	89198	onları	Çamurdan çıktıktan sonra üzerlerinde kuruyup kalan çamur da onları bir süre kan emici sineklere karşı korur.	W	pronoun o
+s237	on suffixed	wiki.tr.txt	190749	onluk	"Örneğin onluk sistemde dört ve sekiz rakamlarının her ikisi de çift olduğu için ""aynı pariteye sahip"" kabul edilirler."	I	onluk sistem
+s238	on suffixed	wiki.tr.txt	261031	onu	Hal ise onu dünya güzeli olarak bilmektedir.	W	pronoun o
+s239	on suffixed	wiki.tr.txt	127527	onun	Onun otobiyografisi de dikkat çekmiştir.	W	pronoun o
+s240	on suffixed	wiki.tr.txt	158985	ona	İlk çalışması ona büyük bir ün kazandırdı.	W	pronoun o
+s241	on suffixed	sentence-collector.txt	34672	onu	Sanki bu odadakiler onu zerre kadar alakadar etmeyen kimselerdi.	W	pronoun o
+s242	on suffixed	wiki.tr.txt	57515	ona	Ve bulunduğu gemiden çıkış yolunun sadece Doktor olduğunu bildiği için ondan yardım istemiş ve ona yardım etmiştir.	W	pronoun o
+s243	on suffixed	sentence-collector.txt	8436	onun	Bir tek isteği, onun son günlerinin müsterih geçmesi olduğu halde, bu nasıl yapılabilirdi?	W	pronoun o
+s244	on suffixed	wiki.tr.txt	172975	onlarla	İlk başlarda onlarla ilgilenmeye başlar.	W	pronoun o
+s245	on suffixed	wiki.tr.txt	228475	onun	Onun hemen altında yer alan küçük beyaz fırtınanın ise yaklaşık olarak Dünya'nın çapına sahip olduğu söylenebilir.	W	pronoun o
+s246	on suffixed	wiki.tr.txt	121456	onun	Onun idealini oğlu Büyük İskender gerçekleştirecekti.	W	pronoun o
+s247	on suffixed	wiki.tr.txt	74293	onu	"Emir Timur Meydanı'nı ""Müze onu süsleyen değerli bir taştır"" diyerek bir yüzükle taçlandırdı."	W	pronoun o
+s248	on suffixed	wiki.tr.txt	129238	onun	Birden çok kişi bu olayın şahidi olunca polis onun peşine düşer.	W	pronoun o
+s249	on suffixed	wiki.tr.txt	46034	ona	Bu performansı ona bölgesindeki en iyi defansif ilk beşine seçilmesini sağladı.	W	pronoun o
+s250	on suffixed	sentence-collector.txt	44173	onu	Öldüreceğim onu!	W	pronoun o
+s251	on suffixed	sentence-collector.txt	32254	onu	Onu tanımıyorsunuz.	W	pronoun o
+s252	on suffixed	wiki.tr.txt	60440	onun	Tüm bu baskılara karşı onun yüksek kafası hiç durmadan çalışmıştır.	W	pronoun o
+s253	on suffixed	sentence-collector.txt	24071	onu	Kalbin olduğu yerde duruyor ve sen onu filana veya falana veriyorsun…	W	pronoun o
+s254	on suffixed	wiki.tr.txt	198865	onun	Marie onun ölümünü kabul etmez ve Paris'e döndükten sonra onu görmeye devam eder.	W	pronoun o
+s255	on suffixed	wiki.tr.txt	91702	onun	Onun davetini kabul etmeye ve bir dostumuz sayarak onunla görüşmeye karar verdik.	W	pronoun o
+s256	on suffixed	wiki.tr.txt	212401	onun	Onun aynı zamanda her Hristiyanın yeniden doğduğu eşsiz bir rahmi ve şefkatli tek bir kalbi olmalıdır.	W	pronoun o
+s257	on suffixed	wiki.tr.txt	78883	onların	Rick ve grubu onların peşinden gidince olanları görürler.	W	pronoun o
+s258	on suffixed	wiki.tr.txt	333318	onları	İki orta dereceli okuldan mezun olmadan onları bırakmasının ardından birçok el işi mesleklerinde çalıştı.	W	pronoun o
+s259	on suffixed	wiki.tr.txt	124148	onu	Aynı zamanda insanın bir metanın değişim değerini ona sadece bakarak veya onu inceleyerek belirleyemeyeceğini açıklar.	W	pronoun o
+s260	on suffixed	sentence-collector.txt	5371	onun	Belki bunlar herkesin bildiği şeyler de onun için.	W	pronoun o
+s261	otuz bare	wiki.tr.txt	240596	otuz	Yine bu takımda profesyonelliğe adım atmış bir sezonda otuz maça çıkma başarısı göstermiştir.	N	
+s262	otuz bare	wiki.tr.txt	56120	otuz	Bu tarihten sonra aynı görevde otuz yıla yakın çalışmıştır.	N	
+s263	otuz bare	wiki.tr.txt	133766	otuz	Günümüzde antik şehir Port Said şehrinin otuz kilometre güneydoğusunda bulunmaktadır.	N	
+s264	otuz bare	wiki.tr.txt	15547	otuz	Dişleri otuz santimetreye kadar büyüyebilir.	N	
+s265	otuz bare	setimes.txt	1997	otuz	Anlaşmanın otuz bir Ekim'de kesinleşmesi bekleniyor.	N	
+s266	otuz bare	sentence-collector.txt	41900	otuz	Yirmi otuz adım uzaktan, dişsiz ağzını alabildiğine açarak, bir şeyler bağırıp duruyordu.	N	
+s267	otuz bare	wiki.tr.txt	70306	otuz	Türkiye'de yayına başlamasından iki ay sonra otuz ülkeye satılmıştır.	N	
+s268	otuz bare	wiki.tr.txt	305886	otuz	Tek bir gövdede yirmi ila otuz meyve veren başak bulunur.	N	
+s269	otuz bare	sentence-collector.txt	9061	otuz	Birdenbire bu otuz beşlik kadının acıkmış dudaklarını yüzümde hissettim.	N	
+s270	otuz bare	wiki.tr.txt	257956	otuz	Sivrihisar'a yaklaşık otuz kilometre uzaklıktadır.	N	
+s271	otuz bare	wiki.tr.txt	5455	otuz	Süper Lig'de yüz gol barajını toplam otuz dört futbolcu geçmeyi başarmıştır.	N	
+s272	otuz bare	wiki.tr.txt	70633	otuz	Bundan sonra otuz bir yıl boyunca Dominik Cumhuriyeti'nin mutlak egemeni oldu.	N	
+s273	otuz bare	wiki.tr.txt	126670	otuz	Büyük bir ihtimalle otuz sayısı bir kameri aydaki ortalama gün sayısından türemiştir.	N	
+s274	otuz bare	wiki.tr.txt	252848	otuz	Dizinin bir bölümü otuz dakika sürmektedir.	N	
+s275	otuz bare	sentence-collector.txt	32885	otuz	Otuz saniye.	N	
+s276	otuz bare	wiki.tr.txt	140485	otuz	Dünyanın çeşitli yerlerindeki bireyler son otuz yılda birçok Yeşil parti kurdu.	N	
+s277	otuz bare	wiki.tr.txt	180146	otuz	Albüm otuz bir Ocak'ta yayınlandı ve çok başarılı oldu.	N	
+s278	otuz bare	setimes.txt	1461	otuz	Mecliste en fazla yedi yüz otuz altı sandalye bulunabilecek.	N	
+s279	otuz bare	wiki.tr.txt	18070	otuz	Günlük karşılıklı bir adet seferin düzenlendiği tren hattında sefer süresi yaklaşık sekiz saat otuz dakikadır.	N	
+s280	otuz bare	wiki.tr.txt	262685	otuz	Bu beş bölge ise ayrıca otuz idari bölge ve bir komüne ayrılmıştır.	N	
+s281	seksen bare	wiki.tr.txt	155831	seksen	Tahminen Milattan sonra seksen yılında Hierapolis kentinde çarmıha gerilerek idam edilmiştir.	N	
+s282	seksen bare	wiki.tr.txt	59039	seksen	En büyükleri seksen santim uzunluğa ve on bir kilo ağırlığa varabilirler.	N	
+s283	seksen bare	setimes.txt	2787	seksen	Seçmen katılımı yüzde seksen civarında gerçekleşti.	N	
+s284	seksen bare	wiki.tr.txt	74651	seksen	Yaklaşık olarak seksen santimetre yüksekliğindedir.	N	
+s285	seksen bare	wiki.tr.txt	76972	seksen	Seksen dokuzuncu Osmanlı şeyhülislamıdır.	N	
+s286	seksen bare	wiki.tr.txt	254513	seksen	Fransız taktik uçakları tarafından kullanılmak üzere seksen ila yüz arasında bomba üretildi.	N	
+s287	seksen bare	wiki.tr.txt	156263	seksen	Buradan seksen kilometrelik asma boru ile Akdeniz'i geçip Kıbrıs'a ulaşmaktadır.	N	
+s288	seksen bare	setimes.txt	4640	seksen	Bu yılki festivale yirmi beş ülkeden seksen beş film katıldı.	N	
+s289	seksen bare	setimes.txt	1146	seksen	Fünikülerin yatay uzunluğu dört bin yüz seksen iki metre.	N	
+s290	seksen bare	wiki.tr.txt	338201	seksen	Duvarın kalınlığı seksen santimetredir.	N	
+s291	seksen bare	wiki.tr.txt	86297	seksen	Albüm ilk çıktığı hafta seksen bin defa indirildi.	N	
+s292	seksen bare	wiki.tr.txt	335683	seksen	Şarkı Amerikan müzik listelerinde sadece seksen numaraya kadar yükselebildi.	N	
+s293	seksen bare	wiki.tr.txt	192672	seksen	Bugün Ordu ve diğer illerden gelip yerleşen aile sayısı seksen civarındadır.	N	
+s294	seksen bare	setimes.txt	113	seksen	Fuara kırk beş ülkeden yedi yüz seksen mucit katıldı.	N	
+s295	seksen bare	sentence-collector.txt	42377	seksen	Yüz seksen dört.	N	
+s296	seksen bare	wiki.tr.txt	183906	seksen	Muhafazakâr Parti avam kamarasındaki seksen vekillik çoğunluğu ile birlikte yeniden iktidara geldi.	N	
+s297	seksen bare	wiki.tr.txt	247813	seksen	İrlanda dışında yaşayan ve kısmen de olsa İrlandalı kanı taşıyanların sayısı günümüzde seksen milyona ulaşmaktadır.	N	
+s298	seksen bare	wiki.tr.txt	216352	seksen	Şu anda İtalya dışında yaşayan beş milyon İtalyan vardır ve seksen milyon insan tamamen veya kısmen İtalyan kökenlidir.	N	
+s299	seksen bare	sentence-collector.txt	35042	seksen	Seksen olmalı!	N	
+s300	seksen bare	sentence-collector.txt	42380	seksen	Yüz seksen.	N	
+s301	tens suffixed	wiki.tr.txt	346748	otuzdan	Devlet Tiyatroları'nda otuzdan fazla rejiye imza attı.	N	
+s302	tens suffixed	sentence-collector.txt	42389	yirmiyi	Yüz yirmiyi getirir, karını alırsın.	N	
+s303	tens suffixed	wiki.tr.txt	24029	seksenler	Şarkı Seksenler dizisinin işkence sahnesinde kullanılmıştır.	I	title: Seksenler
+s304	tens suffixed	wiki.tr.txt	117677	altmıştan	"Aynı zamanda ""Sahneleme"" dersi hocası olarak altmıştan fazla oyun sahneye koydu."	N	
+s305	tens suffixed	wiki.tr.txt	173466	kırklı	Otobiyografik öğelerde barındıran eser otuzlu ve kırklı yılların Amerikasından kesitler sunuyor.	N	
+s306	tens suffixed	setimes.txt	2325	ellilerde	Koruganın prototipi bin dokuz yüz ellilerde geliştirildi.	N	
+s307	tens suffixed	wiki.tr.txt	58065	yirmiden	Ekin Sapı Devrimi yirmiden fazla dile çevrildi ve dünya çapında bir milyondan fazla satıldı.	N	
+s308	tens suffixed	wiki.tr.txt	65313	yirmili	Van Gogh yirmili yaşlarının sonuna kadar resme başlamadı ve en çok bilinen tablolarını yaşamanın son iki yılında yaptı.	N	
+s309	tens suffixed	wiki.tr.txt	181623	otuzlar	Yönetimleri esnasında Atina'da basitçe Oligarşi veya Otuzlar olarak bilinirlerdi.	I	name: Otuzlar
+s310	tens suffixed	wiki.tr.txt	272423	seksenli	Seksenli yıllarda silahların kontrolü konusunda yer aldı.	N	
+s311	tens suffixed	wiki.tr.txt	293510	doksanlı	"Doksanlı yılları kasıp kavuran ""Çığlık""ın devam filmlerinden ilkidir."	N	
+s312	tens suffixed	wiki.tr.txt	123574	yirmiden	Daha iyi tesisler inşa edildi ve ajan sayısı yirmiden altmışa yükseltildi.	N	
+s313	tens suffixed	wiki.tr.txt	264149	seksenlerin	Seksenlerin sonlarında ve doksanların başlarında Norveç futbolunun en iyi forvetlerinden biriydi.	N	
+s314	tens suffixed	wiki.tr.txt	66830	kırkların	Kırkların bu şekilde yok edilmesinin sonuçları ağır olacaktı.	I	name: Kırklar
+s315	tens suffixed	wiki.tr.txt	62083	altmışa	Altmışa yakın aşk romanı yazdı.	N	
+s316	tens suffixed	wiki.tr.txt	57037	yirmiden	Modellik hayatının ilk yılında yirmiden fazla sahnede göründü.	N	
+s317	tens suffixed	wiki.tr.txt	193024	yirmiyi	Yirmiyi aşkın kitabı araştırma kütüphanelerinde kaynak vazifesi görmektedir.	N	
+s318	tens suffixed	wiki.tr.txt	57080	yirmisini	Beyin herhangi başka bir organdan daha fazla olarak insan vücudu tarafından kullanılan enerjinin yüzde yirmisini tüketir.	N	
+s319	tens suffixed	wiki.tr.txt	182613	elliye	Okulda elliye yakın kulüp bulunmaktadır.	N	
+s320	tens suffixed	wiki.tr.txt	80169	yirmili	Henüz yirmili yaşlarının başındayken Paris Üniversitesi'ne ileri cebir dersleri vermesi amacıyla davet edilmişti.	N	
+s321	tens suffixed	sentence-collector.txt	3345	altmışar	Ayın en çok on gününde aldığı en çok altmışar kuruşla bunları doyuramıyordu.	N	
+s322	tens suffixed	setimes.txt	4268	seksenden	Arabaların yüzde seksenden fazlası dizel motorlu.	N	
+s323	tens suffixed	wiki.tr.txt	211614	elliden	Uluslararası turnuvalarda elliden fazla kupa kazanmıştır.	N	
+s324	tens suffixed	wiki.tr.txt	329041	altmıştan	Altmıştan fazla çocuk edebiyatı kitabı yazmış veya yazanlarla birlikte çalışmıştır.	N	
+s325	tens suffixed	wiki.tr.txt	264149	doksanların	Seksenlerin sonlarında ve doksanların başlarında Norveç futbolunun en iyi forvetlerinden biriydi.	N	
+s326	tens suffixed	wiki.tr.txt	310552	yetmişten	Yetmişten fazla sinema filmi ve televizyon dizisinde yer aldı.	N	
+s327	tens suffixed	wiki.tr.txt	9601	altmışlık	Yunanlar altmışlık sayıları bir sayının kesirli kısmıyla sınırladılar.	I	altmışlık sayılar
+s328	tens suffixed	wiki.tr.txt	261494	otuzlu	Beethoven bu süre zarfında otuzlu yaşlarındaydı ve kişisel hayatı artan sağırlığı yüzünden berbat bir durumdaydı.	N	
+s329	tens suffixed	setimes.txt	2101	yirmiye	İşsizlik yüzde yirmiye varıyor.	N	
+s330	tens suffixed	wiki.tr.txt	146112	yirmili	Daha sonra yirmili yıllarda Batı Ukrayna'ya döndü ancak Almanya'ya gitti.	N	
+s331	tens suffixed	wiki.tr.txt	151465	otuzun	Şimdiye kadar otuzun üzerinde albüm piyasaya sürmüştür ve Türkçe dahil sekiz farklı dilde şarkı kaydı vardır.	N	
+s332	tens suffixed	wiki.tr.txt	188497	altmıştan	Yüz kırk keşiş için tasarlanmış olmasına rağmen aynı anda ikamet eden altmıştan fazla keşiş hiç yoktu.	N	
+s333	tens suffixed	wiki.tr.txt	13153	kırka	Bunların dışında helikopterde kırka yakın yerli üretim cihaz yer alacaktır.	N	
+s334	tens suffixed	wiki.tr.txt	244009	yirmiden	Kitap yoğun ilgi görmesiyle yirmiden fazla dile çevrilir.	N	
+s335	tens suffixed	wiki.tr.txt	133676	kırktan	Kırktan fazla Venezuelalı sanatçının eserlerine ev sahipliği yapar.	N	
+s336	tens suffixed	wiki.tr.txt	22266	doksanlı	Özellikle doksanlı yıllardaki şarkılarıyla tanınmaktadır.	N	
+s337	tens suffixed	wiki.tr.txt	97537	doksanlı	Doksanlı yılların başında Fransızca olarak yeni bir roman yazmaya girişti.	N	
+s338	tens suffixed	setimes.txt	3435	yirmiden	Milletvekili sayısı yüz yirmiden yüz otuz üçe çıkacak.	N	
+s339	tens suffixed	wiki.tr.txt	302822	ellidir	Eğer parmaklarınızın uçları başparmağınıza doğru yönlenmişse sarmal sağ ellidir.	W	el+li+dir (handed)
+s340	tens suffixed	wiki.tr.txt	101445	yetmişlerde	Bu kadrodaki üyelerin her biri yetmişlerde farklı progresif rock gruplarının üyesi olmuştu.	N	
+s341	yetmiş bare	wiki.tr.txt	279227	yetmiş	Bosna Nehri üzerinde kurulmuştur ve Saraybosna'nın yetmiş kilometre kuzeyindedir.	N	
+s342	yetmiş bare	sentence-collector.txt	41829	yetmiş	Yetmiş üç	N	
+s343	yetmiş bare	wiki.tr.txt	37739	yetmiş	Gemi arkasında yetmiş tonluk erişim rampaları ve uçaklar için otuz tonluk iki hidrolik asansör bulunur.	N	
+s344	yetmiş bare	wiki.tr.txt	10399	yetmiş	Şu anda satın alınılabilir yetmiş oyun bulunmaktadır.	N	
+s345	yetmiş bare	wiki.tr.txt	277952	yetmiş	Beş ağa bölüğü ve yetmiş cemaat ortası vardı.	N	
+s346	yetmiş bare	wiki.tr.txt	238893	yetmiş	Kazıda geminin pruvasında yetmiş adet amfora günyüzüne çıkarılmıştır.	N	
+s347	yetmiş bare	wiki.tr.txt	300468	yetmiş	Yetmiş kişi arasından yirmi dört lisans öğrencisi gardiyan ya da mahkûm rollerini oynamak üzere seçildiler.	N	
+s348	yetmiş bare	wiki.tr.txt	114346	yetmiş	Dünya çapında yetmiş dolayında kardeş üniversitesi vardır.	N	
+s349	yetmiş bare	wiki.tr.txt	67887	yetmiş	Çiftlik yetiştiriciliğinde yıllık yetmiş yumurta alınabilir.	N	
+s350	yetmiş bare	sentence-collector.txt	41756	yetmiş	Yerinden oynayan yetmiş kazaya uğrar; en küçüğü ölüm.	I	proverb: yetmiş kazaya
+s351	yetmiş bare	wiki.tr.txt	6132	yetmiş	Elli yıllık sanat yaşantısı boyunca yetmiş kadar filmde rol aldı.	N	
+s352	yetmiş bare	wiki.tr.txt	108863	yetmiş	Kayseri'ye ortalama yetmiş kilometre uzaklıktadır.	N	
+s353	yetmiş bare	wiki.tr.txt	172221	yetmiş	Ada Bandar Lenge şehri sahiline yetmiş kilometre uzaklıktadır.	N	
+s354	yetmiş bare	wiki.tr.txt	222114	yetmiş	Gestapo her gece yeni varanların arasında yetmiş ila seksen kişi öldürürdü.	N	
+s355	yetmiş bare	wiki.tr.txt	104727	yetmiş	Dirilip toplanıp yetmiş asker olmuş.	N	
+s356	yetmiş bare	wiki.tr.txt	312204	yetmiş	Afganistan Meclisi'nde ülkenin yetmiş kadın milletvekilinden biri olarak yer aldı.	N	
+s357	yetmiş bare	wiki.tr.txt	120474	yetmiş	Mezheplere dair yetmiş üç fırka hadisindeki rakamlara ulaşmak için mezhep sayılarını yanlış verdiği söylenmiştir.	N	
+s358	yetmiş bare	setimes.txt	4719	yetmiş	Hırvatistan ise Botswana ile birlikte yetmiş sekizinci oldu.	N	
+s359	yetmiş bare	wiki.tr.txt	3543	yetmiş	Mücadelede süre barajı yetmiş saniye olarak belirlenmişti.	N	
+s360	yetmiş bare	sentence-collector.txt	42384	yetmiş	Yüz yetmiş bir.	N	
+s361	yirmi bare	wiki.tr.txt	16172	yirmi	Ardahan ili seçim çevresinde yirmi Parti ve bir Bağımsız aday seçimlere katılmıştır.	N	
+s362	yirmi bare	wiki.tr.txt	96080	yirmi	Danimarka ümit millî takım formasını yirmi beş kez giymiştir.	N	
+s363	yirmi bare	wiki.tr.txt	11876	yirmi	Satın alma karşılığında yirmi iki milyon sterline ödeme yapıldı.	N	
+s364	yirmi bare	wiki.tr.txt	93730	yirmi	Düzcespor'da yirmi beş maça çıkmış ve bir gol kaydetti.	N	
+s365	yirmi bare	wiki.tr.txt	74188	yirmi	Günlük karşılıklı beş adet seferin düzenlendiği tren hattında sefer süresi yaklaşık bir saat yirmi üç dakikadır.	N	
+s366	yirmi bare	wiki.tr.txt	125376	yirmi	Cenazesi yirmi dört Aralık'ta Zincirlikuyu Mezarlığı'na defnedildi.	N	
+s367	yirmi bare	wiki.tr.txt	236267	yirmi	Topun parçaları yirmi beş vagon ile taşınıyordu.	N	
+s368	yirmi bare	wiki.tr.txt	5711	yirmi	Ülkede yaklaşık yirmi sekiz memeli türü kaydedildi.	N	
+s369	yirmi bare	wiki.tr.txt	292347	yirmi	Tunceli merkezine yirmi bir kilometre uzaklıktadır.	N	
+s370	yirmi bare	wiki.tr.txt	130433	yirmi	Adnan'dan İslâm Peygamberi Muhammed'e kadar yirmi bir kuşak vardır.	N	
+s371	yirmi bare	wiki.tr.txt	296441	yirmi	Elemelerde yirmi bir takım mücadele ederken Kongo ile Filipinler'in katılımları reddedilmişti.	N	
+s372	yirmi bare	wiki.tr.txt	181777	yirmi	Kilometrekare başına yaklaşık yirmi kişilik bir nüfus yoğunluğuna sahiptir.	N	
+s373	yirmi bare	wiki.tr.txt	284490	yirmi	Ardından Çorlu'da Teğmen olarak yirmi beşinci İstihkâm Tabur Tabipliğinde hizmet etti.	N	
+s374	yirmi bare	wiki.tr.txt	253131	yirmi	Maçlar yirmi beş ve yirmi altı Ocak tarihlerinde oynandı.	N	
+s375	yirmi bare	wiki.tr.txt	338893	yirmi	Yarışmada yirmi üç şarkı arasından on üçüncü olmuştur.	N	
+s376	yirmi bare	wiki.tr.txt	268402	yirmi	Adalet ve Kalkınma Partisi Kütahya yirmi üçüncü dönem milletvekilidir.	N	
+s377	yirmi bare	setimes.txt	1576	yirmi	Festivalde otuz beş ülkeden yüz yirmi film gösterilecek.	N	
+s378	yirmi bare	wiki.tr.txt	285035	yirmi	İngilizce konuşan ülkelerde bu oyun yirmi soru olarak bilinir.	I	game name: yirmi soru
+s379	yirmi bare	wiki.tr.txt	107786	yirmi	Takımla birlikte altın madalya kazandı ve genel klasmanda yirmi dördüncü oldu.	N	
+s380	yirmi bare	wiki.tr.txt	81115	yirmi	Ağırlığı ise on yedi kilogram ile yirmi kilogram arasındadır.	N	
+s381	yüz bare	wiki.tr.txt	313684	yüz	Buna göre cami en az beş yüz yıllık olmalıdır.	N	
+s382	yüz bare	wiki.tr.txt	174923	yüz	Dünya çapında tahmini yüz milyon kayıt sattı.	N	
+s383	yüz bare	setimes.txt	782	yüz	Proje yaklaşık sekiz yüz milyon avroya mal olacak.	N	
+s384	yüz bare	wiki.tr.txt	186056	yüz	Daha sonra diğer sac aksam eğimli yüz şeklinde kesiliyor ve traktör yanlarına monte ediliyor.	W	face/surface
+s385	yüz bare	wiki.tr.txt	50993	yüz	Bu demonun sadece yüz kopyası yapılmıştır.	N	
+s386	yüz bare	setimes.txt	534	yüz	Sektördeki resmi ortamala aylık iki yüz on bir avro.	N	
+s387	yüz bare	wiki.tr.txt	305696	yüz	Ardından dış yüz açkılanmıştır.	W	surface
+s388	yüz bare	wiki.tr.txt	5585	yüz	Pasifik Okyanusu'nda on ve yüz metre arasındaki derinliklerde görülür.	N	
+s389	yüz bare	sentence-collector.txt	28963	yüz	Ne kendi sözlerim, ne de onun fikirlerinin yüzde yüz isabetli olmadığını seziyordum.	N	
+s390	yüz bare	setimes.txt	1415	yüz	Bir diğer on altı bin altı yüz altmış iki kişi ise halen kayıp.	N	
+s391	yüz bare	wiki.tr.txt	160055	yüz	Padişah adanın korunması için iki yüz yeniçeri ve üç yüz sipahi bırakmıştı.	N	
+s392	yüz bare	setimes.txt	1367	yüz	Görüşmelere yaklaşık yüz otuz uzman katılacak.	N	
+s393	yüz bare	wiki.tr.txt	56224	yüz	Geleneksel Japon tarzında yazdığı yüz bin kadar şiiri vardır.	N	
+s394	yüz bare	wiki.tr.txt	346976	yüz	Bütün istasyonlarda yüz metre uzunluğunda platform bulunur.	N	
+s395	yüz bare	wiki.tr.txt	229659	yüz	Boston Magazine tarafından Boston'u Yönetebilecek yüz Kadından biri olarak seçildi.	I	list title: Yüz Kadın
+s396	yüz bare	wiki.tr.txt	341697	yüz	Bu köprü sadece on günde tamamlandı ve ihtiyatlı bir şekilde yüz m'den daha uzun olduğu tahmin ediliyor.	N	
+s397	yüz bare	wiki.tr.txt	165883	yüz	Patlamalarda bir taçküre kütle atımına kıyasla yüz ila on milyon katı enerji açığa çıkmaktadır.	N	
+s398	yüz bare	setimes.txt	5020	yüz	Turnuvaya yirmi bir ülkeden yüz elli sporcu katıldı.	N	
+s399	yüz bare	wiki.tr.txt	326898	yüz	"Diğer dolar birimleri gibi Solomon Adaları doları yüz ""cent""'e bölünür."	N	
+s400	yüz bare	wiki.tr.txt	228285	yüz	"Bu takma ad Ruanda'nın ""Yüz Tepeli Arazi"" takma adına sahip olması sebebiyle verilmiştir."	I	name: Yüz Tepeli Arazi
+s401	yüz bare	sentence-collector.txt	42383	yüz	Yüz yedi.	N	
+s402	yüz bare	wiki.tr.txt	12319	yüz	Aynı satış sayesinde Pop yüz listesinde de bir numaraya oturdu.	N	
+s403	yüz bare	wiki.tr.txt	315277	yüz	Sekoya gibi yüksekliği yüz metreyi bulan dev ağaçlarda su tepelere kadar kohezyon kuvvetiyle yükselir.	N	
+s404	yüz bare	sentence-collector.txt	27951	yüz	Mustafa, üç yüz silahlı, istediğin şekilde hazırlandı; vereceğin talimatı bekliyorlar.	N	
+s405	yüz bare	wiki.tr.txt	183067	yüz	Her yüz haneye bir bey seçilerek Anadolu Selçukluları tarafından Bizans sınırlarına yerleştirildiler.	N	
+s406	yüz bare	wiki.tr.txt	178320	yüz	Birkaç yüz kişilik küçük etkinlikler için şehirde tabak ve bulaşık makinesi ekipman kiralama şirketi ayarlanır.	I	birkaç yüz: never written in digits
+s407	yüz bare	setimes.txt	905	yüz	Yurtdışında da bin sekiz yüz altı seçmen bulunuyor.	N	
+s408	yüz bare	wiki.tr.txt	225089	yüz	Yüz kasları durgunluğu saptanır.	W	face (yüz kasları)
+s409	yüz bare	wiki.tr.txt	170815	yüz	Gazze'de nüfusu yüz binin üzerinde olan bir semttir.	N	
+s410	yüz bare	wiki.tr.txt	331726	yüz	"Bir rupi yüz ""cent""e bölünür."	N	
+s411	yüz suffixed	wiki.tr.txt	41167	yüzünden	Ufak bir kısmı ise Ay'ın karanlık yüzünden kraterlerin içinde yerleşmiştir.	W	face / 'because of' (yüzünden, bu yüzden)
+s412	yüz suffixed	wiki.tr.txt	297729	yüzünden	Norveçliler tarafından nefret edildi ve diğer Almanlar arasında zalimlikleri yüzünden küçük bir saygınlık kazandı.	W	face / 'because of' (yüzünden, bu yüzden)
+s413	yüz suffixed	wiki.tr.txt	280908	yüzden	"Bu yüzden güç elektroniğinin ana kriteri ""verim"" olarak tanımlanabilir."	W	face / 'because of' (yüzünden, bu yüzden)
+s414	yüz suffixed	wiki.tr.txt	151866	yüzünden	Bu muharebede İngilizler büyük ölçüde kendi hataları yüzünden yenilgiye uğratıldı.	W	face / 'because of' (yüzünden, bu yüzden)
+s415	yüz suffixed	wiki.tr.txt	280897	yüzünden	Ancak kısa süre sonra teknik yetersizliği yüzünden yeniden sivil uçuşlara kapatıldı.	W	face / 'because of' (yüzünden, bu yüzden)
+s416	yüz suffixed	wiki.tr.txt	16336	yüzünden	Bizanslılar için dağılıp ve kaçan ordusu yüzünden feci bir yenilgiydi.	W	face / 'because of' (yüzünden, bu yüzden)
+s417	yüz suffixed	sentence-collector.txt	36152	yüzünden	Senin yüzünden mi?	W	face / 'because of' (yüzünden, bu yüzden)
+s418	yüz suffixed	wiki.tr.txt	10352	yüzden	Bu yüzden Sultan ikinci Mahmut iktidarını on sekiz yıl boyunca ince bir denge üzerine kurmak zorunda kaldı.	W	face / 'because of' (yüzünden, bu yüzden)
+s419	yüz suffixed	wiki.tr.txt	330690	yüzü	Bu şekilde bir yüzü sırlı diğer yüzü gözenekli bir yapı elde edilir.	W	face / 'because of' (yüzünden, bu yüzden)
+s420	yüz suffixed	wiki.tr.txt	140466	yüzü	Trabzonspor kendi sahasında oynadığı yirmi maçta yenilgi yüzü görmemiştir.	W	face / 'because of' (yüzünden, bu yüzden)
+s421	yüz suffixed	wiki.tr.txt	42099	yüzü	Yüzü ilk defa sekizinci sezonun son bölümünde görünmüştür.	W	face / 'because of' (yüzünden, bu yüzden)
+s422	yüz suffixed	wiki.tr.txt	119430	yüzünden	Hoşlanmadığı bir laboratuvar asistanı yüzünden botanikten uzaklaşarak kimyayı denedi ama nicel prosedürlerini sevmedi.	W	face / 'because of' (yüzünden, bu yüzden)
+s423	yüz suffixed	wiki.tr.txt	50818	yüzden	Bu yüzden bu tür kauçuklarda vulkanizasyon işlemi sırasında kükürt yerine metal oksitler kullanılmaktadır.	W	face / 'because of' (yüzünden, bu yüzden)
+s424	yüz suffixed	sentence-collector.txt	42443	yüzüme	Yüzüme baktı, cevap vermedi.	W	face / 'because of' (yüzünden, bu yüzden)
+s425	yüz suffixed	setimes.txt	2271	yüzde	Rakam, hükümetin yüzde altılık büyüme hedefini aşıyor.	N	yüzde altılık = %6'lık; a number the grammar does not read
+s426	yüz suffixed	wiki.tr.txt	37697	yüzden	Bu yüzden kiliselerin bağlantı noktaları bile ahşaptan yapılmıştı.	W	face / 'because of' (yüzünden, bu yüzden)
+s427	yüz suffixed	sentence-collector.txt	23837	yüzünün	Kadın susuyor, hep o faydasız gayretle yüzünün adalelerini oynatıyordu.	W	face / 'because of' (yüzünden, bu yüzden)
+s428	yüz suffixed	wiki.tr.txt	31315	yüzünden	Diğer Kırgız boylarıyla olan savaşlar ve Kazak Hanlığı ile savaşlar yüzünden zayıflıyordu.	W	face / 'because of' (yüzünden, bu yüzden)
+s429	yüz suffixed	setimes.txt	3937	yüzünden	Ancak bu insanlar inançları yüzünden öldürüldü.	W	face / 'because of' (yüzünden, bu yüzden)
+s430	yüz suffixed	wiki.tr.txt	309966	yüzleriyle	Hem elfler gibi renkli gözlü ve zariftirler hem de insanlar gibi kaslıdırlar ve yüzleriyle vücutlarında kıllar çıkar.	W	face / 'because of' (yüzünden, bu yüzden)
+s431	yüz suffixed	wiki.tr.txt	228112	yüzünden	İşte bu fark yüzünden ayrı bir takımda sınıflandırılmaktadır.	W	face / 'because of' (yüzünden, bu yüzden)
+s432	yüz suffixed	wiki.tr.txt	232904	yüzden	Bu yüzden bu modele üzümlü kek modeli de denilmektedir.	W	face / 'because of' (yüzünden, bu yüzden)
+s433	yüz suffixed	wiki.tr.txt	253894	yüzünden	Sakatlıklar ve hastalıklar yüzünden altıncı adamı bulup yedek sırasına oturtamamıştık.	W	face / 'because of' (yüzünden, bu yüzden)
+s434	yüz suffixed	sentence-collector.txt	36875	yüzünüzden	Sizin yüzünüzden mi?	W	face / 'because of' (yüzünden, bu yüzden)
+s435	yüz suffixed	wiki.tr.txt	179713	yüzünden	Daha sonra tamamen iyileşmiştir fakat ameliyat yüzünden el yazısının çirkinleştiğinden şikayet eder.	W	face / 'because of' (yüzünden, bu yüzden)
+s436	yüz suffixed	wiki.tr.txt	266450	yüzden	Bilgisayar simülasyonları bu yüzden sosyolojinin önemli kısımlarını dönüştürmektedir.	W	face / 'because of' (yüzünden, bu yüzden)
+s437	yüz suffixed	wiki.tr.txt	289585	yüzden	Bu yüzden gerekli ekipmanları gönderilmesi için yan fabrikaların inşaatı başlandı.	W	face / 'because of' (yüzünden, bu yüzden)
+s438	yüz suffixed	wiki.tr.txt	79408	yüzden	Bu yüzden pek çok diğer kanser türünde de uygulanmaktadır.	W	face / 'because of' (yüzünden, bu yüzden)
+s439	yüz suffixed	wiki.tr.txt	339141	yüzün	Diyalektoloji alanında yüzün üzerinde profesyonel ve bilimsel makale yayınlamıştır.	N	
+s440	yüz suffixed	sentence-collector.txt	848	yüzümden	Ah, sen benim yüzümden buralara düştün. Bu mesuliyet beni mahvediyor! falan, hep sarhoş ağzı.	W	face / 'because of' (yüzünden, bu yüzden)

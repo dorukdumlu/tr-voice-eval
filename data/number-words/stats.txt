@@ -1,0 +1,23 @@
+| bucket | tokens in corpus | sampled | not a number | 95% interval | number kept in words |
+|---|---|---|---|---|---|
+| on bare | 10490 | 30 | 0 of 30 | 0%–11% | 2 of 30 |
+| on suffixed | 8443 | 30 | 29 of 30 | 83%–99% | 1 of 30 |
+| yirmi bare | 4496 | 20 | 0 of 20 | 0%–16% | 1 of 20 |
+| yüz suffixed | 2624 | 30 | 28 of 30 | 79%–98% | 0 of 30 |
+| yüz bare | 1202 | 30 | 3 of 30 | 3%–26% | 3 of 30 |
+| otuz bare | 1014 | 20 | 0 of 20 | 0%–16% | 0 of 20 |
+| bin bare | 933 | 30 | 9 of 30 | 17%–48% | 4 of 30 |
+| milyon bare | 732 | 20 | 0 of 20 | 0%–16% | 1 of 20 |
+| kırk bare | 602 | 20 | 0 of 20 | 0%–16% | 0 of 20 |
+| elli bare | 577 | 20 | 0 of 20 | 0%–16% | 0 of 20 |
+| altmış bare | 350 | 20 | 0 of 20 | 0%–16% | 0 of 20 |
+| tens suffixed | 292 | 40 | 1 of 40 | 0%–13% | 4 of 40 |
+| milyon suffixed | 291 | 20 | 0 of 20 | 0%–16% | 2 of 20 |
+| yetmiş bare | 244 | 20 | 0 of 20 | 0%–16% | 1 of 20 |
+| seksen bare | 232 | 20 | 0 of 20 | 0%–16% | 0 of 20 |
+| doksan bare | 224 | 20 | 0 of 20 | 0%–16% | 0 of 20 |
+| bin suffixed | 214 | 30 | 8 of 30 | 14%–44% | 2 of 30 |
+| milyar | 138 | 20 | 0 of 20 | 0%–16% | 1 of 20 |
+weighted not-a-number: 11075 of 33098 (33.5%); kept-in-words: 1578 (4.8%)
+weighted share, 95% interval (Jeffreys, stratified, 20000 draws): 31.3%-37.0%
+of the estimated 11075 not-a-number tokens, 'on' with a suffix is 8162 (74%)

@@ -14,6 +14,7 @@
 | `money/sentences.tsv` | Turkish Wikipedia (CC BY-SA 4.0) and Turkish Wikinews (CC BY 2.5) sentences; readings added here | as the source of each sentence |
 | `datetime/sentences.tsv` | Turkish Wikipedia (CC BY-SA 4.0) and Turkish Wikinews (CC BY 2.5) sentences; readings added here | as the source of each sentence |
 | `audio/listening.tsv` | texts from the suites above, listening results added here | as the suite each text comes from; results CC BY 4.0 |
+| `number-words/sample_labelled.tsv`, `labels_second.tsv`, `itn_*.txt` | Common Voice Turkish sentences (CC0 1.0); labels and grammar output added here | CC0 for the sentences, labels CC BY 4.0 |
 | `intents/ha_tr.tsv` | written for this repository; forms marked `corpus` were checked against OPUS-100 en-tr | CC BY 4.0 |
 
 OPUS-100 text is not included. `build/opus_*_questions.py` count question forms in it; download the corpus from

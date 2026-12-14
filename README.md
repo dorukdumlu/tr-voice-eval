@@ -118,6 +118,7 @@ shows "°C" read as "derece ce", "TL" as letters, "09:00" as "dokuz sıfır sıf
 | `data/intents` | questions a Home Assistant user asks, and some it must not take | 30 | OPUS-100 subtitles, native phrasings |
 | `data/responses` | what Home Assistant answers, with realistic devices | 10 | written here, answers recorded in Home Assistant |
 | `data/suffixes` | "<number>'<suffix>" forms, and a sample with the reading and stress checked | 389, sample 58 | Turkish Wikipedia and Wikinews |
+| `data/number-words` | words a number grammar could read as 10 or more, labelled number or not, with the Turkish ITN grammar run with and without its homograph rules | 33,098, labelled sample 440 | Common Voice Turkish sentences |
 | `data/audio` | the same text through Piper with two espeak-ng builds, compared by ear | 37 pairs | the suites above |
 
 Each `data/*` folder has a README on how it was built.

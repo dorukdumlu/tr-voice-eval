@@ -1,0 +1,49 @@
+N converted 303 kept 37
+I converted 8 kept 14
+W converted 1 kept 77
+s004 N kept [altmış] şarkı ayrıca kanada müzik listesine altmış sekizinci sıradan girerek bir numaraya kadar tırmandı
+s021 N kept [bin] buna ek olarak bin sterlin de hediye edilmişti
+s075 N kept [binden] giderek artan kayıtlı gözlemevleri listesinden gözlem yapan binden fazla farklı küçük gezegen kaşifi bulunmaktadır
+s078 N kept [bini] ayrıca bini aşkın ilahi ve diğer dinsel müzik bestesi olduğu bilinmektedir
+s091 N kept [doksan] şişirilebilir protezlerin yüzde doksan doksan beşi cinsel ilişkiye uygun ereksiyonlar üretir
+s103 N kept [elli] kanal çalışır hale geldiğinde imtiyaz bir elli yıl daha uzatılabilecektir
+s125 N kept [kırk] bandiç oyların yüzde kırk sekiz virgül 54'ünü topladı
+s155 N kept [milyara] bin milyara karşılık gelmektedir
+s156 N kept [milyar] ford projeye bir virgül iki milyar avro yatırım yapacak
+s158 N kept [milyar] projenin tahmini maliyeti dört virgül altı milyar avro
+s164 N kept [milyon] toplam yatırım bedeli altı virgül beş milyon avroya ulaştı
+s202 N kept [on] psikoloji düşüncesi on dokuzuncu yüzyılın sonunda ortaya çıktı
+s213 N kept [on] kolejde en eskisi on beşinci yüzyıldan kitaplar ve el yazmaları bulunur
+s216 N kept [on] bu onarımlar onuncu veya on birinci yüzyıla kadar sürmüştür
+s217 I converted [on] 14 madde'nin metni şudur
+s219 N kept [on] camiyi yaptıran şeyh bedrettin on altıncı yüzyılda yaşamış bir mutasavvıftır
+s220 N kept [on] bu merkezin faaliyetleri sonucunda bugüne kadar on iki bin milyar riyal sermaye toplanmıştır
+s221 I converted [on] 10 ayaklılar takımının ekolojik olarak en kolay adapte olabilen türü olarak görülmektedir
+s222 N kept [on] kuzey afrika'dan sonra doğu cephesine on ikinci panzer kolordusu'nun komutanlığına getirildi
+s228 N kept [on] on ikinci yüzyıla dayanan freskleri hala görülebilir durumdadır
+s266 N kept [otuz] yirmi otuz adım uzaktan dişsiz ağzını alabildiğine açarak bir şeyler bağırıp duruyordu
+s285 N kept [seksen] seksen dokuzuncu osmanlı şeyhülislamıdır
+s303 I converted [seksenler] şarkı 80'ler dizisinin işkence sahnesinde kullanılmıştır
+s309 I converted [otuzlar] yönetimleri esnasında atina'da basitçe oligarşi veya 30'lar olarak bilinirlerdi
+s314 I converted [kırkların] 40'ların bu şekilde yok edilmesinin sonuçları ağır olacaktı
+s327 I converted [altmışlık] yunanlar 60'lık sayıları bir sayının kesirli kısmıyla sınırladılar
+s339 W converted [ellidir] eğer parmaklarınızın uçları başparmağınıza doğru yönlenmişse sarmal sağ 50'dir
+s350 I converted [yetmiş] yerinden oynayan 70 kazaya uğrar en küçüğü ölüm
+s358 N kept [yetmiş] hırvatistan ise botswana ile birlikte yetmiş sekizinci oldu
+s373 N kept [yirmi] ardından çorlu'da teğmen olarak yirmi beşinci istihkâm tabur tabipliğinde hizmet etti
+s376 N kept [yirmi] adalet ve kalkınma partisi kütahya yirmi üçüncü dönem milletvekilidir
+s378 I converted [yirmi] ingilizce konuşan ülkelerde bu oyun 20 soru olarak bilinir
+s379 N kept [yirmi] takımla birlikte altın madalya kazandı ve genel klasmanda yirmi dördüncü oldu
+s385 N kept [yüz] bu demonun sadece yüz kopyası yapılmıştır
+s388 N kept [yüz] pasifik okyanusu'nda 10 ve yüz metre arasındaki derinliklerde görülür
+s389 N kept [yüz] ne kendi sözlerim ne de onun fikirlerinin yüzde yüz isabetli olmadığını seziyordum
+s394 N kept [yüz] bütün istasyonlarda yüz metre uzunluğunda platform bulunur
+s396 N kept [yüz] bu köprü sadece 10 günde tamamlandı ve ihtiyatlı bir şekilde yüz m'den daha uzun olduğu tahmin ediliyor
+s397 N kept [yüz] patlamalarda bir taçküre kütle atımına kıyasla yüz ila 10000000 katı enerji açığa çıkmaktadır
+s399 N kept [yüz] diğer dolar birimleri gibi solomon adaları doları yüz cent 'e bölünür
+s402 N kept [yüz] aynı satış sayesinde pop yüz listesinde de bir numaraya oturdu
+s403 N kept [yüz] sekoya gibi yüksekliği yüz metreyi bulan dev ağaçlarda su tepelere kadar kohezyon kuvvetiyle yükselir
+s405 N kept [yüz] her yüz haneye bir bey seçilerek anadolu selçukluları tarafından bizans sınırlarına yerleştirildiler
+s410 N kept [yüz] bir rupi yüz cent e bölünür
+s425 N kept [yüzde] rakam hükümetin yüzde altılık büyüme hedefini aşıyor
+s439 N kept [yüzün] diyalektoloji alanında yüzün üzerinde profesyonel ve bilimsel makale yayınlamıştır

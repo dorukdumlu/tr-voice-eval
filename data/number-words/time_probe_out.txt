@@ -1,0 +1,10 @@
+saat onda gelebilir misiniz -> saat onda gelebilir misiniz | saat onda gelebilir misiniz
+yarın saat ona kadar açığız -> yarın saat ona kadar açığız | yarın saat ona kadar açığız
+randevunuz on buçukta -> randevunuz on buçukta | randevunuz on buçukta
+saat onu çeyrek geçe arayın -> saat onu çeyrek geçe arayın | saat onu çeyrek geçe arayın
+saat onu beş geçiyor -> saat onu beş geçiyor | saat onu beş geçiyor
+ondan sonra arayın -> ondan sonra arayın | ondan sonra arayın
+onu da kapatmak istiyorum -> onu da kapatmak istiyorum | onu da kapatmak istiyorum
+ona söyledim zaten -> ona söyledim zaten | ona söyledim zaten
+saat on birde görüşelim -> saat 11'de görüşelim | saat 11'de görüşelim
+on'a kadar bekleyin -> 10'a kadar bekleyin | 10'a kadar bekleyin
