@@ -5,7 +5,7 @@ import re
 import sys
 
 from nemo_text_processing.inverse_text_normalization.tr.taggers.cardinal import suffix_chains
-from nemo_text_processing.text_normalization.tr.inflection import SOFTENING, inflect_word, number_words
+from nemo_text_processing.text_normalization.tr.inflection import inflect_word, number_words
 
 D = sys.argv[1]
 BIG = ["on", "yirmi", "otuz", "kırk", "elli", "altmış", "yetmiş", "seksen", "doksan", "yüz", "bin", "milyon", "milyar"]
