@@ -27,8 +27,8 @@ bucket. `line` is the 0-based line in `source`.
 
 The labels were drafted with an AI assistant. `labels_second.tsv` is a second labelling by a different model that
 saw only the token and its sentence; it agreed on 432 of 440 (Cohen's kappa 0.95). Five labels in
-`sample_labelled.tsv` were changed after the comparison; their `note` says why. The labels have not yet been
-checked by hand.
+`sample_labelled.tsv` were changed after the comparison; their `note` says why. I then checked by hand the 8
+differences, the 9 rows the second labeller marked as unsure and 20 random rows where both agreed, and changed none.
 
 ## Grammar runs
 
