@@ -47,12 +47,13 @@ COMPARISONS = [
         "",
     ),
     (
-        "Ordinals before a capital: espeak-ng ordinalBeforeCapital (local branch)",
+        "Ordinals before a capital: espeak-ng ordinalBeforeCapital",
         ["ordinals"],
         "espeak-pr2724",
         "espeak-capital",
         "The rule was written against the first sample; the held-out sample was drawn and labelled before it was "
-        "run, and is reported as measured. The branch is not public yet.",
+        "run, and is reported as measured. The branch is public: "
+        "https://github.com/dorukdumlu/espeak-ng/tree/tr-ordinal-capital.",
     ),
     (
         "Minus sign: espeak-ng tr_rules (local branch)",

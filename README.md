@@ -1,5 +1,7 @@
 # tr-voice-eval
 
+Write-ups: [one dot, three bugs](https://dorukdumlu.com/blog/one-dot-three-bugs/) · ["onu" is not 10](https://dorukdumlu.com/blog/turkish-number-words/)
+
 Measurements for Turkish in open-source voice tools. Does the text get read the way a Turkish speaker would say it?
 Does the assistant understand the question, and is its answer right? Each suite says where its items come from,
 the rows are in the repository, and the numbers in [results/RESULTS.md](results/RESULTS.md) are regenerated from
@@ -13,14 +15,14 @@ Shares with a 95% interval; *fixed* and *broken* count the same items in the two
 |---|---|---|---|
 | espeak-ng (Piper's phonemizer): a number with a dot before a lower-case word, 6,154 occurrences: 6,131 ordinals, and 23 page numbers or years that end a reference ("21–49. internet üzerinden") | 23 of 6,154 (only the 23 that are not ordinals) | 6,129 of 6,154 with espeak-ng/espeak-ng#2724: 6,129 of the ordinals, none of the 23 | 6129 / 23 |
 | espeak-ng: sentences with numbers, read like the checked reference | 150 of 185 (81.1%, 74.8–86.1) | 160 of 185 (86.5%, 80.8–90.7) | 10 / 0 |
-| espeak-ng: ordinals before a capitalised word, held-out sample | 0 of 272 | 270 of 272 with a local branch; 6 of the 19 numbers that are not ordinals now read as ordinals | 270 / 6 |
+| espeak-ng: ordinals before a capitalised word, held-out sample | 0 of 272 | 270 of 272 with [a branch](https://github.com/dorukdumlu/espeak-ng/tree/tr-ordinal-capital); 6 of the 19 numbers that are not ordinals now read as ordinals | 270 / 6 |
 | espeak-ng: a bank's voice-agent formats (amounts, dates, IBAN, rates) | 49 of 102 (48.0%, 38.6–57.6) | 81 of 102 with local branches for suffixes, units and money | 32 / 0 |
 | espeak-ng: dates and times in Wikipedia and Wikinews sentences, held out | 10 of 98 | 97 of 98 with a local branch | 87 / 0 |
 | Home Assistant: Turkish time and date questions understood | 0 of 25 | 25 of 25 with OHF-Voice/intents#4378 and a date branch | 25 / 0 |
 | Home Assistant: answers right, with realistic devices | 5 of 10 | 8 of 10 with OHF-Voice/intents#4383 | 3 / 0 |
 
-The local espeak-ng branches are split into small changes, each measured on its own in RESULTS.md, and are not
-public yet.
+The espeak-ng work is split into small changes, each measured on its own in RESULTS.md. The two ordinal branches are public;
+the local ones in the table are not yet.
 
 ### Text normalizers on the same suites
 
